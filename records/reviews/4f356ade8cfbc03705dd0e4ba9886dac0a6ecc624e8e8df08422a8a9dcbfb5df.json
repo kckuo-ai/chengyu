@@ -1,0 +1,110 @@
+{
+  "no": 685,
+  "kind": "existing",
+  "word": "風吹草動",
+  "path": "/workspace/chengyu-preservation/originals/2256410f88ba1898f97816595ac2b20a4850b873746c00a467dc23f526375a82.png",
+  "original_sha256": "2256410f88ba1898f97816595ac2b20a4850b873746c00a467dc23f526375a82",
+  "original_available": true,
+  "review_source_sha256": "2256410f88ba1898f97816595ac2b20a4850b873746c00a467dc23f526375a82",
+  "webp_src": "img/idioms/685.webp",
+  "webp_sha256": "17335f54f206c73e9f8ba739d46fc76df5987a62a803720f87eae4fed7b6ae4c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "一家人在山林步道停下，孩子俯身指向草叢裡的小鹿，父母也靠近觀看，大片長草隨微風彎下，背包和望遠鏡掛在他們身上。",
+  "issues": [
+    "meaning: 一家看草叢中已露出的鹿，風把大片草吹彎；僅字面風吹草動與賞鹿，沒有對極輕微動靜就警覺的關鍵反應，易讀成郊遊觀察。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "一家看草叢中已露出的鹿，風把大片草吹彎；僅字面風吹草動與賞鹿，沒有對極輕微動靜就警覺的關鍵反應，易讀成郊遊觀察。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以一家人在山林步道停下為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩一手食指指草一手五指扶膝、男孩雙掌搭膝、母親掩嘴、父親握背帶自然，肩肘連接、鞋踩路面。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "望遠鏡掛頸帶、背包帶接肩，草葉同方向受風吹，鹿腿被草遮，無懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山林健行步道與梅花鹿、現代登山便服，國小孩子及成人比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "風吹起，草木搖動。＆比喻輕微的動靜變化。",
+    "syn": "狗吠之警、狗吠之驚",
+    "ant": "風平浪靜、驚天動地"
+  }
+}

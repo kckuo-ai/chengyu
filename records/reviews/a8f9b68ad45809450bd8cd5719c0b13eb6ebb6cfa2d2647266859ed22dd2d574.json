@@ -1,0 +1,111 @@
+{
+  "no": 675,
+  "kind": "existing",
+  "word": "萍水相逢",
+  "path": "/workspace/chengyu-preservation/originals/10c306d06ab8fbc4cbe7414c71ef5dad99828409994e63c92b6a2e0bad9fbc7b.png",
+  "original_sha256": "10c306d06ab8fbc4cbe7414c71ef5dad99828409994e63c92b6a2e0bad9fbc7b",
+  "original_available": true,
+  "review_source_sha256": "10c306d06ab8fbc4cbe7414c71ef5dad99828409994e63c92b6a2e0bad9fbc7b",
+  "webp_src": "img/idioms/675.webp",
+  "webp_sha256": "6c5a819e66bb68ae9055281296cc242556f281a1ee1ee00f494b820be66df102",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "雨中的小站月臺上，兩名旅人微笑看著彼此，男子把草帽遞給女子，她伸出雙手接住，兩人衣服都有雨滴，屋簷下仍落著水。",
+  "issues": [
+    "meaning: 兩成人在雨中月臺遞草帽、彼此微笑，只見相助，未能辨別原不相識而偶然相遇，也可能是熟識旅伴。",
+    "no_red_neckerchief: 女子頸部繞粉紅偏紅棕色圍巾，兩端垂胸，不能通過所有人無紅圍巾的嚴格要求，須直接移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "兩成人在雨中月臺遞草帽、彼此微笑，只見相助，未能辨別原不相識而偶然相遇，也可能是熟識旅伴。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以雨中的小站月臺上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙方雙手交接帽緣五指或帽遮自然、肩肘腕連接，下身裁切合理，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "草帽同時由兩人托邊、背包帶扣相接，月臺屋簷柱腳支撐，雨落地形成水花合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區小站木構月臺、現代防風外套與旅行袋成人，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "女子頸部繞粉紅偏紅棕色圍巾，兩端垂胸，不能通過所有人無紅圍巾的嚴格要求，須直接移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻兩個人本來不相識，因機緣巧合偶然相逢，亦指交情尚屬微淺。",
+    "syn": "邂逅相逢、邂逅相遇",
+    "ant": "青梅竹馬"
+  }
+}

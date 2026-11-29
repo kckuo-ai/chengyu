@@ -1,0 +1,110 @@
+{
+  "no": 670,
+  "kind": "existing",
+  "word": "落花流水",
+  "path": "/workspace/chengyu/img/idioms/670-01d89556c4b6.webp",
+  "original_sha256": "01d89556c4b6ed1acba0430d52d658fa84b82b8e4cdb9cb076f3941a0289e828",
+  "original_available": false,
+  "review_source_sha256": "b73ee761868ed306c180200bb18230cd3b4359912c48327e97206395b1bc75a0",
+  "webp_src": "img/idioms/670-01d89556c4b6.webp",
+  "webp_sha256": "b73ee761868ed306c180200bb18230cd3b4359912c48327e97206395b1bc75a0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "球賽後藍隊興奮舉手歡呼，綠隊卻低頭散坐地上，有人抱膝、有人仰頭喘氣，帽子、鞋子和水瓶零落四周，教師在後方看著。",
+  "issues": [
+    "text_brand_watermark: 勝隊數雙鞋側有交叉近似H的藍色品牌樣線飾，敗隊鞋側也有細小金色徽記，不能確認無類字品牌，須全部素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "藍隊歡呼、綠隊輸球後散坐低頭，帽鞋水壺零落一地，慘敗零落景象可辨，花瓣僅輔助非只字面。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以球賽後藍隊興奮舉手歡呼為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "勝隊張掌五指及握拳自然，敗隊扶額垂掌、教師合掌正常，肩臂相接、坐姿鞋襪落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水壺帽鞋落地、球停在兩隊中間，敗隊脫一鞋與襪腳對應，地面透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "勝隊數雙鞋側有交叉近似H的藍色品牌樣線飾，敗隊鞋側也有細小金色徽記，不能確認無類字品牌，須全部素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小操場、遠方台北高樓，運動制服國小孩子與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容暮春殘敗的景象。＆形容零落殘敗，雜亂的景象。",
+    "syn": "水流花謝、一敗塗地、七零八落、土崩瓦解、潰不成軍",
+    "ant": ""
+  }
+}

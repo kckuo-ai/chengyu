@@ -1,0 +1,110 @@
+{
+  "no": 695,
+  "kind": "existing",
+  "word": "神魂顛倒",
+  "path": "/workspace/chengyu-preservation/originals/87bd1d9bc71e6fbbea558d95432d37e5a8c9d0ec05b783eb87327ed94fd11606.png",
+  "original_sha256": "87bd1d9bc71e6fbbea558d95432d37e5a8c9d0ec05b783eb87327ed94fd11606",
+  "original_available": true,
+  "review_source_sha256": "87bd1d9bc71e6fbbea558d95432d37e5a8c9d0ec05b783eb87327ed94fd11606",
+  "webp_src": "img/idioms/695.webp",
+  "webp_sha256": "e68881132060fdf849ddd69546f416648979ae82a34ca05e7a888ec660bb334e",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "校園走廊裡，男孩抱著書本看見同學回頭微笑，頓時臉紅出神，連紙張從書裡滑落都沒有察覺，其他學生仍照常往前走。",
+  "issues": [
+    "text_brand_watermark: 男孩書封上有清楚近似中文書名筆劃，掉落紙上也有灰色仿文字行列，須改素面封與白紙背。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩看到同學微笑就臉紅出神、眼神呆滯，手拿書卻讓紙飄落也不覺，心意迷亂而精神恍惚可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以校園走廊裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩手五指或書遮握冊、女孩雙臂抱書、遠景背影手遮合理，肩臂相接，下身裁切正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙從書邊滑落、書由掌握，背帶接肩，走廊窗門透視一致，無多肢。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "男孩書封上有清楚近似中文書名筆劃，掉落紙上也有灰色仿文字行列，須改素面封與白紙背。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園長廊、襯衫領帶背心學生較像青少年，比例自然，表情天真無不適內容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻精神恍惚，心意迷亂。",
+    "syn": "心神不定、失魂落魄、神不守舍、神思恍惚、神魂撩亂、神魂飄蕩",
+    "ant": "心無二用、心無二想、全神貫注、專心一志、專心一意、專心致志、聚精會神"
+  }
+}

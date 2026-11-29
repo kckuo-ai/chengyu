@@ -1,0 +1,110 @@
+{
+  "no": 688,
+  "kind": "existing",
+  "word": "無中生有",
+  "path": "/workspace/chengyu-preservation/originals/04a1f9dcf8c2ed6c2d70345bd7ecd7381f849f73423cc0cc7237428872f8491c.png",
+  "original_sha256": "04a1f9dcf8c2ed6c2d70345bd7ecd7381f849f73423cc0cc7237428872f8491c",
+  "original_available": true,
+  "review_source_sha256": "04a1f9dcf8c2ed6c2d70345bd7ecd7381f849f73423cc0cc7237428872f8491c",
+  "webp_src": "img/idioms/688.webp",
+  "webp_sha256": "07c0a2438ba460162fb544fd796922586b7ef9454c8dff5b7c70f34176487308",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "男孩站在空展示櫃旁張手自誇，一手按在胸前，兩名同學卻皺眉指向空架表示懷疑，旁邊小桌上仍放著一座金色獎杯。",
+  "issues": [
+    "meaning: 男孩自誇張手、同學指空展示櫃懷疑，可是旁邊確實放著獎杯，無從知道他捏造什麼不存在的事，容易讀成自滿或誇大。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "男孩自誇張手、同學指空展示櫃懷疑，可是旁邊確實放著獎杯，無從知道他捏造什麼不存在的事，容易讀成自滿或誇大。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩站在空展示櫃旁張手自誇為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角兩掌五指張開按胸、同學托腮及食指指櫃自然，肩肘相接，四隻可見鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "獎杯置小桌、櫃玻璃木框相接、書平攤桌面，椅腳支撐，無多手腳。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室、背心制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指本無其事，憑空捏造。",
+    "syn": "捕風捉影",
+    "ant": "實事求是"
+  }
+}
