@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "d0be8a0cb80f0c81e9475ffd33b48274d7370796",
+      "commit": "a92765528e486809c36a73ce0b77469494d0dead",
       "index_path": "index.json"
     }
   },
@@ -26,18 +26,19 @@
     "P1_total": 21,
     "originals_found": 1245,
     "originals_missing": 221,
-    "review_records": 1191,
-    "review_missing": 275,
-    "review_legacy": 546,
-    "review_eight_checks": 645,
-    "unique_task_idioms": 822,
+    "review_records": 1214,
+    "review_missing": 252,
+    "review_legacy": 549,
+    "review_eight_checks": 665,
+    "unique_task_idioms": 802,
     "action_counts": {
       "original_archive_missing": 221,
-      "review_legacy_checklist": 546,
-      "P3_optional_review": 32,
-      "review_record_missing": 275,
-      "alt_contains_idiom_bigram": 17,
-      "prompt_record_missing": 7,
+      "review_legacy_checklist": 549,
+      "P3_optional_review": 31,
+      "review_record_missing": 252,
+      "alt_contains_idiom_bigram": 16,
+      "review_unresolved": 3,
+      "prompt_record_missing": 6,
       "legacy_format_review": 111,
       "P2_style_review": 48,
       "red_neckerchief_review": 10
@@ -2178,17 +2179,6 @@
       "original_archive_path": "originals/294c487a5be5a14086820a39851559c657c6ef4f12ac2882821ba0f4d5aa6b93.png"
     },
     {
-      "no": 494,
-      "word": "名副其實",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/494.webp",
-      "original_sha256": "f84943d45ef9cb8c30ae1469f25eda9fe9f525693812aebf298dd1f8cbc1ff73",
-      "original_available": true,
-      "original_archive_path": "originals/f84943d45ef9cb8c30ae1469f25eda9fe9f525693812aebf298dd1f8cbc1ff73.png"
-    },
-    {
       "no": 495,
       "word": "優柔寡斷",
       "actions": [
@@ -2209,17 +2199,6 @@
       "original_sha256": "1feb145211bd98f729177bc9ea5a68bec0d4c24c0b2c2a2051174d3752e05761",
       "original_available": true,
       "original_archive_path": "originals/1feb145211bd98f729177bc9ea5a68bec0d4c24c0b2c2a2051174d3752e05761.png"
-    },
-    {
-      "no": 497,
-      "word": "玩物喪志",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/497.webp",
-      "original_sha256": "128a56359be5b78e927b999e1cde5f161126f27388c71534cd33f8d0bb56ab1c",
-      "original_available": true,
-      "original_archive_path": "originals/128a56359be5b78e927b999e1cde5f161126f27388c71534cd33f8d0bb56ab1c.png"
     },
     {
       "no": 498,
@@ -2244,28 +2223,6 @@
       "original_archive_path": "originals/eb33b8ee49225cb39a888d1f90a82b73b158e78c7624740dffb6300f3ecfc648.png"
     },
     {
-      "no": 500,
-      "word": "物以類聚",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/500.webp",
-      "original_sha256": "fb64886cadb515cb2b58b5f68c603315dd69067912c4ee6d62b4eab5ec0c5725",
-      "original_available": true,
-      "original_archive_path": "originals/fb64886cadb515cb2b58b5f68c603315dd69067912c4ee6d62b4eab5ec0c5725.png"
-    },
-    {
-      "no": 502,
-      "word": "聲色俱厲",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/502.webp",
-      "original_sha256": "374bd7e030d64dd3bc826961887c741d20c972a03e93a235f2cfcc8042b34b35",
-      "original_available": true,
-      "original_archive_path": "originals/374bd7e030d64dd3bc826961887c741d20c972a03e93a235f2cfcc8042b34b35.png"
-    },
-    {
       "no": 503,
       "word": "陳陳相因",
       "actions": [
@@ -2275,17 +2232,6 @@
       "original_sha256": "dc574fa5cb926a3d636424a97785382d7a7a1d769d1bf07446564df7c9a2ab47",
       "original_available": true,
       "original_archive_path": "originals/dc574fa5cb926a3d636424a97785382d7a7a1d769d1bf07446564df7c9a2ab47.png"
-    },
-    {
-      "no": 504,
-      "word": "升堂入室",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/504.webp",
-      "original_sha256": "2d04ed4cc54b1f1f4076960d9e2e976c196546447895710ed251844c1a3a0fec",
-      "original_available": true,
-      "original_archive_path": "originals/2d04ed4cc54b1f1f4076960d9e2e976c196546447895710ed251844c1a3a0fec.png"
     },
     {
       "no": 505,
@@ -2313,23 +2259,13 @@
       "no": 507,
       "word": "鋌而走險",
       "actions": [
-        "review_record_missing"
+        "review_legacy_checklist",
+        "review_unresolved"
       ],
       "src": "img/idioms/507.webp",
       "original_sha256": "69a19a6d969d659e0b36facd98277516527af2ad60bb1a0e6e7c3ccf57c74c9d",
       "original_available": true,
       "original_archive_path": "originals/69a19a6d969d659e0b36facd98277516527af2ad60bb1a0e6e7c3ccf57c74c9d.png"
-    },
-    {
-      "no": 508,
-      "word": "左右逢源",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/508.webp",
-      "original_sha256": "b06e1eed688c73c4f36c61550a75e25ebd3833a8c730a3fa70b94f70ead68ae0",
-      "original_available": true,
-      "original_archive_path": "originals/b06e1eed688c73c4f36c61550a75e25ebd3833a8c730a3fa70b94f70ead68ae0.png"
     },
     {
       "no": 509,
@@ -2341,28 +2277,6 @@
       "original_sha256": "20c5c0fbe2d3dd7f99ee367d4d9b326c9bb44b936028932cc4e33a0d2e0401ac",
       "original_available": true,
       "original_archive_path": "originals/20c5c0fbe2d3dd7f99ee367d4d9b326c9bb44b936028932cc4e33a0d2e0401ac.png"
-    },
-    {
-      "no": 510,
-      "word": "待價而沽",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/510.webp",
-      "original_sha256": "1e663e3c81341d3f13bf3426fd7533ff59d4352e795791edc3c529c530d396ba",
-      "original_available": true,
-      "original_archive_path": "originals/1e663e3c81341d3f13bf3426fd7533ff59d4352e795791edc3c529c530d396ba.png"
-    },
-    {
-      "no": 511,
-      "word": "焚膏繼晷",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/511.webp",
-      "original_sha256": "38865de3f0b659d3b4bab54e1173350df457195c40c8736f9673ca3d0610d4a7",
-      "original_available": true,
-      "original_archive_path": "originals/38865de3f0b659d3b4bab54e1173350df457195c40c8736f9673ca3d0610d4a7.png"
     },
     {
       "no": 512,
@@ -2412,7 +2326,8 @@
       "no": 517,
       "word": "一日三秋",
       "actions": [
-        "review_record_missing",
+        "review_legacy_checklist",
+        "review_unresolved",
         "P3_optional_review"
       ],
       "src": "img/idioms/517.webp",
@@ -2454,17 +2369,6 @@
       "original_available": false
     },
     {
-      "no": 521,
-      "word": "日薄西山",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/521.webp",
-      "original_sha256": "7f432986e2a384f9c2b25638e78988285f6ce9a01b7f8bba60baf173081305ef",
-      "original_available": true,
-      "original_archive_path": "originals/7f432986e2a384f9c2b25638e78988285f6ce9a01b7f8bba60baf173081305ef.png"
-    },
-    {
       "no": 523,
       "word": "心曠神怡",
       "actions": [
@@ -2476,40 +2380,6 @@
       "original_archive_path": "originals/cbcb87bce009acdd9d51233bea7a64d200618e6451a7913f2ee67dba9b535f6d.png"
     },
     {
-      "no": 525,
-      "word": "心腹之患",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/525.webp",
-      "original_sha256": "f8f3c0b544aa6d7c369035d671797674ba2d41c051fd9cd85511fb8366a8db6a",
-      "original_available": true,
-      "original_archive_path": "originals/f8f3c0b544aa6d7c369035d671797674ba2d41c051fd9cd85511fb8366a8db6a.png"
-    },
-    {
-      "no": 527,
-      "word": "嘔心瀝血",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/527.webp",
-      "original_sha256": "bd7a288434ab1422cc09abd36e47ee44e151b3aa76f6d013af6d6fe21960d6fe",
-      "original_available": true,
-      "original_archive_path": "originals/bd7a288434ab1422cc09abd36e47ee44e151b3aa76f6d013af6d6fe21960d6fe.png"
-    },
-    {
-      "no": 528,
-      "word": "兵不血刃",
-      "actions": [
-        "review_record_missing",
-        "P3_optional_review"
-      ],
-      "src": "img/idioms/528.webp",
-      "original_sha256": "6b3de7533f978822f4de6dfc4dad15cf841e06be7692c94efe9ee47633a542f9",
-      "original_available": true,
-      "original_archive_path": "originals/6b3de7533f978822f4de6dfc4dad15cf841e06be7692c94efe9ee47633a542f9.png"
-    },
-    {
       "no": 529,
       "word": "循循善誘",
       "actions": [
@@ -2519,17 +2389,6 @@
       "original_sha256": "e974853fa367bd33ed55263ca9b17071d891d84a3c4a4a601809e0db137c8777",
       "original_available": true,
       "original_archive_path": "originals/e974853fa367bd33ed55263ca9b17071d891d84a3c4a4a601809e0db137c8777.png"
-    },
-    {
-      "no": 530,
-      "word": "利令智昏",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/530.webp",
-      "original_sha256": "5ec5696cd2bf9947efc978566b5b7e4750a996ee6f0571cca65b0a3d6d802286",
-      "original_available": true,
-      "original_archive_path": "originals/5ec5696cd2bf9947efc978566b5b7e4750a996ee6f0571cca65b0a3d6d802286.png"
     },
     {
       "no": 531,
@@ -2554,30 +2413,6 @@
       "original_archive_path": "originals/4b5c0dcefe0fd27cfe976c16b9b8379476c3a1907f2ea7372a5a682825ee9522.png"
     },
     {
-      "no": 533,
-      "word": "人面桃花",
-      "actions": [
-        "review_record_missing",
-        "alt_contains_idiom_bigram"
-      ],
-      "src": "img/idioms/533.webp",
-      "original_sha256": "d279248cc3267c6a4437fdfa4f3e6de46de61bd2209a9b21d78c7a75d91d7fa6",
-      "original_available": true,
-      "original_archive_path": "originals/d279248cc3267c6a4437fdfa4f3e6de46de61bd2209a9b21d78c7a75d91d7fa6.png"
-    },
-    {
-      "no": 534,
-      "word": "塞翁失馬",
-      "actions": [
-        "review_record_missing",
-        "prompt_record_missing"
-      ],
-      "src": "img/idioms/534.webp",
-      "original_sha256": "95f8cb6a6d9ef6c74be3f49790ebe8f901d7c194f0e7c5eca68672c1994400bf",
-      "original_available": true,
-      "original_archive_path": "originals/95f8cb6a6d9ef6c74be3f49790ebe8f901d7c194f0e7c5eca68672c1994400bf.png"
-    },
-    {
       "no": 535,
       "word": "置之度外",
       "actions": [
@@ -2587,17 +2422,6 @@
       "original_sha256": "6ed45c65d4e5fa306926e6b0c5de317d46870ffa29e7734164ac8f3d304257d5",
       "original_available": true,
       "original_archive_path": "originals/6ed45c65d4e5fa306926e6b0c5de317d46870ffa29e7734164ac8f3d304257d5.png"
-    },
-    {
-      "no": 536,
-      "word": "得過且過",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/536.webp",
-      "original_sha256": "0f321c548505a2543d4d4b0e0c04245fa67a7723d732cfe9f56d993aa9fabc0f",
-      "original_available": true,
-      "original_archive_path": "originals/0f321c548505a2543d4d4b0e0c04245fa67a7723d732cfe9f56d993aa9fabc0f.png"
     },
     {
       "no": 538,
@@ -2614,23 +2438,13 @@
       "no": 539,
       "word": "不修邊幅",
       "actions": [
-        "review_record_missing"
+        "review_legacy_checklist",
+        "review_unresolved"
       ],
       "src": "img/idioms/539.webp",
       "original_sha256": "4201402aedf163541d6b4891516cf26ed575a9f3b46a812a22e0be6985a55469",
       "original_available": true,
       "original_archive_path": "originals/4201402aedf163541d6b4891516cf26ed575a9f3b46a812a22e0be6985a55469.png"
-    },
-    {
-      "no": 540,
-      "word": "手無寸鐵",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/540.webp",
-      "original_sha256": "2788beb0352dcc11b119a70f22972b50070d1273e4733c08fe410b063a6b62e5",
-      "original_available": true,
-      "original_archive_path": "originals/2788beb0352dcc11b119a70f22972b50070d1273e4733c08fe410b063a6b62e5.png"
     },
     {
       "no": 541,
@@ -2655,17 +2469,6 @@
       "original_archive_path": "originals/68ec37263ecaec6253a29fd7f25a0bad061ef31a701b06f63f6dd860cfe4e4cb.png"
     },
     {
-      "no": 543,
-      "word": "如雷貫耳",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/543.webp",
-      "original_sha256": "a7f877b0623ac4d2485352ee507237c78cf1ded903acc84062a029484450c976",
-      "original_available": true,
-      "original_archive_path": "originals/a7f877b0623ac4d2485352ee507237c78cf1ded903acc84062a029484450c976.png"
-    },
-    {
       "no": 545,
       "word": "任勞任怨",
       "actions": [
@@ -2675,17 +2478,6 @@
       "original_sha256": "195ef118f6503da725144796d9557d0509268956d302e08949ce588742edf061",
       "original_available": true,
       "original_archive_path": "originals/195ef118f6503da725144796d9557d0509268956d302e08949ce588742edf061.png"
-    },
-    {
-      "no": 546,
-      "word": "口誅筆伐",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/546.webp",
-      "original_sha256": "bb473d1921e010679716af8edefede253ccd7b48c47ddaa1e8cf8714775d0c33",
-      "original_available": true,
-      "original_archive_path": "originals/bb473d1921e010679716af8edefede253ccd7b48c47ddaa1e8cf8714775d0c33.png"
     },
     {
       "no": 547,
@@ -2720,17 +2512,6 @@
       "original_sha256": "f190b0979babbac565f94d52ac41ab75b4238ae29427b92775b4de817dc4ec81",
       "original_available": true,
       "original_archive_path": "originals/f190b0979babbac565f94d52ac41ab75b4238ae29427b92775b4de817dc4ec81.png"
-    },
-    {
-      "no": 550,
-      "word": "一觸即發",
-      "actions": [
-        "review_record_missing"
-      ],
-      "src": "img/idioms/550.webp",
-      "original_sha256": "034e18041f0add8603b267c23cd4a342ba637d8151d32c4a59f04fb3c48a0196",
-      "original_available": true,
-      "original_archive_path": "originals/034e18041f0add8603b267c23cd4a342ba637d8151d32c4a59f04fb3c48a0196.png"
     },
     {
       "no": 551,
