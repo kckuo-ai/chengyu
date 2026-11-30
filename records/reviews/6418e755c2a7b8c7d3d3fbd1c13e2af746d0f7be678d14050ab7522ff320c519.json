@@ -1,0 +1,109 @@
+{
+  "no": 790,
+  "kind": "existing",
+  "word": "醉生夢死",
+  "path": "/workspace/chengyu-preservation/originals/88c9c9eb438d041bb803e29b30f672050fa574465357141c1fb12e6edf43420e.png",
+  "original_sha256": "88c9c9eb438d041bb803e29b30f672050fa574465357141c1fb12e6edf43420e",
+  "original_available": true,
+  "review_source_sha256": "88c9c9eb438d041bb803e29b30f672050fa574465357141c1fb12e6edf43420e",
+  "webp_src": "img/idioms/790.webp",
+  "webp_sha256": "65f5d03ccfeb7516ec0f5b8a55a15e0fdaa31b84cf010900686d37bb5b6e5d99",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "男子先在聚會中握麥克風大聲唱歌，後來趴在滿桌點心紙屑旁睡著，未讀的書冊仍疊在原位，窗外居民卻忙著種花服務社區。",
+  "issues": [
+    "meaning: 男子唱歌聚會後趴桌睡覺、書本未動，窗外別人園藝服務，只見一次玩樂後疲累，缺少長期糊塗或頹廢過活的證據，會誤把正常娛樂當負面人生。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "男子唱歌聚會後趴桌睡覺、書本未動，窗外別人園藝服務，只見一次玩樂後疲累，缺少長期糊塗或頹廢過活的證據，會誤把正常娛樂當負面人生。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男子先在聚會中握麥克風大聲唱歌為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持麥與握拳五指或收掌、睡者垂掌五指清楚、同伴合掌握飲杯自然，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "麥克風握柄、杯盤書冊落桌、燈球吊頂、外景工具接土，兩幕同人衣色連續，無懸浮實物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭聚會與社區窗景、成人便服及志工背心，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "聚會以紫藍水彩燈光、家庭窗景以自然綠暖棕對照，鉛筆輪廓與米白紙紋明顯，非扁平色塊或3D。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1752,
+      897
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻人糊裡糊塗或頹廢消沉地活著。貶義。",
+    "syn": "花天酒地、紙醉金迷、渾渾噩噩、燈紅酒綠",
+    "ant": "生氣勃勃、朝氣蓬勃、奮發圖強"
+  }
+}

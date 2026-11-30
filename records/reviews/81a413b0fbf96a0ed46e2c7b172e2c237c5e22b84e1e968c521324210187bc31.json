@@ -1,0 +1,109 @@
+{
+  "no": 793,
+  "kind": "existing",
+  "word": "夙夜匪懈",
+  "path": "/workspace/chengyu-preservation/originals/10942f146527c1ab1bd27df726078af7b2389bbb52359a00a62b07f07e0d5f4e.png",
+  "original_sha256": "10942f146527c1ab1bd27df726078af7b2389bbb52359a00a62b07f07e0d5f4e",
+  "original_available": true,
+  "review_source_sha256": "10942f146527c1ab1bd27df726078af7b2389bbb52359a00a62b07f07e0d5f4e",
+  "webp_src": "img/idioms/793.webp",
+  "webp_sha256": "5fdf2e5ddfb72132872dde3812cc7680483b5b4433704bc623f3e81876a48863",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "電力工班從傍晚忙到夜裡，在升降車上修復風災斷線，路旁同伴核對工具，家家燈亮後仍持續檢查，居民站在警戒區外感謝。",
+  "issues": [
+    "text_brand_watermark: 前景工人手上夾板除了圖格還有小段類文字橫豎筆畫，須改全純圖；工具瓶與識別牌也應素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "電力工班從夕陽到夜色持續修復風災斷線，燈亮後居民感謝仍在檢查，日夜勤奮不懈怠可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以電力工班從傍晚忙到夜裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "工人戴手套握工具、扶線及持夾板、比讚手正常，肩肘連接、升降籃承人、地面工作者鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "升降臂接車身、支腳落地、線纜用吊帶固定電桿、路障圈工作區，工具接零件，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景工人手上夾板除了圖格還有小段類文字橫豎筆畫，須改全純圖；工具瓶與識別牌也應素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代風災後住宅街、反光背心安全帽電力工與便服居民，國小比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容日夜勤奮不懈怠。",
+    "syn": "夜以繼日、夙興夜寐、孜孜不倦",
+    "ant": "一暴十寒、半途而廢"
+  }
+}

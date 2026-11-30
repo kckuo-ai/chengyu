@@ -1,0 +1,109 @@
+{
+  "no": 794,
+  "kind": "existing",
+  "word": "豁然貫通",
+  "path": "/workspace/chengyu-preservation/originals/564387bdf492789522072a014db4a16dfcb6614d93a19fcd1bf07e2761f149d9.png",
+  "original_sha256": "564387bdf492789522072a014db4a16dfcb6614d93a19fcd1bf07e2761f149d9",
+  "original_available": true,
+  "review_source_sha256": "564387bdf492789522072a014db4a16dfcb6614d93a19fcd1bf07e2761f149d9",
+  "webp_src": "img/idioms/794.webp",
+  "webp_sha256": "8c7070f2730040d0fa5a029c1d4cefa96044b64c467478476d55384bbe36149f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "自然教室裡，男孩驚喜指出透明箱頂的水珠，老師微笑陪他看，箱內水氣往上升、凝成水滴，沿土坡流回水槽，女孩托腮欣賞。",
+  "issues": [
+    "no_red_neckerchief: 男女學生頸部都繫紅色結巾，原尺寸清楚可見，違反無紅領巾要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩驚喜指出凝結水珠，循箭頭理解蒸發、降雨、溪流回池的整體循環，從局部到全盤理解的義項可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以自然教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩指水珠食指伸餘四收、女孩雙手托腮、老師扶桌手正常，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "透明箱有封頂底座、陸坡接溪回水槽、蒸發與凝結位置對應，箭頭為示意非實物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小自然教室、國小孩子及教師比例自然，但結巾不合固定制服。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "男女學生頸部都繫紅色結巾，原尺寸清楚可見，違反無紅領巾要求。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "因對事理領悟通曉，而能全盤理解。",
+    "syn": "恍然大悟、茅塞頓開、豁然大悟、豁然開朗",
+    "ant": "一竅不通、大惑不解、百思不解"
+  }
+}

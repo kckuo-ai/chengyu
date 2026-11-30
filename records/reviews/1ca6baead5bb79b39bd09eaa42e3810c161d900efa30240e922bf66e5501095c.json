@@ -1,0 +1,109 @@
+{
+  "no": 752,
+  "kind": "existing",
+  "word": "無所事事",
+  "path": "/workspace/chengyu-preservation/originals/5149fb263f2927d2d4f9afc602f1a00270ae750070f2bfa19801959936704719.png",
+  "original_sha256": "5149fb263f2927d2d4f9afc602f1a00270ae750070f2bfa19801959936704719",
+  "original_available": true,
+  "review_source_sha256": "5149fb263f2927d2d4f9afc602f1a00270ae750070f2bfa19801959936704719",
+  "webp_src": "img/idioms/752.webp",
+  "webp_sha256": "5c10612b2cc9aa3720a8c20e1d788bc9a3a213e0c657e398eac6096ba20d606d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "男孩把雙手枕在頭後，懶懶躺在沙發上望著天花板，桌上的本子和拼圖盒都沒打開，足球放在地上，窗外孩子正在踢球。",
+  "issues": [
+    "text_brand_watermark: 上方書架書脊有多個小圓圈數字般標記及直豎字碼，不能確認無類字，須全素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩懶散仰躺沙發望天，書與拼圖仍未動，窗外同伴活動，閒蕩無事可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩把雙手枕在頭後為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手枕腦後被頭遮自然、肩肘連接，兩腿一彎一伸靠沙發、襪足有五趾輪廓；遠景跑童手握拳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "沙發承身、球落地、書與拼圖盒落茶几、燈腳在後，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "上方書架書脊有多個小圓圈數字般標記及直豎字碼，不能確認無類字，須全素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳與公園窗景，便服國小男孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容閒蕩無事的樣子。",
+    "syn": "遊手好閒",
+    "ant": "日不暇給"
+  }
+}

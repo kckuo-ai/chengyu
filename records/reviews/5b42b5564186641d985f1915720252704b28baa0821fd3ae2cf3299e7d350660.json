@@ -1,0 +1,109 @@
+{
+  "no": 805,
+  "kind": "existing",
+  "word": "眼高手低",
+  "path": "/workspace/chengyu-preservation/originals/046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6.png",
+  "original_sha256": "046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6",
+  "original_available": true,
+  "review_source_sha256": "046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6",
+  "webp_src": "img/idioms/805.webp",
+  "webp_sha256": "0e6f9720a05cfeacec2731d0f73d444d3cd164b224b4aa107de0c143f1c80e0b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "木作教室裡，青年昂頭指向華麗鳥屋設計圖，自信伸掌介紹，眼前親手做的小屋卻歪斜鬆動，老師指著缺陷，女孩捧著完成品觀看。",
+  "issues": [
+    "text_brand_watermark: 藍圖右側尺寸線旁可見6等小數碼，須刪掉全部標數與類字，僅留無字構造圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "青年昂頭指宏偉精細鳥屋設計，實際親手做的小屋卻歪斜鬆動，老師指出缺陷，要求高而實作能力低的對照清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以木作教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "青年指圖與攤掌五指、女孩雙手托屋、教師伸掌及指屋手自然，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "屋板接縫鬆開與凸螺絲交代搖晃、底邊落桌，工具螺絲盒在桌，圖架有夾，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "藍圖右側尺寸線旁可見6等小數碼，須刪掉全部標數與類字，僅留無字構造圖。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區木作教室、便服圍裙青年與成年教師，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻要求標準高，而實行能力低。貶義。",
+    "syn": "才疏意廣、志大才疏、智小謀大",
+    "ant": "腳踏實地"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "no": 796,
+  "kind": "existing",
+  "word": "一板一眼",
+  "path": "/workspace/chengyu-preservation/originals/88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7.png",
+  "original_sha256": "88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7",
+  "original_available": true,
+  "review_source_sha256": "88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7",
+  "webp_src": "img/idioms/796.webp",
+  "webp_sha256": "5f479971b135312782b0bdac18993c2b5f0ba991d3e61746a659a15886e8dd96",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "木作教室裡，女子仔細照圖組裝小書架，握起子鎖好螺絲，男孩雙手托著下一塊木板等待，桌前零件分類擺好，角尺貼住板角。",
+  "issues": [
+    "text_brand_watermark: 前景金屬角尺端可見0樣小數碼及刻度旁細記，後牆三角尺也有刻碼，須改無數碼素面量具。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子嚴格照純圖步驟組書架，逐次對齊木板鎖螺絲，孩子依序遞下一塊，按規矩有條理可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以木作教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女子握起子與扶板手、孩子雙掌五指或板遮托板自然，肩肘連接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "角尺貼板檢直角、木板以螺絲連接、起子刃接螺帽，零件分類盒落桌，圖示與步序對應。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景金屬角尺端可見0樣小數碼及刻度旁細記，後牆三角尺也有刻碼，須改無數碼素面量具。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區木作室、成人與國小男孩穿便服圍裙，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻人言行謹守法規，有條有理。",
+    "syn": "",
+    "ant": ""
+  }
+}

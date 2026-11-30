@@ -1,0 +1,110 @@
+{
+  "no": 756,
+  "kind": "existing",
+  "word": "絕無僅有",
+  "path": "/workspace/chengyu-preservation/originals/7b1685be65a535ba64ba8b5c4e22c1334240f61abb8b406f1de4dd6c4bb564c6.png",
+  "original_sha256": "7b1685be65a535ba64ba8b5c4e22c1334240f61abb8b406f1de4dd6c4bb564c6",
+  "original_available": true,
+  "review_source_sha256": "7b1685be65a535ba64ba8b5c4e22c1334240f61abb8b406f1de4dd6c4bb564c6",
+  "webp_src": "img/idioms/756.webp",
+  "webp_sha256": "3d5f931c0bc73bfc74d2ee72b0b2acd5681f7960cf71516ba32fe00e75ee534d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "自然教室裡，男孩拿放大鏡靠近透明罩中的彩色晶礦，老師托腮微笑陪他看，四周托盤卻裝滿灰褐色普通石頭，書架靠在後方。",
+  "issues": [
+    "meaning: 大量普通石頭中只展示一塊漂亮晶礦，可看出不同或珍貴，卻不能證明此物極稀少，容易誤認價值連城或與眾不同。",
+    "text_brand_watermark: 後架書脊有近似E與細小數碼的直橫筆畫，不能確認無類字，須改素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "大量普通石頭中只展示一塊漂亮晶礦，可看出不同或珍貴，卻不能證明此物極稀少，容易誤認價值連城或與眾不同。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以自然教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩握放大鏡與桌上拳、教師托腮手自然，五指或物遮合理，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "晶礦置有底透明罩、放大鏡持在罩外、石頭在盤內，地球儀有架，支撐透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "後架書脊有近似E與細小數碼的直橫筆畫，不能確認無類字，須改素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小自然教室、便服背包男孩與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容極為稀少。",
+    "syn": "天下無雙、絕世無雙、獨一無二、舉世無雙",
+    "ant": "司空見慣、車載斗量、恆河沙數、無獨有偶、屢見不鮮"
+  }
+}

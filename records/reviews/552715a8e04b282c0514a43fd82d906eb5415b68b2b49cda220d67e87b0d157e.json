@@ -1,0 +1,107 @@
+{
+  "no": 799,
+  "kind": "existing",
+  "word": "鉤心鬥角",
+  "path": "/workspace/chengyu-preservation/originals/6923a673471ff5f5dd1589a12d9e043321290886df05539ecfa03721c21a1c91.png",
+  "original_sha256": "6923a673471ff5f5dd1589a12d9e043321290886df05539ecfa03721c21a1c91",
+  "original_available": true,
+  "review_source_sha256": "6923a673471ff5f5dd1589a12d9e043321290886df05539ecfa03721c21a1c91",
+  "webp_src": "img/idioms/799.webp",
+  "webp_sha256": "aded5f0369970d9453c6d34b1286266c42c265b2595b01dddd3d716c47190ade",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-14",
+  "alt": "棋賽桌旁，兩名西裝男子互看冷笑，各自把對手的棋子偷偷藏進內袋，桌上仍留著雙色棋子，後方裁判卻專心看著規則圖。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩人互看冷笑，各把對方棋子藏入西裝內袋，裁判未注意，雙方互使心機競鬥的貶義清楚，非正常較技。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以棋賽桌旁為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人各一手五指或衣袋遮藏子一手放椅臂、裁判雙手握純圖規則紙自然，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "棋子站棋格、藏子確實入袋、椅臂承掌、規則頁由手握，無漂浮；純棋子圖為物件示意非文字。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代棋賽空間、成年參賽者西裝與長者裁判，比例為誇張繪本人像，無國籍臉孔推斷。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩位參賽者穿西裝繫細領帶，紅色細領帶不是領巾或圍巾；裁判普通衣領領結，無紅色頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 207,
+      "extra_comparison_ids": [
+        791,
+        648,
+        800,
+        689,
+        750,
+        666,
+        768,
+        696,
+        794,
+        665,
+        777,
+        5156
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "791": "另實際大圖比對648豁然開朗：同為教室桌上木橋斜撐解題、女子指出結構、同伴驚喜，增加三格成功前後仍共用木橋理解模板；依禁止可互換木橋構圖要求退回另選題材。",
+        "750": "另實際大圖比對666劍拔弩張：同為左右男女對坐棋桌、後方學生屏息觀看、棋板掛牆的對局構圖，托腮微笑取代前傾緊張仍不足建立實力相當的特有證據，不能只靠相同棋局模板區分成語。"
+      },
+      "notes": "50張以13張全圖概覽逐一看過，再逐張看完整原尺寸512像素分格；全部50張原始PNG與現行WebP雜湊一致。207張現行相似及同反義候選九張表，加12項額外大圖對照三張表全部實際看過。800圖書室頂管換接頭與689戶外先關水再換軟管，人物位置、場地與動作有區別，未僅因水管同題材判重複。768刺繡花蝶與696木雕浪葉，媒材、工具及人物左右關係不同；794實物水循環頓悟與665把多張知識卡合成圖，敘事焦點不同。777多人庭院追思掩面哭與5156室內兩人為狗離世仰頭哭，主體姿勢與構圖可辨，未因同悲傷表情就判重複。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻競鬥心機，刻意經營。",
+    "syn": "明爭暗鬥、明槍暗箭、爾虞我詐",
+    "ant": "同心協力、肝膽相照、披肝瀝膽、相安無事、推心置腹、開誠布公"
+  }
+}
