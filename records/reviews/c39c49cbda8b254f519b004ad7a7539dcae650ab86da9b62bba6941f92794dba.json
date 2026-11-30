@@ -1,0 +1,67 @@
+{
+  "no": 539,
+  "kind": "regenerate",
+  "word": "不修邊幅",
+  "path": "/workspace/idiom-review/batch-37-group-9-redraw-23/extracted/batch-37/539.png",
+  "original_sha256": "720406018972259c7c6ba07c5fe50d3d1b91c354620a35387f8a225aa43457ff",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "batch-37-group-9-redraw-23",
+  "alt": "男孩背著書包站在玄關鏡前抓頭，頭髮凌亂、襯衫皺起，兩腳穿著不同顏色的襪子，鏡中也映出他的正面與隨意衣著。",
+  "issues": [
+    "objects_contact_perspective: 鏡外背面男孩左側白襪右側藍襪，鏡內正面仍左白右藍；同時抬手位置已左右互換，襪子卻未隨鏡面互換，反射不一致。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩頭髮凌亂、襯衫皺巴巴與左右異色襪，對鏡隨意抓髮，衣飾儀容不講究清楚。 已核對MOE釋義、近義及反義；實看三張比較表67張現行候選及本批互比，未見主動作、道具和因果幾乎相同的可互換構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "全圖主景：男孩背著書包站在玄關鏡前抓頭；主體、表情及核心物件清楚，手機縮圖仍可辨，分幕按左右順序閱讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "本體與鏡像抓頭、握背包帶各手五指或遮指自然，兩臂接肩、雙鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "鏡外背面男孩左側白襪右側藍襪，鏡內正面仍左白右藍；同時抬手位置已左右互換，襪子卻未隨鏡面互換，反射不一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "逐一查看原尺寸六塊全像素，衣鞋、器物、圖像泡泡及紙張無可讀字、字母、數字、類字標記、品牌、水印與不適內容；紙背、實體工具縫線及支架不視為文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆輪廓線、柔和透明水彩、色鉛筆顆粒疊色與米白紙紋均可見；淡藍、自然綠與暖棕配色，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭玄關、國小制服男孩與書包，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及照片泡泡人物頸部與肩領逐一確認，均為普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "4201402aedf163541d6b4891516cf26ed575a9f3b46a812a22e0be6985a55469",
+  "previous_review_archive_path": "records/reviews/f9b9bd993db84659a7e3b32e44a0391ba3731b7a4ee799e05253c1bdc731c9d1.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Six unresized512px tiles covering every source pixel actually viewed;530 hand close-up additionally viewed.",
+    "comparison_candidates": 67,
+    "comparison_method": "Three current comparison sheets actually viewed, MOE synonyms/antonyms, and within-batch comparisons; not a new audit of all1466."
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容不講究衣飾儀容。＆形容不拘形式小節。",
+    "syn": "不衫不履、首如飛蓬、蓬頭垢面、不拘小節、放浪不羈",
+    "ant": "衣冠楚楚、西裝革履、修飾邊幅"
+  }
+}

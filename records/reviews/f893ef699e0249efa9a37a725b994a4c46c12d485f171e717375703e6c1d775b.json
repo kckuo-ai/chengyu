@@ -1,0 +1,67 @@
+{
+  "no": 517,
+  "kind": "regenerate",
+  "word": "一日三秋",
+  "path": "/workspace/idiom-review/batch-37-group-9-redraw-23/extracted/batch-37/517.png",
+  "original_sha256": "e18dff49727e1aacb5508349dd4d2489ce3a013d60b16937e5b9eb6c8de11f33",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "batch-37-group-9-redraw-23",
+  "alt": "男孩坐在屋內抱著玩偶，想起自己和奶奶擁抱的模樣；奶奶仍站在門外提著菜籃揮別，孩子望著她，神情十分不捨。",
+  "issues": [
+    "meaning: 孩子抱熊想起與奶奶相擁，奶奶仍在門口提菜籃揮手，只見分別當下不捨，尚不能確認離別後思念心切，容易被讀成依依不捨，需更明確等待思念線索。 已核對MOE釋義、近義及反義；實看三張比較表67張現行候選及本批互比，未見主動作、道具和因果幾乎相同的可互換構圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "孩子抱熊想起與奶奶相擁，奶奶仍在門口提菜籃揮手，只見分別當下不捨，尚不能確認離別後思念心切，容易被讀成依依不捨，需更明確等待思念線索。 已核對MOE釋義、近義及反義；實看三張比較表67張現行候選及本批互比，未見主動作、道具和因果幾乎相同的可互換構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "全圖主景：男孩坐在屋內抱著玩偶；主體、表情及核心物件清楚，手機縮圖仍可辨，分幕按左右順序閱讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "奶奶僅兩臂，一手五指揮別一手提籃，原先第三手已消除；男孩雙手抱熊及回想抱人手遮自然，肩肘相連、奶奶鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "傘式門鉸鏈接柱、籃柄由手握、玩偶受臂支撐、窗框與遠景透視自然，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "逐一查看原尺寸六塊全像素，衣鞋、器物、圖像泡泡及紙張無可讀字、字母、數字、類字標記、品牌、水印與不適內容；紙背、實體工具縫線及支架不視為文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆輪廓線、柔和透明水彩、色鉛筆顆粒疊色與米白紙紋均可見；淡藍、自然綠與暖棕配色，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家門口、國小運動服男孩與便服奶奶，比例自然、無紅巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及照片泡泡人物頸部與肩領逐一確認，均為普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "f04820d0400c0d82d685ce6cd8595a6f31a53645c4101900671bd477123d3735",
+  "previous_review_archive_path": "records/reviews/5daa5e6d6fdd3c0d3955d6d9a25e82fc873a01624d142677907f1c95f216342a.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Six unresized512px tiles covering every source pixel actually viewed;530 hand close-up additionally viewed.",
+    "comparison_candidates": 67,
+    "comparison_method": "Three current comparison sheets actually viewed, MOE synonyms/antonyms, and within-batch comparisons; not a new audit of all1466."
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻思念心切。",
+    "syn": "",
+    "ant": ""
+  }
+}
