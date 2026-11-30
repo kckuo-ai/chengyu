@@ -1,0 +1,109 @@
+{
+  "no": 745,
+  "kind": "existing",
+  "word": "仁至義盡",
+  "path": "/workspace/chengyu-preservation/originals/ced26b504e1b085b4078ee67f5c7d43d9ee8aa253564130e53a6f8305b69ff1b.png",
+  "original_sha256": "ced26b504e1b085b4078ee67f5c7d43d9ee8aa253564130e53a6f8305b69ff1b",
+  "original_available": true,
+  "review_source_sha256": "ced26b504e1b085b4078ee67f5c7d43d9ee8aa253564130e53a6f8305b69ff1b",
+  "webp_src": "img/idioms/745.webp",
+  "webp_sha256": "fe057fa402f54764483389cabd9bbeffed0ffdd1bd9f94d0c4447ded3e767db9",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-13",
+  "alt": "男子包紮受傷的腳，坐在沙發上感激按著胸口，朋友替他蓋毯、送上水和熱食，旁邊還備好採買袋、藥品與靠在椅邊的拐杖。",
+  "issues": [
+    "text_brand_watermark: 後方白色書脊上有近似h、t的細字串，旁邊橙色書脊亦有類字細線，須改素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "照護者備好飯水、生活採買及藥品，又替受傷者蓋毯，對起居各需求盡力照顧，關懷周到的義項可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男子包紮受傷的腳為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "照護者搭肩與拿水杯、傷者雙手按胸五指或收掌自然，肩肘相連、傷足五趾可見放腳凳，另一足落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "包紮足抬腳凳、拐杖靠椅落地、食水托盤落桌、採買袋有底支地，無懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "後方白色書脊上有近似h、t的細字串，旁邊橙色書脊亦有類字細線，須改素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳、便服成年照護者與傷者比例自然，格紋毯非紅領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 209,
+      "extra_comparison_ids": [
+        717,
+        952,
+        716,
+        584,
+        696,
+        564,
+        682,
+        721,
+        138,
+        709,
+        825,
+        746
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "696": "另實際大圖比對564出神入化與682栩栩如生：同為左側工匠伏案、中央精雕木作、右側女孩托腮讚嘆、窗邊工藝室；把鳥改成浪葉仍可互換成語，技藝讚嘆的敘事模板幾乎相同，退回另選媒材與視角。",
+        "717": "另實際大圖比對952並駕齊驅：同為藍衣男孩與紅衣女孩並肩騎藍紅車、校園跑道衝終點、兩側加油人群，焦點和人物位置幾乎相同，僅改終點格紋不足區分勝負未定與實力相當，依重複構圖要求退回。"
+      },
+      "notes": "13張全圖概覽與50張完整原尺寸分格均實際逐張看過；739跨分格線的雙掌另補原尺寸裁圖確認各五指。209現行候選九張表及12項額外大圖對照三張表全部實際看過。716與584雖皆橋模型，前者故意剪斷吊索破壞團隊、後者拱橋承重成功，結構動作與因果可辨；721為室內各自提案圖卡整合，138為戶外討論並實際施工，非僅相同底圖便判重複。709與825均彎腰對師長，但禮物討好與按胸道歉動作不同，709本身仍欠請求利益因果。705原始PNG缺失，實際檢視現行WebP並明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容對他人盡最大的努力關懷照顧。",
+    "syn": "情至意盡",
+    "ant": "不仁不義、不聞不問、無情無義"
+  }
+}

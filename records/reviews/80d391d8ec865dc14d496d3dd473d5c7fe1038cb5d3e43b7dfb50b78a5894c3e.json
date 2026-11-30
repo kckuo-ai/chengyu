@@ -1,0 +1,109 @@
+{
+  "no": 726,
+  "kind": "existing",
+  "word": "殃及池魚",
+  "path": "/workspace/chengyu-preservation/originals/f58e4a9369f3edb3a268d6c87203f9c2e722fd823299b4cf515eee4ea01cccb5.png",
+  "original_sha256": "f58e4a9369f3edb3a268d6c87203f9c2e722fd823299b4cf515eee4ea01cccb5",
+  "original_available": true,
+  "review_source_sha256": "f58e4a9369f3edb3a268d6c87203f9c2e722fd823299b4cf515eee4ea01cccb5",
+  "webp_src": "img/idioms/726.webp",
+  "webp_sha256": "7d94810f6e2e93cf179ae4824332753a4fdfec1a8b44e2fa443c28d716fa7a00",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-13",
+  "alt": "公園池邊，畫家傾倒裝著髒水的桶子，濁水沿石岸流入清池，幾條魚張嘴游開，女孩蹲在旁邊驚訝伸掌，小網子放在地上。",
+  "issues": [
+    "meaning: 畫家倒髒水入池造成魚受害，只畫到字面池魚受污染，沒有原本無關的人被他人事件牽累，易被當環保宣導。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "畫家倒髒水入池造成魚受害，只畫到字面池魚受污染，沒有原本無關的人被他人事件牽累，易被當環保宣導。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以公園池邊為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "畫家五指握桶緣及刷柄、女孩攤掌五指與撐地手自然，肩肘相接、蹲姿鞋或膝落石岸。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "污水由傾斜桶口流入池形成混濁帶、刷毛濕水、魚在水中，亭柱石岸有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區公園、便服圍裙成人與國小女孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 209,
+      "extra_comparison_ids": [
+        717,
+        952,
+        716,
+        584,
+        696,
+        564,
+        682,
+        721,
+        138,
+        709,
+        825,
+        746
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "696": "另實際大圖比對564出神入化與682栩栩如生：同為左側工匠伏案、中央精雕木作、右側女孩托腮讚嘆、窗邊工藝室；把鳥改成浪葉仍可互換成語，技藝讚嘆的敘事模板幾乎相同，退回另選媒材與視角。",
+        "717": "另實際大圖比對952並駕齊驅：同為藍衣男孩與紅衣女孩並肩騎藍紅車、校園跑道衝終點、兩側加油人群，焦點和人物位置幾乎相同，僅改終點格紋不足區分勝負未定與實力相當，依重複構圖要求退回。"
+      },
+      "notes": "13張全圖概覽與50張完整原尺寸分格均實際逐張看過；739跨分格線的雙掌另補原尺寸裁圖確認各五指。209現行候選九張表及12項額外大圖對照三張表全部實際看過。716與584雖皆橋模型，前者故意剪斷吊索破壞團隊、後者拱橋承重成功，結構動作與因果可辨；721為室內各自提案圖卡整合，138為戶外討論並實際施工，非僅相同底圖便判重複。709與825均彎腰對師長，但禮物討好與按胸道歉動作不同，709本身仍欠請求利益因果。705原始PNG缺失，實際檢視現行WebP並明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻無故受到牽累。",
+    "syn": "波及無辜、無妄之災",
+    "ant": ""
+  }
+}

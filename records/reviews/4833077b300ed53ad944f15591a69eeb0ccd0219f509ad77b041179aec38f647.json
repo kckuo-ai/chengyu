@@ -1,0 +1,109 @@
+{
+  "no": 722,
+  "kind": "existing",
+  "word": "分庭抗禮",
+  "path": "/workspace/chengyu-preservation/originals/e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2.png",
+  "original_sha256": "e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2",
+  "original_available": true,
+  "review_source_sha256": "e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2",
+  "webp_src": "img/idioms/722.webp",
+  "webp_sha256": "acecc3305e4a63342770df82b74232d451ba71cae9e342cc194cf0669209ea1f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-13",
+  "alt": "校園禮堂裡，兩隊學生隔著相同大小的桌子，彎腰向對方行禮，桌上整齊放著水杯和資料夾，中間講臺與投影幕仍然空著。",
+  "issues": [
+    "taiwan_context: 場景為現代台灣校園禮堂，但學生身材修長、約中學年齡而非國小年齡比例，須改成國小學生。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩隊隔同尺寸桌、同高度相互鞠躬，禮節相對平等可辨，不是一方卑躬服從。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以校園禮堂裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙臂垂身肩肘自然、手指併攏五指或身體遮、六人鞋著地，鞠躬重心合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "兩桌與椅四足落地、杯筆夾板各落桌，講臺階梯與窗框透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "場景為現代台灣校園禮堂，但學生身材修長、約中學年齡而非國小年齡比例，須改成國小學生。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 209,
+      "extra_comparison_ids": [
+        717,
+        952,
+        716,
+        584,
+        696,
+        564,
+        682,
+        721,
+        138,
+        709,
+        825,
+        746
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "696": "另實際大圖比對564出神入化與682栩栩如生：同為左側工匠伏案、中央精雕木作、右側女孩托腮讚嘆、窗邊工藝室；把鳥改成浪葉仍可互換成語，技藝讚嘆的敘事模板幾乎相同，退回另選媒材與視角。",
+        "717": "另實際大圖比對952並駕齊驅：同為藍衣男孩與紅衣女孩並肩騎藍紅車、校園跑道衝終點、兩側加油人群，焦點和人物位置幾乎相同，僅改終點格紋不足區分勝負未定與實力相當，依重複構圖要求退回。"
+      },
+      "notes": "13張全圖概覽與50張完整原尺寸分格均實際逐張看過；739跨分格線的雙掌另補原尺寸裁圖確認各五指。209現行候選九張表及12項額外大圖對照三張表全部實際看過。716與584雖皆橋模型，前者故意剪斷吊索破壞團隊、後者拱橋承重成功，結構動作與因果可辨；721為室內各自提案圖卡整合，138為戶外討論並實際施工，非僅相同底圖便判重複。709與825均彎腰對師長，但禮物討好與按胸道歉動作不同，709本身仍欠請求利益因果。705原始PNG缺失，實際檢視現行WebP並明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "以平等禮節相待。＆比喻兩者對立。",
+    "syn": "不相上下、平分秋色、平起平坐、勢均力敵、旗鼓相當、互別苗頭",
+    "ant": "自甘雌伏、俯首聽命"
+  }
+}

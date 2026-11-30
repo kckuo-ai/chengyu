@@ -1,0 +1,107 @@
+{
+  "no": 697,
+  "kind": "existing",
+  "word": "高談闊論",
+  "path": "/workspace/chengyu-preservation/originals/7e916e99ed0f8d7bbe1fd30697d5a17d39b46735364b4e1ab09e1a4d9ac3aac5.png",
+  "original_sha256": "7e916e99ed0f8d7bbe1fd30697d5a17d39b46735364b4e1ab09e1a4d9ac3aac5",
+  "original_available": true,
+  "review_source_sha256": "7e916e99ed0f8d7bbe1fd30697d5a17d39b46735364b4e1ab09e1a4d9ac3aac5",
+  "webp_src": "img/idioms/697.webp",
+  "webp_sha256": "e4fd7b367e6b99c1e5ee9d97fe675b50ea93408f9b339e9441f725589abd2ae6",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-11-30",
+  "review_batch": "full-audit-20261123/group-13",
+  "alt": "男孩在教室桌旁笑著張開雙臂說話，身後圖板畫著雲朵和箭頭，同學自在托腮傾聽，也有人攤開空白本子，準備記錄想法。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩笑著張開雙臂侃談，談話自由奔放、同學自在聆聽，符合暢快無拘束談論的第一義；不強套空泛貶義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩在教室桌旁笑著張開雙臂說話為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩攤掌各五指清楚，聽眾托腮、指空白本與握本手正常，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雲與箭頭畫在架上圖板、空白書頁由手托，筆桶書袋落桌，無懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小討論教室、背心便服學童比例合宜，女孩為細領結非紅領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 209,
+      "extra_comparison_ids": [
+        717,
+        952,
+        716,
+        584,
+        696,
+        564,
+        682,
+        721,
+        138,
+        709,
+        825,
+        746
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "696": "另實際大圖比對564出神入化與682栩栩如生：同為左側工匠伏案、中央精雕木作、右側女孩托腮讚嘆、窗邊工藝室；把鳥改成浪葉仍可互換成語，技藝讚嘆的敘事模板幾乎相同，退回另選媒材與視角。",
+        "717": "另實際大圖比對952並駕齊驅：同為藍衣男孩與紅衣女孩並肩騎藍紅車、校園跑道衝終點、兩側加油人群，焦點和人物位置幾乎相同，僅改終點格紋不足區分勝負未定與實力相當，依重複構圖要求退回。"
+      },
+      "notes": "13張全圖概覽與50張完整原尺寸分格均實際逐張看過；739跨分格線的雙掌另補原尺寸裁圖確認各五指。209現行候選九張表及12項額外大圖對照三張表全部實際看過。716與584雖皆橋模型，前者故意剪斷吊索破壞團隊、後者拱橋承重成功，結構動作與因果可辨；721為室內各自提案圖卡整合，138為戶外討論並實際施工，非僅相同底圖便判重複。709與825均彎腰對師長，但禮物討好與按胸道歉動作不同，709本身仍欠請求利益因果。705原始PNG缺失，實際檢視現行WebP並明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻暢快而無拘束地談論。＆比喻沒有實質內容，空泛而漫無邊際地談論。",
+    "syn": "放言高論、侃侃而談、高談劇論、議論風發、高談弘論、誇誇其談",
+    "ant": "三緘其口、緘口結舌、坐言起行、身體力行"
+  }
+}
