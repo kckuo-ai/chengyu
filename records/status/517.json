@@ -4,8 +4,15 @@
   "webp": "img/idioms/517.webp",
   "original_sha256": "f04820d0400c0d82d685ce6cd8595a6f31a53645c4101900671bd477123d3735",
   "original": "originals/f04820d0400c0d82d685ce6cd8595a6f31a53645c4101900671bd477123d3735.png",
-  "review_record_present": false,
-  "current_review_path": null,
-  "review_status": "missing_historical_review_record",
-  "current_prompt_path": "records/prompts/d9491e97e2e288618bc9f51e30d707d03dfcc2b1a01ce80736fd1f61a2cd1534.json"
+  "review_record_present": true,
+  "current_review_path": "records/reviews/e91f2e6939d0ccd74356cf10dac7ca4b66bdffe45b52405b358a9b577027e60d.json",
+  "review_status": "failed_independent_visual_review_retained_pending_replacement",
+  "current_prompt_path": "records/prompts/d9491e97e2e288618bc9f51e30d707d03dfcc2b1a01ce80736fd1f61a2cd1534.json",
+  "latest_rejected_candidate": {
+    "batch": "batch-37-group-9-redraw-23",
+    "original_sha256": "e18dff49727e1aacb5508349dd4d2489ce3a013d60b16937e5b9eb6c8de11f33",
+    "original_archive_path": "originals/e18dff49727e1aacb5508349dd4d2489ce3a013d60b16937e5b9eb6c8de11f33.png",
+    "review_archive_path": "records/reviews/f893ef699e0249efa9a37a725b994a4c46c12d485f171e717375703e6c1d775b.json",
+    "passed": false
+  }
 }
