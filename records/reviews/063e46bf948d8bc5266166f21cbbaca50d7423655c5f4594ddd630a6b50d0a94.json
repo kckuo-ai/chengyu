@@ -1,0 +1,113 @@
+{
+  "no": 856,
+  "kind": "existing",
+  "word": "不苟言笑",
+  "path": "/workspace/chengyu-preservation/originals/7d040f53e0809cc3c69e22080873dd7aed406b9b31799383f4a875df765402d1.png",
+  "original_sha256": "7d040f53e0809cc3c69e22080873dd7aed406b9b31799383f4a875df765402d1",
+  "original_available": true,
+  "review_source_sha256": "7d040f53e0809cc3c69e22080873dd7aed406b9b31799383f4a875df765402d1",
+  "webp_src": "img/idioms/856.webp",
+  "webp_sha256": "71570285aa76c47e44de8b25c70c916cebb66cc92560b2741f007740e9b961b2",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "科學活動中，西裝長者彎身嚴肅查看男孩的風力裝置，男孩張掌介紹，旁邊兩位同學掩嘴笑著聊天，長者仍抿嘴皺眉，專心看作品。",
+  "issues": [
+    "text_brand_watermark: 電池側有清楚G形字母樣記號，後方齒輪海報下方類字行列與制服胸章亦有小碼，須去除。",
+    "no_red_neckerchief: 介紹與旁邊笑談同學皆有紅色三角領巾，長者紅色細領帶不是領巾但孩子須全改。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "旁人嘻笑交談、長者始終抿嘴神情嚴肅專注，不隨便談笑的態度清楚，非只看生氣斥責。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科學活動中為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角攤掌五指與放桌掌五指、長者背後雙手交握部分遮、同學扶頰掩嘴自然，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "風車葉接軸與塔、電池線連馬達、安全網罩落底座、太陽能板有架，接觸支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "電池側有清楚G形字母樣記號，後方齒輪海報下方類字行列與制服胸章亦有小碼，須去除。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小科展、成人西裝長者與國小運動服學生比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "介紹與旁邊笑談同學皆有紅色三角領巾，長者紅色細領帶不是領巾但孩子須全改。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "不隨便談笑，態度嚴肅。",
+    "syn": "一本正經、不苟言談",
+    "ant": "和藹可親、談笑風生、嘻皮笑臉"
+  }
+}

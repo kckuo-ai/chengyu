@@ -1,0 +1,110 @@
+{
+  "no": 809,
+  "kind": "existing",
+  "word": "兢兢業業",
+  "path": "/workspace/chengyu-preservation/originals/113d64b798b6e7f4c1e72d6bcc48336f42d8b47725cf3e79dfdd7d766990c5df.png",
+  "original_sha256": "113d64b798b6e7f4c1e72d6bcc48336f42d8b47725cf3e79dfdd7d766990c5df",
+  "original_available": true,
+  "review_source_sha256": "113d64b798b6e7f4c1e72d6bcc48336f42d8b47725cf3e79dfdd7d766990c5df",
+  "webp_src": "img/idioms/809.webp",
+  "webp_sha256": "12f6a0c605f38417e11922dbd32b863c18e3ea307ad995e4680cce376aa49746",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "導護員站在斑馬線上，舉起紅色圓牌示意車輛停下，另一掌引導孩子過馬路，四名背書包的學童依序通行，同事守在校門旁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "導護員認真注視車流、舉牌停車並護送孩子通過，另一同事守門配合，戒慎認真負責可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以導護員站在斑馬線上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "導護攤掌五指與持牌手套握柄、孩童扶背包雙拳及垂掌自然、同事交握，肩肘相接，跨步鞋接斑馬線。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "持牌手確握柄、車輪接路面、停止車與行人分隔，欄杆柱落地；車頭圓形徽位無可辨品牌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小校門、導護反光背心、便服國小孩子，比例與道路環境自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容戒慎恐懼，認真負責的樣子。",
+    "syn": "小心翼翼、戰戰兢兢",
+    "ant": "馬馬虎虎、虛應故事、敷衍了事"
+  }
+}

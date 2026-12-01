@@ -1,0 +1,113 @@
+{
+  "no": 834,
+  "kind": "existing",
+  "word": "金屋藏嬌",
+  "path": "/workspace/chengyu-preservation/originals/b6bdd51c8d2f301f6d8eacd48de6d8fb8efdd5b4728a63879be7e073ed925aaa.png",
+  "original_sha256": "b6bdd51c8d2f301f6d8eacd48de6d8fb8efdd5b4728a63879be7e073ed925aaa",
+  "original_available": true,
+  "review_source_sha256": "b6bdd51c8d2f301f6d8eacd48de6d8fb8efdd5b4728a63879be7e073ed925aaa",
+  "webp_src": "img/idioms/834.webp",
+  "webp_sha256": "60e6954e290d47acb67d830fc16954ebc60e072229bee917230b275551a6b149",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "古裝男子站在金色小屋門邊，扶著門框向外張望，女子坐在屋內桌旁微笑看他；屋外有柳樹、花園、蓮池和彎曲石徑。",
+  "issues": [
+    "meaning: 只有古裝男女同處金色屋舍，沒有已婚者另安置情人的身分關係，不能確認納妾或外遇；仍偏字面金屋美人典故。",
+    "taiwan_context: 全景是古代冠服髮髻、宮苑金屋與長裙女子，沒有現代台灣場景。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只有古裝男女同處金色屋舍，沒有已婚者另安置情人的身分關係，不能確認納妾或外遇；仍偏字面金屋美人典故。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以古裝男子站在金色小屋門邊為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子雙手五指或門遮扶兩處門框、女子兩手衣袖與膝遮自然，肩臂相連，下身長袍遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "小屋柱簷與欄杆完整、門鉸接框、桌凳立地、荷葉浮水連莖，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "全景是古代冠服髮髻、宮苑金屋與長裙女子，沒有現代台灣場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻男子納妾或有外遇之事。",
+    "syn": "",
+    "ant": ""
+  }
+}

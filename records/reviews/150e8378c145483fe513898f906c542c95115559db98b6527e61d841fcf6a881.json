@@ -1,0 +1,112 @@
+{
+  "no": 810,
+  "kind": "existing",
+  "word": "金科玉律",
+  "path": "/workspace/chengyu-preservation/originals/ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a.png",
+  "original_sha256": "ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a",
+  "original_available": true,
+  "review_source_sha256": "ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a",
+  "webp_src": "img/idioms/810.webp",
+  "webp_sha256": "cc94362e9b778fc1c7f590d7e6d16f5fb12871f3882aa734e342457198bb882b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "自然教室裡，老師指向護目鏡、綁髮與禁止飲食的圖示規範，孩子都戴好護目鏡聽講，一名女孩把袋裝點心留在書包裡。",
+  "issues": [
+    "text_brand_watermark: 桌前燒杯刻度形成明顯E形類字筆畫，不符無字母或類字標記；須改全素面無刻度器皿。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "莊重框起安全規範圖、孩子一律遵守護目鏡綁髮禁飲食，作不可違反準則的比喻義可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以自然教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "各孩雙手戴鏡、女孩另一手按書包與教師指圖持板手五指或物遮，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鏡帶繞頭、試管落架、玻璃瓶有底、護目與食品圖可辨，器物接觸正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "桌前燒杯刻度形成明顯E形類字筆畫，不符無字母或類字標記；須改全素面無刻度器皿。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小自然實驗室、成人教師和穿白實驗衣國小孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容完善嚴密的法律條文或比喻不可變更的信條。",
+    "syn": "至理名言",
+    "ant": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "no": 807,
+  "kind": "existing",
+  "word": "名正言順",
+  "path": "/workspace/chengyu-preservation/originals/aeb38caca9c54acfd391b11b4cbe048f278e33aebf4ffb90429e88d86f751813.png",
+  "original_sha256": "aeb38caca9c54acfd391b11b4cbe048f278e33aebf4ffb90429e88d86f751813",
+  "original_available": true,
+  "review_source_sha256": "aeb38caca9c54acfd391b11b4cbe048f278e33aebf4ffb90429e88d86f751813",
+  "webp_src": "img/idioms/807.webp",
+  "webp_sha256": "8b6128a9decd8aad6c9867f13a34322da970f82b55bfe6830c7667f7c64b4028",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "同學依序投入印有候選人頭像的選票，教師點票後介紹獲選男孩，大家鼓掌支持；他戴著花飾，站上講台介紹種植計畫。",
+  "issues": [
+    "no_red_neckerchief: 各幕投票、當選、上台及台下多位孩子均有鮮紅三角領巾，必須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "學生投票、教師確認當選、獲選者受眾人支持代表發言，身分有正當程序且發言合理可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以同學依序投入印有候選人頭像的選票為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "投票持紙、教師托像及點票、男孩介紹伸掌五指，觀眾拍掌手遮自然，肩肘相連，下身桌椅遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "選票入箱、箱置桌、圖板架接地、講台承麥，純頭像為圖片不是文字。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代校舍與國小學童年齡比例合理，但紅領巾制服違反台灣服裝要求。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "各幕投票、當選、上台及台下多位孩子均有鮮紅三角領巾，必須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1752,
+      897
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指所做的事正當而合理，不容置疑。",
+    "syn": "堂堂正正",
+    "ant": "盜名竊位"
+  }
+}

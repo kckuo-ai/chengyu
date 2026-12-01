@@ -1,0 +1,113 @@
+{
+  "no": 837,
+  "kind": "existing",
+  "word": "近悅遠來",
+  "path": "/workspace/chengyu-preservation/originals/3e37c6a3bdc45a5219d9a338683d245920bfe64c5a0ec286673f72ec16da2ce5.png",
+  "original_sha256": "3e37c6a3bdc45a5219d9a338683d245920bfe64c5a0ec286673f72ec16da2ce5",
+  "original_available": true,
+  "review_source_sha256": "3e37c6a3bdc45a5219d9a338683d245920bfe64c5a0ec286673f72ec16da2ce5",
+  "webp_src": "img/idioms/837.webp",
+  "webp_sha256": "b5cd534ba2dc06644d64c24af633396fc15529f548edd35328418c5182a5ff31",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "麵包店前，長者和孩子開心享用麵包，店主張掌招呼客人；兩位拉著行李箱的旅人從車站方向走來，拿著地圖微笑看向店裡。",
+  "issues": [
+    "hands_feet_pose: 前景持麵包、端杯、夾麵包與店主攤掌五指或物遮，旅客握箱持圖自然；遠景多名旅客手僅小輪廓，無法逐手確認五指，依不確定退回。",
+    "no_red_neckerchief: 店主廚師頸前明顯紅色三角領巾，須改無頸飾；旅客粉色圍巾亦宜直接移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "附近居民滿意享用、遠方旅客拉箱拿地圖慕名來店，商場遠近馳名顧客眾多的第二義可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以麵包店前為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景持麵包、端杯、夾麵包與店主攤掌五指或物遮，旅客握箱持圖自然；遠景多名旅客手僅小輪廓，無法逐手確認五指，依不確定退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "麵包落盤在玻璃櫃、夾子接麵包、箱輪落地、桌椅承客人，純地圖摺線非字母，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代車站旁麵包店、便服成人旅客與國小親子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "店主廚師頸前明顯紅色三角領巾，須改無頸飾；旅客粉色圍巾亦宜直接移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容政治清明，德澤風行。＆形容在商場上遠近馳名而顧客眾多。",
+    "syn": "政通人和、眾望所歸、門庭若市、高朋滿座",
+    "ant": "怨聲載道、門可羅雀"
+  }
+}

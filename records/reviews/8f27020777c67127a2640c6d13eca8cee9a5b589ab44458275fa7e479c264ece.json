@@ -1,0 +1,110 @@
+{
+  "no": 818,
+  "kind": "existing",
+  "word": "柳暗花明",
+  "path": "/workspace/chengyu-preservation/originals/b22f0b06221ec73c382c5c6ccdca710f86caf0bb8923c68666ff02a1c2844ee7.png",
+  "original_sha256": "b22f0b06221ec73c382c5c6ccdca710f86caf0bb8923c68666ff02a1c2844ee7",
+  "original_available": true,
+  "review_source_sha256": "b22f0b06221ec73c382c5c6ccdca710f86caf0bb8923c68666ff02a1c2844ee7",
+  "webp_src": "img/idioms/818.webp",
+  "webp_sha256": "6558170ea38352e1a1a4752beefd91fc8dbfdf4b6014c7684cd06a31f71d1bd6",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "一家人背著背包走出狹窄陰暗的石巷，眼前忽然展開明亮花園，柳枝垂在道路上方，女孩指向遠處盛開的花，大家驚喜微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "身後狹窄石巷與牆阻、前方突然明亮柳樹花園，曲折後另有天地可辨，也對應第一義的花柳美景。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以一家人背著背包走出狹窄陰暗的石巷為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父子雙手扶膝五指、母親搭肩掌五指、女孩指路與牽手自然，肩肘連接、鞋接石路。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "石路接花園、瓦簷有牆支、木籬與涼亭柱落地，柳枝連幹花連枝，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代老街古厝巷弄旅遊、便服背包親子國小孩子，非古裝。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容綠柳成蔭，繁花似錦的美景。＆比喻在曲折艱辛之後，忽然絕處逢生，另有一番情景。",
+    "syn": "花光柳影、花團錦簇、花嬌柳媚、柳綠花紅、桃紅柳綠、否極泰來、峰迴路轉、絕處逢生",
+    "ant": "山窮水盡"
+  }
+}

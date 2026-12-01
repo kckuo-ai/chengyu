@@ -1,0 +1,113 @@
+{
+  "no": 851,
+  "kind": "existing",
+  "word": "不知所云",
+  "path": "/workspace/chengyu-preservation/originals/6dd6bc88713eecc06f9be90353e0aca611572c5306f9513a107e10ff84709266.png",
+  "original_sha256": "6dd6bc88713eecc06f9be90353e0aca611572c5306f9513a107e10ff84709266",
+  "original_available": true,
+  "review_source_sha256": "6dd6bc88713eecc06f9be90353e0aca611572c5306f9513a107e10ff84709266",
+  "webp_src": "img/idioms/851.webp",
+  "webp_sha256": "b93dd5200ba21b2eba89b5b588369c2f6b94a5e5ce8f62a8f94cf1e515674c32",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "男孩站在圖板旁張掌熱情介紹，板上雲朵、星星、行星、燈泡和帆船被箭頭胡亂連起，三位同學托腮或攤掌，皺眉望著他不明白。",
+  "issues": [
+    "text_brand_watermark: 主角後方書脊有直排類字筆畫與細碼，須改全素面；圖板多圈亂線為圖像但也宜改具體不連貫圖景。",
+    "meaning: 無關圖像亂連、男孩說得熱烈但聽者困惑攤掌，不清楚所言意旨可辨，不只畫無關美景。 另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "無關圖像亂連、男孩說得熱烈但聽者困惑攤掌，不清楚所言意旨可辨，不只畫無關美景。 另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩站在圖板旁張掌熱情介紹為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角雙攤掌各五指、聽者扶頰托腮與攤掌五指，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖板有畫架、圖像箭頭為敘事連線非字母、紙本筆桶盆栽落桌，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "主角後方書脊有直排類字筆畫與細碼，須改全素面；圖板多圈亂線為圖像但也宜改具體不連貫圖景。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室、便服與制服國小同學比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主角穿紅色細領帶，細長單尾藏於背心下，非三角領巾；女孩藍蝴蝶領結非紅巾，其他普通衣領。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "言語模糊或內容空洞，無法得知意旨為何。",
+    "syn": "不著邊際、語無倫次",
+    "ant": "言簡意賅"
+  }
+}

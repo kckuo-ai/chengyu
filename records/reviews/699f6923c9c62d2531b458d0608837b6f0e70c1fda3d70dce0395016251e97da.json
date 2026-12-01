@@ -1,0 +1,113 @@
+{
+  "no": 850,
+  "kind": "existing",
+  "word": "交頭接耳",
+  "path": "/workspace/chengyu-preservation/originals/4c067f68e757a1017816041d3cd58367e51b108848d776a06875c864d5007163.png",
+  "original_sha256": "4c067f68e757a1017816041d3cd58367e51b108848d776a06875c864d5007163",
+  "original_available": true,
+  "review_source_sha256": "4c067f68e757a1017816041d3cd58367e51b108848d776a06875c864d5007163",
+  "webp_src": "img/idioms/850.webp",
+  "webp_sha256": "cdab417fc40cfa2c7bf4a0ade197d663547d0300a0e9f1778ba38fa3f894be5c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "圖書室裡，女孩俯身靠近男孩耳邊，一掌遮住嘴小聲說話，男孩轉頭微笑聆聽，桌上攤著圖畫書，後方同學各自坐著閱讀。",
+  "issues": [
+    "text_brand_watermark: 書架大量書脊有數碼樣分類小標與仿書名字串，前景書頁亦有文字般橫行，不符合無類字規範。",
+    "no_red_neckerchief: 主景與背景多位同學均有紅色三角領巾，須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩貼近耳邊遮嘴低聲說、男孩側耳聽，低聲私語的動作清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以圖書室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "遮嘴掌五指、另一臂靠桌手身遮，男孩兩掌五指放書與桌，背景兩人持書遮指自然，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本攤桌、椅背承身、窗架書櫃有支撐、筆記紙落頁正常，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "書架大量書脊有數碼樣分類小標與仿書名字串，前景書頁亦有文字般橫行，不符合無類字規範。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小圖書室、國小制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "主景與背景多位同學均有紅色三角領巾，須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容低聲私語。",
+    "syn": "竊竊私語",
+    "ant": "高談闊論"
+  }
+}

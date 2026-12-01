@@ -1,0 +1,112 @@
+{
+  "no": 853,
+  "kind": "existing",
+  "word": "巧言令色",
+  "path": "/workspace/chengyu-preservation/originals/5a709fdc04561c83debd80856f03726e7a9c4a855f2610632f2add4b548abe62.png",
+  "original_sha256": "5a709fdc04561c83debd80856f03726e7a9c4a855f2610632f2add4b548abe62",
+  "original_available": true,
+  "review_source_sha256": "5a709fdc04561c83debd80856f03726e7a9c4a855f2610632f2add4b548abe62",
+  "webp_src": "img/idioms/853.webp",
+  "webp_sha256": "cfb6ca28ec9ab921d5edce09308ab7b571cf9a185bf5fc457b176aaf4941fc78",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "會議裡，青年彎腰堆滿笑容，攤掌向主管介紹建築模型；主管離開後，他立刻抱臂翻白眼，旁邊同事驚訝看著他前後不同的表情。",
+  "issues": [
+    "text_brand_watermark: 青年胸牌上方有藍色仿字小塊及後排資料夾類標籤筆畫，無法確認全無類字，須全素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管在時諂笑恭維、離開立即抱臂翻白眼，前後表情矛盾揭出虛偽討好的本性清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以會議裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "青年前幕一手貼胸五指一手攤掌五指、後幕抱臂掌五指或衣遮，主管托腮與同事合掌自然，肩肘相接，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "建築模型落底板、杯書落桌、工作證吊帶接胸牌，椅子承身，前後同物對照合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "青年胸牌上方有藍色仿字小塊及後排資料夾類標籤筆畫，無法確認全無類字，須全素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代辦公室、便服與西裝成年同事比例自然，藍領帶不是紅頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容人矯情虛偽。貶義。",
+    "syn": "花言巧語、諂詞令色",
+    "ant": "疾言厲色、義正辭嚴、聲色俱厲"
+  }
+}

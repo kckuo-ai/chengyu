@@ -1,0 +1,110 @@
+{
+  "no": 816,
+  "kind": "existing",
+  "word": "移花接木",
+  "path": "/workspace/chengyu-preservation/originals/35a2b08ab262863e3d84b03d41534d627aa9af7e396c1ca04ed2c84825ba234b.png",
+  "original_sha256": "35a2b08ab262863e3d84b03d41534d627aa9af7e396c1ca04ed2c84825ba234b",
+  "original_available": true,
+  "review_source_sha256": "35a2b08ab262863e3d84b03d41534d627aa9af7e396c1ca04ed2c84825ba234b",
+  "webp_src": "img/idioms/816.webp",
+  "webp_sha256": "1f7902bcb6c70cb0bea44bf928a199c471a8774e16927bbe694f69049cd431e7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "古物店主趁顧客背對櫃檯看玉馬，偷偷把底部帶塑膠肋條的花瓶放進禮盒，真正的瓷瓶藏到下層，男孩驚訝看見這一幕。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "店主趁客人轉身，把底部有塑膠肋條的假瓶入盒、真瓷瓶藏下層，暗中以假換真欺客可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以古物店主趁顧客背對櫃檯看玉馬為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "店主上下兩手五指或瓶遮握瓶、客人指物托腮與男孩扶桌收掌自然，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "塑膠瓶底肋條與真瓷底差異清楚、盒落桌、下層櫃板承真瓶、馬雕有底座，接觸支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代古物店、便服顧客及男孩；店主盤扣背心是現代傳統服飾，非古代冠服場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻暗中使用手段，以假換真，欺騙他人。",
+    "syn": "偷天換日、偷梁換柱、偷龍轉鳳",
+    "ant": "貨真價實"
+  }
+}

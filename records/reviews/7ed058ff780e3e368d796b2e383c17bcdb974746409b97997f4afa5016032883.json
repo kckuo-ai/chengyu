@@ -1,0 +1,113 @@
+{
+  "no": 827,
+  "kind": "existing",
+  "word": "引狼入室",
+  "path": "/workspace/chengyu-preservation/originals/407524aca0a128a1c1252a3715dfd236b541800a879e91c9c10606b51c293335.png",
+  "original_sha256": "407524aca0a128a1c1252a3715dfd236b541800a879e91c9c10606b51c293335",
+  "original_available": true,
+  "review_source_sha256": "407524aca0a128a1c1252a3715dfd236b541800a879e91c9c10606b51c293335",
+  "webp_src": "img/idioms/827.webp",
+  "webp_sha256": "7cb3ad3d2c2f94db1296f9ce69a111d8e607c624c5c45376c062856998e3e275",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "男孩推開家門後驚訝張開雙臂，灰狼已站在食物櫃前扯開零食袋，餅乾掉落地面，竹籃也翻倒在旁，櫃門大大敞開。",
+  "issues": [
+    "meaning: 直接畫真狼進屋偷吃，只能讀成字面情節，未顯示主角為眼前好處主動引進有害者而自招禍患的當代因果。",
+    "text_brand_watermark: 橘色零食袋正面有近似數碼或字母的白色標記，須移除全部包裝仿字及徽樣。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "直接畫真狼進屋偷吃，只能讀成字面情節，未顯示主角為眼前好處主動引進有害者而自招禍患的當代因果。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩推開家門後驚訝張開雙臂為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩一手握門邊另一掌五指攤開、肩肘相連、兩腳拖鞋著地；狼為動物四足與爪趾形態自然，非人手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "狼前爪接包裝、後腿承地、零食灑落與竹籃翻倒合理、櫃門以鉸鏈接櫃。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "橘色零食袋正面有近似數碼或字母的白色標記，須移除全部包裝仿字及徽樣。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭廚房、便服國小男孩比例自然；真狼入家庭為誇張敘事，需改現代自招禍患故事。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻自招其禍。",
+    "syn": "引水入牆、開門揖盜",
+    "ant": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "no": 835,
+  "kind": "existing",
+  "word": "任重道遠",
+  "path": "/workspace/chengyu-preservation/originals/9c78068633b347db75a25a2b2a0d3234e609deb2337a184e9e938162e7665ed5.png",
+  "original_sha256": "9c78068633b347db75a25a2b2a0d3234e609deb2337a184e9e938162e7665ed5",
+  "original_available": true,
+  "review_source_sha256": "9c78068633b347db75a25a2b2a0d3234e609deb2337a184e9e938162e7665ed5",
+  "webp_src": "img/idioms/835.webp",
+  "webp_sha256": "c31d248300646f6f1cf5a482e4e7d52f9c3f9b35f70411750f2b27eadb73b604",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "三名志工背著背包走上山坡，男子抱著一箱樹苗，夥伴帶著鏟子和盆苗，眼前大片裸露坡地排滿待種的坑位，山路一直延伸到遠方。",
+  "issues": [
+    "text_brand_watermark: 女子綠背心胸口有白色類字徽記，不能確認純圖案，須全素面；其餘工具無可辨品牌。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "抱苗負工具走向大片待復育坡地、坑位延至遠處，少量已栽樹對照大面積待辦，長期肩負重大任務清楚，不只路途遠。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以三名志工背著背包走上山坡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "手套各五指或箱苗柄遮托苗握鏟，兩臂接肩，踏步鞋與碎石路接觸自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "苗盆在箱中根受盆包覆、壺柄掛箱側、鏟由手握、護苗架三足入土，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "女子綠背心胸口有白色類字徽記，不能確認純圖案，須全素面；其餘工具無可辨品牌。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代山區植樹復育、成年人志工工作背心與登山鞋，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻長期肩負重大的任務。",
+    "syn": "引重致遠、任重致遠、負重致遠",
+    "ant": "避難就易"
+  }
+}

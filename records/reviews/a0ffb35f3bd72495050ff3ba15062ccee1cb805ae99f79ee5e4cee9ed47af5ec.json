@@ -1,0 +1,110 @@
+{
+  "no": 833,
+  "kind": "existing",
+  "word": "百步穿楊",
+  "path": "/workspace/chengyu-preservation/originals/b8bd39cceb4ac582b8441ba6132d945babffb644f0fadaff1c10fea8e76ed1e6.png",
+  "original_sha256": "b8bd39cceb4ac582b8441ba6132d945babffb644f0fadaff1c10fea8e76ed1e6",
+  "original_available": true,
+  "review_source_sha256": "b8bd39cceb4ac582b8441ba6132d945babffb644f0fadaff1c10fea8e76ed1e6",
+  "webp_src": "img/idioms/833.webp",
+  "webp_sha256": "51e97774a35191e8cbd71326519d898db97545bf61ebd419e2d8170aa9210fcc",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "射箭體驗場裡，一枝箭準確穿過靶心前的小葉片，持弓青年站在遠處觀看成果，旁邊教練比讚，同伴合掌微笑，草垛擋在箭靶後方。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小葉片設在靶心、箭準確貫穿葉片中心、教練讚賞，射箭技藝高強的MOE第一義清楚，非僅畫楊樹名詞。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以射箭體驗場裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持弓手五指或柄遮、另一掌垂下五指，教練比讚同伴合掌自然，肩肘相接，下身畫外。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箭桿接葉片靶心、靶架與草垛落地、弓身與弦相連，射向有後擋，旁觀者在射手側後。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代射箭體驗場，教練棒球帽Polo與哨牌確立現代情境；體驗者中式罩衣束髮屬活動服，非通篇古代宮廷。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容射箭技術高超。＆形容射擊技藝高強。",
+    "syn": "百發百中、百發百中、彈無虛發",
+    "ant": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "no": 814,
+  "kind": "existing",
+  "word": "望穿秋水",
+  "path": "/workspace/chengyu-preservation/originals/4a98878e94f252ec5bfbcef650890a3bd40dc973a3f6b1e187e9ed6e64bb64a6.png",
+  "original_sha256": "4a98878e94f252ec5bfbcef650890a3bd40dc973a3f6b1e187e9ed6e64bb64a6",
+  "original_available": true,
+  "review_source_sha256": "4a98878e94f252ec5bfbcef650890a3bd40dc973a3f6b1e187e9ed6e64bb64a6",
+  "webp_src": "img/idioms/814.webp",
+  "webp_sha256": "a570b47a3adf263491afdedd93c7689fb0c6c06c5afff408fcd4f17af170a131",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "女子抱著花束和青年照片，站在航廈護欄後望向出口，青年拉行李箱從玻璃門走來，微笑舉掌招呼，夕陽映在光亮地板上。",
+  "issues": [
+    "hands_feet_pose: 前景握照手指被紙遮、青年揮掌五指另手提箱，肩肘自然鞋接地；後方多名旅客手只有小色塊，不能確認每手五指，依不確定退回。",
+    "no_red_neckerchief: 女子明顯戴紅褐格紋長圍巾，垂在胸前，必須移除或改無頸飾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子攥舊照花束、專注殷切望向出口迎接遠來青年，盼望親人返回的義項可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女子抱著花束和青年照片為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景握照手指被紙遮、青年揮掌五指另手提箱，肩肘自然鞋接地；後方多名旅客手只有小色塊，不能確認每手五指，依不確定退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "行李箱輪落地把手由掌握、護欄隔候機區、花束由臂支撐、玻璃門滑軌結構與倒影正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代航廈候人場景、便服青年成人，比例自然，無依外貌判斷國籍。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "女子明顯戴紅褐格紋長圍巾，垂在胸前，必須移除或改無頸飾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容殷切盼望。",
+    "syn": "望眼欲穿",
+    "ant": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "no": 832,
+  "kind": "existing",
+  "word": "一事無成",
+  "path": "/workspace/chengyu-preservation/originals/b6f99ee27092a1820d0c1f285f5eb8147c9baae99762745ff28131ca8077a7cf.png",
+  "original_sha256": "b6f99ee27092a1820d0c1f285f5eb8147c9baae99762745ff28131ca8077a7cf",
+  "original_available": true,
+  "review_source_sha256": "b6f99ee27092a1820d0c1f285f5eb8147c9baae99762745ff28131ca8077a7cf",
+  "webp_src": "img/idioms/832.webp",
+  "webp_sha256": "f9f4b8b941de8158b4268458c4cebcdda6d3ab607737833b87c198fd1db512e6",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "男孩托腮坐在工作桌前，神情失落，桌上放著只畫一半的山水、沒有屋頂的木鳥屋和粗糙未完的泥碗，工具散在三件作品旁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同時攤著未畫完山水、缺屋頂的鳥屋和仍在泥盤上的未成形碗，男孩失落停工，多件事都未完成可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩托腮坐在工作桌前為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托腮手五指或臉遮、另一手收掌放桌，肩肘相連，坐姿下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鳥屋有底板待屋頂、螺絲散桌、泥碗仍在轉盤、畫架支畫，後架橋樣本不冒認為男孩成品，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭手作室、國小便服圍裙男孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "一件事也沒做成。＆指事業毫無成就。",
+    "syn": "一無所成、一無所成",
+    "ant": "功成名就"
+  }
+}

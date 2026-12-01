@@ -1,0 +1,114 @@
+{
+  "no": 811,
+  "kind": "existing",
+  "word": "各自為政",
+  "path": "/workspace/chengyu-preservation/originals/9537b8851097eea32d8a59973a10032dee5355aff4c39e044878bf91b55083c4.png",
+  "original_sha256": "9537b8851097eea32d8a59973a10032dee5355aff4c39e044878bf91b55083c4",
+  "original_available": true,
+  "review_source_sha256": "9537b8851097eea32d8a59973a10032dee5355aff4c39e044878bf91b55083c4",
+  "webp_src": "img/idioms/811.webp",
+  "webp_sha256": "9c72729414bf1318e120da65d67773a78097eeebf61be98f83a0b1f33e1e0610",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "花園裡三組人分別鋪石路、搭拱橋和釘木棧道，分別拿著局部設計圖；中央女子看著包含三種路段的總圖，搔頭露出困擾。",
+  "issues": [
+    "meaning: 三組局部圖剛好對應中央總圖的石路、拱橋、木棧道，實物也分段接續，較像正常協作分工，沒有各自主張不顧整體的衝突結果。",
+    "hands_feet_pose: 中央女子同時有抓頭手及總圖左右兩隻持圖手，明確三隻手；其他戴手套握石拿圖及釘板手遮正常，肩臂仍須重畫。",
+    "text_brand_watermark: 下方工具箱直尺有0等數字與刻碼，原尺寸清楚，須移除直尺或改無標記工具。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "三組局部圖剛好對應中央總圖的石路、拱橋、木棧道，實物也分段接續，較像正常協作分工，沒有各自主張不顧整體的衝突結果。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以花園裡三組人分別鋪石路、搭拱橋和釘木棧道為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "中央女子同時有抓頭手及總圖左右兩隻持圖手，明確三隻手；其他戴手套握石拿圖及釘板手遮正常，肩臂仍須重畫。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拱橋柱與扶欄相接、板路施工處未接為施工中、木槌接釘位、石塊由手扶落土，整體支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "下方工具箱直尺有0等數字與刻碼，原尺寸清楚，須移除直尺或改無標記工具。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區花園、便服長者和國小孩子戴手套施工，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "各依自己的主張行事，不顧全整體。",
+    "syn": "各行其是",
+    "ant": "同心協力、群策群力"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "no": 855,
+  "kind": "existing",
+  "word": "不言而喻",
+  "path": "/workspace/chengyu-preservation/originals/e1a40b23ca1a223ba7303ca25d5bde3ff921e28e0a31f0bc53e5ea5d5e140a81.png",
+  "original_sha256": "e1a40b23ca1a223ba7303ca25d5bde3ff921e28e0a31f0bc53e5ea5d5e140a81",
+  "original_available": true,
+  "review_source_sha256": "e1a40b23ca1a223ba7303ca25d5bde3ff921e28e0a31f0bc53e5ea5d5e140a81",
+  "webp_src": "img/idioms/855.webp",
+  "webp_sha256": "bd0814c9cf40b2aa2f953f8aff04b14c801e3e87f4b87c575b64be941f2742ab",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "男孩嘴邊沾滿餅乾屑，悄悄把一片餅乾藏在背後，桌上的大盤只剩碎屑；父母剛走到廚房門口，互看微笑，已經明白發生什麼事。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "空盤碎屑、嘴邊餅屑與背後藏餅乾一起構成明確證據，父母不用問便互看會意，事態明顯不待說明可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩嘴邊沾滿餅乾屑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩背後雙手五指或相握遮握餅乾、父母各握袋帶手自然，肩肘相連，下身畫外。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "餅乾由手藏握、空盤碎屑落桌、烤箱烤架有支、攪拌匙留盆中、玻璃罐置台，接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭廚房、便服父母與國小男孩比例自然，無紅頸飾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "事態明顯，不待說明即可曉悟。",
+    "syn": "顯而易見",
+    "ant": "不可言喻"
+  }
+}

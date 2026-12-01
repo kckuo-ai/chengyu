@@ -1,0 +1,114 @@
+{
+  "no": 839,
+  "kind": "existing",
+  "word": "冷眼旁觀",
+  "path": "/workspace/chengyu-preservation/originals/75e27ec4223b12eebcc00ab64cf6e24163f1ae645c921556aef0c54ee6ca2097.png",
+  "original_sha256": "75e27ec4223b12eebcc00ab64cf6e24163f1ae645c921556aef0c54ee6ca2097",
+  "original_available": true,
+  "review_source_sha256": "75e27ec4223b12eebcc00ab64cf6e24163f1ae645c921556aef0c54ee6ca2097",
+  "webp_src": "img/idioms/839.webp",
+  "webp_sha256": "f5cff996e0927a9559bb8b96994b6ea164f57a967cdc779d9b994b0e9c20f2a5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "三個孩子跪在學校走廊，幫忙拾起從書包散落的書本，另一名男孩卻抱臂靠牆冷淡看著，沒有伸掌協助，遠處同學繼續往前走。",
+  "issues": [
+    "hands_feet_pose: 前景拾書雙手五指或書遮、旁觀者抱臂自然；遠景四名學童垂手僅小色塊，無法逐手確認五指，依不確定退回。",
+    "text_brand_watermark: 牆上公布欄三張彩紙有多行類文字細筆畫，不能通過無類字要求。",
+    "no_red_neckerchief: 前景及靠牆男孩頸前都有紅色三角領巾，必須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "眾人幫同學撿散落書、旁邊男孩抱臂冷淡不助，漠不關心的第二義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以三個孩子跪在學校走廊為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景拾書雙手五指或書遮、旁觀者抱臂自然；遠景四名學童垂手僅小色塊，無法逐手確認五指，依不確定退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書落地、書包開口向外、孩子蹲膝鞋接地、牆面承靠，書堆有底，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "牆上公布欄三張彩紙有多行類文字細筆畫，不能通過無類字要求。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小走廊、國小學童年齡比例自然，制服紅領巾需改。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "前景及靠牆男孩頸前都有紅色三角領巾，必須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容用冷靜的眼光在旁觀察。＆形容漠不關心。",
+    "syn": "坐視不救、作壁上觀、袖手旁觀、置身事外、隔岸觀火、漠不關心",
+    "ant": "打抱不平、見義勇為、拔刀相助"
+  }
+}

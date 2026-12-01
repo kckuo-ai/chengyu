@@ -1,0 +1,113 @@
+{
+  "no": 808,
+  "kind": "existing",
+  "word": "光怪陸離",
+  "path": "/workspace/chengyu-preservation/originals/f4a681128fce8b25e4e68fe62bd033261e1b7478d1b3626ac8fc8d6d9b0f2423.png",
+  "original_sha256": "f4a681128fce8b25e4e68fe62bd033261e1b7478d1b3626ac8fc8d6d9b0f2423",
+  "original_available": true,
+  "review_source_sha256": "f4a681128fce8b25e4e68fe62bd033261e1b7478d1b3626ac8fc8d6d9b0f2423",
+  "webp_src": "img/idioms/808.webp",
+  "webp_sha256": "e0211b24ea956c13515690d681be834c4deab361ca77832b3c6cf08f8fbba42a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "母子在展覽室驚奇仰望奇特雕塑，彩色透明多面體層層堆疊，扭轉帶狀拱門與懸吊造形環繞四周，牆地映出斑斕光影。",
+  "issues": [
+    "hands_feet_pose: 前景指物抓背包帶與母親托腮手自然、鞋落地；遠景多名參觀者手只有細小色塊，無法原尺寸逐手確認五指，依不確定退回。",
+    "no_red_neckerchief: 母親頸部繫紅褐色圍巾，雖不是鮮紅，仍是紅色系頸巾，不符合固定要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "不規則透明多面體、扭轉帶狀拱門與多色光影交錯，奇異現象和錯雜色彩同時清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以母子在展覽室驚奇仰望奇特雕塑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景指物抓背包帶與母親托腮手自然、鞋落地；遠景多名參觀者手只有細小色塊，無法原尺寸逐手確認五指，依不確定退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雕塑有底座、懸吊造形以金屬線接天花板，光影與彩色透明材料相應，無無支撐物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代美術展覽館、便服母子與國小男孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "母親頸部繫紅褐色圍巾，雖不是鮮紅，仍是紅色系頸巾，不符合固定要求。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容現象離奇怪異，色彩參差錯雜。",
+    "syn": "千奇百怪、五光十色、五花八門、奇形怪狀、斑駁陸離",
+    "ant": ""
+  }
+}

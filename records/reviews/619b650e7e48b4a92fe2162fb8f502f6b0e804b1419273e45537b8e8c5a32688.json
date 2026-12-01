@@ -1,0 +1,112 @@
+{
+  "no": 813,
+  "kind": "existing",
+  "word": "通權達變",
+  "path": "/workspace/chengyu-preservation/originals/68fd41facbdfe79b4c6a088baa418c1d7433fcd30beb81015f8bb3c8d748d337.png",
+  "original_sha256": "68fd41facbdfe79b4c6a088baa418c1d7433fcd30beb81015f8bb3c8d748d337",
+  "original_available": true,
+  "review_source_sha256": "68fd41facbdfe79b4c6a088baa418c1d7433fcd30beb81015f8bb3c8d748d337",
+  "webp_src": "img/idioms/813.webp",
+  "webp_sha256": "fbb75245490e7ad818b68e1343579941866bc080a9e391cdf1b636987e0828f5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "戶外書攤遇上大雨，志工拿布擦拭並煩惱，一位女子想到附近空大廳，帶大家把活動移入室內，孩子和家長又能開心閱讀。",
+  "issues": [
+    "text_brand_watermark: 前後兩幕書脊有多個近似字母及數碼的小筆畫，須全部改為無標記素面書封書脊。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原定戶外活動因雨受阻，志工想到空大廳並改到室內順利繼續，依情況變通而非拘守原安排清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以戶外書攤遇上大雨為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指大廳、握夾板、擦書、托書及親子指頁各手五指或物遮，肩肘連身、站鞋接地與坐姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "帳棚支架接地、雨水積地、室內桌腳承書、親子握本自然，前後場景合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前後兩幕書脊有多個近似字母及數碼的小筆畫，須全部改為無標記素面書封書脊。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區閱讀活動、便服志工與國小親子，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1752,
+      897
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指不墨守常規，根據實際情況作適當的處置。",
+    "syn": "隨機應變",
+    "ant": "守株待兔、墨守成規"
+  }
+}
