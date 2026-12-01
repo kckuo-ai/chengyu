@@ -1,0 +1,110 @@
+{
+  "no": 902,
+  "kind": "existing",
+  "word": "摧枯拉朽",
+  "path": "/workspace/chengyu-preservation/originals/91707c51c9c1a73a38268c64cf63c91a96d5f4ad5b66e34e40fbdfd6a0d8e002.png",
+  "original_sha256": "91707c51c9c1a73a38268c64cf63c91a96d5f4ad5b66e34e40fbdfd6a0d8e002",
+  "original_available": true,
+  "review_source_sha256": "91707c51c9c1a73a38268c64cf63c91a96d5f4ad5b66e34e40fbdfd6a0d8e002",
+  "webp_src": "img/idioms/902.webp",
+  "webp_sha256": "c3c4991a1542d264b4f1ca820169fadb9461952d05fb085c7d84dd20a0087866",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "校園清掃時，一名女孩輕鬆拉斷腐朽樹枝，木屑掉在地上，戴著手套的同學拿掃具在旁開心歡呼。",
+  "issues": [
+    "meaning: 只畫實際扯斷腐枝，停留在字面動作，沒有另呈現輕易完成某項任務的比喻，易看成一般清掃。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只畫實際扯斷腐枝，停留在字面動作，沒有另呈現輕易完成某項任務的比喻，易看成一般清掃。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以校園清掃時為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "手套依握枝與握袋自然彎曲，歡呼攤手、握拳、捧臉均五指結構，主角兩腳穩定分開落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "腐木碎裂與落屑相符，枝條接觸掌心，垃圾袋、掃把和水桶有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代校園清掃、國小比例與無字志工背心合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻極容易做到，毫不費力。",
+    "syn": "易如反掌、探囊取物、輕而易舉、甕中捉鱉",
+    "ant": "堅不可摧"
+  }
+}

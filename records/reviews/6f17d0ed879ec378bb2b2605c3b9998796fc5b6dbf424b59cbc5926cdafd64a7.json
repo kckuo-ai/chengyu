@@ -1,0 +1,111 @@
+{
+  "no": 894,
+  "kind": "existing",
+  "word": "啞口無言",
+  "path": "/workspace/chengyu-preservation/originals/8eefd3393e53472198cef1fbf51b2b1be1f0344b6274d3fa789fe01d55939e81.png",
+  "original_sha256": "8eefd3393e53472198cef1fbf51b2b1be1f0344b6274d3fa789fe01d55939e81",
+  "original_available": true,
+  "review_source_sha256": "8eefd3393e53472198cef1fbf51b2b1be1f0344b6274d3fa789fe01d55939e81",
+  "webp_src": "img/idioms/894.webp",
+  "webp_sha256": "35789f372fdecbf7c1db16299ac38a6596ae843267b71e531829a3048bbde030",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "教室前方擺著浮沉實驗水槽，同學拿著麥克風說明，另一名男孩緊閉嘴巴冒汗，老師伸手示意他回應。",
+  "issues": [
+    "meaning: 男孩閉嘴冒汗，但畫面沒有指出他先前的說法及遭到的反駁，亦可能只是上臺緊張，關鍵質問因果不足。",
+    "no_red_neckerchief: 多名學生領口明顯繫紅色三角領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "男孩閉嘴冒汗，但畫面沒有指出他先前的說法及遭到的反駁，亦可能只是上臺緊張，關鍵質問因果不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以教室前方擺著浮沉實驗水槽為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "講解者攤掌五指，握麥克風與扶水槽的手合理遮擋，其他手臂連接自然，雙腳落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "木塊浮水、石頭沉底，水槽和桌腳有支撐，麥克風及夾板接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代國小教室、制服及兒童身形符合臺灣背景。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "多名學生領口明顯繫紅色三角領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "遭人質問或駁斥時沉默不語或無言以對。",
+    "syn": "張口結舌、理屈詞窮、頓口無言、緘口無言",
+    "ant": "口若懸河、侃侃而談、呶呶不休、振振有詞、喋喋不休、滔滔不絕"
+  }
+}

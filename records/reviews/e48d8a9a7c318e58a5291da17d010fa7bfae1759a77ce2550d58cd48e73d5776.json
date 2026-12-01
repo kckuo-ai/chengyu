@@ -1,0 +1,108 @@
+{
+  "no": 866,
+  "kind": "existing",
+  "word": "方興未艾",
+  "path": "/workspace/chengyu-preservation/originals/356fcbcd39106e75306e07599899b28a874478b51c32b2122124f1e5a7ea1248.png",
+  "original_sha256": "356fcbcd39106e75306e07599899b28a874478b51c32b2122124f1e5a7ea1248",
+  "original_available": true,
+  "review_source_sha256": "356fcbcd39106e75306e07599899b28a874478b51c32b2122124f1e5a7ea1248",
+  "webp_src": "img/idioms/866.webp",
+  "webp_sha256": "9b11fc5a4eedbd6b3789973770b66f1596dade253a9cbe3e95f7289067aa1e41",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "社區菜園裡，前方祖孫摘番茄、澆水，後方居民持續翻土種苗，遠處還有更多人抱著新苗走來，空菜床沿步道接連排開，活動仍在擴展。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前方成熟菜床、後方持續開新床且更多居民拿苗加入，發展正在蓬勃擴張尚未停止清楚，非僅收成豐富。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以社區菜園裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景手套採果握壺五指或器物遮、中景翻土扶苗及遠景托盤提壺手自然被物遮，肩肘連接、鞋膝接地，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜床立土、苗根入坑、推車輪接地、採果籃由掌托，水壺水落苗床、瓜藤攀架，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代屋頂或社區菜園、便服成人長者與國小孩子，比例自然，無紅頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻事態正在蓬勃發展。",
+    "syn": "方興日盛、日增月盛",
+    "ant": "江河日下、每下愈況"
+  }
+}

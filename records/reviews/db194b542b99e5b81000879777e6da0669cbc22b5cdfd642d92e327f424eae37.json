@@ -1,0 +1,111 @@
+{
+  "no": 897,
+  "kind": "existing",
+  "word": "逃之夭夭",
+  "path": "/workspace/chengyu-preservation/originals/ddc40291de8e28d48f0a40b1fee2fb6fd9663a95942c17756333618f41b0fd40.png",
+  "original_sha256": "ddc40291de8e28d48f0a40b1fee2fb6fd9663a95942c17756333618f41b0fd40",
+  "original_available": true,
+  "review_source_sha256": "ddc40291de8e28d48f0a40b1fee2fb6fd9663a95942c17756333618f41b0fd40",
+  "webp_src": "img/idioms/897.webp",
+  "webp_sha256": "1c5cc5af59c89a5c25f240f89d096ee6285cc4baf1170d436b7ea5e878f87a31",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "戲劇教室門邊的師生驚訝望向長廊，一名披著紅色戲服斗篷的孩子正往遠處奔跑，地板留下一串腳印。",
+  "issues": [
+    "meaning: 走廊仍清楚看見奔跑者，沒有交代逃避追尋的原因或消失結果，也可能只是戲劇遊戲，逃跑無影無蹤之義不足。",
+    "hands_feet_pose: 門邊人物攤手與扶箱手五指自然；遠方奔跑者手掌太小，無法確認每手指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "走廊仍清楚看見奔跑者，沒有交代逃避追尋的原因或消失結果，也可能只是戲劇遊戲，逃跑無影無蹤之義不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以戲劇教室門邊的師生驚訝望向長廊為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "門邊人物攤手與扶箱手五指自然；遠方奔跑者手掌太小，無法確認每手指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "門軸、關門器、戲服箱及衣架有支撐，腳印沿走廊延伸，跑步姿態與透視相符。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代校舍戲劇活動可解釋復古戲服，並非日常古代場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "奔跑者穿寬幅紅色戲服斗篷，布料覆背並向後飄，不是頸巾；其餘人物無紅色頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容逃跑得無影無蹤。",
+    "syn": "金蟬脫殼、溜之大吉",
+    "ant": "插翅難飛"
+  }
+}

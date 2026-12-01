@@ -1,0 +1,108 @@
+{
+  "no": 873,
+  "kind": "existing",
+  "word": "削足適履",
+  "path": "/workspace/chengyu-preservation/originals/b80f07c18d3f724156e13240db3d933517d1a9a88b48838f26b0222edf0b319c.png",
+  "original_sha256": "b80f07c18d3f724156e13240db3d933517d1a9a88b48838f26b0222edf0b319c",
+  "original_available": true,
+  "review_source_sha256": "b80f07c18d3f724156e13240db3d933517d1a9a88b48838f26b0222edf0b319c",
+  "webp_src": "img/idioms/873.webp",
+  "webp_sha256": "45a8161f2717b75be2bcba3fa8dba448222198b876134e466662f66beb383c42",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "長者拿小畫框壓在大幅山水畫上，皺眉用剪刀裁去畫面邊緣，桌上散著剪下的碎片；教師伸掌指向後方可調大的空框，男孩合掌擔憂。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "堅持舊小框而剪壞大畫、無視後方可調框替代，為遷就成例反削內容、不知變通清楚，不是畫傷腳。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以長者拿小畫框壓在大幅山水畫上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者持剪與握框手五指或框遮、教師雙攤掌五指、男孩交握自然，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙邊翹起在剪刀兩刃間、框壓畫面未有玻璃、紙屑落桌，可調框有角夾支撐，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代作品裝框教室、成人長者教師與國小男孩比例自然；長者紅色細領帶非紅圍巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻拘泥成例，勉強遷就，而不知變通。貶義。",
+    "syn": "生搬硬套、殺頭便冠",
+    "ant": "因地制宜、因時制宜、量體裁衣"
+  }
+}

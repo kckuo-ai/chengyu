@@ -1,0 +1,110 @@
+{
+  "no": 875,
+  "kind": "existing",
+  "word": "昭然若揭",
+  "path": "/workspace/chengyu-preservation/originals/825e10ec55d893648ab19ac71a9340bbaf726f0415c18b804ec254c305e256b9.png",
+  "original_sha256": "825e10ec55d893648ab19ac71a9340bbaf726f0415c18b804ec254c305e256b9",
+  "original_available": true,
+  "review_source_sha256": "825e10ec55d893648ab19ac71a9340bbaf726f0415c18b804ec254c305e256b9",
+  "webp_src": "img/idioms/875.webp",
+  "webp_sha256": "50b9f6dc702df7cd62caf51989ee6372006a05b68eec25b58f2ec55a23d4e858",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "女孩掀開小溫室上的布，同學發現裡面幼苗全枯萎、土壤乾裂，男孩指向空水箱與脫落的水管，大家低頭看清楚實際狀況，後方掛著種植圖。",
+  "issues": [
+    "no_red_neckerchief: 主景與旁觀多名學生均有紅色三角領巾，須全部移除，不能只改掀布女孩。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "布掀開後枯苗乾土、空水箱和脫管一起露出，缺乏澆水的原因明白可見、無須猜隱藏處，真相清楚的義項可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩掀開小溫室上的布為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩兩手五指或布遮拉布、男孩指水箱四收指與食指自然、同伴托腮合掌合理，肩肘相連，下身桌遮。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "空箱有底與龍頭、脫開透明管落盆邊、溫室骨架接玻璃與底座、布由掌托，枯苗根入乾土，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小自然成果展示、國小師生比例自然，人物制服紅領巾需改。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "主景與旁觀多名學生均有紅色三角領巾，須全部移除，不能只改掀布女孩。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容含義或真相非常清楚，顯而易見。",
+    "syn": "",
+    "ant": ""
+  }
+}

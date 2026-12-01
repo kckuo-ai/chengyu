@@ -1,0 +1,110 @@
+{
+  "no": 888,
+  "kind": "existing",
+  "word": "粉墨登場",
+  "path": "/workspace/chengyu-preservation/originals/c494b9a34297b7570a680f2a53fc3499a2fba8a8acdd7ea010daa0f251d428a8.png",
+  "original_sha256": "c494b9a34297b7570a680f2a53fc3499a2fba8a8acdd7ea010daa0f251d428a8",
+  "original_available": true,
+  "review_source_sha256": "c494b9a34297b7570a680f2a53fc3499a2fba8a8acdd7ea010daa0f251d428a8",
+  "webp_src": "img/idioms/888.webp",
+  "webp_sha256": "6fce4b7df6179375cafa215e64bc8a73ce16363c9e90a2c4f2024dfdcd67e47f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "孩子在鏡前畫好戲妝後，穿著紅色戲袍走到舞台聚光燈下，伸掌做表演身段，同伴躲在布幕後欣賞，觀眾坐在前方看著他的演出。",
+  "issues": [
+    "text_brand_watermark: 戲帽翅上金色卷紋含清楚3形筆畫，屬類數字符號，須換不成字碼的葉花紋或素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "鏡前上妝接到聚光燈下著戲服表演，化妝登臺演戲的第一義清楚，非泛指進場。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以孩子在鏡前畫好戲妝後為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "上臺攤掌五指與扶領手五指或衣遮、鏡前扶頰及後台合掌自然，肩肘連接，雙鞋踩舞台。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "化妝盒落桌、燈接吊架、布幕吊桿有支、戲服下擺不穿腳，鏡像為上妝前一刻的連續敘事。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "戲帽翅上金色卷紋含清楚3形筆畫，屬類數字符號，須換不成字碼的葉花紋或素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園傳統戲曲演出、舞台電燈和化妝鏡確立現代場景，戲服屬表演服，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "化妝登臺演戲。＆指在某一場合擔任某一腳色。",
+    "syn": "袍笏登場、優孟衣冠",
+    "ant": ""
+  }
+}

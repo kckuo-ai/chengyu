@@ -1,0 +1,110 @@
+{
+  "no": 861,
+  "kind": "existing",
+  "word": "手足無措",
+  "path": "/workspace/chengyu-preservation/originals/d0a75b41dc82bd1eb5ca9f355d24d5b38f3e440cc2dbfd5ff466e0ff60455165.png",
+  "original_sha256": "d0a75b41dc82bd1eb5ca9f355d24d5b38f3e440cc2dbfd5ff466e0ff60455165",
+  "original_available": true,
+  "review_source_sha256": "d0a75b41dc82bd1eb5ca9f355d24d5b38f3e440cc2dbfd5ff466e0ff60455165",
+  "webp_src": "img/idioms/861.webp",
+  "webp_sha256": "1550e5ad89a758363b4a186e40bef275487638a21d360dc5674e7e8180994e31",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "女孩穿著戲服站在舞台後方，張掌慌張轉頭找東西，男孩蹲下指向架上的皇冠，另一位女孩也伸掌提醒，布幕外觀眾正等待演出。",
+  "issues": [
+    "hands_feet_pose: 補看原尺寸肩臂裁圖：後方綠背心女孩同時有搭男孩肩、握架邊、攤掌指皇冠三隻手，明確多肢；主角兩掌五指、蹲男孩指物扶膝正常。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "即將上台卻找不到皇冠、女孩驚慌攤掌不知如何是好，朋友指出近在架上的道具，惶恐失措可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩穿著戲服站在舞台後方為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "補看原尺寸肩臂裁圖：後方綠背心女孩同時有搭男孩肩、握架邊、攤掌指皇冠三隻手，明確多肢；主角兩掌五指、蹲男孩指物扶膝正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "皇冠有墊落架、衣架掛橫桿、戲箱置地、舞台柱幕有吊掛，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣校園戲劇後台有電燈衣架與現代劇場，孩子穿表演戲服而非把典故當現代場景，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容人惶恐不安，不知如何是好。",
+    "syn": "手忙腳亂、不知所措、六神無主、張皇失措、驚慌失措",
+    "ant": "泰然自若、從容不迫、應付自如、臨危不亂"
+  }
+}

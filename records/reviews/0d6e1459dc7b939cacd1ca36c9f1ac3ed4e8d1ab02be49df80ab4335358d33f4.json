@@ -1,0 +1,111 @@
+{
+  "no": 896,
+  "kind": "existing",
+  "word": "恃才傲物",
+  "path": "/workspace/chengyu-preservation/originals/0fca67b1be47dcc4ca1a1c659517c3d9ab506b4fa685f1852007c68311d13319.png",
+  "original_sha256": "0fca67b1be47dcc4ca1a1c659517c3d9ab506b4fa685f1852007c68311d13319",
+  "original_available": true,
+  "review_source_sha256": "0fca67b1be47dcc4ca1a1c659517c3d9ab506b4fa685f1852007c68311d13319",
+  "webp_src": "img/idioms/896.webp",
+  "webp_sha256": "8c9e8cf4dcf404e4a369b6dfefb0d4b902b6f9f99bb63d766159caab74a8dd06",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "科展桌旁的男孩仰頭撇嘴，抱臂舉掌拒絕同學邀請，身旁展示機械車，老師與另外兩名孩子耐心勸說。",
+  "issues": [
+    "hands_feet_pose: 主角舉掌五指及抱臂正常；前景同學持平板和圖冊合理，但後景數名小人手部只剩色塊，不能確認指數。",
+    "no_red_neckerchief: 主角及前後景學生皆有紅色領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "完成的機械車顯示才華，主角昂首抱臂、擺手拒絕同學，清楚呈現依仗才幹而傲慢待人。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科展桌旁的男孩仰頭撇嘴為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "主角舉掌五指及抱臂正常；前景同學持平板和圖冊合理，但後景數名小人手部只剩色塊，不能確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "機械臂夾住方塊、底盤輪子及桌腳結構合理，圖冊與平板有手承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "運動外套與現代國小科展場景符合臺灣，背景學生年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "主角及前後景學生皆有紅色領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "依仗本身有才幹而驕傲自大，目空一切。",
+    "syn": "才高氣傲、目空一切",
+    "ant": "虛懷若谷、謙沖自牧"
+  }
+}

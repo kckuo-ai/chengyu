@@ -1,0 +1,110 @@
+{
+  "no": 884,
+  "kind": "existing",
+  "word": "胡思亂想",
+  "path": "/workspace/chengyu-preservation/originals/5c56bd34e115e8dfd37e23577dacaafe0e5e482e348f0470aff18a45429584fe.png",
+  "original_sha256": "5c56bd34e115e8dfd37e23577dacaafe0e5e482e348f0470aff18a45429584fe",
+  "original_available": true,
+  "review_source_sha256": "5c56bd34e115e8dfd37e23577dacaafe0e5e482e348f0470aff18a45429584fe",
+  "webp_src": "img/idioms/884.webp",
+  "webp_sha256": "afa8a19e2cce196518edc6689db2cd839ba909f40854bdeb1f17c7324846ea7a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "男孩托腮望向空中，想像自己坐著紙橋飛上天空，四周有長翅膀的魚、氣球和漂浮城堡；老師指著他桌上的紙橋，提醒他回到正在做的作業。",
+  "issues": [
+    "text_brand_watermark: 前景直尺刻度旁有明顯細數碼、切割墊亦有微小刻碼，須移除或改全無刻度素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "現實手作課上神遊於紙橋載人飛天、飛魚城堡等不切實際想像，妄想與現實作業對照清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩托腮望向空中為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角雙掌五指扶頰、教師指物與扶桌掌五指、後排折紙手自然遮指，夢中張掌五指，肩肘連接。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "現實剪刀膠水尺與紙橋落桌、紙橋橋腳支底板；飛魚與浮城為有泡泡邊界的想像，不當成物理錯誤。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景直尺刻度旁有明顯細數碼、切割墊亦有微小刻碼，須移除或改全無刻度素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小手作教室、教師與國小孩子比例自然；想像中大片紅披風為披風而非頸部領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指不切實際地妄想。",
+    "syn": "想入非非",
+    "ant": ""
+  }
+}

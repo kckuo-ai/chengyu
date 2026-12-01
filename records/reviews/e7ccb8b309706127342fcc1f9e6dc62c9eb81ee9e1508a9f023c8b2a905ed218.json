@@ -1,0 +1,111 @@
+{
+  "no": 903,
+  "kind": "existing",
+  "word": "慷慨解囊",
+  "path": "/workspace/chengyu-preservation/originals/5bef296b7159225f6ff832f214abe4818c3673143bad30a2d9b18659a9d6f159.png",
+  "original_sha256": "5bef296b7159225f6ff832f214abe4818c3673143bad30a2d9b18659a9d6f159",
+  "original_available": true,
+  "review_source_sha256": "5bef296b7159225f6ff832f214abe4818c3673143bad30a2d9b18659a9d6f159",
+  "webp_src": "img/idioms/903.webp",
+  "webp_sha256": "563b592cddf7147b03dbcf5828c777fd46adf87026ceabc84ea777410fde769f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "家長帶著孩子把硬幣投入透明捐款罐，另送來米糧與罐頭，志工微笑致謝，校園棚架下擺滿募集物資。",
+  "issues": [
+    "hands_feet_pose: 前景投入硬幣、托箱、遞罐頭與攤手皆五指自然遮擋；後景多人手部過小，不能逐手確認指數。",
+    "text_brand_watermark: 籃中與紙箱的食品盒有成行包裝假字；透明罐內硬幣另有類數字花紋。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "母親和女孩主動投入硬幣，一家帶來整箱物資，志工致謝，清楚呈現樂於捐出財物助人。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以家長帶著孩子把硬幣投入透明捐款罐為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景投入硬幣、托箱、遞罐頭與攤手皆五指自然遮擋；後景多人手部過小，不能逐手確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "捐款罐平放桌面，硬幣在罐口上方，箱底由父親托住，罐頭交接有接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "籃中與紙箱的食品盒有成行包裝假字；透明罐內硬幣另有類數字花紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣校園募捐與家長志工衣著合理，孩子身形符合國小。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指輕財仗義，毫不吝嗇地捐助錢財給人。",
+    "syn": "仗義疏財、傾囊相助",
+    "ant": "一毛不拔、愛財如命"
+  }
+}

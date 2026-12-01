@@ -1,0 +1,110 @@
+{
+  "no": 912,
+  "kind": "existing",
+  "word": "弱肉強食",
+  "path": "/workspace/chengyu-preservation/originals/4012906438019d1ed62b25e761afbfc8720ba315f5ba0fcbcd263df5d7d4676e.png",
+  "original_sha256": "4012906438019d1ed62b25e761afbfc8720ba315f5ba0fcbcd263df5d7d4676e",
+  "original_available": true,
+  "review_source_sha256": "4012906438019d1ed62b25e761afbfc8720ba315f5ba0fcbcd263df5d7d4676e",
+  "webp_src": "img/idioms/912.webp",
+  "webp_sha256": "dc1beb8395b128efdd0367700665ef03f6dfde647683618cf0d13a640092b61d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "校園空地上，兩名大孩子把彈珠收進滿盒，小男孩抱著空袋坐地哭泣，老師從後方趕來伸手制止。",
+  "issues": [
+    "hands_feet_pose: 前景搶珠手攤掌五指、受害者握袋與老師停手結構正常；背景旁觀學生的小手無法逐一確認指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "大孩子強勢佔住彈珠、弱小者空袋哭泣，呈現強者欺凌並奪取弱者所有物，沒有美化霸凌。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以校園空地上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景搶珠手攤掌五指、受害者握袋與老師停手結構正常；背景旁觀學生的小手無法逐一確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "透明盒與彈珠都在地面，搶珠掌接觸地板，人物蹲姿與鞋底支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣國小操場、便服運動鞋與大小學生比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻強者欺凌、吞併弱者。",
+    "syn": "倚強凌弱、優勝劣敗",
+    "ant": "共存共榮、鋤強扶弱"
+  }
+}

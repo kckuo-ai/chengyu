@@ -1,0 +1,111 @@
+{
+  "no": 869,
+  "kind": "existing",
+  "word": "日月如梭",
+  "path": "/workspace/chengyu-preservation/originals/a1f0481e8bb3785db468ea190f980cb1fc95f0f4898ad58e250ad08b929e0d5d.png",
+  "original_sha256": "a1f0481e8bb3785db468ea190f980cb1fc95f0f4898ad58e250ad08b929e0d5d",
+  "original_available": true,
+  "review_source_sha256": "a1f0481e8bb3785db468ea190f980cb1fc95f0f4898ad58e250ad08b929e0d5d",
+  "webp_src": "img/idioms/869.webp",
+  "webp_sha256": "859c359c4f4c3439cebc4627ef8848309ad7f7dea72bbd440fe5214e90034462",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "男孩快速翻過桌上的空白日曆，身旁疊影呈現他從幼兒長成青年，窗邊幼苗也逐漸開花，天空的太陽與月亮沿光帶接連變換位置。",
+  "issues": [
+    "text_brand_watermark: 書架書脊有直排類字筆畫與細小數碼樣標記，須改全素面；日曆本身為空白。",
+    "no_red_neckerchief: 前景男孩與成長中的國小階段均有紅色三角領巾，須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "快速翻頁、日夜光帶與幼兒到青年的成長疊影，時光飛逝清楚，不是只畫日月形狀。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩快速翻過桌上的空白日曆為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "翻頁及扶桌掌五指或紙遮、成長各幕扶帶抱書與收拳自然，肩肘相接，疊影為時間示意非多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "翻頁紙接環扣、花盆落窗台、地球儀有架、日月與透明人物為時間示意非同時漂浮實物。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "書架書脊有直排類字筆畫與細小數碼樣標記，須改全素面；日曆本身為空白。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭兒童房、各年齡階段孩子到青年比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "前景男孩與成長中的國小階段均有紅色三角領巾，須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容時光消逝迅速。",
+    "syn": "日居月諸、白駒過隙、石火電光、光陰似箭、光陰荏苒、歲月如流",
+    "ant": ""
+  }
+}

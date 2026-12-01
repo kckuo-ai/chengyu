@@ -1,0 +1,110 @@
+{
+  "no": 911,
+  "kind": "existing",
+  "word": "千變萬化",
+  "path": "/workspace/chengyu-preservation/originals/5a8da1c7bf06c5c17c87a8076fabc4f7fe6c46c277e3179fb4f4798481ec96ee.png",
+  "original_sha256": "5a8da1c7bf06c5c17c87a8076fabc4f7fe6c46c277e3179fb4f4798481ec96ee",
+  "original_available": true,
+  "review_source_sha256": "5a8da1c7bf06c5c17c87a8076fabc4f7fe6c46c277e3179fb4f4798481ec96ee",
+  "webp_src": "img/idioms/911.webp",
+  "webp_sha256": "a721b38d5b3d4f2934378ae4cd10adcf328ff29903240893984bc30f65cd8cfb",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "科學館裡，男孩拿著萬花筒觀看，媽媽轉動筒端，周圍以圓形小畫面展示接連改變的彩色幾何圖案。",
+  "issues": [
+    "hands_feet_pose: 男孩雙手握筒與媽媽轉動筒端的手指自然；背景多名參觀者小手無法確認五指，嚴格標準下不能通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "轉筒動作接續多個不同圖形的放大示意，清楚表達變化多端無窮，不必依賴文字。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科學館裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "男孩雙手握筒與媽媽轉動筒端的手指自然；背景多名參觀者小手無法確認五指，嚴格標準下不能通過。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筒口貼眼與旋轉環持握合理，彩色圓圈由示意連線引出，並非實際懸空物件；展臺有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代科學館親子活動與臺灣衣著、國小年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容變化無窮。",
+    "syn": "瞬息萬變、變化多端、變化無窮、變幻莫測",
+    "ant": "一成不變、千篇一律"
+  }
+}

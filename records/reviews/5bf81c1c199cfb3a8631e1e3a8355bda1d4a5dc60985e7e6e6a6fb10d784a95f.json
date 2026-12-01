@@ -1,0 +1,111 @@
+{
+  "no": 860,
+  "kind": "existing",
+  "word": "見利忘義",
+  "path": "/workspace/chengyu-preservation/originals/59086954b6025abf5b14dff7f6bee261b986ce6d248c185ee6e69b31c1df6022.png",
+  "original_sha256": "59086954b6025abf5b14dff7f6bee261b986ce6d248c185ee6e69b31c1df6022",
+  "original_available": true,
+  "review_source_sha256": "59086954b6025abf5b14dff7f6bee261b986ce6d248c185ee6e69b31c1df6022",
+  "webp_src": "img/idioms/860.webp",
+  "webp_sha256": "e85ce72a9da20a2c9a82a3f6978a8f87af43e84914dda8fdf45b9fb91a0eaa46",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "菜園男子笑著把整箱番茄交給買主，伸掌收下一疊鈔票，女夥伴拿空竹籃難過望著；後方等著用餐的居民驚訝站在鍋碗旁。",
+  "issues": [
+    "meaning: 只見賣菜收錢與其他人失望，未明示番茄原屬共享或已承諾供餐，可能是一般販售，為利違反道義的因果仍不清楚。",
+    "text_brand_watermark: 交付鈔票角落有可辨1等數碼及仿幣文字，違反無數字類字要求，須改無字利誘物。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只見賣菜收錢與其他人失望，未明示番茄原屬共享或已承諾供餐，可能是一般販售，為利違反道義的因果仍不清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以菜園男子笑著把整箱番茄交給買主為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "賣買兩人各一手交錢、一手扶箱，共四手正常，女子雙手托籃五指或籃遮、後排手自然被桌或身遮，肩肘相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜箱落桌由兩人扶、番茄在箱中、竹籃及鍋碗受托，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "交付鈔票角落有可辨1等數碼及仿幣文字，違反無數字類字要求，須改無字利誘物。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區菜園、成年便服農友與國小親子，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "見到有利可圖就不顧道義。貶義。",
+    "syn": "利令智昏、利慾薰心、財迷心竅、臨財苟得",
+    "ant": "仗義疏財、見利思義、輕財好義、臨財不苟"
+  }
+}

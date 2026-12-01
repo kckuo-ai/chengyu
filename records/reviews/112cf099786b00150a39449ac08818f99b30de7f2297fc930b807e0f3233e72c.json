@@ -1,0 +1,110 @@
+{
+  "no": 879,
+  "kind": "existing",
+  "word": "信誓旦旦",
+  "path": "/workspace/chengyu-preservation/originals/4a361c815f7cfe8419af937890e1ab67271c94c1f9f3532e1fb9700ed07f42ca.png",
+  "original_sha256": "4a361c815f7cfe8419af937890e1ab67271c94c1f9f3532e1fb9700ed07f42ca",
+  "original_available": true,
+  "review_source_sha256": "4a361c815f7cfe8419af937890e1ab67271c94c1f9f3532e1fb9700ed07f42ca",
+  "webp_src": "img/idioms/879.webp",
+  "webp_sha256": "e15fa6bf2507f9b3b273cb749157273d6f4a37a66de237c9831cd5ec80b27b79",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "女孩站在剛栽的幼樹旁，一掌貼胸、另一掌向同學攤開，神情認真說話，長者與三名孩子專注聆聽，水壺和小鏟放在腳邊的泥土上。",
+  "issues": [
+    "no_red_neckerchief: 主角外套內、胸前仍有紅色三角領巾，必須移除；髮飾非頸巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩貼胸鄭重表態、眉眼認真，聽者專注相信，結合幼樹照護情境可讀成誠懇可信的承諾。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩站在剛栽的幼樹旁為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角貼胸與攤掌五指，聽者放膝、托身及長者扶膝手自然，肩肘連接、站蹲鞋接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "幼樹根入土有支柱繩繫、壺鏟有底落地、人物圍苗留空間，無漂浮錯接。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區校園植樹活動、便服長者與國小孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "主角外套內、胸前仍有紅色三角領巾，必須移除；髮飾非頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指誓言說得非常誠懇可信。",
+    "syn": "山盟海誓、指天誓日",
+    "ant": "自食其言"
+  }
+}

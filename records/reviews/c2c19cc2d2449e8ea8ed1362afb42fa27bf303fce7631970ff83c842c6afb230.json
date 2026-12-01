@@ -1,0 +1,108 @@
+{
+  "no": 881,
+  "kind": "existing",
+  "word": "息事寧人",
+  "path": "/workspace/chengyu-preservation/originals/97fbe561d115250300d7662c351647d2799fa77655378f806a6cb962d0691009.png",
+  "original_sha256": "97fbe561d115250300d7662c351647d2799fa77655378f806a6cb962d0691009",
+  "original_available": true,
+  "review_source_sha256": "97fbe561d115250300d7662c351647d2799fa77655378f806a6cb962d0691009",
+  "webp_src": "img/idioms/881.webp",
+  "webp_sha256": "465f51ca68f8d06ed1fa2198bfdcac7a40f7ada1c88bdbd956da0b5ccf452387",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "兩個孩子因足球撞壞花枝而怒目爭吵，長者蹲在中間伸掌勸解；後來兩人一起扶正花株、綁上支柱，開心比出勝利手勢，母親在旁微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先爭吵再由長者勸解、最後合作修花和好，平息紛爭彼此相安的因果清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩個孩子因足球撞壞花枝而怒目爭吵為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指責食指收指、持球雙手、長者兩攤掌及末幕勝利手勢五指或收掌合理，肩肘相連、蹲膝鞋接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球在手或地、花株被扶並綁支柱、花床立地，折彎枝被支撐，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區庭院、便服成人長者與國小男女孩，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指平息紛爭，以使彼此相安。",
+    "syn": "",
+    "ant": "煽風點火"
+  }
+}

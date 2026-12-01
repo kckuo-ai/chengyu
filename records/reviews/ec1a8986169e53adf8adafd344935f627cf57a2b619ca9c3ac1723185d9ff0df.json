@@ -1,0 +1,108 @@
+{
+  "no": 880,
+  "kind": "existing",
+  "word": "飛黃騰達",
+  "path": "/workspace/chengyu-preservation/originals/25551c912fdb01736d1b0383cf5006a5af528ccdf88dbec5208d0f72b81fa40a.png",
+  "original_sha256": "25551c912fdb01736d1b0383cf5006a5af528ccdf88dbec5208d0f72b81fa40a",
+  "original_available": true,
+  "review_source_sha256": "25551c912fdb01736d1b0383cf5006a5af528ccdf88dbec5208d0f72b81fa40a",
+  "webp_src": "img/idioms/880.webp",
+  "webp_sha256": "52291d6ab32189d54d77c9346a39da35d1266599b2c8678ac80067093fa27bd1",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "女子先在櫃檯替居民辦事，金色光帶接到上方就任場景，長者捧紅冊向她致意，同事鼓掌祝賀，她站在辦公桌與高背椅前彎腰回禮。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "基層櫃檯工作接到高階辦公桌前受任祝賀，金色上升光帶輔助迅速升到高位，仕途得意的義項可辨，不只金馬字面。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女子先在櫃檯替居民辦事為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角貼胸與垂掌五指、主管持冊及各同事合掌自然，櫃檯握手五指或互遮，肩肘相連，主角雙鞋接階台。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "冊由雙手托、桌椅及欄杆柱落地、金馬光帶是概念示意非實體漂浮，階梯高差連續合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "補看櫃檯背景原尺寸立卡，為無字肖像圖形、資料夾空白標籤，主景紅冊無字，衣物器物未見可讀字碼、品牌或水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代行政機關與成年上班族、櫃檯居民比例自然；無國籍臉孔推斷，旗幟為無字裝飾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻仕途得意，很快到達高位。",
+    "syn": "一日九遷、平步青雲、扶搖直上、青雲直上",
+    "ant": "一落千丈、下喬入幽、老死牖下、命途坎坷、時乖運蹇、偃蹇困窮、窮途潦倒、曝鰓龍門"
+  }
+}

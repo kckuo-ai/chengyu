@@ -1,0 +1,108 @@
+{
+  "no": 868,
+  "kind": "existing",
+  "word": "付之一炬",
+  "path": "/workspace/chengyu-preservation/originals/ec156cd54f1ecd98718eee24e13ab28f6e30f62e3f8c6e9820e40227784edb44.png",
+  "original_sha256": "ec156cd54f1ecd98718eee24e13ab28f6e30f62e3f8c6e9820e40227784edb44",
+  "original_available": true,
+  "review_source_sha256": "ec156cd54f1ecd98718eee24e13ab28f6e30f62e3f8c6e9820e40227784edb44",
+  "webp_src": "img/idioms/868.webp",
+  "webp_sha256": "8e64241775967607a4a4e33737c161cfc6f23b1538047a8afe88e8a3490c6ef5",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "兩位創作者站在封鎖帶外，看著工作室裡焦黑的畫布、木製模型與倒落器材，神情悲傷；消防員在門外收拾水管，屋內還冒著細煙。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "工作室的畫作模型與器物全部焦黑成灰、主人悲傷且消防員善後，作品成果遭焚燬清楚，不只是普通失火新聞。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩位創作者站在封鎖帶外為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人扶頰掩口手五指或臉遮、其餘手身遮，消防員手套握水管自然，肩肘相接、站鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "焦木與畫架殘件落地、水管接消防車且盤地、封鎖帶接路錐、殘窗連牆，損壞為火災結果。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區藝術工作室與消防裝備、成年創作者比例自然，火已控制並隔安全帶，無傷亡不適。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指物品、成果悉數被焚燬。",
+    "syn": "化為烏有、付之東流、灰飛煙滅",
+    "ant": ""
+  }
+}

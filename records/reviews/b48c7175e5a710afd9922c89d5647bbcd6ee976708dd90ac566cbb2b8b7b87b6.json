@@ -1,0 +1,108 @@
+{
+  "no": 893,
+  "kind": "existing",
+  "word": "逆來順受",
+  "path": "/workspace/chengyu-preservation/originals/a4822d5ec86c3957fbb788d5df89a7e3c35900bee1a2b04aef0ef311bb9f377c.png",
+  "original_sha256": "a4822d5ec86c3957fbb788d5df89a7e3c35900bee1a2b04aef0ef311bb9f377c",
+  "original_available": true,
+  "review_source_sha256": "a4822d5ec86c3957fbb788d5df89a7e3c35900bee1a2b04aef0ef311bb9f377c",
+  "webp_src": "img/idioms/893.webp",
+  "webp_sha256": "6e61287130b0b385dcc74a960c4d8174e4ec5236e08b049cf38f2813a92fa253",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "女孩低頭獨自抱著裝滿掃把、拖把和清潔用品的大桶走出器材室，兩位同學卻坐在旁邊笑著休息，教師伸掌看向她，她沒有開口抗議。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "清潔工作全壓在女孩身上、另兩人悠閒嘲笑不幫，她仍低頭順從接受，面對不合理分工而默受的義項可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩低頭獨自抱著裝滿掃把、拖把和清潔用品的大桶走出器材室為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙手五指或桶遮托桶、教師攤掌五指、同學持杯攤掌及枕頭後手遮自然，肩肘相連，站步鞋接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "桶底受雙手托、掃具靠桶沿支撐、器材櫃有架、桌椅落地、桌上色塊與平行色筆畫為色彩練習而非字形。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小器材室外、素色運動服國小同學與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "以順從的態度接受惡劣環境或不合理的待遇。",
+    "syn": "犯而不校、委曲求全、唾面自乾",
+    "ant": "以牙還牙、以眼還眼"
+  }
+}

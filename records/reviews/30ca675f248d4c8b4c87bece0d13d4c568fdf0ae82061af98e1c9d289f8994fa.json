@@ -1,0 +1,108 @@
+{
+  "no": 864,
+  "kind": "existing",
+  "word": "以身試法",
+  "path": "/workspace/chengyu-preservation/originals/b10f877ad033b6cd631d181ece5cc55b651921129005c8da29554f2339f2293e.png",
+  "original_sha256": "b10f877ad033b6cd631d181ece5cc55b651921129005c8da29554f2339f2293e",
+  "original_available": true,
+  "review_source_sha256": "b10f877ad033b6cd631d181ece5cc55b651921129005c8da29554f2339f2293e",
+  "webp_src": "img/idioms/864.webp",
+  "webp_sha256": "4836e7f71b83848fff75005a2704614e215460ac55c091e37a3f69964a12cf06",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "男子把藍色轎車停在紅線斜格區，站在開著的車門旁攤掌聳肩，路邊有禁止汽車的圖示牌，女警走近拿起筆和本子，神情嚴肅。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "清楚禁車圖示旁男子仍停入禁區、攤掌不在乎，女警來執法，明知規範仍故意違反的第一義可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男子把藍色轎車停在紅線斜格區為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子攤掌五指與扶門掌五指、警員持筆及托本手五指或物遮，肩肘連身、四鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "車門鉸接車身、車輪落路面、號牌空白、圖示牌固定柱，筆本握持自然，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣市街與成年駕駛、反光背心警員；警徽簡化無字，圖示道路場景為現代設定。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "無視於法律的制裁而故意犯法。",
+    "syn": "",
+    "ant": "奉公守法"
+  }
+}

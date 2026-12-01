@@ -1,0 +1,111 @@
+{
+  "no": 863,
+  "kind": "existing",
+  "word": "膠柱鼓瑟",
+  "path": "/workspace/chengyu-preservation/originals/bfe9fb1cd46783ebe296ac8f97cbfe585094b6b72cadce3be965713219c7e2f5.png",
+  "original_sha256": "bfe9fb1cd46783ebe296ac8f97cbfe585094b6b72cadce3be965713219c7e2f5",
+  "original_available": true,
+  "review_source_sha256": "bfe9fb1cd46783ebe296ac8f97cbfe585094b6b72cadce3be965713219c7e2f5",
+  "webp_src": "img/idioms/863.webp",
+  "webp_sha256": "c45d89ae4c3f36ca6e59db60e4104fe0e098e6ed75d2d8409f040f12fa3157f5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "大雨中，男子拿著戶外座位規劃圖，仍固執扶著雨淋的椅子不肯移動，夥伴急忙指向門內乾燥大廳，室內已排好一列列空椅。",
+  "issues": [
+    "objects_contact_perspective: 男子兩手一握傘一扶椅，腹前圖板上緣被傘鉤遮住，未能確認持握、繩掛或固定承托，依不確定退回；椅腳與亭柱有支撐。",
+    "text_brand_watermark: 女志工背心胸口有金色m形類字徽記，其餘背心亦有細小徽樣，須全素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "戶外大雨但男子閉眼固執守原戶外座位圖，無視同伴指乾燥室內替代處，拘泥不變通可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以大雨中為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子握傘與扶椅各五指或物遮、夥伴雙攤掌五指與合掌自然，肩肘相連、鞋靴落濕地。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "男子兩手一握傘一扶椅，腹前圖板上緣被傘鉤遮住，未能確認持握、繩掛或固定承托，依不確定退回；椅腳與亭柱有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "女志工背心胸口有金色m形類字徽記，其餘背心亦有細小徽樣，須全素面。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區戶外活動、便服成人志工與現代大廳比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻做事拘泥而不知變通。貶義。",
+    "syn": "守株待兔、刻舟求劍、食古不化",
+    "ant": "見風使舵、見機行事、通權達變、隨機應變"
+  }
+}
