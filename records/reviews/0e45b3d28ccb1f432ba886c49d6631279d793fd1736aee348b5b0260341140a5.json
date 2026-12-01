@@ -1,0 +1,101 @@
+{
+  "no": 1244,
+  "kind": "existing",
+  "word": "欺世盜名",
+  "path": "/workspace/chengyu-preservation/originals/6a17fa6e13effe9306399394e1cdfc1e49d2c2556e9e76e008b9011545b3e575.png",
+  "original_sha256": "6a17fa6e13effe9306399394e1cdfc1e49d2c2556e9e76e008b9011545b3e575",
+  "original_available": true,
+  "review_source_sha256": "6a17fa6e13effe9306399394e1cdfc1e49d2c2556e9e76e008b9011545b3e575",
+  "webp_src": "img/idioms/1244.webp",
+  "webp_sha256": "dd5c8f6b0572ed86edb9c7d4cc20e84352ac5e6665b2f7a5a7e7ceee00ead0ba",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "女子在戶外畫瀑布風景，男子趁她轉身搬走作品，之後指著自己接受獎章，原作者驚訝伸手，孩子們鼓掌圍觀。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一幅瀑布畫由女子畫出、男子趁隙帶走再受獎，冒領他人成果來騙取名譽的連續因果清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女子在戶外畫瀑布風景為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "畫畫持筆、搬框、領獎指己與觀眾拍手手指有正常指節連接，手臂各接肩；遠景手臂由人群遮擋無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "同一畫框兩邊由手抓握承重，畫架有腿撐地，獎章由頸帶懸掛且與頒獎手接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台北地標、公園展棚、國小制服觀眾及現代成人服裝符合台灣藝術活動。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "男子戴紅色窄獎章帶，圓獎牌垂在胸前，並非三角領巾或圍巾；其餘人物頸部亦無紅頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻欺騙世人，盜取名譽。",
+    "syn": "沽名釣譽、惑世盜名、盜名竊譽",
+    "ant": ""
+  }
+}

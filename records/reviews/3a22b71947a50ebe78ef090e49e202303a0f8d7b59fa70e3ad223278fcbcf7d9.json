@@ -1,0 +1,101 @@
+{
+  "no": 1148,
+  "kind": "existing",
+  "word": "無濟於事",
+  "path": "/workspace/chengyu/img/idioms/1148.webp",
+  "original_sha256": "dc177c888383404bad7d9dbc36ec540071c751269e72d1eb7d9f5c18505986ab",
+  "original_available": false,
+  "review_source_sha256": "648fd55d866d71b3bb271150306a4d8aba79e29022ae33c9859ec98f576431f3",
+  "webp_src": "img/idioms/1148.webp",
+  "webp_sha256": "648fd55d866d71b3bb271150306a4d8aba79e29022ae33c9859ec98f576431f3",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "公園步道被倒下的大樹枝擋住，男孩把小杯水倒在木頭上，同學指向手推車與合作搬運圖，老師在旁引導。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "擋路木頭與無效倒水動作清楚，旁有搬運工具作對照，可看出此舉毫無幫助，而非只因用水量小。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以公園步道被倒下的大樹枝擋住為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "倒水、指圖、掩嘴與教師攤掌各接腕肩合理，可見手指沒有增缺；蹲姿由大枝遮擋，圖板內為簡化搬運圖示。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水由傾杯流下落到枝上，推車四輪承地，圖板靠膝扶持；地面樹枝與工具透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "步道涼亭、便服背包與國小比例師生符合台灣校外活動。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "對事情毫無幫助。",
+    "syn": "杯水車薪、於事無補",
+    "ant": "不無小補、大有助益"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "no": 1162,
+  "kind": "existing",
+  "word": "如出一轍",
+  "path": "/workspace/chengyu/img/idioms/1162.webp",
+  "original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
+  "original_available": false,
+  "review_source_sha256": "24f4071716c96d5bf628b2454d063d2c2e94c4e6b05ef65ed3d8715da1186a6b",
+  "webp_src": "img/idioms/1162.webp",
+  "webp_sha256": "24f4071716c96d5bf628b2454d063d2c2e94c4e6b05ef65ed3d8715da1186a6b",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "兩名孩子舉起大小相近的風箏，彩虹、白雲和尾端蝴蝶結幾乎一樣，旁邊同學驚喜指看，桌上散放製作材料。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩只風箏形狀、色塊及尾飾逐項一致，直接表達幾乎沒有差別；不需要靠偶然巧合才能理解。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩名孩子舉起大小相近的風箏為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握風箏四手沿框邊彎曲接觸合理，同學指物、合掌與扶桌手可辨指節，未見多肢，桌後下肢遮擋自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "風箏骨架、彩紙及尾帶連接合理，剪刀、膠帶和線軸落在桌面，手持物無穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例孩子、教室美勞材料與窗外台北地標符合台灣現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅色蝴蝶結在風箏尾端，沒有戴在人物頸部；所有衣領無紅色領巾圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻非常相像，幾乎沒有差別。",
+    "syn": "一般無二、一模一樣、毫無二致",
+    "ant": "大相逕庭、天差地遠、迥然不同、截然不同"
+  }
+}

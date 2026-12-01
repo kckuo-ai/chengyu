@@ -1,0 +1,103 @@
+{
+  "no": 1251,
+  "kind": "existing",
+  "word": "明鏡高懸",
+  "path": "/workspace/chengyu-preservation/originals/42d0642ad9532afcd059ebeb16be4880936eed2804b87e1bd49adb8537e52598.png",
+  "original_sha256": "42d0642ad9532afcd059ebeb16be4880936eed2804b87e1bd49adb8537e52598",
+  "original_available": true,
+  "review_source_sha256": "42d0642ad9532afcd059ebeb16be4880936eed2804b87e1bd49adb8537e52598",
+  "webp_src": "img/idioms/1251.webp",
+  "webp_sha256": "2fe012efe7c57ad59a349ef9ee79b4aad278468189a0c9c9aa4fc31a02b2f575",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "老師舉起平板展示窗簾碰倒積木的畫面，一手示意停下，女孩雙手合握望著她，旁邊男孩低著頭站在散落積木旁。",
+  "issues": [
+    "meaning: 平板呈現窗簾碰倒積木，但未交代誰受冤、誰指控或如何公平處置；男孩低頭與畫面證據的關係不明，容易只讀成責備學生。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "平板呈現窗簾碰倒積木，但未交代誰受冤、誰指控或如何公平處置；男孩低頭與畫面證據的關係不明，容易只讀成責備學生。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以老師舉起平板展示窗簾碰倒積木的畫面為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師攤掌五指清楚、托平板手接腕，女孩合握及男孩垂手自然，下肢桌後或畫外遮擋，未見增缺。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "平板由手掌托底，積木倒塌互相倚靠落桌；窗簾位置與畫中情境呼應，桌板支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小制服學生、成人教師與台灣式教室設備合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻官吏執法能公正嚴明。褒義。＆比喻辦事能明察無私。褒義。",
+    "syn": "大公無私、執法如山、洞燭姦邪",
+    "ant": ""
+  }
+}

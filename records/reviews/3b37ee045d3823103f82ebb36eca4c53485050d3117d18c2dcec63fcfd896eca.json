@@ -1,0 +1,101 @@
+{
+  "no": 1178,
+  "kind": "existing",
+  "word": "顧名思義",
+  "path": "/workspace/chengyu-preservation/originals/10a0bd569376e5f8357d0350e91212d3ca8f9358ecec81c571e1814bc0fa3461.png",
+  "original_sha256": "10a0bd569376e5f8357d0350e91212d3ca8f9358ecec81c571e1814bc0fa3461",
+  "original_available": true,
+  "review_source_sha256": "10a0bd569376e5f8357d0350e91212d3ca8f9358ecec81c571e1814bc0fa3461",
+  "webp_src": "img/idioms/1178-10a0bd569376.webp",
+  "webp_sha256": "7a20e9d5afea62c51745cac4619415ec196d1a0def1dd168fc40356406ec27ed",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "陽台上婦人用圖畫介紹老虎、尾巴與葉片，男孩想像盆栽模樣；下格掀開格子布，露出與想像相符的直立斑葉。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "以老虎與尾巴的圖像口述名稱，孩子在揭布前聯想到條紋直葉，揭曉驗證推想，可表達由名稱聯想含義；需保留圖像命名順序。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以陽台上婦人用圖畫介紹老虎、尾巴與葉片為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "婦人攤掌、揭布手及男孩托頰、握拳均有合理指節，腕肩連接自然，下肢畫框外不當作缺肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "布從盆上被提起且受重力垂落，花盆有底盤桌面支撐，葉片從土中生出，欄杆透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只有虎、尾巴及葉片圖像，盆栽與衣物沒有字、字母數字形狀、品牌水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台北地標與住家陽台盆栽明確，國小男孩白色校服及成人家居圍裙符合台灣生活。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻看到名稱，就聯想到它的含義。",
+    "syn": "",
+    "ant": ""
+  }
+}

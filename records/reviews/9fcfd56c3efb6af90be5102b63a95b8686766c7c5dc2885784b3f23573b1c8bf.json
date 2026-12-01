@@ -1,0 +1,103 @@
+{
+  "no": 1145,
+  "kind": "existing",
+  "word": "逐臭之夫",
+  "path": "/workspace/chengyu/img/idioms/1145.webp",
+  "original_sha256": "e471fc5a8eebe2dd8f7fdad07a3e3af2aa8a60dd80906c24aa135809ff344cee",
+  "original_available": false,
+  "review_source_sha256": "81353ef21369cc6a2b2cd8fc31c1c592bda62e547f02c50359a8af7e3b77b9fe",
+  "webp_src": "img/idioms/1145.webp",
+  "webp_sha256": "81353ef21369cc6a2b2cd8fc31c1c592bda62e547f02c50359a8af7e3b77b9fe",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "戴圓眼鏡的孩子閉眼聞玻璃罐中的起司，同伴圍在桌旁微笑，老師介紹氣味，桌上還放著香草和鞋子標本。",
+  "issues": [
+    "meaning: 主角聞普通起司且全班愉快參加氣味課，沒有異常嗜好與一般反應的對比，容易只讀成自然實驗，未呈現怪癖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "主角聞普通起司且全班愉快參加氣味課，沒有異常嗜好與一般反應的對比，容易只讀成自然實驗，未呈現怪癖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以戴圓眼鏡的孩子閉眼聞玻璃罐中的起司為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持罐雙手沿瓶身包握，前排托頰與後排掩嘴手有正常指節；教師攤掌與夾板手接腕，無多餘肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓶蓋分置桌上，標本罐、試管架與放大鏡有桌面承托，手與瓶接觸連續。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "兒童與成人比例清楚，便服、實驗桌和窗邊植栽可用於現代台灣自然教室；不以膚色判定國籍。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻有怪癖的人。",
+    "syn": "",
+    "ant": ""
+  }
+}

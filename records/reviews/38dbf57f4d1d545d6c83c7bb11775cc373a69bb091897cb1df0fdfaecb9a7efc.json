@@ -1,0 +1,101 @@
+{
+  "no": 1290,
+  "kind": "existing",
+  "word": "未卜先知",
+  "path": "/workspace/chengyu-preservation/originals/2d4d0b363944ae75832e150297335a89817d3de946b1577b9d62081b7b7e1bde.png",
+  "original_sha256": "2d4d0b363944ae75832e150297335a89817d3de946b1577b9d62081b7b7e1bde",
+  "original_available": true,
+  "review_source_sha256": "2d4d0b363944ae75832e150297335a89817d3de946b1577b9d62081b7b7e1bde",
+  "webp_src": "img/idioms/1290-2d4d0b363944.webp",
+  "webp_sha256": "a62845dc64299cb3e4d4da36782776e6e3ad624cb2a3c9f400db49fd5c9aac62",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "男孩在走廊向同學比畫小貓將推倒花盆的情景，大家半信半疑；下格橘貓真的碰倒窗邊盆栽，同學驚訝望著現場。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "事前話泡預告貓推盆，事後同樣花盆與貓動作成真，同伴由懷疑變驚訝，預知未來的先後因果清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩在走廊向同學比畫小貓將推倒花盆的情景為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指物攤掌、托頰及交臂手腕自然，同學驚訝掩嘴手五指可辨；貓四肢依側身遮擋且接窗台合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花盆倒向窗台外緣，土花依重力下落，貓爪接盆壁，原位置與下格場景相符，窗台及走廊透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "話泡內只有貓與盆栽圖像，花盆花紋及衣服無文字、字母數字形狀、品牌水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣式國小走廊、制服背包及兒童比例清楚，花盆與校園橘貓生活情境合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容有預知未來的能力。",
+    "syn": "料事如神",
+    "ant": ""
+  }
+}

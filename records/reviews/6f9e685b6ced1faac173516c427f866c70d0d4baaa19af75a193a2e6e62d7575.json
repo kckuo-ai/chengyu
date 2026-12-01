@@ -1,0 +1,101 @@
+{
+  "no": 1161,
+  "kind": "existing",
+  "word": "迥然不同",
+  "path": "/workspace/chengyu/img/idioms/1161.webp",
+  "original_sha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a",
+  "original_available": false,
+  "review_source_sha256": "4aeb96e0e43f7b783c66f4c923fd68fe8156c4bc50c1e4ddda67422c9b2e10be",
+  "webp_src": "img/idioms/1161.webp",
+  "webp_sha256": "4aeb96e0e43f7b783c66f4c923fd68fe8156c4bc50c1e4ddda67422c9b2e10be",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "自然教室桌上並排兩座模型，一邊是綠樹小橋與涼亭，一邊是高樓和高架軌道，學生分別介紹，同學驚訝觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同尺寸底板的自然園林與幾何高樓城市差異巨大，直觀呈現彼此相差很大，並非些微差異或相同。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以自然教室桌上並排兩座模型為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩位介紹者攤掌、旁觀者托頰指物與扶桌各可辨指節，肩腕連接自然，身體由桌子遮擋未見增缺。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型底板平放桌面，小橋、涼亭與軌道橋各有柱腳，建物透視一致，遠處顯微鏡與櫥櫃合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例學生穿白色校服上衣，窗外台北地標、教室設備及展示活動符合台灣現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "彼此不同，相差很大。",
+    "syn": "判若天淵、截然不同",
+    "ant": "一模一樣、毫無二致"
+  }
+}

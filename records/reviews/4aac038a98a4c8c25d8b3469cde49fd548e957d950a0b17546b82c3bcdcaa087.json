@@ -1,0 +1,101 @@
+{
+  "no": 1254,
+  "kind": "existing",
+  "word": "不二法門",
+  "path": "/workspace/chengyu-preservation/originals/c4c6a88897efbec6ed6fdee541e1b477026e8bb068e458303c64d60d6e8834d3.png",
+  "original_sha256": "c4c6a88897efbec6ed6fdee541e1b477026e8bb068e458303c64d60d6e8834d3",
+  "original_available": true,
+  "review_source_sha256": "c4c6a88897efbec6ed6fdee541e1b477026e8bb068e458303c64d60d6e8834d3",
+  "webp_src": "img/idioms/1254.webp",
+  "webp_sha256": "7dfbdaf723190052a040976be901eb022714aa0f4a01d2af30aa81854e9493f1",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "男孩先看拉琴圖冊，又握著吊飾發愁，後來把兩者收進盒子，在母親協助下親手拉奏小提琴，終於露出笑容。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "閱讀和寄望吊飾未使他會拉琴，收起捷徑改為實際練習才奏出，透過失敗與成功對照表現學習的必由方法。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩先看拉琴圖冊為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抓頭攤掌、握吊繩及持弓按弦接肩腕合理，母親扶肘無增手；教材插圖手在琴旁自然持奏但較小。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "琴身靠肩下巴，琴弓落弦，母親托肘；圖冊及吊飾收盒、琴弓平桌均有支撐，沒有懸空。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例男孩校服、成人居家服及現代台灣家庭學琴活動合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻唯一的方法或途徑。",
+    "syn": "必由之路",
+    "ant": "殊途同歸、異曲同工"
+  }
+}

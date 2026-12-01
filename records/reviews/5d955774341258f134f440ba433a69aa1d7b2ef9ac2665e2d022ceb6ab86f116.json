@@ -1,0 +1,103 @@
+{
+  "no": 1160,
+  "kind": "existing",
+  "word": "爭先恐後",
+  "path": "/workspace/chengyu/img/idioms/1160.webp",
+  "original_sha256": "f9a9da7f3a2df741e23f7369e4ffae10a87286e656340373d676af55036270c4",
+  "original_available": false,
+  "review_source_sha256": "b3fcb79704da5f375814570573d80201042eebd7b75c4ca50c9b1f51bb806fce",
+  "webp_src": "img/idioms/1160.webp",
+  "webp_sha256": "b3fcb79704da5f375814570573d80201042eebd7b75c4ca50c9b1f51bb806fce",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "操場上幾名學生握著彩色接力棒奮力向前奔跑，領先女孩靠近終點帶，其他孩子緊追，老師與同學在旁加油。",
+  "issues": [
+    "hands_feet_pose: 近景握棒、擺臂與跑步腿部結構自然；後排加油學生舉拳與拍手在原尺寸仍過小，部分手指無法確認五指，依嚴格規則不通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "數名跑者咬牙追趕、搶先到終點，前後差距與競逐動作清楚，符合競相爭先惟恐落後。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以操場上幾名學生握著彩色接力棒奮力向前奔跑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "近景握棒、擺臂與跑步腿部結構自然；後排加油學生舉拳與拍手在原尺寸仍過小，部分手指無法確認五指，依嚴格規則不通過。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "接力棒由手掌握住，跑道線、校舍與終點帶透視合理，跑步騰空有動作依據，不以腳未落地當作漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例學生、運動短褲白上衣、操場與校舍符合台灣運動會。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅白格終點帶在跑道兩側固定，紅色接力棒由手持；所有人物頸部無紅色領巾或圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指競相爭先，惟恐落後。",
+    "syn": "",
+    "ant": ""
+  }
+}

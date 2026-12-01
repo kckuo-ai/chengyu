@@ -1,0 +1,103 @@
+{
+  "no": 1146,
+  "kind": "existing",
+  "word": "道聽塗說",
+  "path": "/workspace/chengyu/img/idioms/1146.webp",
+  "original_sha256": "cb8dc620cf8fe30ef8dad6cdb9a05fa025baebdc7a77ec1a5b7f879c1cdfab51",
+  "original_available": false,
+  "review_source_sha256": "ff65f068aface8e22e783efd1fa82c470d89f11197ca7718953a0c8dfc5d030b",
+  "webp_src": "img/idioms/1146.webp",
+  "webp_sha256": "ff65f068aface8e22e783efd1fa82c470d89f11197ca7718953a0c8dfc5d030b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "教室裡一名女孩靠近同學耳邊說話，上方連續小圖呈現消息傳遞，另一女孩使用平板，老師在旁引導查證。",
+  "issues": [
+    "hands_feet_pose: 前景耳語及平板握持合理；上方小圖掩嘴手在原尺寸仍有指節合併，不能逐手確認五指，依拿不準即不通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "耳語傳遞對照平板查證，表達缺乏查證的消息與核實的區別；和近義傳話相關，但未畫成反義的親眼目睹。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以教室裡一名女孩靠近同學耳邊說話為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景耳語及平板握持合理；上方小圖掩嘴手在原尺寸仍有指節合併，不能逐手確認五指，依拿不準即不通過。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "平板有手指托住且斜靠桌面，書本、鉛筆杯及地球儀底座有支撐，未見穿模。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡內是連續波浪圖線，畫面查證圖示為放大鏡、建築與勾號；未見可讀文字或字母數字標記。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例學生、老師及平板教室適用現代台灣學校，衣服沒有特定外國制服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "泛指沒有經過證實、缺乏根據的話。",
+    "syn": "以訛傳訛、街談巷語、無稽之談、齊東野語",
+    "ant": "耳聞目睹、言之鑿鑿、鑿鑿有據"
+  }
+}

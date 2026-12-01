@@ -1,0 +1,103 @@
+{
+  "no": 1246,
+  "kind": "existing",
+  "word": "椎心泣血",
+  "path": "/workspace/chengyu-preservation/originals/d134f897ed3e4bdb24b86886dc62cbc427d7d1b160120d346804b7585e78f438.png",
+  "original_sha256": "d134f897ed3e4bdb24b86886dc62cbc427d7d1b160120d346804b7585e78f438",
+  "original_available": true,
+  "review_source_sha256": "d134f897ed3e4bdb24b86886dc62cbc427d7d1b160120d346804b7585e78f438",
+  "webp_src": "img/idioms/1246.webp",
+  "webp_sha256": "92c7ffce600599be92d082c9aa549a46fea9d015de5b37e3e4084b3a395b9039",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "女孩緊抱小狗的項圈與花紋毯子低頭痛哭，父母和弟弟含淚陪伴，桌上放著合照，旁邊的小狗床鋪已經空了。",
+  "issues": [
+    "meaning: 空狗床、往日合照與留下的項圈交代失去愛犬，女孩蜷身大哭、全家落淚，使哀痛至極可辨；不用血腥字面表現。 另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "空狗床、往日合照與留下的項圈交代失去愛犬，女孩蜷身大哭、全家落淚，使哀痛至極可辨；不用血腥字面表現。 另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩緊抱小狗的項圈與花紋毯子低頭痛哭為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父母扶肩手指與女孩握項圈雙手有合理指節，弟弟手落膝面，照片內抱犬手自然，未見增缺肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "項圈、毯子被抱在胸前，合照框有桌面支撐，空狗床與沙發承地，人物與扶肩接觸連續。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "相框及圓形項圈牌均無字，毯子只有腳掌圖案；無字母數字品牌水印或血腥內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例姊弟穿校服、父母便服與現代台灣居家沙發情境合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "形容哀痛到了極點。",
+    "syn": "心如刀割、肝心若裂、呼天搶地、捶胸頓足、稽顙泣血",
+    "ant": "手舞足蹈、笑逐顏開、喜不自勝、興高采烈、歡天喜地、歡欣鼓舞"
+  }
+}

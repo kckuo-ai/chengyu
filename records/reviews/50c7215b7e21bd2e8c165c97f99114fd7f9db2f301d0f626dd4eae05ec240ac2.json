@@ -1,0 +1,101 @@
+{
+  "no": 1258,
+  "kind": "existing",
+  "word": "依然故我",
+  "path": "/workspace/chengyu-preservation/originals/6d889d2c2ee609f0e1d65bb8698fde4ad47eff58f04d081e8f3202d7eba8186b.png",
+  "original_sha256": "6d889d2c2ee609f0e1d65bb8698fde4ad47eff58f04d081e8f3202d7eba8186b",
+  "original_available": true,
+  "review_source_sha256": "6d889d2c2ee609f0e1d65bb8698fde4ad47eff58f04d081e8f3202d7eba8186b",
+  "webp_src": "img/idioms/1258.webp",
+  "webp_sha256": "faae14150e8cf94a2fa118975d1b69c72b6f78808636e7958fd9f3b455c1719b",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "兩格教室畫面裡，老師與同學先勸男孩整理紙團，後來大家已拿起餐盤，他仍雙手枕頭靠著椅背，桌面保持原樣。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "外在活動由提醒到準備餐盤改變，主角姿勢與桌上紙團完全維持，前後對照清楚呈現情況依舊。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩格教室畫面裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "枕頭雙臂從肩連到後腦，手自然被頭遮擋；同學握紙端盤與老師示意手指正常，坐姿雙腳承地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙團落桌、餐盤由雙手托持，椅背承身、桌腳落地，兩格透視及人物位置一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小制服、餐盤、教室桌椅與台灣式校舍可辨，年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指情況依舊，沒有任何變化。",
+    "syn": "依然如故",
+    "ant": "判若兩人"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "no": 1275,
+  "kind": "existing",
+  "word": "有教無類",
+  "path": "/workspace/chengyu-preservation/originals/6bb899decb886d2a9c755ca2dd7ce9df7b910b903ca829144caa48f084f82cb8.png",
+  "original_sha256": "6bb899decb886d2a9c755ca2dd7ce9df7b910b903ca829144caa48f084f82cb8",
+  "original_available": true,
+  "review_source_sha256": "6bb899decb886d2a9c755ca2dd7ce9df7b910b903ca829144caa48f084f82cb8",
+  "webp_src": "img/idioms/1275-6bb899decb88.webp",
+  "webp_sha256": "b4b4664a43019039334fcafe88a363786b872145ed7a41a872dd63923782025a",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "老師在騎樓畫畫課把同樣的水彩盒交給坐輪椅的女孩，其他孩子穿著不同衣服一起作畫，桌上工具與作品平等擺放。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "補丁舊衣與整潔衣服的孩子、輪椅學生同獲相同材料和教導，沒有待遇差別，能表達不分條件平等施教。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以老師在騎樓畫畫課把同樣的水彩盒交給坐輪椅的女孩為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師遞盒與女孩接盒雙手指節合理，後方握筆孩子手有正常彎曲，坐姿腳落踏板或地面，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "輪椅扶手、後輪、前腳輪與踏板結構可辨，畫盒由雙方托底，水罐畫紙放桌面不懸空。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣騎樓、紅磚樹池、街邊機車與國小比例孩子，現代台灣社區教學場景明確。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指施教的對象，沒有貴賤貧富的分別。",
+    "syn": "一視同仁",
+    "ant": "因人而異"
+  }
+}

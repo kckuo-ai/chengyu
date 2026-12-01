@@ -1,0 +1,103 @@
+{
+  "no": 1276,
+  "kind": "existing",
+  "word": "有名無實",
+  "path": "/workspace/chengyu-preservation/originals/059068ba2b897a23ca30b7e53ddba8ead74236a8859494a3f9567cefce8d9a00.png",
+  "original_sha256": "059068ba2b897a23ca30b7e53ddba8ead74236a8859494a3f9567cefce8d9a00",
+  "original_available": true,
+  "review_source_sha256": "059068ba2b897a23ca30b7e53ddba8ead74236a8859494a3f9567cefce8d9a00",
+  "webp_src": "img/idioms/1276-059068ba2b89.webp",
+  "webp_sha256": "36da4bcfb0c500578535ee93ae1555a340a1907c6d65e3a41d2db22618f8ac9a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "圖書角裡男孩坐著指向袖上的書本徽章，其他孩子忙著搬書、推車和撿書，老師皺眉交臂，桌上仍有散亂書堆。",
+  "issues": [
+    "meaning: 徽章只畫書本，未明確建立他的職位或名號，可能只是偷懶不幫忙；虛有名號卻無實際內容的名實對照仍不清楚。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "徽章只畫書本，未明確建立他的職位或名號，可能只是偷懶不幫忙；虛有名號卻無實際內容的名實對照仍不清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以圖書角裡男孩坐著指向袖上的書本徽章為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指徽章與膝上五指自然，同學托書、推車握把及撿書手接腕肩合理，站坐跪姿沒有多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書堆由手或桌地承托，推車輪軸與扶手合理，開書平放桌上，椅腳和人物鞋底落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "袖章只有開書圖案，書脊、圖紙、推車和衣服未見文字、字母數字、品牌或水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小制服、圖書角、書車與台灣式校舍窗景符合現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指虛有其名而無實際內容。",
+    "syn": "名不副實、名存實亡、徒有虛名",
+    "ant": "名不虛傳、名副其實、名實相副、表裡一致"
+  }
+}

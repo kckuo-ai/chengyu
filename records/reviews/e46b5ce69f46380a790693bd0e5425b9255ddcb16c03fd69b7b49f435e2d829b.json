@@ -1,0 +1,103 @@
+{
+  "no": 1243,
+  "kind": "existing",
+  "word": "博古通今",
+  "path": "/workspace/chengyu-preservation/originals/6c89e66440c76e56e8cb763f1fdc445395f3fb1a7ccc896f7ef87a1c5fa1f55c.png",
+  "original_sha256": "6c89e66440c76e56e8cb763f1fdc445395f3fb1a7ccc896f7ef87a1c5fa1f55c",
+  "original_available": true,
+  "review_source_sha256": "6c89e66440c76e56e8cb763f1fdc445395f3fb1a7ccc896f7ef87a1c5fa1f55c",
+  "webp_src": "img/idioms/1243.webp",
+  "webp_sha256": "e69e12a7fc66578cb69631e956df03508035cbcb34f79c324f2866d182239630",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "白髮導覽員向學生介紹牛車與帆船模型，再對照捷運和公車，後方展示古今交通圖，孩子們靠近仔細聆聽。",
+  "issues": [
+    "meaning: 能看出熟悉古今交通工具，但單一展區的例行導覽未充分表現學問淵博，可能只讀成認識交通史；對通曉古今的廣度仍拿不準。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "能看出熟悉古今交通工具，但單一展區的例行導覽未充分表現學問淵博，可能只讀成認識交通史；對通曉古今的廣度仍拿不準。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以白髮導覽員向學生介紹牛車與帆船模型為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "導覽員攤掌五指可分，近景學生托頰及垂手指節自然、蹲姿與站姿穩定；壁畫牛車駕駛手被車身遮擋而非新增手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "牛車與帆船各有展台支架，捷運模型有高架支柱，公車輪胎與底座相接，沒有品牌與不合理接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣古牛車、帆船、捷運公車和窗外台北地標，國小制服比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "學問淵博，通曉古今。褒義。",
+    "syn": "茹古涵今、博覽古今",
+    "ant": "才疏學淺、不學無術、孤陋寡聞、胸無點墨、淺見寡識、菲才寡學"
+  }
+}

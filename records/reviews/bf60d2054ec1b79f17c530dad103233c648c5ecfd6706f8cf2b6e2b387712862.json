@@ -1,0 +1,101 @@
+{
+  "no": 1147,
+  "kind": "existing",
+  "word": "楚楚可憐",
+  "path": "/workspace/chengyu/img/idioms/1147.webp",
+  "original_sha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7",
+  "original_available": false,
+  "review_source_sha256": "8ff34e213145455615c2ff7d455f1133c396d0e78603046ed5b807a3b19b21bf",
+  "webp_src": "img/idioms/1147.webp",
+  "webp_sha256": "8ff34e213145455615c2ff7d455f1133c396d0e78603046ed5b807a3b19b21bf",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "兩名孩子在室內用毛巾包住淋濕的小貓，牠抬起水汪汪的眼睛，照護員微笑俯身，窗外雨滴映著溫暖燈光。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "濕毛、低垂耳朵與求助眼神，對照孩子拿毯照護，清楚呈現處境不佳惹人憐憫的第二義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩名孩子在室內用毛巾包住淋濕的小貓為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩包巾雙手各可辨五指，男孩雙手彎握毯邊符合遮擋，肩臂連接自然；小貓兩前爪由巾口伸出無增肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "毛巾承托小貓，手抓毯邊接觸連續；貓跳台、籃子與籠具均有支撐且透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例孩子、成人照護員、雨衣與現代動物照護室可置於台灣生活情境。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅格毯由男孩拿在胸前，沒有繞頸；女孩是紫色衣帽邊，其餘普通領口，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容姿態纖弱嬌媚，惹人憐愛。＆指神情淒楚或處境不佳，令人憐憫。",
+    "syn": "楚楚動人",
+    "ant": ""
+  }
+}

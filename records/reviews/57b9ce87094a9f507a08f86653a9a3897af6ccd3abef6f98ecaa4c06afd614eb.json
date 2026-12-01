@@ -1,0 +1,101 @@
+{
+  "no": 1156,
+  "kind": "existing",
+  "word": "信手拈來",
+  "path": "/workspace/chengyu/img/idioms/1156.webp",
+  "original_sha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4",
+  "original_available": false,
+  "review_source_sha256": "c27232d664287bf297c29fb2a51ce83667667f21aee013a51b5c350dac18f116",
+  "webp_src": "img/idioms/1156.webp",
+  "webp_sha256": "c27232d664287bf297c29fb2a51ce83667667f21aee013a51b5c350dac18f116",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "女孩坐在桌邊握筆畫故事，另一手輕鬆拿起架上的城堡圖卡，書頁已有飛龍與城堡，同學圍在旁邊興奮觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "熟練創作時隨手取城堡圖卡融入書頁，表情輕鬆且材料與完成圖呼應，可讀作自如引用材料，而非苦思。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩坐在桌邊握筆畫故事為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "取卡手拇指壓正面、其餘指在背面合理遮擋，握筆指節接腕；同學托頰合掌及桌後姿勢自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "卡片由手夾住並由小木座排列，書堆桌面承托，筆尖接紙，無物件穿透或不合理懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書頁僅平行連續曲線與插畫，書脊為色帶；無可辨文字、字母數字形狀、品牌或水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例孩子穿襯衫背心與便服，繪本、教室及植栽為台灣現代校園可用場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "隨手引用材料，自如而不費力。＆比喻做事時，隨手而為，毫不費力。",
+    "syn": "",
+    "ant": "絞盡腦汁、搜索枯腸"
+  }
+}

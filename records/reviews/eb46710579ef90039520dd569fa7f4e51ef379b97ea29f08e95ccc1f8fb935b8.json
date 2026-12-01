@@ -1,0 +1,103 @@
+{
+  "no": 1149,
+  "kind": "existing",
+  "word": "忠心耿耿",
+  "path": "/workspace/chengyu/img/idioms/1149.webp",
+  "original_sha256": "c46755c191ce53f11f735c3a138027c4856d057557a71950da84f23f9216d75d",
+  "original_available": false,
+  "review_source_sha256": "55d5e5abdeb44199a8d633fcdb671aa01e10abc0e7229d1051a5909c6e02973e",
+  "webp_src": "img/idioms/1149.webp",
+  "webp_sha256": "55d5e5abdeb44199a8d633fcdb671aa01e10abc0e7229d1051a5909c6e02973e",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "穿黃雨衣的女孩一手澆灌菜苗，一手扶著鳥屋屋簷，幾位同學在後方鼓掌，牆上掛著排滿圓點的月曆。",
+  "issues": [
+    "meaning: 雨中護鳥與照顧菜苗配合月曆，只能看出勤勞、持續負責；缺少對特定對象極為忠誠的關係及考驗，易誤讀堅持。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "雨中護鳥與照顧菜苗配合月曆，只能看出勤勞、持續負責；缺少對特定對象極為忠誠的關係及考驗，易誤讀堅持。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以穿黃雨衣的女孩一手澆灌菜苗為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "手套握壺提把與扶簷自然，後方拍手、合掌及搭肩手腕位置合理；下肢被菜床遮擋無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鳥屋由立柱承托，水流由壺嘴向下，菜床、工具籃和月曆有支撐，接觸未見穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "月曆僅方格與圓點，衣物、工具及鳥屋皆無文字、字母數字或類字品牌水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例孩子穿雨衣與便服，校園菜園及鳥屋可見於現代台灣。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容極為忠誠。褒義。",
+    "syn": "赤膽忠心、忠肝義膽、忠貞不二",
+    "ant": "心懷不軌、心懷叵測、心懷異志"
+  }
+}
