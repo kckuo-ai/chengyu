@@ -1,0 +1,117 @@
+{
+  "no": 1033,
+  "kind": "existing",
+  "word": "苦心孤詣",
+  "path": "/workspace/chengyu/img/idioms/1033.webp",
+  "original_sha256": "249b8be9d9ee7b8f6ca7130b2239e90c0ee79bd7a49232e9400755b2bf088ce0",
+  "original_available": false,
+  "review_source_sha256": "df950a9871c1e612ac2766c3de9378fb98e7ca3ef49863fbcada22464aa9933a",
+  "webp_src": "img/idioms/1033.webp",
+  "webp_sha256": "df950a9871c1e612ac2766c3de9378fb98e7ca3ef49863fbcada22464aa9933a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "女孩在自然教室桌前專注調整太陽能小車，桌上擺著工具與零件，後方老師和同學微笑觀看發光的葉片裝置。",
+  "issues": [
+    "meaning: 單次組裝常見太陽能小車、旁人欣賞另一件裝置，未呈現費盡心思長期鑽研或主角達到他人難及境地，容易只是專心做實驗。",
+    "text_brand_watermark: 桌邊金屬尺有刻度與細小數字，工具柄還有細密標字痕跡。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "單次組裝常見太陽能小車、旁人欣賞另一件裝置，未呈現費盡心思長期鑽研或主角達到他人難及境地，容易只是專心做實驗。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩在自然教室桌前專注調整太陽能小車為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙手五指及握螺絲起子清楚，後方近景握拳、托臉和合掌皆自然，坐姿下肢被桌遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "小車太陽能板接線到馬達，齒輪與輪軸可辨，工具有桌面支撐，握持合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "桌邊金屬尺有刻度與細小數字，工具柄還有細密標字痕跡。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室與兒童制服比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指費盡心思，專心研究，達到他人所無法達到的境地。",
+    "syn": "千方百計、用心良苦、挖空心思、煞費苦心",
+    "ant": "馬虎從事、無所用心"
+  }
+}

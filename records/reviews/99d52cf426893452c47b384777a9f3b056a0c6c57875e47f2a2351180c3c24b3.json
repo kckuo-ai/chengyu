@@ -1,0 +1,114 @@
+{
+  "no": 1052,
+  "kind": "existing",
+  "word": "排山倒海",
+  "path": "/workspace/chengyu/img/idioms/1052.webp",
+  "original_sha256": "7d8d41f300cabe81c759dad333004f110eb995d6da902b4ecfc234df37350ecd",
+  "original_available": false,
+  "review_source_sha256": "633985aa856a509cb2dfb481eebc2ebb4fd98cac219f6ab9f71afc3b531e6efa",
+  "webp_src": "img/idioms/1052.webp",
+  "webp_sha256": "633985aa856a509cb2dfb481eebc2ebb4fd98cac219f6ab9f71afc3b531e6efa",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "穿雨衣、戴安全帽的一行人站在有屋頂的觀測平台，看向海岸層層巨浪，白色浪花衝擊消波塊，天空烏雲密布。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "巨浪連續高起、衝擊消波塊與整片風雨海面，呈現力量巨大、氣勢壯闊，而非平靜海景。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以穿雨衣、戴安全帽的一行人站在有屋頂的觀測平台為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指海、握板及持筆手五指可辨或被板自然遮擋，人物站於平台內，肩臂連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "平台欄柱與屋頂有支撐，波浪和飛沫接海面，圖板、望遠鏡置於桌面，無懸浮物件。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣消波塊海岸與現代雨衣安全帽合理，兒童站在有護欄觀測平台。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容力量巨大，氣勢壯闊。",
+    "syn": "移山倒海、雷霆萬鈞、勢不可當、翻天覆地",
+    "ant": ""
+  }
+}

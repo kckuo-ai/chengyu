@@ -1,0 +1,116 @@
+{
+  "no": 1070,
+  "kind": "existing",
+  "word": "入不敷出",
+  "path": "/workspace/chengyu/img/idioms/1070.webp",
+  "original_sha256": "27d37a625b1afe1ac3158f94f07a3ec8d3bd1021559771abed4d26a7905178b0",
+  "original_available": false,
+  "review_source_sha256": "9b9a040f66bb04f490f49f20535c4d2011898d8180a5c054a01c59ed1e9cf6cc",
+  "webp_src": "img/idioms/1070.webp",
+  "webp_sha256": "9b9a040f66bb04f490f49f20535c4d2011898d8180a5c054a01c59ed1e9cf6cc",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "父母在餐桌前看著少量硬幣和空錢包，桌上攤滿家庭帳單與採買清單，父親想到支出比現有金錢更重的天平。",
+  "issues": [
+    "text_brand_watermark: 計算機多個按鍵上有細小數字狀記號，帳單含列印表單筆畫，未符合完全無字碼要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "空錢包、少量收入側硬幣及多種必要支出壓低天平，清楚表達金錢不足支付家庭開銷。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以父母在餐桌前看著少量硬幣和空錢包為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "數硬幣、握錢包、持清單及孩子托臉手五指或自然遮擋清楚，坐姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "思考泡泡天平為比喻示意，實體籃子、食物與帳單落在桌面，硬幣接觸與透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "計算機多個按鍵上有細小數字狀記號，帳單含列印表單筆畫，未符合完全無字碼要求。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭廚房與親子便服比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "收入不夠支出。",
+    "syn": "寅吃卯糧",
+    "ant": "綽綽有餘"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "no": 1035,
+  "kind": "existing",
+  "word": "豐衣足食",
+  "path": "/workspace/chengyu/img/idioms/1035.webp",
+  "original_sha256": "95806e96a2e693b2bdd31c051b8f7647d0511a00f08054d2a6851790629555b1",
+  "original_available": false,
+  "review_source_sha256": "6e2c5395948e8d75d182457579b3303434e9427da5ee87ebcd577d64e87e4ec0",
+  "webp_src": "img/idioms/1035.webp",
+  "webp_sha256": "6e2c5395948e8d75d182457579b3303434e9427da5ee87ebcd577d64e87e4ec0",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "祖孫一家在菜園收成蔬果，桌上擺滿飯菜、水果與整齊摺好的衣物，大家提著菜籃分享，兩名孩子蹲著拔蘿蔔。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "足量衣物與豐盛飯菜、收成蔬果共同呈現衣食充裕的富足生活，不只是單純豐收。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以祖孫一家在菜園收成蔬果為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "提籃、接菜與拔蘿蔔的手五指或被籃身自然遮擋，手套指形清楚，蹲站腳著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "蔬果有枝葉或籃筐支撐，桌面飯菜與衣物穩定，提籃受力正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代菜園與三代家人，孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "奶奶是米黃花紋短圍巾，桌上紅格毯未穿戴，所有人物無紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容生活富裕。",
+    "syn": "",
+    "ant": "三旬九食、飢寒交迫、簞瓢屢空、鶉衣百結、饔飧不繼"
+  }
+}

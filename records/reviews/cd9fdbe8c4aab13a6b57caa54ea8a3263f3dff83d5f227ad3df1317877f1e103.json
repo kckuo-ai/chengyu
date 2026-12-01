@@ -1,0 +1,114 @@
+{
+  "no": 1080,
+  "kind": "existing",
+  "word": "大同小異",
+  "path": "/workspace/chengyu/img/idioms/1080.webp",
+  "original_sha256": "c5d1e221e52d52fdca709b5c39560d45c9fff5c7811e2a9d535a59b076c4986d",
+  "original_available": false,
+  "review_source_sha256": "7806a4c86530dd472a71acb64713e2d837ba2defd5762d7b74b319851a55d893",
+  "webp_src": "img/idioms/1080.webp",
+  "webp_sha256": "7806a4c86530dd472a71acb64713e2d837ba2defd5762d7b74b319851a55d893",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "四名孩子並排觀察兩座相似的木橋模型，橋面、欄杆與河道相同，一座橋腳為直柱，另一座改成分叉柱並多一小簇花。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩座橋整體外形相同，只橋柱與花叢等細節不同，清楚呈現大體相同、略有差異。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以四名孩子並排觀察兩座相似的木橋模型為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指模型、托臉及扶桌手五指自然，後方孩子手臂被身體遮擋，前景肩臂接續正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "兩橋都有橋墩支撐、河岸連接，底板平置桌面，分叉柱與直柱結構均可成立。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小戶外科展、制服及兒童比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容事物略有差異，但大體相同。",
+    "syn": "相去無幾",
+    "ant": "大相逕庭、天差地遠、天壤之別、天懸地隔、截然不同"
+  }
+}

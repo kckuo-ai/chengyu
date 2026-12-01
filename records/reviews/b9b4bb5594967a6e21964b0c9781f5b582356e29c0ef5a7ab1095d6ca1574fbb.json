@@ -1,0 +1,114 @@
+{
+  "no": 1049,
+  "kind": "existing",
+  "word": "風塵僕僕",
+  "path": "/workspace/chengyu/img/idioms/1049.webp",
+  "original_sha256": "87fc577d87316e6f7f2cffb9f755aa57edcf7d1612b7540bd50451fa12cafebf",
+  "original_available": false,
+  "review_source_sha256": "db078f5d77220608cd11e122f88dcfb7fe718d486e4e5cb4b0cc6859e45b125f",
+  "webp_src": "img/idioms/1049.webp",
+  "webp_sha256": "db078f5d77220608cd11e122f88dcfb7fe718d486e4e5cb4b0cc6859e45b125f",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "一群旅人拖著沾泥的行李箱來到山間民宿，有人擦汗、有人彎腰喘息，女主人端著清水迎接，後方停著遊覽車。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "行李與鞋褲泥污、擦汗喘息及剛抵住宿點，清楚呈現奔波旅途勞累，不是單純晨起疲倦。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以一群旅人拖著沾泥的行李箱來到山間民宿為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "近景拉桿、擦汗、扶膝和托盤手五指清楚，遠處人物手臂大多被行李和他人自然遮擋，未見額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "行李輪著地、拉桿連箱，杯水穩放托盤，木桌和民宿地面透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區遊覽車與民宿、現代旅人服裝符合；主角可為青年與成年人，不把他們誤判幼童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容奔波忙碌，旅途勞累。",
+    "syn": "日炙風吹、披星戴月、鞍馬勞頓、餐風宿露、櫛風沐雨",
+    "ant": ""
+  }
+}

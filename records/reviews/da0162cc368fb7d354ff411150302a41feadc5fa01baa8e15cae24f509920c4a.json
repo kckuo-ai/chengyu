@@ -1,0 +1,114 @@
+{
+  "no": 1047,
+  "kind": "existing",
+  "word": "康莊大道",
+  "path": "/workspace/chengyu/img/idioms/1047.webp",
+  "original_sha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0",
+  "original_available": false,
+  "review_source_sha256": "c9e20ef8d71f81d298906884252c0a0c9f6b38c091341114b54699f0338699f6",
+  "webp_src": "img/idioms/1047.webp",
+  "webp_sha256": "c9e20ef8d71f81d298906884252c0a0c9f6b38c091341114b54699f0338699f6",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "幾名背著書包的孩子沿寬敞步道前進，男孩指向陽光下的校舍，道路連接石橋、圖書館與城市，路旁有空白指示牌。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "採四通八達大路第一義，多條寬廣道路分向校舍、圖書館與市區，亦有光明前途象徵，但不只靠日光判義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以幾名背著書包的孩子沿寬敞步道前進為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指路、提書與垂手五指可辨，其他手臂被身體自然遮擋，走路腳向正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "步道、石橋和分岔道路連接合理，書包肩帶與書本握持穩定。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園可有不同背景同學交流，前景本地孩子與現代學校場景合理，不僅憑臉孔推斷國籍。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "左側紅色為連帽上衣的帽子，沒有獨立紅領巾或圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "四通八達的大路。＆比喻光明的前途。",
+    "syn": "陽關大道",
+    "ant": "羊腸小徑、羊腸鳥道"
+  }
+}

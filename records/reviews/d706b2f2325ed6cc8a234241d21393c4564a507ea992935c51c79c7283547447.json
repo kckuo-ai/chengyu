@@ -1,0 +1,116 @@
+{
+  "no": 1061,
+  "kind": "existing",
+  "word": "推陳出新",
+  "path": "/workspace/chengyu/img/idioms/1061.webp",
+  "original_sha256": "9883a5ab2a02e5deb04da904b551c2c7e2278b20784baa96affd11186c55fb87",
+  "original_available": false,
+  "review_source_sha256": "21f4132768296042c896a63a63d1ad2b62d4039a64008402b8fb843c492e17d4",
+  "webp_src": "img/idioms/1061.webp",
+  "webp_sha256": "21f4132768296042c896a63a63d1ad2b62d4039a64008402b8fb843c492e17d4",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "孩子們在工作室拆解舊電器，取用零件製作裝有植栽、太陽能板與燈光的新玩具車，大家開心觀察完成的設計。",
+  "issues": [
+    "text_brand_watermark: 後方舊筆電螢幕下緣有一小串黑色品牌標字狀痕跡，不能確認無字或品牌。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "舊破電器拆件到全新設計小車，舊物材料被重新創作為不同用途，排舊創新的過程可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以孩子們在工作室拆解舊電器為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持螺絲起子、捧塑膠瓶及拆件手五指或手套自然遮擋，肩臂與坐站姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "太陽能板有支架、車體有輪軸、植栽土在透明瓶內，電線通往車身，工具落在桌上。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "後方舊筆電螢幕下緣有一小串黑色品牌標字狀痕跡，不能確認無字或品牌。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小創客工作室，現代吊帶工作服與兒童比例合適。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻排除老舊的，創造出嶄新的事物或方法。",
+    "syn": "革故鼎新、除舊布新",
+    "ant": "因循守舊、抱殘守缺、食古不化、墨守成規"
+  }
+}

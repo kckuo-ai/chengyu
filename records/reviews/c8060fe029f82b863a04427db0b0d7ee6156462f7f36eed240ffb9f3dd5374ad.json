@@ -1,0 +1,116 @@
+{
+  "no": 1032,
+  "kind": "existing",
+  "word": "尋花問柳",
+  "path": "/workspace/chengyu/img/idioms/1032.webp",
+  "original_sha256": "44e3ada782d0fbc5cd37e0709589248ac8092416212f176ba379c6592113a202",
+  "original_available": false,
+  "review_source_sha256": "93812fc9444e7dc103452ad567d5ba3225290b0f6b18095a34842dcf20560cc3",
+  "webp_src": "img/idioms/1032.webp",
+  "webp_sha256": "93812fc9444e7dc103452ad567d5ba3225290b0f6b18095a34842dcf20560cc3",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "一家人在開滿春花的公園散步，女孩蹲下聞花，男孩拿著柳葉寫生本指向枝條，父母微笑欣賞湖畔與花木。",
+  "issues": [
+    "text_brand_watermark: 女孩粉紅鞋側有清楚N形白色貼片，屬字母狀品牌圖樣。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "採教育部第一義出外遊賞春景；賞花、觀柳與全家春遊明確，不要求採不適兒童的另一義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以一家人在開滿春花的公園散步為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指柳、托寫生本及扶花手五指或自然遮擋清楚，蹲姿及行走腳向自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花梗未斷、手靠花朵而非穿透，石橋與野餐籃穩定，場景透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "女孩粉紅鞋側有清楚N形白色貼片，屬字母狀品牌圖樣。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭公園春遊，兒童身高與日常服裝合適。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容出外遊賞春天的景色。＆比喻狎妓。",
+    "syn": "拈花惹草、尋歡作樂",
+    "ant": "正人君子、坐懷不亂"
+  }
+}

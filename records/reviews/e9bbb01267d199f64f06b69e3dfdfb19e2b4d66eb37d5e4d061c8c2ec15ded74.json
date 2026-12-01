@@ -1,0 +1,118 @@
+{
+  "no": 1073,
+  "kind": "existing",
+  "word": "十全十美",
+  "path": "/workspace/chengyu/img/idioms/1073.webp",
+  "original_sha256": "0c08ed931d3f194fe4b910f58fb27bb202884dc38ddac94d96fc6d7d5b8843af",
+  "original_available": false,
+  "review_source_sha256": "094ed6e033aeaa06661f3e355b00556915b87b8fee5ee0ec637cd3c19eb3d6d0",
+  "webp_src": "img/idioms/1073.webp",
+  "webp_sha256": "094ed6e033aeaa06661f3e355b00556915b87b8fee5ee0ec637cd3c19eb3d6d0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "老師和孩子欣賞完成的校園花園，裡面有花圃、魚池、木橋、菜園與溫室，孩子們微笑比讚，旁邊立著空白木牌。",
+  "issues": [
+    "meaning: 花園美麗且項目很多，但沒有可判斷各項都毫無缺陷的證據或完成標準，容易只是賞心悅目、設備齊全，對圓滿完美仍拿不準。",
+    "no_red_neckerchief: 戴眼鏡男孩背後露出紅三角巾，另一女孩領後亦有紅布，前方孩子打結雙尾，屬紅領巾。",
+    "text_brand_watermark: 另看左後三張展示海報原尺寸局部，標題下有分行且呈短碎字形的印刷筆畫，並非純色空白牌，無法確認無類字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "花園美麗且項目很多，但沒有可判斷各項都毫無缺陷的證據或完成標準，容易只是賞心悅目、設備齊全，對圓滿完美仍拿不準。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以老師和孩子欣賞完成的校園花園為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "伸掌、比讚及合掌五指或自然遮擋清楚，肩臂連接合理，人物腳被前景遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "橋接池岸、棚架與溫室有柱腳，雨水管接儲水桶，花圃和長椅受地面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "另看左後三張展示海報原尺寸局部，標題下有分行且呈短碎字形的印刷筆畫，並非純色空白牌，無法確認無類字。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園現代花園與國小師生比例合適。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "戴眼鏡男孩背後露出紅三角巾，另一女孩領後亦有紅布，前方孩子打結雙尾，屬紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻圓滿美好毫無缺陷的境界。褒義。",
+    "syn": "白璧無瑕、無懈可擊、盡善盡美",
+    "ant": "一無可取、一無是處、百孔千瘡、美中不足"
+  }
+}

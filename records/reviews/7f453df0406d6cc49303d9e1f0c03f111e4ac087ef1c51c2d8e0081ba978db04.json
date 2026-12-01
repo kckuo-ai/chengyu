@@ -1,0 +1,114 @@
+{
+  "no": 1054,
+  "kind": "existing",
+  "word": "情投意合",
+  "path": "/workspace/chengyu/img/idioms/1054.webp",
+  "original_sha256": "6951276ccac191e83bc371d232dc99596390dff53a1d55246ae4b88f4033d617",
+  "original_available": false,
+  "review_source_sha256": "8277262ba084fc9c57898fbd13a1ffbd5a95c1e9d2152ef7f76af9e39fa881ea",
+  "webp_src": "img/idioms/1054.webp",
+  "webp_sha256": "8277262ba084fc9c57898fbd13a1ffbd5a95c1e9d2152ef7f76af9e39fa881ea",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "兩名孩子在菜圃前開心擊掌，各自的筆記本畫著相同香草花床設計，另一手把小苗放進土裡，工具整齊放在旁邊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩人各自提出相同設計並互相欣賞擊掌，感情愉快且心意契合；不只靠共同做事推斷。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩名孩子在菜圃前開心擊掌為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "擊掌雙手五指可辨，另外兩手托苗、掌指自然，肩臂連接正確，下肢被菜圃遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "苗根連土團、手接土，筆記本有菜圃邊緣承托，鏟子及水壺立於實面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園菜圃、國小年齡孩子與日常連帽衣吊帶褲相符。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "彼此的感情和心意相契合。",
+    "syn": "心心相印、同心合意、志同道合、意氣相投",
+    "ant": "同床異夢、格格不入、貌合神離"
+  }
+}
