@@ -1,0 +1,122 @@
+{
+  "no": 1143,
+  "kind": "existing",
+  "word": "改邪歸正",
+  "path": "/workspace/chengyu/img/idioms/1143.webp",
+  "original_sha256": "72f55cd6e7af0b1d9be7a7e405fb64effcf6cb4bb0201986ed08e84606269e6c",
+  "original_available": false,
+  "review_source_sha256": "c9b48f9573a3f26e096c5a856229bbdc758f395c9040346771f4cbfdbd685fd0",
+  "webp_src": "img/idioms/1143.webp",
+  "webp_sha256": "c9b48f9573a3f26e096c5a856229bbdc758f395c9040346771f4cbfdbd685fd0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "男孩想到自己碰倒花盆的情景，低頭後拿掃把清理，再向園藝老師領工具，最後與同學一起把花種回菜圃。",
+  "issues": [
+    "meaning: 前幕只見驚訝碰倒花盆，沒有明確不良行為的故意或舊習，後續清理像事故補救，對改正錯誤行為、返回正途仍拿不準。",
+    "no_red_neckerchief: 同一男孩各幕及所有前景同學領口皆繫打結雙尾紅領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "前幕只見驚訝碰倒花盆，沒有明確不良行為的故意或舊習，後續清理像事故補救，對改正錯誤行為、返回正途仍拿不準。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩想到自己碰倒花盆的情景為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "各幕掃地、領工具與扶苗手五指或手套自然遮擋清楚，肩臂連接與蹲站姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "倒盆灑土、掃把接地、手套握鏟與花根入土合理，路牌固定於木柱。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區園藝、國小學生與志工服裝及比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "同一男孩各幕及所有前景同學領口皆繫打結雙尾紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指改正錯誤的行為，返回正途。",
+    "syn": "改惡從善、改過自新、棄暗投明",
+    "ant": "怙惡不悛、執迷不悟"
+  }
+}

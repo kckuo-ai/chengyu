@@ -1,0 +1,122 @@
+{
+  "no": 1095,
+  "kind": "existing",
+  "word": "囊空如洗",
+  "path": "/workspace/chengyu/img/idioms/1095.webp",
+  "original_sha256": "b9426071b43919751418329754f509dfad02f699b2e79bfc1f8ea38c4a9f0235",
+  "original_available": false,
+  "review_source_sha256": "6d72ce98bb9dec561dc8e09848bbc4c2ac32b9e549fc1ce64fbe30bd1c381983",
+  "webp_src": "img/idioms/1095.webp",
+  "webp_sha256": "6d72ce98bb9dec561dc8e09848bbc4c2ac32b9e549fc1ce64fbe30bd1c381983",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "男孩把空錢包倒向張開的手掌，神情失落，朋友扶著他的肩，女孩遞給他麵包，老師站在愛心物資箱旁溫柔說明。",
+  "issues": [
+    "hands_feet_pose: 前景倒錢包、伸掌、遞麵包及扶肩五指自然，但後方階梯孩子垂手太小，不能逐手確認五指。",
+    "text_brand_watermark: 後方公告欄兩張紙有細碎藍灰字狀筆畫，無法確認完全無文字類字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "錢包翻開倒不出任何錢，雙手空空、需要同伴給食物，支持身無分文的意思，不只是缺少某個零錢。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩把空錢包倒向張開的手掌為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景倒錢包、伸掌、遞麵包及扶肩五指自然，但後方階梯孩子垂手太小，不能逐手確認五指。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "空錢包開口朝掌心，麵包有紙托支撐，物資箱與籃子穩放棚架。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "後方公告欄兩張紙有細碎藍灰字狀筆畫，無法確認完全無文字類字。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小愛心物資活動、現代制服與兒童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容窮到極點身上連一個錢也沒有。",
+    "syn": "一文不名、一貧如洗、身無分文、床頭金盡、阮囊羞澀",
+    "ant": "家財萬貫、腰纏萬貫、囊橐豐盈"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "no": 1086,
+  "kind": "existing",
+  "word": "翻雲覆雨",
+  "path": "/workspace/chengyu/img/idioms/1086.webp",
+  "original_sha256": "5f800349682ca059ca33ee3f0a2382ea81ac40effbc1209808cc1c6f23c70622",
+  "original_available": false,
+  "review_source_sha256": "310c87cdf4ec4cca904b56291ed007eca190dbb43b8abc60c968122cd0930da0",
+  "webp_src": "img/idioms/1086.webp",
+  "webp_sha256": "310c87cdf4ec4cca904b56291ed007eca190dbb43b8abc60c968122cd0930da0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "男孩穿黃背心拿著幾張色卡，伸手指向晴天轉為烏雲大雨的圖板，同學手拿畫筆、花盆與鏟子困惑看著他。",
+  "issues": [
+    "meaning: 雲雨變化只是圖板天氣，男孩拿色卡指天氣未交代他改變立場或玩弄手段，容易誤認天氣變化而非人反覆無常。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "雲雨變化只是圖板天氣，男孩拿色卡指天氣未交代他改變立場或玩弄手段，容易誤認天氣變化而非人反覆無常。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩穿黃背心拿著幾張色卡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握色卡、指向、扶帽及持鏟手五指或遮擋合理，肩臂連接清楚，坐站姿正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖板有支架、花盆及水桶置桌，工具握持和圖紙支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小現代教室與戶外設計討論，兒童運動服比例合適。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人反覆無常。＆形容人玩弄手段。＆比喻男女間床笫之事。",
+    "syn": "反覆不定、反覆無常、出爾反爾、朝三暮四、巫山雲雨、雲情雨意",
+    "ant": "始終不渝、始終如一"
+  }
+}

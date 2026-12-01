@@ -1,0 +1,121 @@
+{
+  "no": 1084,
+  "kind": "existing",
+  "word": "生花妙筆",
+  "path": "/workspace/chengyu/img/idioms/1084.webp",
+  "original_sha256": "81893f5630fdd7a72524301d4e6d3c0f5f432b71e65cb2148eb5ada8889ca1b8",
+  "original_available": false,
+  "review_source_sha256": "82ea7bc9b19b6b8c7866f58ca35c03fc6bfe684a728409f17c8374c36600059c",
+  "webp_src": "img/idioms/1084.webp",
+  "webp_sha256": "82ea7bc9b19b6b8c7866f58ca35c03fc6bfe684a728409f17c8374c36600059c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "女孩在教室桌前握筆寫故事，書頁上方浮現河流、花樹、飛鳥與星空的想像景色，老師和同學圍著她入神欣賞。",
+  "issues": [
+    "text_brand_watermark: 女孩面前整本書有密集成行假字筆畫，不能符合完全無可讀或類字要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "寫作時書頁浮現連貫美麗景物，周圍聽讀者沉浸欣賞，能表現文字描寫生動、寫作能力佳，非只畫筆上開花。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩在教室桌前握筆寫故事為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握筆、托臉及老師抱書五指或自然遮擋合理，手臂連肩，坐姿受桌椅承托。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆尖接書頁，書本平放桌面，浮景為明確想像示意而非現實懸空物件。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "女孩面前整本書有密集成行假字筆畫，不能符合完全無可讀或類字要求。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、現代便服與師生比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻文筆美妙，寫作能力極佳。",
+    "syn": "下筆如有神、生花之筆、夢筆生花",
+    "ant": ""
+  }
+}

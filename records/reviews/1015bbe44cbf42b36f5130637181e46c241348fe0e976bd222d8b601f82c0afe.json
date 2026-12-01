@@ -1,0 +1,119 @@
+{
+  "no": 1134,
+  "kind": "existing",
+  "word": "爾虞我詐",
+  "path": "/workspace/chengyu/img/idioms/1134.webp",
+  "original_sha256": "151fc7cc5d1de35f7b1f8caf300563065bd6d2b1fe0e1855d528871b05e5cb38",
+  "original_available": false,
+  "review_source_sha256": "31766f7d838271c12e5babbf4fcb9bc956b02bf4b43e099f195e32407d1b07ae",
+  "webp_src": "img/idioms/1134.webp",
+  "webp_sha256": "31766f7d838271c12e5babbf4fcb9bc956b02bf4b43e099f195e32407d1b07ae",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "兩名孩子交換拼圖卻各把關鍵一片藏在背後，臉上帶著狡黠笑容，老師攤掌請他們合作，同學在一旁觀看未完成圖案。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "雙方都表面交換、私下藏片並彼此側目，互相猜疑欺騙的關係清楚，不是一方單獨偷藏。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩名孩子交換拼圖卻各把關鍵一片藏在背後為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "遞片、藏片、教師攤掌與旁人托腮五指自然，身體遮擋與肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拼圖有完成參照、桌上留空位，手持片形不同可作不願交換正確片的證據，玻璃桌與椅腳支撐正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小合作拼圖活動，現代便服制服與孩童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅色是女孩髮上蝴蝶結，頸部無紅巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人與人之間的互相猜疑，玩弄欺騙手段。",
+    "syn": "明爭暗鬥、招搖撞騙、鉤心鬥角、變詐相角",
+    "ant": "你謙我讓、肝膽相照、披肝瀝膽、相安無事、推心置腹、推誠相見、開誠布公、開誠相見、精誠團結、講信修睦"
+  }
+}

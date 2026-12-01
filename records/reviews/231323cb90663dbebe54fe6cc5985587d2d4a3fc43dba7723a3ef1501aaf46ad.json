@@ -1,0 +1,121 @@
+{
+  "no": 1093,
+  "kind": "existing",
+  "word": "心驚肉跳",
+  "path": "/workspace/chengyu/img/idioms/1093.webp",
+  "original_sha256": "5ee76bee051cd30ff650ff140cf57c1a55a4194669a3264f47549e312c980f64",
+  "original_available": false,
+  "review_source_sha256": "568329ad603fb9b2c0a75ed68424ca0f6f002741e8ebc38233a218cd1d16c10c",
+  "webp_src": "img/idioms/1093.webp",
+  "webp_sha256": "568329ad603fb9b2c0a75ed68424ca0f6f002741e8ebc38233a218cd1d16c10c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "科學活動桌上的氣球突然爆開，只剩橡膠碎片與綁線，女孩縮肩握拳發抖，同學瞪眼掩嘴，老師伸手安撫她。",
+  "issues": [
+    "no_red_neckerchief: 另看原尺寸局部，主角身後背對鏡頭的孩子領後清楚露出紅三角巾；前景亦有紅布結與巾尾，確有紅領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "氣球爆開殘片與女孩僵直發抖、恐懼神情構成驚恐不安的因果，老師安撫加強當下仍心神不寧。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科學活動桌上的氣球突然爆開為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "近景伸掌、握拳、掩嘴手五指清楚，教師扶肩接觸與站姿合理，後景人物手被身體遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "氣球殘片落桌、線頭繫支架，試管架與水盆有桌面支撐，無超出合理爆裂效果。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小戶外科學活動、運動制服與師生比例相符。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "另看原尺寸局部，主角身後背對鏡頭的孩子領後清楚露出紅三角巾；前景亦有紅布結與巾尾，確有紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容恐懼不安，心神不寧。",
+    "syn": "忐忑不安、提心吊膽、膽戰心驚",
+    "ant": "心安理得、泰然自若"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "no": 1123,
+  "kind": "existing",
+  "word": "寥若晨星",
+  "path": "/workspace/chengyu/img/idioms/1123.webp",
+  "original_sha256": "9bcca95f02fbddeae7cab5dab02a88b948fdcc24d147b7e4eb625e0ad29a2354",
+  "original_available": false,
+  "review_source_sha256": "285528533132d5aab16c4179b2f7fa113e1bc54942474b5e14625e8c70688753",
+  "webp_src": "img/idioms/1123.webp",
+  "webp_sha256": "285528533132d5aab16c4179b2f7fa113e1bc54942474b5e14625e8c70688753",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "四名孩子清晨坐在山坡草地觀星，天空只有零星幾顆星，男孩指向上方，女孩用手指數數，望遠鏡架在旁邊。",
+  "issues": [
+    "meaning: 直接畫清晨星星很少，只呈現比喻原物，沒有其他事物數量稀少的引申情境，不符合不得只畫字面的要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "直接畫清晨星星很少，只呈現比喻原物，沒有其他事物數量稀少的引申情境，不符合不得只畫字面的要求。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以四名孩子清晨坐在山坡草地觀星為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指天、數指和持筆手五指可辨或自然彎折，坐姿腳在地面，肩臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "望遠鏡固定三腳架、背包貼背，岩石和筆記本受地面或手承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區清晨觀星、現代戶外服裝與國小比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容數量稀少。",
+    "syn": "屈指可數、寥寥可數、寥寥無幾",
+    "ant": "不可勝數、不計其數、不勝枚舉、比比皆是、多如牛毛、車載斗量、恆河沙數、星羅棋布、盈千累萬、俯拾即是"
+  }
+}

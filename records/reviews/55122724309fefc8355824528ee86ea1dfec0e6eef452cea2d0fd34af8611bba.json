@@ -1,0 +1,122 @@
+{
+  "no": 1108,
+  "kind": "existing",
+  "word": "以身作則",
+  "path": "/workspace/chengyu/img/idioms/1108.webp",
+  "original_sha256": "19001dd204d7542bb33348afdceff7e6a3978870f9777e87f998b107329de366",
+  "original_available": false,
+  "review_source_sha256": "d2d62501ff3b8c7767c425bcdcc8fd9301cd740b1f200342b9f01afc0afd53c0",
+  "webp_src": "img/idioms/1108.webp",
+  "webp_sha256": "d2d62501ff3b8c7767c425bcdcc8fd9301cd740b1f200342b9f01afc0afd53c0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "女孩在校園菜圃旁把塑膠瓶放入回收桶，同時照顧桌上盆栽，後方同學也跟著分類、種植與擦桌，大家穿綠色圍裙。",
+  "issues": [
+    "hands_feet_pose: 另看全圖追查肩臂：女孩一手伸左投瓶，盆栽中又出現兩隻同屬前景位置的手，其中靠左一手沒有連回任何獨立人物，構成多手。",
+    "no_red_neckerchief: 前景女孩頸部繫寬紅布結，兩個巾尾外展，為紅領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前景示範回收與照顧植物，後方學生進行相同環保行為，能表現用自身行動作榜樣，但人物解剖須另退回。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩在校園菜圃旁把塑膠瓶放入回收桶為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "另看全圖追查肩臂：女孩一手伸左投瓶，盆栽中又出現兩隻同屬前景位置的手，其中靠左一手沒有連回任何獨立人物，構成多手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "回收桶落地，盆栽與水壺置桌，圖像內物件本身支撐合理；多出的手已記入手腳項，不重複編造物理問題。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小環保與菜圃活動、現代圍裙制服和兒童比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "前景女孩頸部繫寬紅布結，兩個巾尾外展，為紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "以自身行為作為他人的榜樣。",
+    "syn": "言傳身教、身體力行",
+    "ant": "枉己正人"
+  }
+}
