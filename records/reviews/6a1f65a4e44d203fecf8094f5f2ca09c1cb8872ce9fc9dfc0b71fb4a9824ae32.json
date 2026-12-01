@@ -1,0 +1,109 @@
+{
+  "no": 975,
+  "kind": "existing",
+  "word": "九霄雲外",
+  "path": "/workspace/chengyu/img/idioms/975.webp",
+  "original_sha256": "94a79de6e9067e2783906f7ae1be78c64213c17c3a8619201c38927b2976a75e",
+  "original_available": false,
+  "review_source_sha256": "1ce9db19f0d105fbbf3cd5a3cb04fc296394f0620213fc0a08b94a20073d5b49",
+  "webp_src": "img/idioms/975.webp",
+  "webp_sha256": "1ce9db19f0d105fbbf3cd5a3cb04fc296394f0620213fc0a08b94a20073d5b49",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "高山天文臺上，老師帶孩子看望遠鏡並指向滿天星月，腳下雲海延伸到遙遠山峰，大家仰頭欣賞高遠天空。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "雲海在腳下、老師指向更高星空，視線延伸到遙遠天際，符合天上極高遠之處的教育部義，不強改成忘記事情。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以高山天文臺上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師指天空手五指自然收攏，孩子握鏡、持筆本與扶欄手正常遮擋，肩臂相連，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "望遠鏡由赤道儀和柱架支撐，護欄環繞實體平臺，人物站在臺面，望遠鏡目鏡接近眼睛合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "星圖與筆記可見星點和幾何連線，書脊為素色色條，未見可讀文字、數碼、類字碼、品牌或水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣高山天文臺與現代師生戶外服相容，圍巾皆非紅色。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "高山雲海與天空以紫藍透明水彩和暖色晨光對照，鉛筆輪廓與米白紙紋明顯，非扁平色塊或3D。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻天上極其高遠之處。",
+    "syn": "",
+    "ant": "咫尺之間"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "no": 987,
+  "kind": "existing",
+  "word": "矯揉造作",
+  "path": "/workspace/chengyu/img/idioms/987.webp",
+  "original_sha256": "510fb1e8c78c00bc137af76f460c9bde79307007bdf22976429cebaba875946b",
+  "original_available": false,
+  "review_source_sha256": "a77a5c4a4c6d8910c7de4a491971f739564b765655fabb0a1f1dc75e2bb6cef7",
+  "webp_src": "img/idioms/987.webp",
+  "webp_sha256": "a77a5c4a4c6d8910c7de4a491971f739564b765655fabb0a1f1dc75e2bb6cef7",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "戲劇課女孩穿戲服誇張仰頭、扭腕擺姿，同學抱劇本觀看，老師伸掌示範較自然的表達，旁邊有對照小圖。",
+  "issues": [
+    "meaning: 現場本是舞臺排演，誇張動作可能角色演技要求，未清楚區分日常裝腔作勢與合宜表演，貶義不夠明確。",
+    "text_brand_watermark: 左後女孩劇本與教師稿紙有成行仿字、舞臺旁小圖板亦有細註記。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "現場本是舞臺排演，誇張動作可能角色演技要求，未清楚區分日常裝腔作勢與合宜表演，貶義不夠明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以戲劇課女孩穿戲服誇張仰頭、扭腕擺姿為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩左右手各五指、扭腕雖誇張仍可成立，示範張掌和同學托腮持本手自然，腳有地面支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "服裝掛架、舞臺梯與箱椅結構正常，劇本由手托、人物站地，無穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "左後女孩劇本與教師稿紙有成行仿字、舞臺旁小圖板亦有細註記。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代戲劇教室，戲服與示範古典背心可由排演情境解釋。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容刻意地人工施為與雕琢。貶義。＆形容裝腔作勢、刻意做作的態度。貶義。",
+    "syn": "裝腔作勢、裝模作樣",
+    "ant": "風行水上、順其自然、天真爛漫"
+  }
+}

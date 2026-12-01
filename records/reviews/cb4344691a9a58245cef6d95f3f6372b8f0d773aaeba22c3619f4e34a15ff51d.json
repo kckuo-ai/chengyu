@@ -1,0 +1,111 @@
+{
+  "no": 1021,
+  "kind": "existing",
+  "word": "胡作非為",
+  "path": "/workspace/chengyu/img/idioms/1021.webp",
+  "original_sha256": "6b9cf2c2c93c7b0d14b391515696f580aefd041099b08e2bd4a34df5e769e0fb",
+  "original_available": false,
+  "review_source_sha256": "2efae24c752e1060a9a63632fc9ab10c1c2874b4bd05b7f29d323d0eb3227fe1",
+  "webp_src": "img/idioms/1021.webp",
+  "webp_sha256": "2efae24c752e1060a9a63632fc9ab10c1c2874b4bd05b7f29d323d0eb3227fe1",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "男孩在手作桌前任意噴漆、把熱熔膠擠得到處都是，老師伸掌制止並指安全圖卡，同學驚訝看著凌亂桌面。",
+  "issues": [
+    "text_brand_watermark: 牆上三角尺、桌面切割墊有數碼樣刻記，須改無刻度素面工具；安全圖示本身不是字母。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "安全要求已明示，主角卻得意亂用器材造成混亂，教師制止與不當行為對應，任意妄為的貶義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩在手作桌前任意噴漆、把熱熔膠擠得到處都是為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師停掌五指，持噴罐和膠槍手自然遮擋，同學指圖托腮手正常，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "噴罐由指壓頂，膠槍嘴流膠落板而非浮空，電線接槍，材料及工具有桌承托。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "牆上三角尺、桌面切割墊有數碼樣刻記，須改無刻度素面工具；安全圖示本身不是字母。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小手作教室、圍裙與兒童比例合理，教師正在制止危險操作。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指不顧法紀或不講道理的任意妄為。貶義。",
+    "syn": "為非作歹",
+    "ant": "安分守己、循規蹈矩"
+  }
+}

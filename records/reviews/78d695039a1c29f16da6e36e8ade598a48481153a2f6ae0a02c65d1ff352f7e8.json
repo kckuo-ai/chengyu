@@ -1,0 +1,112 @@
+{
+  "no": 992,
+  "kind": "existing",
+  "word": "刮目相看",
+  "path": "/workspace/chengyu/img/idioms/992.webp",
+  "original_sha256": "748763f8283baf364af6aa66ea182943b956e15cfaf81ee29c639cf57eba8ae0",
+  "original_available": false,
+  "review_source_sha256": "16c8be60cf716319f97d6dcb66737935dc2e5433ae3ca98c95e02425e5184ddc",
+  "webp_src": "img/idioms/992.webp",
+  "webp_sha256": "16c8be60cf716319f97d6dcb66737935dc2e5433ae3ca98c95e02425e5184ddc",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "男孩自信介紹改良機器車，早期簡陋草圖立在旁邊，老師扶眼鏡驚喜，同學張嘴欣賞他的明顯進步成果。",
+  "issues": [
+    "hands_feet_pose: 前景介紹攤掌、掩口托腮及教師扶鏡持本五指自然；後景參觀者小手無法逐一確認指數。",
+    "no_red_neckerchief: 主角及多位同學領口都有紅色三角領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "早期粗簡設計與現在精巧運作的成品對照，老師同學改以驚喜眼光看主角，重新評價其能力有線索。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩自信介紹改良機器車為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景介紹攤掌、掩口托腮及教師扶鏡持本五指自然；後景參觀者小手無法逐一確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "車輪落桌、機械臂與底盤連接合理，太陽能模型有底板支撐，草圖架與手部接觸正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小科展與學生制服比例合理，但頸巾不符。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "主角及多位同學領口都有紅色三角領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容用新的眼光來看人。",
+    "syn": "另眼相看",
+    "ant": "一視同仁"
+  }
+}

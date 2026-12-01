@@ -1,0 +1,112 @@
+{
+  "no": 995,
+  "kind": "existing",
+  "word": "牛刀小試",
+  "path": "/workspace/chengyu/img/idioms/995.webp",
+  "original_sha256": "99930232d83f4de5086a164815e0f38e6cbd18c6754db82da3ffc6116632f5f5",
+  "original_available": false,
+  "review_source_sha256": "2db1581d3d4cec96a800242df0b6bee0428a844d549f204420169c8e51b7a1d0",
+  "webp_src": "img/idioms/995.webp",
+  "webp_sha256": "2db1581d3d4cec96a800242df0b6bee0428a844d549f204420169c8e51b7a1d0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "青年用精密雕刻機做出一輛小木車，輕鬆拿起成品給孩子看，桌邊擺著工具，電腦上有相同車形設計。",
+  "issues": [
+    "meaning: 精密機器加小玩具只顯示設備與作品大小，沒有證明主角本有大才能，可能是初學者做第一件作品，大才小用之義不足。",
+    "text_brand_watermark: 直角尺、游標卡尺、切割墊和後方三角尺有數字刻碼，筆電介面亦有微小字碼。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "精密機器加小玩具只顯示設備與作品大小，沒有證明主角本有大才能，可能是初學者做第一件作品，大才小用之義不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以青年用精密雕刻機做出一輛小木車為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持車手五指自然遮擋，另一手放桌、同學合掌托腮和抱臂正常，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雕刻頭固定橫軌、木板有底臺，成品與切孔對應，工具及筆電穩放，安全罩開啟時機器未見運轉。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "直角尺、游標卡尺、切割墊和後方三角尺有數字刻碼，筆電介面亦有微小字碼。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代創客教室與成人或高年級指導者、國小孩子比例相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻有大才能，在小事上施展。",
+    "syn": "小試鋒芒",
+    "ant": "大顯身手、大顯神通"
+  }
+}

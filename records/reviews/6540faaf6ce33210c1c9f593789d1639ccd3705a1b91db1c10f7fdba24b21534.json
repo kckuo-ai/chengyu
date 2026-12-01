@@ -1,0 +1,109 @@
+{
+  "no": 981,
+  "kind": "existing",
+  "word": "好事多磨",
+  "path": "/workspace/chengyu/img/idioms/981.webp",
+  "original_sha256": "926eed719fd8bf14c782a6e28a1028912fbe9fedd0943eaedf06f5fa2767b91f",
+  "original_available": false,
+  "review_source_sha256": "4ecf1239432f2d170e89d91d98c4b65a9c624cc0ff6fbe64a7a5f21bdcd9d402",
+  "webp_src": "img/idioms/981.webp",
+  "webp_sha256": "4ecf1239432f2d170e89d91d98c4b65a9c624cc0ff6fbe64a7a5f21bdcd9d402",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "新人終於在花拱門下微笑合影，前方回想小圖依序呈現強風吹架、甜點翻倒、下雨及親友協力修復布置。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "結婚喜事連遇風、倒架與雨阻，最後克服而完成，兩個教育部義項都有具體前後線索。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以新人終於在花拱門下微笑合影為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "各回想扶架、整理布與放甜點手五指自然遮擋，主景持花、搭肩和拍掌正常，肩臂相連無增生。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花架落地、布料繫在柱與椅背，翻倒甜點架和修復後承托合理，回想與現場分隔。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代戶外婚禮、成人西裝婚紗與親友服裝合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容男女佳期不順。＆形容事情進行不順，常遇挫折。",
+    "syn": "好事難諧",
+    "ant": "一帆風順、天從人願"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "no": 1029,
+  "kind": "existing",
+  "word": "蛛絲馬跡",
+  "path": "/workspace/chengyu/img/idioms/1029.webp",
+  "original_sha256": "f54d834c0c84cfff527f425eb8e1e68790063abb305e3bb0e94eee7ac83eae76",
+  "original_available": false,
+  "review_source_sha256": "6e3e48dda574f07e3c4280e00f5a6c347998218f1a7c24d506e1b80abc66e82c",
+  "webp_src": "img/idioms/1029.webp",
+  "webp_sha256": "6e3e48dda574f07e3c4280e00f5a6c347998218f1a7c24d506e1b80abc66e82c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "三名戴格紋帽的孩子在美術教室扮演偵探，蹲下用放大鏡觀察地上蹄印，一人指向櫃邊細線，旁邊放著玩具馬與獎盃。",
+  "issues": [
+    "meaning: 蹄印圖與蜘蛛網直接拼湊字面；獎盃已在開放櫃架可見，沒有待查事件與細線如何推導出答案的因果。",
+    "objects_contact_perspective: 地上蹄印與板上玩具馬相連，但靜態木製玩具沒有活動機構卻留下延伸到櫃前的行走泥印，物理原因不成立；蜘蛛網細線也未連到可疑事件。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "蹄印圖與蜘蛛網直接拼湊字面；獎盃已在開放櫃架可見，沒有待查事件與細線如何推導出答案的因果。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以三名戴格紋帽的孩子在美術教室扮演偵探為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "放大鏡握持與撐地手五指可辨，指向手其餘指自然彎曲；後方拿板手被板遮住，蹲姿著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "地上蹄印與板上玩具馬相連，但靜態木製玩具沒有活動機構卻留下延伸到櫃前的行走泥印，物理原因不成立；蜘蛛網細線也未連到可疑事件。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術教室的偵探扮演，兒童比例合理，帽與披肩為活動裝扮。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "女孩領口是細帶小蝴蝶結，沒有三角頸巾；其他人物亦無紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻可供尋查推求的細微線索。",
+    "syn": "蛛絲鼠跡",
+    "ant": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "no": 1018,
+  "kind": "existing",
+  "word": "德高望重",
+  "path": "/workspace/chengyu/img/idioms/1018.webp",
+  "original_sha256": "6aa3ddf9a78f0e3172f64a5c0a7e149232f478362c3decfa53517f556fd43809",
+  "original_available": false,
+  "review_source_sha256": "25c9ce212e389a8dbcac41e2efe11af287b71cd21e41cadbd02c354e4f4045bf",
+  "webp_src": "img/idioms/1018.webp",
+  "webp_sha256": "25c9ce212e389a8dbcac41e2efe11af287b71cd21e41cadbd02c354e4f4045bf",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "長者耐心示範編繩結，孩子圍坐學習，居民拍掌欣賞，有人送上花束，桌上擺著完成的彩色結飾與線團。",
+  "issues": [
+    "meaning: 教編繩與獻花拍掌顯示手藝受歡迎，卻沒有品德高尚的具體事蹟，容易只是技術好或敬老，德高與聲望來源不足。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "教編繩與獻花拍掌顯示手藝受歡迎，卻沒有品德高尚的具體事蹟，容易只是技術好或敬老，德高與聲望來源不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以長者耐心示範編繩結為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者捏繩雙手五指自然，持花拍掌托腮及孩子扶椅手正常，無多手腳，坐姿由椅承身。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩結可見線端與交繞，線團落籃、桌椅支撐正常，花束確有雙手持握，無穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區手作課、多代居民及孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "長者紅背心不是頸巾，左側長者是米色花紋圍巾，沒有紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人品德高尚，極有聲望。褒義。",
+    "syn": "功高望重、年高德劭、齒德俱尊",
+    "ant": "德淺行薄、德薄能鮮、德薄望輕"
+  }
+}

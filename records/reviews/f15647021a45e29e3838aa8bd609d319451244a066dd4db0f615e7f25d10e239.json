@@ -1,0 +1,109 @@
+{
+  "no": 1000,
+  "kind": "existing",
+  "word": "肝腦塗地",
+  "path": "/workspace/chengyu/img/idioms/1000-fe747f1ec5e5.webp",
+  "original_sha256": "fe747f1ec5e5d582fe8d126cafed9e9b0b03f8abc2bfb1f9f64e229f6d6c7df0",
+  "original_available": false,
+  "review_source_sha256": "0e5d17013bf5c050c2e242ae0cfd204dd820aed72e194d805c79bea36e000af7",
+  "webp_src": "img/idioms/1000-fe747f1ec5e5.webp",
+  "webp_sha256": "0e5d17013bf5c050c2e242ae0cfd204dd820aed72e194d805c79bea36e000af7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "暴雨急流中，救援員用身體撐住快被沖開的沙包，努力保護門後長者與孩子，同伴抱著更多沙包趕來。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主角冒明顯生命危險奮力護住居民、同伴補防，呈現盡忠竭力不惜犧牲的第二義，沒有血腥慘死。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以暴雨急流中為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景兩手套五指壓包、腳在水中支撐，居民扶肩握拳正常；後方提包手由包自然遮擋，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "急水撞沙包形成濺流，主角掌確實壓袋、膝腳抵地，袋子交錯支撐，房門與提包接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣颱風淹水救援與消防裝備、避難親子情境合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容慘死之狀。＆比喻人盡忠竭力，不惜犧牲生命之意。",
+    "syn": "出生入死、赴湯蹈火、粉身碎骨、奮不顧身",
+    "ant": "貪生怕死"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "no": 1010,
+  "kind": "existing",
+  "word": "溫故知新",
+  "path": "/workspace/chengyu/img/idioms/1010.webp",
+  "original_sha256": "7b7408e67ef45c50a33a8b1a2c3db53d4738475fa512e2f24fb9f56a913ea07a",
+  "original_available": false,
+  "review_source_sha256": "efe580749a8b47202c6eb17f44572b3d289bd8110ce6dc7b31037f1418ff3b86",
+  "webp_src": "img/idioms/1010.webp",
+  "webp_sha256": "efe580749a8b47202c6eb17f44572b3d289bd8110ce6dc7b31037f1418ff3b86",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "男孩和老師先翻看舊風力發電筆記，接著想到結合太陽能的新裝置，完成能點亮星形小燈的模型，兩人開心握拳。",
+  "issues": [
+    "objects_contact_perspective: 前幕木風車只有木柱葉片，未見發電機或軸線轉換，電線卻直接連木柱下方使燈亮，能量與電路連接不成立；後幕才有可見線路。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先回顧學過的風力原理，再領悟可結合太陽能的新方法並實作，複習導出新理解的順序清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩和老師先翻看舊風力發電筆記為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前後指書、托腮、握拳與教師指頁手五指自然，無多手腳，肩肘接續正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "前幕木風車只有木柱葉片，未見發電機或軸線轉換，電線卻直接連木柱下方使燈亮，能量與電路連接不成立；後幕才有可見線路。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小自然教室與師生便服比例相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "複習學過的課業，而能領悟出新的道理。",
+    "syn": "數往知來",
+    "ant": "抱殘守缺、食而不化"
+  }
+}

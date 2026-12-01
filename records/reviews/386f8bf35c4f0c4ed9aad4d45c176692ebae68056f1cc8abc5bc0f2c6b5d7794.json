@@ -1,0 +1,111 @@
+{
+  "no": 988,
+  "kind": "existing",
+  "word": "老謀深算",
+  "path": "/workspace/chengyu/img/idioms/988.webp",
+  "original_sha256": "2b68417cf7a15d0e5d685e228317f45926bfe8bbe5a0e7dc6c719c499effee7d",
+  "original_available": false,
+  "review_source_sha256": "9e89efba24726e7bbee7a9b945eda5a2c26deec48d23ec677639b4234608c521",
+  "webp_src": "img/idioms/988.webp",
+  "webp_sha256": "9e89efba24726e7bbee7a9b945eda5a2c26deec48d23ec677639b4234608c521",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "資深工程師指著橋墩防護與替代道路圖，年輕同事圍著研究，旁邊另備颱風、水系、地形和施工時程資料。",
+  "issues": [
+    "text_brand_watermark: 上方書脊有細小仿字，橋梁藍圖和排程圖邊有數碼樣註記，無線電面板亦有微小字碼。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "橋墩防護、替代路線及未來風雨風險一起考慮，顯示老練周全與長遠謀畫，不只是年紀大或普通看圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以資深工程師指著橋墩防護與替代道路圖為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者指圖與扶圖手五指，同事托腮、持本及握筆手自然遮擋，肩臂連接正常，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型底板承在桌面，各圖冊平放或互疊，筆尖指防護處，橋墩與施工架接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "上方書脊有細小仿字，橋梁藍圖和排程圖邊有數碼樣註記，無線電面板亦有微小字碼。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代工程規畫工作室、山區橋梁與成人反光背心合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人精明老練，計慮深遠。",
+    "syn": "老奸巨猾、足智多謀、深謀遠慮",
+    "ant": "胸無城府、鼠目寸光"
+  }
+}

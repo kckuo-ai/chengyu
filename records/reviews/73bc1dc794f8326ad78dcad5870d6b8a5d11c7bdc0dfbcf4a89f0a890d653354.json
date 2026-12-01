@@ -1,0 +1,111 @@
+{
+  "no": 1019,
+  "kind": "existing",
+  "word": "銳不可當",
+  "path": "/workspace/chengyu/img/idioms/1019.webp",
+  "original_sha256": "375f76f43aec49897319850e306c538ed936f1ca283faccba555857292faa4d5",
+  "original_available": false,
+  "review_source_sha256": "d75b14316af2663117fbac02cf897cffac7cc17c091cc85141fa98641861bc27",
+  "webp_src": "img/idioms/1019.webp",
+  "webp_sha256": "d75b14316af2663117fbac02cf897cffac7cc17c091cc85141fa98641861bc27",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "紅衣隊員在跑道上全力衝刺交接棒，後方同伴緊跟，場邊同學握拳歡呼，朝陽與速度線強化向前的氣勢。",
+  "issues": [
+    "meaning: 只見快速接力與歡呼，沒有對手被壓倒或所向無敵的結果，同色跟跑者更像同隊排練，容易只讀成快馬加鞭。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只見快速接力與歡呼，沒有對手被壓倒或所向無敵的結果，同色跟跑者更像同隊排練，容易只讀成快馬加鞭。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以紅衣隊員在跑道上全力衝刺交接棒為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交棒握拳、拍掌與捧臉手五指自然，跑步腿腳交替著地，無多肢，極遠身影只有頭肩未畫小手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "棒由雙方握持接觸合理，跑道與鞋底方向一致，速度線為動作示意，護欄棚架有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣國小操場、運動服與孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容氣勢威猛，所向無敵。",
+    "syn": "勢不可當、所向無敵",
+    "ant": "望風披靡、聞風喪膽"
+  }
+}

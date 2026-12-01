@@ -1,0 +1,112 @@
+{
+  "no": 986,
+  "kind": "existing",
+  "word": "避重就輕",
+  "path": "/workspace/chengyu/img/idioms/986.webp",
+  "original_sha256": "e598e37554864ab5fbb6946c0d1b80e3313c79913e83e60d2900be1d3e1bc829",
+  "original_available": false,
+  "review_source_sha256": "04d80841dad54f5ac8c08d372e76dee256870d703ce508e42783a4cae1a1d04b",
+  "webp_src": "img/idioms/986.webp",
+  "webp_sha256": "04d80841dad54f5ac8c08d372e76dee256870d703ce508e42783a4cae1a1d04b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "同桌居民在討論石橋模型的大裂縫，青年卻低頭輕鬆剪紙花做裝飾，桌上有修復藍圖，長者伸掌請他注意。",
+  "issues": [
+    "meaning: 重大裂縫與青年只做紙花對比有線索，但未交代他本應處理結構，可能是合理分工，不足確定刻意逃避重難工作。",
+    "text_brand_watermark: 藍圖尺寸線旁有細小字碼、角落仿註記，並非全無字圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "重大裂縫與青年只做紙花對比有線索，但未交代他本應處理結構，可能是合理分工，不足確定刻意逃避重難工作。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以同桌居民在討論石橋模型的大裂縫為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指橋、攤掌、托腮與剪貼手五指自然遮擋，肩臂相連，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "橋模型底板與斷裂部位有支撐，紙花放桌、手持剪貼材料接觸合理，圖紙平放。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "藍圖尺寸線旁有細小字碼、角落仿註記，並非全無字圖。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區修復討論與成人便服相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "避開艱難繁重的工作，而選擇輕鬆容易的。＆比喻避開主要的問題，而只談些無關緊要的事。",
+    "syn": "拈輕怕重、避難就易",
+    "ant": "任勞任怨"
+  }
+}

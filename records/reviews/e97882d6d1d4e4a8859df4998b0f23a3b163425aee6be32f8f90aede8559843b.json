@@ -1,0 +1,111 @@
+{
+  "no": 993,
+  "kind": "existing",
+  "word": "五光十色",
+  "path": "/workspace/chengyu/img/idioms/993.webp",
+  "original_sha256": "6ac7f0585a012d6c8d1c1583ca9bddf83da668413a646d7072acbe5320b43969",
+  "original_available": false,
+  "review_source_sha256": "f67b26a5eaf5ca8e28053f73aaf5357fe950aa0a7b6ecfe5c0e7d05714675f3f",
+  "webp_src": "img/idioms/993.webp",
+  "webp_sha256": "f67b26a5eaf5ca8e28053f73aaf5357fe950aa0a7b6ecfe5c0e7d05714675f3f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "夜間校園市集掛滿各色燈籠彩帶，攤位有手作花、圖畫與科學模型，舞臺樂團表演，親子穿梭欣賞燈光。",
+  "issues": [
+    "hands_feet_pose: 前景交花、指模型與持物手五指自然；舞臺及市集中遠景多人手太小，無法逐一確認指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "多色燈籠、舞臺燈及豐富攤物一同形成鮮麗奪目的夜景，符合景色光彩豐富的第一義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以夜間校園市集掛滿各色燈籠彩帶為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景交花、指模型與持物手五指自然；舞臺及市集中遠景多人手太小，無法逐一確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "燈籠繫繩、彩帶有中心吊點，展臺模型有底座，樂器與手接觸，棚架桌腳結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代校園夜間親子活動、兒童身形與服裝相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "補看舞臺原尺寸：歌者頸前是單條有尖端的紅色領帶，不是三角領巾或圍巾；玩偶小領結不是人物頸巾，其餘人物無紅頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "原尺寸可見燈飾透明水彩、鉛筆線及色鉛筆紙紋；市集燈光紅紫黃粉較豐富但有水色層次，不是鮮豔扁平電繪或3D。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容景色鮮麗複雜，光彩奪目。＆比喻內容豐富，變化萬端。",
+    "syn": "五彩繽紛、五顏六色、五花八門",
+    "ant": "清一色"
+  }
+}

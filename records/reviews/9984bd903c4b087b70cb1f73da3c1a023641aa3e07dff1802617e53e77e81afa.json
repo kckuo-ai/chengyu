@@ -1,0 +1,111 @@
+{
+  "no": 1026,
+  "kind": "existing",
+  "word": "錙銖必較",
+  "path": "/workspace/chengyu/img/idioms/1026.webp",
+  "original_sha256": "68c0dfe7e1f0fda52456dda96d649fe5fd020d8690f1553688b9fd51c4b87e18",
+  "original_available": false,
+  "review_source_sha256": "ec05a5c98bbffc28f170896130d55c79ca1e83d44170ba29a58185f61c9f0673",
+  "webp_src": "img/idioms/1026.webp",
+  "webp_sha256": "ec05a5c98bbffc28f170896130d55c79ca1e83d44170ba29a58185f61c9f0673",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "咖啡店裡男孩拿放大鏡盯盤中細小點心碎屑，桌上排著零錢與收據，同行女孩攤掌勸他別再計較那一點。",
+  "issues": [
+    "text_brand_watermark: 兩張收據有明顯字碼、硬幣上有數字字母樣鑄紋，計算機按鍵與後方菜單另有文字樣記號。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "放大鏡追究微小碎屑，零錢收據強化過分計較小額小事，同伴平靜對照，符合第二義而非一般仔細觀察。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以咖啡店裡男孩拿放大鏡盯盤中細小點心碎屑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持鏡指屑、女孩攤掌托腮手五指自然，店員雙手在櫃後自然遮住，坐姿由椅承身，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "放大鏡離盤可觀察，硬幣平放桌面、咖啡杯盤與蛋糕有支撐，櫃檯透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "兩張收據有明顯字碼、硬幣上有數字字母樣鑄紋，計算機按鍵與後方菜單另有文字樣記號。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代咖啡點心店、國小便服與店員衣著相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "計較小錢。貶義。＆形容對很小的事十分計較。",
+    "syn": "斤斤計較",
+    "ant": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "no": 996,
+  "kind": "existing",
+  "word": "年高德劭",
+  "path": "/workspace/chengyu/img/idioms/996.webp",
+  "original_sha256": "61a196e3af759609845b7cd66ee5ab0e06456c7cb97a622ca68055625a2bb348",
+  "original_available": false,
+  "review_source_sha256": "9848a07fb1f7bd834e7532d440308a13b5a4d2d8b81639dfb9ddba86d782f94f",
+  "webp_src": "img/idioms/996.webp",
+  "webp_sha256": "9848a07fb1f7bd834e7532d440308a13b5a4d2d8b81639dfb9ddba86d782f94f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "白髮長者陪孩子種樹、溫和分享經驗，老師和鄰居微笑敬重地圍著，孩子拿小本記錄、蹲下幫忙培土。",
+  "issues": [
+    "no_red_neckerchief: 多名孩子頸前有紅色三角領巾，須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "高齡、親自服務種樹與耐心教導晚輩，再由鄰里敬重補強德行，年長品德好的線索可理解。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以白髮長者陪孩子種樹、溫和分享經驗為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者扶樹及攤掌五指，孩子持鏟、扶土、記錄手自然，背後拍掌正常，蹲姿與腳步有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹苗根部入土、手掌扶幹，鏟尖接土、水壺落地，地面接觸和物件結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代校園或社區植樹、制服與多代比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "多名孩子頸前有紅色三角領巾，須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指年紀大而品德好。褒義。",
+    "syn": "德高望重、齒德俱尊",
+    "ant": ""
+  }
+}

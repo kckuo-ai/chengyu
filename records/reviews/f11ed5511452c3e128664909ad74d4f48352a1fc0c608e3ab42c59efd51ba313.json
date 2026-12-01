@@ -1,0 +1,111 @@
+{
+  "no": 979,
+  "kind": "existing",
+  "word": "錦囊妙計",
+  "path": "/workspace/chengyu/img/idioms/979.webp",
+  "original_sha256": "9dcfb0b2e8159927316c5af3d851cfb199b84717e8b8489e2e82dd4a6d970bbd",
+  "original_available": false,
+  "review_source_sha256": "3452a0f60b2b496c428c911b98b551f23f8d07e1b77136e26d76f83d99f2fd23",
+  "webp_src": "img/idioms/979.webp",
+  "webp_sha256": "3452a0f60b2b496c428c911b98b551f23f8d07e1b77136e26d76f83d99f2fd23",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "志工打開繡花應急袋，裡面裝有手電筒、電池、急救包和純圖指引，居民圍著點頭欣賞，桌邊提燈亮著。",
+  "issues": [
+    "meaning: 只有袋內應急物資與一般備災指引，未見事先規劃的巧妙方法如何解決眼前危機，容易只看成防災包或錦囊字面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只有袋內應急物資與一般備災指引，未見事先規劃的巧妙方法如何解決眼前危機，容易只看成防災包或錦囊字面。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以志工打開繡花應急袋為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "開袋、托袋及居民比讚、合掌、握拳與托腮手五指自然遮擋，手臂連肩，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "袋底放桌面，物資立在袋內、手扶邊，提燈和水瓶有支撐，地圖與空白本平放。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區防災說明、志工背心與多代居民比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻預先規劃以應付意外、解決危急的有效方法。",
+    "syn": "神機妙算",
+    "ant": ""
+  }
+}

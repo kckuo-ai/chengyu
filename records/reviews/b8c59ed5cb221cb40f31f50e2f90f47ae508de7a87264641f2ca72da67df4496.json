@@ -1,0 +1,109 @@
+{
+  "no": 980,
+  "kind": "existing",
+  "word": "一目了然",
+  "path": "/workspace/chengyu/img/idioms/980.webp",
+  "original_sha256": "43cc28c1b365e7d1127f2aae4acb189107457e24ac23240e5f4edb34bb29d911",
+  "original_available": false,
+  "review_source_sha256": "19de8052f1b8b48e07778a5b3489c0db9899e38320d0ca45c789383f5f7c5c1c",
+  "webp_src": "img/idioms/980.webp",
+  "webp_sha256": "19de8052f1b8b48e07778a5b3489c0db9899e38320d0ca45c789383f5f7c5c1c",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "老師用分區純圖板介紹教室活動，閱讀、美術與運動用品對應下方收納盒，孩子一看便開心指認，地上箭頭引路。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "清楚圖示與實物一一對應，孩子立即辨識活動區與用品位置，呈現看一眼便理解，非只說明事情很容易。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以老師用分區純圖板介紹教室活動為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師攤掌五指，孩子握背帶與指物手自然，圖板三人是簡化流程圖示，未混作現場人物或多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖板固定牆面，分類盒與桌椅有支撐，地面箭頭沿實際通道延伸，物件接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小活動教室、便服與小學生比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "看一眼就完全清楚明白。",
+    "syn": "一清二楚、一覽無遺、盡收眼底、瞭若指掌",
+    "ant": "霧裡看花"
+  }
+}

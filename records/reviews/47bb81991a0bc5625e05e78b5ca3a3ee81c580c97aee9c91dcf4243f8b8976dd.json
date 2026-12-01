@@ -1,0 +1,112 @@
+{
+  "no": 997,
+  "kind": "existing",
+  "word": "守望相助",
+  "path": "/workspace/chengyu/img/idioms/997.webp",
+  "original_sha256": "b5a5237f035eb1ebecaec59170dc3a5d651764af4c3c941f833498c64032259d",
+  "original_available": false,
+  "review_source_sha256": "652c71d21a20acaf7bcecb0b7a16e3a4d1d18d5cbb925ab974fc091dbed83b86",
+  "webp_src": "img/idioms/997.webp",
+  "webp_sha256": "652c71d21a20acaf7bcecb0b7a16e3a4d1d18d5cbb925ab974fc091dbed83b86",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "風雨後鄰居攙扶長者回家、合力搬走落枝，孩子互送手電筒與食物，巡守員守在旁邊，街道仍有積水。",
+  "issues": [
+    "hands_feet_pose: 前景攙扶、遞手電筒和罐頭手五指自然；後景掃葉者手部很小，不能確認各手指數。",
+    "text_brand_watermark: 公告欄有成行文字，巡守臂章有黃色字樣，罐頭與瓶裝水標籤另有細字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "居民互相照顧、分送照明物資、清除障礙與巡守同時進行，互助共同守護社區清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以風雨後鄰居攙扶長者回家、合力搬走落枝為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景攙扶、遞手電筒和罐頭手五指自然；後景掃葉者手部很小，不能確認各手指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "枝條由兩人托起，手電筒交接確有接觸，箱底承在桌面，長者手杖著地，積水反光合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "公告欄有成行文字，巡守臂章有黃色字樣，罐頭與瓶裝水標籤另有細字。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代住宅社區與巡守、鄰里互助情境合理；紅背心不是頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容相互幫助，共同守衛、瞭望。",
+    "syn": "同舟共濟",
+    "ant": "以鄰為壑"
+  }
+}

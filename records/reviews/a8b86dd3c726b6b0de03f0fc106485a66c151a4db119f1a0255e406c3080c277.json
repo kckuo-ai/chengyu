@@ -1,0 +1,109 @@
+{
+  "no": 982,
+  "kind": "existing",
+  "word": "目光如炬",
+  "path": "/workspace/chengyu/img/idioms/982.webp",
+  "original_sha256": "48ff14cc563c792c74895c999265570e37a6c784ed20144a25484fb6dd053518",
+  "original_available": false,
+  "review_source_sha256": "57b30bd934fd2d69bc720a53ab7913d9e97170d74b8402c7ed8434c5c417b223",
+  "webp_src": "img/idioms/982.webp",
+  "webp_sha256": "57b30bd934fd2d69bc720a53ab7913d9e97170d74b8402c7ed8434c5c417b223",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "研究人員眼神專注，指向山區地形模型的斷裂風險點，同伴看著水系與地層圖讚許，遠處模型有水庫城鎮。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主角目光銳利有神符合第一義；地層水系連到山坡裂隙與下游水庫，亦有看透隱患的第二義線索。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以研究人員眼神專注為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指地形與撐桌手五指自然，同伴托腮、比讚與持板手合理，無多肢，肩臂接續正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "透明分層板角落有支柱，地形模型穩放桌面，指尖接模型，水庫與山河透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代環境研究工作室與成人衣著、山地水庫背景相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容目光有神。＆比喻見事透澈，識見遠大。褒義。",
+    "syn": "目光炯炯、炯炯有神、洞燭機先",
+    "ant": "目光如豆、鼠目寸光"
+  }
+}

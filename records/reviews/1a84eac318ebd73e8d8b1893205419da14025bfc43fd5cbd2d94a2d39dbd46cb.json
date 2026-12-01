@@ -1,0 +1,111 @@
+{
+  "no": 994,
+  "kind": "existing",
+  "word": "引人入勝",
+  "path": "/workspace/chengyu/img/idioms/994.webp",
+  "original_sha256": "0aa6264ca750c61b9c8ea9cde2b5656f6146aed5502dfd42e77935791018f227",
+  "original_available": false,
+  "review_source_sha256": "ab6a5d2ee38ef4b17648f65930d8f04234887a4cf0ba86ce76c85306e4a6354a",
+  "webp_src": "img/idioms/994.webp",
+  "webp_sha256": "ab6a5d2ee38ef4b17648f65930d8f04234887a4cf0ba86ce76c85306e4a6354a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "親子推開藤花拱門，被曲徑帶進花園，前方池塘、拱橋、涼亭與瀑布層層展開，孩子驚喜指向深處美景。",
+  "issues": [
+    "text_brand_watermark: 涼亭橫匾上有可辨漢字樣題名，須整片素面不能留模糊字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "由推門入園、視線沿路深入到美麗景物，呈現引領進入勝境，並非僅站著看一盆花。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以親子推開藤花拱門為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子推門掌五指，母親扶肩手自然，其他手被身體遮，無多手腳，腳步由畫面下緣自然裁切。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "木門與拱架有鉸接，亭柱橋腳支撐合理，池水瀑布流向與曲徑透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "涼亭橫匾上有可辨漢字樣題名，須整片素面不能留模糊字。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代園林親子遊賞、便服與孩子比例相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "引領人進入美麗玄妙的境地。",
+    "syn": "",
+    "ant": "索然無味"
+  }
+}

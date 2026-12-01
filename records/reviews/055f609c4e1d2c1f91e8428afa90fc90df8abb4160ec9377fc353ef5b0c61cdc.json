@@ -1,0 +1,111 @@
+{
+  "no": 1017,
+  "kind": "existing",
+  "word": "焦頭爛額",
+  "path": "/workspace/chengyu/img/idioms/1017.webp",
+  "original_sha256": "b0227c403c9d0a7b3df600d107159bed59d69daec6beb1f6f6652ddfa2afe82d",
+  "original_available": false,
+  "review_source_sha256": "0e64519833320f8e10e7ebfbdccff63c6c3a47ef476f9065b6641d3490e6a49d",
+  "webp_src": "img/idioms/1017.webp",
+  "webp_sha256": "0e64519833320f8e10e7ebfbdccff63c6c3a47ef476f9065b6641d3490e6a49d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "活動廚房裡負責人一邊接電話一邊看夾板，急得冒汗，鍋子大量冒蒸氣、地板潑水、同伴還搬來待處理物資。",
+  "issues": [
+    "hands_feet_pose: 主景持電話、夾板及擦地手套五指或持物自然遮擋，隔熱手套合理覆指；門外人群小手無法確認指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "多項突發工作同時壓來，主角驚慌窘迫、同伴忙著收拾，符合陷入狼狽困境的第二義，沒有真的燒傷頭額。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以活動廚房裡負責人一邊接電話一邊看夾板為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "主景持電話、夾板及擦地手套五指或持物自然遮擋，隔熱手套合理覆指；門外人群小手無法確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鍋有爐架承托、鍋蓋由雙手持，抹布接積水、箱車輪著地，水桶及器具結構正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "夾板大多是空框與單一直線，未見可讀字碼；紙張口袋只見格線，無明確文字，服裝器材無品牌水印。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區活動供餐廚房、志工圍裙和成人服裝合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "燒焦頭，灼爛額。形容救火時為火燒灼得很嚴重。＆比喻做事陷入十分狼狽窘迫的困境或犧牲慘重。",
+    "syn": "狼狽不堪",
+    "ant": ""
+  }
+}
