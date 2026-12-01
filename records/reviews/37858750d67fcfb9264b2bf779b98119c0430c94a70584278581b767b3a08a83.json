@@ -1,0 +1,105 @@
+{
+  "no": 931,
+  "kind": "existing",
+  "word": "逢場作戲",
+  "path": "/workspace/chengyu-preservation/originals/673815f45ba8d5c1c7eb5470ce87f9d7315742d8a45e2d01d9a38f0fcc2f7730.png",
+  "original_sha256": "673815f45ba8d5c1c7eb5470ce87f9d7315742d8a45e2d01d9a38f0fcc2f7730",
+  "original_available": true,
+  "review_source_sha256": "673815f45ba8d5c1c7eb5470ce87f9d7315742d8a45e2d01d9a38f0fcc2f7730",
+  "webp_src": "img/idioms/931.webp",
+  "webp_sha256": "f547141cb3cd170b3bc0b6182cd20e5d2fe1336949e15ee8b31740e030ae2600",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "聚會中男子戴紙皇冠、拿木匙逗孩子開心，大家戴動物面具大笑，小圖裡他已放下道具回去幫忙收餐盤。",
+  "issues": [
+    "hands_feet_pose: 主景放胸與握匙、拍掌持杯皆五指合理；小圖後方收拾的兩位成人手很小，不能逐一確認指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "聚會中臨時戴皇冠搞笑，稍後放回道具回到收盤日常，表現應景玩鬧而非正經演出。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以聚會中男子戴紙皇冠、拿木匙逗孩子開心為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "主景放胸與握匙、拍掌持杯皆五指合理；小圖後方收拾的兩位成人手很小，不能逐一確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "皇冠與面具戴在頭上，木匙握在掌中，收盤堆由雙手托住，氣球有繫線、餐桌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代家庭庭院聚會可成立，紙冠及動物面具是臨時遊戲道具。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻隨事應景，藉機遊戲玩耍一番，並非正經。",
+    "syn": "",
+    "ant": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "no": 960,
+  "kind": "existing",
+  "word": "大名鼎鼎",
+  "path": "/workspace/chengyu/img/idioms/960.webp",
+  "original_sha256": "93e33b45483ebd6f45f9f7f8c1730dc5c68d101ad77fe75851fe85f120ae1fcb",
+  "original_available": false,
+  "review_source_sha256": "fc64b77775c1fa1799f578a19e537d259bc5be5ae711028fd5af8bee56d8c4ad",
+  "webp_src": "img/idioms/960.webp",
+  "webp_sha256": "fc64b77775c1fa1799f578a19e537d259bc5be5ae711028fd5af8bee56d8c4ad",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "男孩在戶外科學活動展示太陽能車，老師與居民圍著拍照鼓掌，前方有人舉手機錄影，遠處還有其他展攤。",
+  "issues": [
+    "meaning: 只有一次發表受歡迎與拍照，沒有大範圍早已認識其名望的證據，易看成表演精彩或一般科展，聲望很大之義不足。",
+    "hands_feet_pose: 前景攤掌、拍掌與持相機手機手自然；遠景密集人群手部太小，無法確認每手五指。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只有一次發表受歡迎與拍照，沒有大範圍早已認識其名望的證據，易看成表演精彩或一般科展，聲望很大之義不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩在戶外科學活動展示太陽能車為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景攤掌、拍掌與持相機手機手自然；遠景密集人群手部太小，無法確認每手五指。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型車穩放圓桌，手機畫面對應現場，鏡頭持握與棚架、桌臺支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代戶外科展與親子比例、便服相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人的名氣聲望很大。",
+    "syn": "名揚四海、名滿天下、名聞遐邇、赫赫有名、舉世聞名",
+    "ant": "不見經傳、沒沒無聞、無名小卒"
+  }
+}

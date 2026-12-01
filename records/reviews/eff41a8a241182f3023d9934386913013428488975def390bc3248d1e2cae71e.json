@@ -1,0 +1,106 @@
+{
+  "no": 927,
+  "kind": "existing",
+  "word": "無孔不入",
+  "path": "/workspace/chengyu-preservation/originals/c87fedfc7e9d22ecd7b7fd6e08fe9d5f9ed84f12f4c9d9d57be8b6a0fdd52ce3.png",
+  "original_sha256": "c87fedfc7e9d22ecd7b7fd6e08fe9d5f9ed84f12f4c9d9d57be8b6a0fdd52ce3",
+  "original_available": true,
+  "review_source_sha256": "c87fedfc7e9d22ecd7b7fd6e08fe9d5f9ed84f12f4c9d9d57be8b6a0fdd52ce3",
+  "webp_src": "img/idioms/927.webp",
+  "webp_sha256": "4a0cf7f283d557ed4db1cd320bf3b3c6a7f02b96084d13f5923f8e06d91b1efd",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "女子關緊窗戶，孩子裹著毛毯指向門縫，冷風仍從通風孔與縫隙吹進，窗簾和桌上的紙張被吹動。",
+  "issues": [
+    "text_brand_watermark: 書架多本書脊有直排類字分類標記，桌上紙邊亦有細小仿字筆畫。",
+    "taiwan_context: 窗外整片厚雪、積雪小屋與室內防寒布置不像臺灣一般現代家庭場景，缺乏可辨臺灣情境，依不確定退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "冷風從窗邊、門縫與通風孔各處鑽入，可採任何空隙都鑽進去的第一義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女子關緊窗戶為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女子扶窗與抓窗框手五指自然，孩子指縫與抓毯手自然收攏，下身被毯遮，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "門窗縫、通風孔與風線相連，窗簾和紙順風動，桌椅杯子皆有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "書架多本書脊有直排類字分類標記，桌上紙邊亦有細小仿字筆畫。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "窗外整片厚雪、積雪小屋與室內防寒布置不像臺灣一般現代家庭場景，缺乏可辨臺灣情境，依不確定退回。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "任何空隙沒有不鑽進去的。＆比喻善於鑽營。貶義。",
+    "syn": "無所不至、鑽頭覓縫",
+    "ant": "天衣無縫、無隙可乘、無機可乘"
+  }
+}

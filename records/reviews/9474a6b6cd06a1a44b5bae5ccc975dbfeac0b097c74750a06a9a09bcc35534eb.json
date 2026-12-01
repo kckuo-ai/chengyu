@@ -1,0 +1,106 @@
+{
+  "no": 940,
+  "kind": "existing",
+  "word": "陽奉陰違",
+  "path": "/workspace/chengyu/img/idioms/940.webp",
+  "original_sha256": "547dd07da9c57f6d29e339736e222caead3dd0abac7f18f9900ae9ccead94ceb",
+  "original_available": false,
+  "review_source_sha256": "f2cf2559d9990a7029f01d891971b54979e6cbe532e598060b38b41aa4be23dd",
+  "webp_src": "img/idioms/940.webp",
+  "webp_sha256": "f2cf2559d9990a7029f01d891971b54979e6cbe532e598060b38b41aa4be23dd",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "男孩表面點頭把瓶子放入分類盒，另一手卻在桌下把包裝塞進紙箱，老師指著藏垃圾處，同學驚訝看著。",
+  "issues": [
+    "text_brand_watermark: 藏入箱內的包裝與桌上部分紙盒有細小品牌樣仿字；後方書脊也有類字標記。",
+    "no_red_neckerchief: 四名學生都有明顯紅色三角領巾，須全部移除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "點頭假裝配合與桌下偷丟不分類同時發生，明暗行為相反清楚，不是單純分錯桶。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩表面點頭把瓶子放入分類盒為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "放瓶手與藏垃圾手各五指或持物遮擋，教師指箱及垂拳自然，同學掩嘴手合理，無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "桌下手臂沿主角肩身延伸，垃圾碰箱口，分類盒穩放桌面，箱體和桌椅透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "藏入箱內的包裝與桌上部分紙盒有細小品牌樣仿字；後方書脊也有類字標記。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小教室與學童比例合理，但領口配件不符。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "四名學生都有明顯紅色三角領巾，須全部移除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "表面上裝著遵守奉行，暗地裡卻違反不照辦。貶義。",
+    "syn": "口是心非、言行不一、兩面三刀",
+    "ant": "心口如一、言行一致、表裡如一"
+  }
+}

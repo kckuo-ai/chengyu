@@ -1,0 +1,105 @@
+{
+  "no": 939,
+  "kind": "existing",
+  "word": "幸災樂禍",
+  "path": "/workspace/chengyu/img/idioms/939.webp",
+  "original_sha256": "61111ce91e12d2e3471c18c38fb233e61f464a7477d1d4ded1ca8cb4f072fb12",
+  "original_available": false,
+  "review_source_sha256": "b3061d1394350217505a7d5ee5615826eaaa10fc4cff872d88b803f00e4a0c09",
+  "webp_src": "img/idioms/939.webp",
+  "webp_sha256": "b3061d1394350217505a7d5ee5615826eaaa10fc4cff872d88b803f00e4a0c09",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "美術課上有人指著同學的黏土作品大笑，老師伸掌勸止，其他孩子圍著小貓雕塑繼續修整，神情平靜。",
+  "issues": [
+    "meaning: 笑者指作品但作品仍完整、製作者多微笑，未清楚交代他人不幸與受挫，可能只是玩笑或有趣造型，幸災的關鍵因果不足。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "笑者指作品但作品仍完整、製作者多微笑，未清楚交代他人不幸與受挫，可能只是玩笑或有趣造型，幸災的關鍵因果不足。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以美術課上有人指著同學的黏土作品大笑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老師停手掌五指、扶肩自然，指物、揉土、托雕塑等手指結構合理，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "黏土小貓坐在木板上，孩子手指確實碰耳及身體，筆筒杯碗有桌面承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代美術教室、圍裙和兒童身形相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指對於他人的不幸遭遇引以為樂。貶義。",
+    "syn": "",
+    "ant": "悲天憫人"
+  }
+}

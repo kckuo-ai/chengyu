@@ -1,0 +1,106 @@
+{
+  "no": 942,
+  "kind": "existing",
+  "word": "懷才不遇",
+  "path": "/workspace/chengyu/img/idioms/942.webp",
+  "original_sha256": "cb201da0eb3909451d63e15dc09fed53847c8618c7741b2537b006b24538c919",
+  "original_available": false,
+  "review_source_sha256": "a172a9d1a588638d12a335e02d3fcd904e8ea88dcb2cff78dd012146c3b386d5",
+  "webp_src": "img/idioms/942.webp",
+  "webp_sha256": "a172a9d1a588638d12a335e02d3fcd904e8ea88dcb2cff78dd012146c3b386d5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "科展裡多數人圍觀華麗發光裝置，角落男孩的精密機械乏人問津，老師扶肩鼓勵他，桌上作品仍在運作。",
+  "issues": [
+    "hands_feet_pose: 主景扶肩、攤掌及男孩放桌手正常；後方眾多學生拍掌或指物的手太小，不能逐一確認五指。",
+    "text_brand_watermark: 前景筆記本工程線條間有微小仿註記與字碼，後方展板也有文字樣細筆畫。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "有運作精密機構的孩子被冷落，眾人只看華麗裝置，才華未獲重視的落差可理解，老師個別鼓勵不等於已受重用。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科展裡多數人圍觀華麗發光裝置為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "主景扶肩、攤掌及男孩放桌手正常；後方眾多學生拍掌或指物的手太小，不能逐一確認五指。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "滾珠軌道、馬達皮帶和底架接合合理，模型由桌面承托，燈罩連支架，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景筆記本工程線條間有微小仿註記與字碼，後方展板也有文字樣細筆畫。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小科展、制服與年齡比例相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "懷有才能卻際遇不佳，不受重用。",
+    "syn": "生不逢時、英雄無用武之地",
+    "ant": "人盡其才"
+  }
+}

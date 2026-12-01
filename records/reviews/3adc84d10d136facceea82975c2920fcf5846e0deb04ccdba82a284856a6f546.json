@@ -1,0 +1,103 @@
+{
+  "no": 936,
+  "kind": "existing",
+  "word": "集腋成裘",
+  "path": "/workspace/chengyu/img/idioms/936.webp",
+  "original_sha256": "e3af446ebdc8b65f46a15e88735c73551c815dde362a56c215c8244021330abd",
+  "original_available": false,
+  "review_source_sha256": "3cc9ca2d29b15eb4ddc4566526b2a70883d77513d864931201d48d4e7eb8b726",
+  "webp_src": "img/idioms/936.webp",
+  "webp_sha256": "3cc9ca2d29b15eb4ddc4566526b2a70883d77513d864931201d48d4e7eb8b726",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "手作教室裡，老師把許多小碎布縫成一件保暖外套，桌上籃中還有零碎布片，孩子圍著欣賞摸看成品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小碎布籃與整件拼布外套對應，每一小片縫合成可用大衣，積少成多的比喻可理解，不只畫狐狸腋毛。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以手作教室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "縫針、扶布、觸衣與托腮手各五指或自然遮擋，衣模不是人物，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "外套由衣模與立柱支撐，針線接觸口袋邊，剪刀刀柄結構正常，籃盒放桌上。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代臺灣手作教室、老師圍裙和國小孩子便服可成立。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻積少成多。",
+    "syn": "眾志成城、聚沙成塔、積土成山、積少成多",
+    "ant": "杯水車薪、獨木難支"
+  }
+}

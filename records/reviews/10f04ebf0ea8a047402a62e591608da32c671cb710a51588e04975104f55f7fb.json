@@ -1,0 +1,106 @@
+{
+  "no": 954,
+  "kind": "existing",
+  "word": "揚眉吐氣",
+  "path": "/workspace/chengyu/img/idioms/954.webp",
+  "original_sha256": "4edb919326fd95d2227aab3b8e7d4423fd561ca3555c46126b4d5d203f7aae1d",
+  "original_available": false,
+  "review_source_sha256": "ac434b97ef3ce3d4b94bf68c145e87341cdf0633ee7df4539823986cdf651332",
+  "webp_src": "img/idioms/954.webp",
+  "webp_sha256": "ac434b97ef3ce3d4b94bf68c145e87341cdf0633ee7df4539823986cdf651332",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "女孩張開雙臂仰頭暢笑，身前機器車亮起燈，同伴握拳鼓掌、搭肩祝賀，工作桌上放著零件與設計圖。",
+  "issues": [
+    "meaning: 只見機器完成後慶祝，沒有先前長期受壓或困頓的線索，可能一般喜悅得意，缺少擺脫壓抑的轉折。",
+    "text_brand_watermark: 前景與牆上工程圖有微小尺寸字碼，機械板上亦有仿電路標籤筆畫。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只見機器完成後慶祝，沒有先前長期受壓或困頓的線索，可能一般喜悅得意，缺少擺脫壓抑的轉折。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩張開雙臂仰頭暢笑為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角兩掌各五指，同伴握拳拍掌和搭肩手自然，肩臂連接完整，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "機械臂與底盤輪子有結構連接，車輪落桌面，筆電與工具有承托，未見不合理浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景與牆上工程圖有微小尺寸字碼，機械板上亦有仿電路標籤筆畫。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代創客教室與國小身形、便服相容。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容擺脫長期壓抑後的暢快神情。",
+    "syn": "出人頭地",
+    "ant": "垂頭喪氣"
+  }
+}

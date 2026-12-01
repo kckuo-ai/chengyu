@@ -1,0 +1,105 @@
+{
+  "no": 929,
+  "kind": "existing",
+  "word": "貪小失大",
+  "path": "/workspace/chengyu-preservation/originals/e16d3909769f33b21643fd4da28c170b97b71d2366883ac074e14a6e39660d50.png",
+  "original_sha256": "e16d3909769f33b21643fd4da28c170b97b71d2366883ac074e14a6e39660d50",
+  "original_available": true,
+  "review_source_sha256": "e16d3909769f33b21643fd4da28c170b97b71d2366883ac074e14a6e39660d50",
+  "webp_src": "img/idioms/929.webp",
+  "webp_sha256": "26097479cb54da53f2eaa5c9759766e3403ff17712d651642551f214f66ea57e",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "男子彎腰撿地上的小硬幣，另一手的菜籃卻傾斜，水果與雞蛋大量摔落破損，旁邊孩子驚訝伸手提醒。",
+  "issues": [
+    "taiwan_context: 石板街、歐式連排屋與男子復古背心翹鬍子、孩子吊帶帽裝，未呈現臺灣現代場景，依不確定退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "為撿一枚小錢而傾倒整籃昂貴食物，眼神仍貪喜，所得微小與重大損失因果明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男子彎腰撿地上的小硬幣為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "成人持籃及捏錢、孩子指地攤掌各五指自然，蹲跨雙腳落地，沒有多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜籃斜口與食物落下路徑一致，雞蛋破殼在地，提把接觸握掌，硬幣圓圈並非文字。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "石板街、歐式連排屋與男子復古背心翹鬍子、孩子吊帶帽裝，未呈現臺灣現代場景，依不確定退回。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "因貪圖小利而造成重大損失。",
+    "syn": "明珠彈雀、剖腹藏珠、惜指失掌、得不償失",
+    "ant": "亡羊得牛"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "no": 917,
+  "kind": "existing",
+  "word": "歌功頌德",
+  "path": "/workspace/chengyu-preservation/originals/0b526fd15bef7baf3c66b432bcacb17e1d4639828abae6330a9ff39900783cac.png",
+  "original_sha256": "0b526fd15bef7baf3c66b432bcacb17e1d4639828abae6330a9ff39900783cac",
+  "original_available": true,
+  "review_source_sha256": "0b526fd15bef7baf3c66b432bcacb17e1d4639828abae6330a9ff39900783cac",
+  "webp_src": "img/idioms/917.webp",
+  "webp_sha256": "c6e88b352b3000fbd1d3a3f0172131bf6c9e4c25f0170e4eeb14e4889f49fc1f",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "居民圍著長者唱歌鼓掌，女孩送上花束，後方圖畫展示他送食物給鄰居、修理遊具等幫助社區的往事。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "送物資與修遊具的具體功德對應居民歌唱表揚、獻花致謝，清楚歌頌其功績恩德。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以居民圍著長者唱歌鼓掌為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景歌者張掌、拍掌與長者放胸放膝手各五指或自然相遮，回想交籃與修理持物合理，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花束由女孩托握，長者由椅承重，修理工具碰遊具、菜籃由雙方承托，示意圖與現場分開。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代臺灣社區表揚活動、長者兒童衣著與比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "歌頌功績和恩德。",
+    "syn": "",
+    "ant": "怨聲載道"
+  }
+}

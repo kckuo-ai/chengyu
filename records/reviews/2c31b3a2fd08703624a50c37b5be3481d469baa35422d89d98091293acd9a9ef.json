@@ -1,0 +1,105 @@
+{
+  "no": 956,
+  "kind": "existing",
+  "word": "起死回生",
+  "path": "/workspace/chengyu/img/idioms/956.webp",
+  "original_sha256": "a47ddd43f8ea370de2f760c803e1703a69119f3803969abfe8d1c96cb77816b8",
+  "original_available": false,
+  "review_source_sha256": "92dc2c32179e5475672b27c2b369b3c997e8b8ef46b4182f303f950a09953b77",
+  "webp_src": "img/idioms/956.webp",
+  "webp_sha256": "92dc2c32179e5475672b27c2b369b3c997e8b8ef46b4182f303f950a09953b77",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "植物照護室裡，護理人員和孩子欣喜查看重新長葉的盆栽，旁邊夾板留著枯萎照片，窗外菜園也恢復生機。",
+  "issues": [
+    "text_brand_watermark: 後方兩個按壓瓶標籤有細小仿字與數碼，須全素面無標籤。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原先枯萎盆栽與現在同盆茂盛對照，後方荒園轉繁茂補強無望局面恢復的第二義，非只是植物一直健康。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以植物照護室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托盆、輕碰葉片與孩子握拳手指五指自然遮擋，雙臂連肩，身體下方桌遮，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "同盆植株前後一致，盆底落托盤，護理手觸葉及扶盆，燈架與桌面設備支撐正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "後方兩個按壓瓶標籤有細小仿字與數碼，須全素面無標籤。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代植物照護教育可成立，醫療打扮是擬作植物急救的教學場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "使瀕死的人復生。＆比喻毫無希望的情勢扭轉過來。",
+    "syn": "手到病除、死而復生、妙手回春、著手成春、妙手回春、救亡圖存",
+    "ant": "一命嗚呼、回天乏術、回天無力、回天乏術、回天無力"
+  }
+}

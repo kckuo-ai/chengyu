@@ -1,0 +1,103 @@
+{
+  "no": 968,
+  "kind": "existing",
+  "word": "風雨飄搖",
+  "path": "/workspace/chengyu/img/idioms/968.webp",
+  "original_sha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f",
+  "original_available": false,
+  "review_source_sha256": "252036c28489eef89925aacc364b57a8c8a186d100d6ddb24b761ff95ecc8c0f",
+  "webp_src": "img/idioms/968.webp",
+  "webp_sha256": "252036c28489eef89925aacc364b57a8c8a186d100d6ddb24b761ff95ecc8c0f",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "暴雨強風吹得帳棚搖晃，孩子與居民把繩索綁緊重物，救援人員在活動中心門口堆沙包，屋內忙著收物資。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "棚布和樹木受狂風雨吹打搖晃明確，採教育部第一義，不必另畫時局動盪；不能因使用實際風雨便否決。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以暴雨強風吹得帳棚搖晃為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子綁繩兩手五指自然，成人拉繩與救援者手套正常，室內搬箱手由箱自然遮住，跪立腳步有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩確實繫棚柱與混凝土重塊，沙包交錯堆放擋水，雨風方向一致，地面積水與反光合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣沿海颱風、活動中心和救災人員衣著比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "受風雨的吹打而搖晃。＆比喻時局動蕩不安，極不穩定。",
+    "syn": "杌隉不安",
+    "ant": "安如磐石、四海昇平、國泰民安"
+  }
+}

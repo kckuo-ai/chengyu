@@ -1,0 +1,105 @@
+{
+  "no": 953,
+  "kind": "existing",
+  "word": "義憤填膺",
+  "path": "/workspace/chengyu/img/idioms/953.webp",
+  "original_sha256": "c23911a1253f598a84550e49841fcd9a7b5bc514bcdd9e32f1ed1bd6b6c3df25",
+  "original_available": false,
+  "review_source_sha256": "57c84fd0a54610a389ef788530b33248a30e551e4302ae10d7831a3c3e0aa616",
+  "webp_src": "img/idioms/953.webp",
+  "webp_sha256": "57c84fd0a54610a389ef788530b33248a30e551e4302ae10d7831a3c3e0aa616",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "老師和孩子看到河岸垃圾污染、塑膠袋纏住水鳥，皺眉握拳表達憤怒，手邊已備好夾子、手套和垃圾袋。",
+  "issues": [
+    "taiwan_context: 背景為連排歐式尖頂小屋與石拱河橋，主景沒有可辨臺灣現代地景，整體更像歐洲河畔，依不確定退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "無辜水鳥受污染所害與師生憤怒、準備清理相連，因公共正義而憤慨明確，不是個人得失生氣。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以老師和孩子看到河岸垃圾污染、塑膠袋纏住水鳥為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指河、握拳、拿夾及提袋手各五指或手套自然遮擋，老師扶肩手合理，蹲跪支撐正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水鳥站岩石、袋掛翼邊，塑膠漂水與岸石透視合理，夾子及工具桶有接觸支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "背景為連排歐式尖頂小屋與石拱河橋，主景沒有可辨臺灣現代地景，整體更像歐洲河畔，依不確定退回。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指胸中充滿因正義而激起的憤怒。",
+    "syn": "",
+    "ant": ""
+  }
+}

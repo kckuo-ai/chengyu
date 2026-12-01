@@ -1,0 +1,106 @@
+{
+  "no": 937,
+  "kind": "existing",
+  "word": "羊質虎皮",
+  "path": "/workspace/chengyu/img/idioms/937.webp",
+  "original_sha256": "360786d297a5a693b8b560dcdab72d01e67a128f96e0facae69a9fbd3a95b7f7",
+  "original_available": false,
+  "review_source_sha256": "04bd176271bd38b092f5338ef537c76c41b1a1aee7ea2332127a1699ccce25fb",
+  "webp_src": "img/idioms/937.webp",
+  "webp_sha256": "04bd176271bd38b092f5338ef537c76c41b1a1aee7ea2332127a1699ccce25fb",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "科展桌上華麗寶箱打開後空無一物，旁邊普通紙板機械卻能吊起重物，老師和孩子比較外觀與實際功能。",
+  "issues": [
+    "hands_feet_pose: 前景攤掌、握搖柄及托腮手五指自然；後方科展小人物手太小模糊，無法確認指數。",
+    "meaning: 華麗外殼內空、簡陋機器卻真能運作的對照，能表達虛有其表，並非只畫披虎皮的羊。 另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "華麗外殼內空、簡陋機器卻真能運作的對照，能表達虛有其表，並非只畫披虎皮的羊。 另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科展桌上華麗寶箱打開後空無一物為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景攤掌、握搖柄及托腮手五指自然；後方科展小人物手太小模糊，無法確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "吊桶繩繫橫桿、搖柄接轉軸，框架底座支撐正常；裝飾箱有鉸鏈門片，兩箱都承在桌上。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小科展可成立；左男孩小紅蝴蝶結是禮服配件，不是領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "左側是小型紅色領結，並無覆肩三角頸巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻虛有其表。貶義。",
+    "syn": "外強中乾、虛有其表、魚質龍文、繡花枕頭",
+    "ant": "名副其實、金相玉質"
+  }
+}

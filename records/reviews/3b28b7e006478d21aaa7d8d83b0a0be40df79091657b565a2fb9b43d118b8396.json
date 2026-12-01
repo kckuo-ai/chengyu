@@ -1,0 +1,105 @@
+{
+  "no": 930,
+  "kind": "existing",
+  "word": "單刀直入",
+  "path": "/workspace/chengyu-preservation/originals/beac3f5b84fce92aed00463e59edf4bc7ec61132d7f9b002338723aeec9ee383.png",
+  "original_sha256": "beac3f5b84fce92aed00463e59edf4bc7ec61132d7f9b002338723aeec9ee383",
+  "original_available": true,
+  "review_source_sha256": "beac3f5b84fce92aed00463e59edf4bc7ec61132d7f9b002338723aeec9ee383",
+  "webp_src": "img/idioms/930.webp",
+  "webp_sha256": "f2086f0226f87706aba21d59c7622c788b020ea7fadad0d661aa74df2182ae15",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "社區居民圍桌討論，女子直接指向大照片裡斷裂的橋面缺口，桌上放著斷木，其他人帶著工具專注聆聽。",
+  "issues": [
+    "meaning: 指針直指斷裂問題核心，聽者專注並備妥修理工具，有直切問題的線索，但單張也可能只是一般工程介紹，沒有不繞圈子或省略枝節的明確對照，語意拿不準退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "指針直指斷裂問題核心，聽者專注並備妥修理工具，有直切問題的線索，但單張也可能只是一般工程介紹，沒有不繞圈子或省略枝節的明確對照，語意拿不準退回。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以社區居民圍桌討論為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女子指圖和撐桌五指，長者托腮及青年握工具自然遮擋，女孩手被身體與桌沿遮住，無增生肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片破橋與實物斷木相應，杯壺桌椅穩放，工具握柄接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區討論與成人便服、孩子頭巾合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻直截了當，不繞圈子。",
+    "syn": "直截了當、開門見山",
+    "ant": "拐彎抹角"
+  }
+}
