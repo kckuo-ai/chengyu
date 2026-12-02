@@ -1,0 +1,67 @@
+{
+  "no": 7,
+  "kind": "regenerate",
+  "word": "水落石出",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/7.png",
+  "original_sha256": "01045516f73bac179394119168e5c59a316c6c71d858e0d3fd6bcb6978b80954",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "男孩站在破花盆旁哭泣，女孩蹲著沿泥爪印指向腳凳，老師再指向窗台上叼葉的貓，足跡一路連起事件線索。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "破盆、連續泥爪印、可踩腳凳與叼葉貓相接，師生沿線查明真正原因，符合真相經查證明白。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：男孩站在破花盆旁哭泣；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩掌各五指，女孩指地及扶膝手、教師指貓和扶台手接肩腕自然，站蹲腳底支撐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "爪印由地面經實體腳凳上窗台，不沿垂直光滑櫃門；盆碎片土團落地，凳腳與貓爪均有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣式國小制服、校舍窗景與教室環境，兒童年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "aa6ea79cf4e21cdf2bc6584ccea974c73df79a029782718a135e1d9008ab0660",
+  "previous_review_archive_path": "records/reviews/68bd27d2c0e13e292d2b338e04f7878789903986accda58d23bbe88a3b5e1016.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻事情經過澄清而後真相大白。",
+    "syn": "水清石見、真相大白",
+    "ant": ""
+  },
+  "webp_src": "img/idioms/7-01045516f73b.webp",
+  "webp_sha256": "ee2d75c05ec5b73ad05032b461c7af8434cbab34f87f7b6a72d6251b3d0fb288"
+}

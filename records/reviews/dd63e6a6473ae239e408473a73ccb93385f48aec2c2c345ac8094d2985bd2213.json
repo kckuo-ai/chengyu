@@ -1,0 +1,67 @@
+{
+  "no": 576,
+  "kind": "regenerate",
+  "word": "渾渾噩噩",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/576.png",
+  "original_sha256": "2dbdde61aa98d3f869cad94597e33b0298bc888fb95307152e79bb65b4ee3803",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "男孩拿著單隻拖鞋茫然站在凌亂客廳，衣服散放、盆栽枯掉，模型結著蛛網；夜晚小景他仍抱膝望天發呆。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "日夜都無所投入，生活物品長期擱置、植物枯萎與茫然眼神，糊塗無目標而非短暫休息可辨。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：男孩拿著單隻拖鞋茫然站在凌亂客廳；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握拖鞋與垂手指節自然，夜景兩手落膝接腕，兩臂接肩、兩腿襪腳承地，沒有多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拖鞋由手握住鞋後緣、模型有支架且蛛網連櫃面，衣籃盆底沙發均承地，夜景不是額外真人。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "所有收納櫃無標記，模型沒有機號字母，衣服鞋物無文字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例男孩素色連帽衣長褲與台灣現代住宅窗景合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "d074ff3f2f41c69957794cd064a68b9e5df649ad55ce69399f14b905c56aac9f",
+  "previous_review_archive_path": "records/reviews/99fb66c7af728f02625896c7fe66250a5fa6c8ac10b4c25b9d95524d85cd0b28.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容渾樸無知。＆形容糊裡糊塗，茫無目的。",
+    "syn": "懵懵懂懂、迷迷糊糊、混混沌沌",
+    "ant": "耳聰目明、百伶百俐"
+  },
+  "webp_src": "img/idioms/576-2dbdde61aa98.webp",
+  "webp_sha256": "5957592f331f467810adbc980c6298d8094c49361a66ce5d4fb73bfed02d6034"
+}

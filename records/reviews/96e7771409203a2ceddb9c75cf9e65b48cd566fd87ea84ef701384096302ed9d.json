@@ -1,0 +1,67 @@
+{
+  "no": 149,
+  "kind": "regenerate",
+  "word": "笑裡藏刀",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/149.png",
+  "original_sha256": "dae2a17b466d7978d0cc91efe82136e945ce7029292e49a04b243fb134163d3f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "女孩笑著向男孩伸手招呼，另一手在身後抓著木凳，男孩微笑站著，老師在兩人後方皺眉伸掌示意停止。",
+  "issues": [
+    "meaning: 女孩拿凳與招呼也可能是邀人坐下，凳子在她身後，未在男孩必經路線，缺乏暗中害人的清楚安排；善意表情與惡意因果不足。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "女孩拿凳與招呼也可能是邀人坐下，凳子在她身後，未在男孩必經路線，缺乏暗中害人的清楚安排；善意表情與惡意因果不足。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：女孩笑著向男孩伸手招呼；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師伸掌五指、女孩招呼掌及抓凳手正常，男孩垂手指節可辨，三人肩臂接續、雙腳有地面支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "凳腳落地，女孩手指抓邊接觸合理，走廊柱窗與人物透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小走廊、國小比例孩子與現代便服教師合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "cd8271aba3251920d235575cb0acb91cd374e956017db291be44216b593810d7",
+  "previous_review_archive_path": "records/reviews/b8f43a5c90005c6656f9d0167d103f636c45bc068acfddbbf54eb8d2cd61ae84.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻人外貌和善可親，內心卻陰險狠毒。貶義。",
+    "syn": "口蜜腹劍、佛口蛇心、笑面夜叉、綿裡藏針",
+    "ant": "心口如一"
+  }
+}

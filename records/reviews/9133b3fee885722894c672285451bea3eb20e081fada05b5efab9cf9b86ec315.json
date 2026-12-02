@@ -1,0 +1,67 @@
+{
+  "no": 517,
+  "kind": "regenerate",
+  "word": "一日三秋",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/517.png",
+  "original_sha256": "072dd163fa2d7706bfba618514ca0a2b91fbee4f130cab4b29d9608efe7034f7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "男孩從早晨抱著玩偶守在窗邊，到中午捧著奶奶合照，再到傍晚趴在窗台，飯菜放著未動，回想裡兩人緊緊相擁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "早中晚持續凝望空巷，奶奶僅在照片回想出現，飯菜未動，明確離別後思念等待，而非揮別當下的不捨。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：男孩從早晨抱著玩偶守在窗邊；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱玩偶、握框與趴窗兩手接臂自然，指節合理遮擋；回想只肩部以上不露微小掌，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片由雙手扶邊，手肘落窗台，飯碗魚盤與杯子均有桌面支撐，天色變化與窗景一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣紅磚巷、電線桿黃黑護帶、國小制服男孩與家居情境清楚。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "f04820d0400c0d82d685ce6cd8595a6f31a53645c4101900671bd477123d3735",
+  "previous_review_archive_path": "records/reviews/5daa5e6d6fdd3c0d3955d6d9a25e82fc873a01624d142677907f1c95f216342a.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻思念心切。",
+    "syn": "",
+    "ant": ""
+  },
+  "webp_src": "img/idioms/517-072dd163fa2d.webp",
+  "webp_sha256": "74a3a76bb4ca0ffe519d4b6bbfff9ed32b49219642fb5cc2ccdbf71394594620"
+}

@@ -1,0 +1,67 @@
+{
+  "no": 564,
+  "kind": "regenerate",
+  "word": "出神入化",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/564.png",
+  "original_sha256": "584be06dc29079388e9ab89d9569e66548f8e1393aed10681336ae87b6230905",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "舞蹈教室裡女子先以單腳站立收臂，再轉為伸臂後抬腿的平衡姿勢，兩名學員在旁驚喜觀看，木地板映著柔光。",
+  "issues": [
+    "meaning: 兩個一般舞姿與學員欣賞只能看出會跳舞，沒有高難度控制、精準連續動作或足以辨識至高技藝的具體證據，容易讀成普通舞蹈示範。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "兩個一般舞姿與學員欣賞只能看出會跳舞，沒有高難度控制、精準連續動作或足以辨識至高技藝的具體證據，容易讀成普通舞蹈示範。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：舞蹈教室裡女子先以單腳站立收臂；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "舞者雙臂接肩，胸前與伸展雙手五指結構合理，單腿支撐與後抬腿自然，兩學員手在畫框外未當缺肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "舞鞋接木地面且重心在支撐腳，背面小鏡僅映頭後部不穿接身體，櫃窗及光影透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "成人舞者及學員穿現代練舞便服，台灣可見舞蹈教室環境合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "b4affa12c4711c4310c6fdecf698b2d8daec7ac011e6c23a38cb95cd1e2380e7",
+  "previous_review_archive_path": "records/reviews/f06c67fc600ef6a082a8c01d81cd3da79bfda762955ceadc606cbf255881e47e.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容文藝、技藝、工藝等之技巧達到至高絕妙的境界。褒義。",
+    "syn": "玄妙入神、巧奪天工、鬼斧神工、登峰造極、爐火純青",
+    "ant": "平淡無奇、出乖露醜"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "no": 562,
+  "kind": "regenerate",
+  "word": "兵連禍結",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/562.png",
+  "original_sha256": "133a73f1af2cbc4c3d5af0269f176b626db6fedb93088d5512e1e19e4eb133ac",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "老師帶兩名孩子看三幅連續圖，從破損冒煙的住屋，到一家人逃難，再到帳篷後方又起火，人物表情越來越憂愁。",
+  "issues": [
+    "meaning: 連續災難與逃難可見，但沒有軍隊、戰鬥或戰火特徵，可能是地震後火災；戰爭持續造成禍患的關鍵原因不能確認。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "連續災難與逃難可見，但沒有軍隊、戰鬥或戰火特徵，可能是地震後火災；戰爭持續造成禍患的關鍵原因不能確認。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：老師帶兩名孩子看三幅連續圖；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師指圖與扶欄手正常，孩子握欄彎指有遮擋，圖內人物均肩部以上不露微小手；主景站姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "欄杆支柱承地，連圖固定牆面，破屋瓦礫與帳篷有支撐，非漂浮物件。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣學校和平展與國小制服師生合理；災難內容以展圖呈現且無血腥。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "021b5bc20ba7f9aeb2e572aa213d92c95484221d4b93215caa41f6a02d8d64ab",
+  "previous_review_archive_path": "records/reviews/af59d0494e738fb5eac02216dc7ddaecdc8720f39a06dfc0789902aca2337eaa.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "戰爭持續不斷，災禍接連而來。",
+    "syn": "兵荒馬亂、兵馬倥傯",
+    "ant": "天下太平、太平盛世、安居樂業、國泰民安"
+  }
+}

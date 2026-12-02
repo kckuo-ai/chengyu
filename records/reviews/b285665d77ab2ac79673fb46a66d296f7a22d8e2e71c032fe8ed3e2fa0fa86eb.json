@@ -1,0 +1,67 @@
+{
+  "no": 573,
+  "kind": "regenerate",
+  "word": "普天同慶",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/573.png",
+  "original_sha256": "7e188fb08d8617af56694cdde47aa0ba77da1e868700518a3166840f02018768",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "老師與兩個孩子看著修好的公園長椅照片歡呼，牆上兩台螢幕連著不同城市的孩子，各自也展示同一長椅的照片。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "現場與不同城市的人因同一成果圖而同時歡慶，透過跨地連線表現各地共同慶祝，不只一家人自樂。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：老師與兩個孩子看著修好的公園長椅照片歡呼；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師高舉兩掌各五指、兩孩子拍掌指節正常；螢幕人像只露肩上而無微小手，主景肩臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片放畫架、螢幕固定牆面，長椅圖像和各地畫面以螢幕邊框區隔，桌椅支撐自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小制服孩子與教師、台北及另一台灣城市地標，現代台灣校園交流合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "d498075d2b0839540e36de8387f0eb4abc54dcb3fb93aa2d372eb0ba33aff195",
+  "previous_review_archive_path": "records/reviews/f6c8e7b623976b178438f08e26334f060f2d2fbb144080000fd5d880df8b27eb.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "全天下的人共同慶祝。",
+    "syn": "率土同慶",
+    "ant": "怨聲載道"
+  },
+  "webp_src": "img/idioms/573-7e188fb08d86.webp",
+  "webp_sha256": "3535b45ab662f4e9ae6e7f9c03664cc7301150ac4a50cba4ff528212fc2fbe0d"
+}

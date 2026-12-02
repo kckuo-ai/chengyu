@@ -1,0 +1,67 @@
+{
+  "no": 6,
+  "kind": "regenerate",
+  "word": "朝三暮四",
+  "path": "/workspace/idiom-review/batch-38-final-group-01-redraw-30/extracted/batch-38/6.png",
+  "original_sha256": "db3c28b1346b1b7c2960833fdb29bb1d7a074c653709cd6c1ce406badc8e547f",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "batch-38-final-group-01-redraw-30",
+  "alt": "男孩先抱足球向老師選活動，接著改拿畫筆，最後又提起琴盒；前兩樣器材被放在椅上，老師收回圖卡托腮嘆氣。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三幕同一男孩由足球改畫畫再換琴，前項被放棄、老師反覆收回卡片，心意反覆而非循序學習可辨。 已核對MOE釋義、近義與反義，並實看103張既有候選、6張放大圖及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：男孩先抱足球向老師選活動；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱球五指分開，握畫筆與調色盤自然，提琴盒兩拳各接腕；教師抓卡和托頰手指無增缺，桌後下肢遮擋合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "足球及畫具留在椅面，琴盒由雙手提把承重，卡片落桌且轉換順序一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小比例男孩、便服教師與台灣式教室，衣領皆素淨。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "d83eb43286830e3b9d1f789bbf1b7164183a7c7795a5f1d000a633d9e13321bb",
+  "previous_review_archive_path": "records/reviews/52625389f3d8161e17825f5a21f083e4eccf6e111b81e5bc2656a82892170b48.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 103,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻心意不定、反覆無常。貶義。",
+    "syn": "反覆無常、出爾反爾、朝秦暮楚",
+    "ant": "一心一意、始終不渝、始終如一、堅定不移"
+  },
+  "webp_src": "img/idioms/6-db3c28b1346b.webp",
+  "webp_sha256": "6ec72ddb43d62602ae7a876f035fbe6a7dfae5d972864c244d4b89a48923cb16"
+}
