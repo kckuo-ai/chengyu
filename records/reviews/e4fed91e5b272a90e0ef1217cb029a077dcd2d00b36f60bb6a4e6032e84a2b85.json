@@ -1,0 +1,67 @@
+{
+  "no": 670,
+  "kind": "regenerate",
+  "word": "落花流水",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/670.png",
+  "original_sha256": "bebd4b3308ca50b417dca4ee8b030f17b7ed9b6bfe642869a9ced2a3037185d8",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "校園球場比賽結束，綠衣孩子坐倒或垂頭，帽子和水瓶散在腳邊；老師蹲下安慰，遠處藍衣隊伍正舉手開心慶祝。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "綠隊垂頭散坐、球具散落，與藍隊慶祝對照，呈現比賽慘敗後零落的景象，並非只畫水與花。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：校園球場比賽結束；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景撐地女孩雙腿前伸，男孩抱膝及扶頭，教師蹲姿手搭肩，後景孩子兩臂舉拳拍掌皆連接自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水瓶、帽子與球有地面接觸；撐地手掌支承身體，無漂浮道具。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小球場、素面綠藍運動服與兒童比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "01d89556c4b6ed1acba0430d52d658fa84b82b8e4cdb9cb076f3941a0289e828",
+  "previous_review_archive_path": "records/reviews/e8c1a6fcd008397370447431fb58066cf0570732e393e235c30f97a34aef715d.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容暮春殘敗的景象。＆形容零落殘敗，雜亂的景象。",
+    "syn": "水流花謝、一敗塗地、七零八落、土崩瓦解、潰不成軍",
+    "ant": ""
+  },
+  "webp_src": "img/idioms/670-bebd4b3308ca.webp",
+  "webp_sha256": "f6066d898dcd66d8f6e2e72a76988fdf8da075af78ba5371f8ea2b422cad7c1f"
+}

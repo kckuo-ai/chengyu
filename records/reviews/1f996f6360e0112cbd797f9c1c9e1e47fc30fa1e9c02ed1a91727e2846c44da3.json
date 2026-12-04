@@ -1,0 +1,68 @@
+{
+  "no": 652,
+  "kind": "regenerate",
+  "word": "言過其實",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/652.png",
+  "original_sha256": "39d2bdd3746805b71893dc9bbde9714c3655d1aa21bfbff482ddfd113186cad3",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "教室裡，男孩得意地談論小風車能拉動大堆書本，同學卻指著桌上的小車與電扇核對，女孩在旁托腮聽著他的說法。",
+  "issues": [
+    "text_brand_watermark: 教室後方展示海報有密集仿文字行列。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "此版本的主要前後對照可見，但仍因另列的字樣或肢體問題不能通過。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：教室裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "已實看此版本所有原尺寸區塊；持物、托腮、站坐等手臂接肩與腿腳無明確增生；部分指頭由持物或身體遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "實看此版本桌面、地面、圖板及所持物的接觸與支撐，未見明確漂浮或穿透；語意問題另列。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "教室後方展示海報有密集仿文字行列。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣國小教室、白色上衣藍短褲裙與兒童比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "af55746a2cc439b9471bcf2522c5f7098713ed38c9987d4f456918d603023ddf",
+  "previous_review_archive_path": "records/reviews/c45b369678c1fd22783db6d6e96e23cbf764281858b107ac2991c9fcb09ab7af.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "指言辭虛妄誇大，與事實不相符。",
+    "syn": "誇大其詞、過甚其詞、誇誇其談",
+    "ant": "持平之論、言必有據"
+  },
+  "candidate": "652"
+}

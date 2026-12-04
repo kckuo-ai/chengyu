@@ -1,0 +1,68 @@
+{
+  "no": 656,
+  "kind": "regenerate",
+  "word": "來龍去脈",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/656.png",
+  "original_sha256": "57011b3aafbc8c1d3259735628e9fed1e41bb2761756d1935c6174ccf7ed6a67",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "女孩在自然教室向老師解釋盆栽枯萎的經過，上方依序畫出搬進盆栽、放在日照窗邊、離開教室與葉片逐漸乾枯的情形。",
+  "issues": [
+    "meaning: 四幅圖只見盆栽在陽光下逐漸枯萎，未畫誰把它移至窗邊、離開不照顧的起因，事情首尾仍不完整。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "四幅圖只見盆栽在陽光下逐漸枯萎，未畫誰把它移至窗邊、離開不照顧的起因，事情首尾仍不完整。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：女孩在自然教室向老師解釋盆栽枯萎的經過；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "已實看此版本所有原尺寸區塊；持物、托腮、站坐等手臂接肩與腿腳無明確增生；部分指頭由持物或身體遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "實看此版本桌面、地面、圖板及所持物的接觸與支撐，未見明確漂浮或穿透；語意問題另列。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室的實驗桌、顯微鏡與普通制服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "a8553fbcda939b31220169c4479508ea69c09defee0e2812ef2c479ba2ee15a7",
+  "previous_review_archive_path": "records/reviews/c85e8dea71bfe41e0265f2e3b94637f434c71cca4d4427c123fc5be0cabd0f88.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "堪輿家用以形容山脈河流走向的術語。＆比喻事情的首尾始末。",
+    "syn": "前因後果、原始要終",
+    "ant": ""
+  },
+  "candidate": "656"
+}

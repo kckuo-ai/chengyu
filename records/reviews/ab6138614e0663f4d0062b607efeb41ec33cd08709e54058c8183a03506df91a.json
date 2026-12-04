@@ -1,0 +1,68 @@
+{
+  "no": 679,
+  "kind": "regenerate",
+  "word": "海底撈針",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/679.png",
+  "original_sha256": "d1797a14b1e1c56701d1d6c7ab75fed972484e03f52bcc4b762268a227de1fb2",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "夕陽照進教室，兩個孩子面對一排排裝滿小零件的大箱子苦苦尋找；女孩拿著目標零件的照片扶額，男孩捧著零件嘆氣。",
+  "issues": [
+    "meaning: 男孩手持的彎管與前方目標托盤彎管形貌一致，容易看成已找到目標，削弱難以找到的關鍵。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "男孩手持的彎管與前方目標托盤彎管形貌一致，容易看成已找到目標，削弱難以找到的關鍵。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：夕陽照進教室；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "已實看此版本所有原尺寸區塊；持物、托腮、站坐等手臂接肩與腿腳無明確增生；部分指頭由持物或身體遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "實看此版本桌面、地面、圖板及所持物的接觸與支撐，未見明確漂浮或穿透；語意問題另列。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園教室的整理活動，國小白衣藍領與兒童身形。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "3b5bb5ab0d4acbf6943c16944207c3e2cc3351b13fc0cca6dc86c812f5ec4fd2",
+  "previous_review_archive_path": "records/reviews/f22155b68f580850454d0cfba1a9ecffed7ec2bae6ec1c045dac76f08ef04e39.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻東西很難找到或事情很難做到。",
+    "syn": "挾山超海",
+    "ant": "手到擒來、反掌折枝、易如反掌、探囊取物、唾手可得、輕而易舉、甕中捉鱉"
+  },
+  "candidate": "679"
+}

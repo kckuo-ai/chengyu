@@ -1,0 +1,67 @@
+{
+  "no": 650,
+  "kind": "regenerate",
+  "word": "言簡意賅",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/650-r4.png",
+  "original_sha256": "4accbe3ed6fef3d359e92f4081b527845ca7fad95924c87926fedc210a87a573",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "社區庭院中，講師先抱著厚疊紙張解說，居民皺眉捧著空罐；換成三幅物品圖後，她便將罐子放進正確的回收桶。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格厚紙說明仍令居民困惑，右格只用瓶盒罐三物圖便完成分類，簡短與完整結果都有呈現。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：社區庭院中；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩格講師各兩臂，右格一手指圖一手扶板；居民抱罐及投罐的手連接自然，站立雙腳落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "扶板手搭板頂，圖板雙腿落地，罐被手捏持且桶穩放地面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代社區庭院、志工背心與長者便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "4e9ddb4f64eb1124e8801da5010f1e42118ae34e1768887d5e4ad58c7b67e273",
+  "previous_review_archive_path": "records/reviews/e9db9afbb09a2672a709435939fda805e2e2581239e3844b8b54a2d61fa405a9.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "言辭簡單而意思完備。",
+    "syn": "要言不煩",
+    "ant": "拖泥帶水、長篇大論、連篇累牘"
+  },
+  "webp_src": "img/idioms/650-4accbe3ed6fe.webp",
+  "webp_sha256": "12bfe84f053b47803618c31113def90195d96dc122d4a8f43782fcd806844cd6"
+}

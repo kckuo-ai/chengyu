@@ -1,0 +1,67 @@
+{
+  "no": 652,
+  "kind": "regenerate",
+  "word": "言過其實",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/652-r2.png",
+  "original_sha256": "82c6d9e13026449eaa243047030b8499ab721c8c43863209f3071708ed00b25d",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "教室裡，男孩得意地談論小風車能拉動大堆書本，同學卻指著桌上的小車與電扇核對，女孩在旁托腮聽著他的說法。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子誇口泡泡內的小車拖動沉重書堆，實物只是電扇前的小玩具，同伴質疑指出事實落差。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：教室裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角張掌五指、另一掌貼胸，質疑男孩指物的折指與桌上張掌皆五指；女孩雙手托頰正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "泡泡是誇大想像，實景小車四輪落桌、風扇底座接桌且電線連續。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣國小教室、白色上衣藍短褲裙與兒童比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "af55746a2cc439b9471bcf2522c5f7098713ed38c9987d4f456918d603023ddf",
+  "previous_review_archive_path": "records/reviews/c45b369678c1fd22783db6d6e96e23cbf764281858b107ac2991c9fcb09ab7af.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "指言辭虛妄誇大，與事實不相符。",
+    "syn": "誇大其詞、過甚其詞、誇誇其談",
+    "ant": "持平之論、言必有據"
+  },
+  "webp_src": "img/idioms/652-82c6d9e13026.webp",
+  "webp_sha256": "67672556037c9c4e6972799ff64ad27bd1abeddeef50e37f5fe797a57d37b17a"
+}

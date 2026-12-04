@@ -1,0 +1,67 @@
+{
+  "no": 691,
+  "kind": "regenerate",
+  "word": "狼狽不堪",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/691.png",
+  "original_sha256": "5b668a09e86dc7b3f24e27dacc47434be9971e0c09245fbf2dccc252eebc7663",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "大雨中的車站外，男子衣服濕透，手拿翻折的雨傘扶額發愁；行李箱倒地、衣物散出，兩名孩子幫忙撿拾，女子遞來毛巾。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "濕透、傘翻、箱倒輪落與衣物散地同時發生，男子窘迫無措，呈現極為困頓的處境。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：大雨中的車站外；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子握傘及扶額、女子遞毛巾、兩孩子拾衣握輪各五指，蹲跪腳膝有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "反折傘骨朝外且連傘桿；斷輪在手、開箱與衣服落地接水，毛巾被雙手持住。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣車站門廳、現代列車與機車背景，國小制服孩童及成人便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "6583dc62bf8471edb866483c709ebe4e1cca44747c6b2398a7362e00857f11a0",
+  "previous_review_archive_path": "records/reviews/b7dfc93501205d74fa2cafd34ac4418d3a32f2f22104425d65d32c0c16b92edf.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻處境窘迫，進退兩難。＆比喻身心疲憊困頓。",
+    "syn": "左右兩難、狼狽萬狀、跋前躓後、進退維谷、狼狽萬狀",
+    "ant": ""
+  },
+  "webp_src": "img/idioms/691-5b668a09e86d.webp",
+  "webp_sha256": "a1b0766bd10f0809bbc89798b0be4c8fdf938f82353c3518065a7fca3a971ff9"
+}

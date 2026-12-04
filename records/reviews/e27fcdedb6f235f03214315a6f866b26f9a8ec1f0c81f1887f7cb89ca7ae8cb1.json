@@ -1,0 +1,67 @@
+{
+  "no": 684,
+  "kind": "regenerate",
+  "word": "勞燕分飛",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/684.png",
+  "original_sha256": "a9c4155dc1ae6dc71d9af4ddbe71ce8ca6eaa5bdef6ee99db82023ec87027682",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "車站月台上，男子拖著行李箱登車，女子往出口走，兩人含淚回頭揮別；左上方的回憶裡，他們戴著婚戒緊緊相擁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "擁抱與婚戒交代伴侶關係，主景含淚各往站內與站外離開，符合夫妻情人離別。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：車站月台上；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "揮手五指、另一手握箱把，回憶環抱手臂與指掌正常，腳步離地著地交替。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "行李輪接月台、拉桿被手握，列車在軌道、月台安全線與站柱透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代火車站與台鐵車型，成人夫妻穿現代便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "f5630f8a67b4180e8b1313502f14a222a0e61b6f4736d2a1dba025300a77ca1c",
+  "previous_review_archive_path": "records/reviews/68d41fdced0c3eaf4a8d399ae9356098c34da9e8c204f042ca40cb6799c9507f.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻別離，多用於夫妻、情人之間。",
+    "syn": "分道揚鑣",
+    "ant": "形影不離"
+  },
+  "webp_src": "img/idioms/684-a9c4155dc1ae.webp",
+  "webp_sha256": "f4abd1fc109c83cb772753c639ca7519255aced03b8aa806f06c9ab708c39270"
+}

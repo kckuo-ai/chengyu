@@ -1,0 +1,67 @@
+{
+  "no": 686,
+  "kind": "regenerate",
+  "word": "惡貫滿盈",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/686.png",
+  "original_sha256": "08495801f79baf6e11d04d2c2e54afa79016494a2b260bebebb38371f5849d43",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "老師帶孩子看一張連續圖畫，內容包括工廠排放污水、魚群死亡、農田枯萎、居民搬離，以及業者被警察帶走和河川復原。",
+  "issues": [
+    "composition: 九格圖中排污、否認、被捕與復原各占很小面積；手機寬度下關鍵動作不足以清楚辨認，焦點被展板與模型分散。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "排污造成死魚與田地受害，拒絕證據後被捕，具累積惡行與報應；但九格還加入整治與復原，手機上主因果太細碎。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": false,
+      "evidence": "九格圖中排污、否認、被捕與復原各占很小面積；手機寬度下關鍵動作不足以清楚辨認，焦點被展板與模型分散。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主景教師張掌及持夾手正常，小格開閥、遞照片與警察搭肩手較小，未見明確多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "排水管有出水口，照片被握、手銬套腕、機具與模型有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣工業污染與農村社區教學場景，制服警察及現代工人裝備。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6",
+  "previous_review_archive_path": "records/reviews/c29cd71553773b20be1e903c8f704e9d976251cf13b209ef7dc08c2cc4dced63.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻罪大惡極，末日已到。",
+    "syn": "死有餘辜、罪大惡極、罪不容誅、罪惡滔天、罪該萬死、罄竹難書",
+    "ant": "功德無量、諸惡莫作"
+  }
+}

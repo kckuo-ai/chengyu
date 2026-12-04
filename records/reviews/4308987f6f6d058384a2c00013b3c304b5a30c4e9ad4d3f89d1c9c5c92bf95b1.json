@@ -1,0 +1,68 @@
+{
+  "no": 657,
+  "kind": "regenerate",
+  "word": "窮途末路",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/657-r2.png",
+  "original_sha256": "d55078b038c40d69b04505e85d9cec1ee987bf5426b4966384c24ac99f85fb01",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "潮濕的老巷中，一名男子蹲在行李袋旁扶額，身後巷道被圍板擋住，右側鐵門上鎖，牆邊散著碎磚與石塊。",
+  "issues": [
+    "meaning: 少年被鎖門與圍牆包圍，主要是字面無路可走，缺少生活困境的因果。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "少年被鎖門與圍牆包圍，主要是字面無路可走，缺少生活困境的因果。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：潮濕的老巷中；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "已實看此版本所有原尺寸區塊；持物、托腮、站坐等手臂接肩與腿腳無明確增生；部分指頭由持物或身體遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "實看此版本桌面、地面、圖板及所持物的接觸與支撐，未見明確漂浮或穿透；語意問題另列。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣老公寓鐵窗、不鏽鋼水塔及現代男性便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "c939bbbd3809e99a0a754601f3af237fb8b424ee297f24ad888aac632eb65541",
+  "previous_review_archive_path": "records/reviews/b5facb39eb9fbbcf690f1617a5b5fe6038d679a2d0a4ee998e1a24c5ba0818d1.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容無路可走，處於十分窮困的境況。",
+    "syn": "山窮水盡、日暮途窮、走投無路、坐困愁城、道盡途窮",
+    "ant": "天無絕人之路、前程萬里、柳暗花明、康莊大道、陽關大道"
+  },
+  "candidate": "657-r2"
+}

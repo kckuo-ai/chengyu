@@ -1,0 +1,67 @@
+{
+  "no": 688,
+  "kind": "regenerate",
+  "word": "無中生有",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/688.png",
+  "original_sha256": "bc8b992f2a47e7df1fbfca8a1e7e98f4110a09c9c868c07031659292c34e48bf",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "男孩指稱女孩打破花盆，女孩驚訝攤手；同學拿出她一直坐著看書的照片，窗邊花盆仍完整，老師於是制止男孩的指控。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩口述打破花盆，實景花盆完整且照片證明女孩讀書，後景男孩低頭，明確是憑空捏造指控。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：男孩指稱女孩打破花盆；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙張掌與泡泡女孩兩手各五指，指責男孩手指及照片持握正常，教師攔阻掌五指。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花盆完好置窗台；捏照片手搭邊，照片與實景同一窗盆，桌椅支撐清楚。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、現代白色制服與成人老師。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "04a1f9dcf8c2ed6c2d70345bd7ecd7381f849f73423cc0cc7237428872f8491c",
+  "previous_review_archive_path": "records/reviews/99059b65819b4904990826f4ba13355727d97fd6ae226633d5f89966092618ab.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "指本無其事，憑空捏造。",
+    "syn": "捕風捉影",
+    "ant": "實事求是"
+  },
+  "webp_src": "img/idioms/688-bc8b992f2a47.webp",
+  "webp_sha256": "9fcd958792b87ca0f260b9fb6322a4517da306f0edbf9ceb6ff4a2eeb95a7838"
+}

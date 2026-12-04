@@ -1,0 +1,67 @@
+{
+  "no": 668,
+  "kind": "regenerate",
+  "word": "明知故犯",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/668.png",
+  "original_sha256": "6d66ad17a1247794003cec2a8fcb8dca6ab72230ee1e7813085300bdd7af61b6",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "孩子們端著餐盤依序排隊，一名男孩帶著狡黠笑容跨到隊伍前面；供餐阿姨伸掌攔阻，牆上畫著大家守序取餐的示範。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "牆面排隊示範與身後隊伍明示規範，男孩回頭得意插隊並被攔，能見知道規則仍違反。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：孩子們端著餐盤依序排隊；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "阿姨攔阻張掌與搭檯手五指，孩子端盤手有盤緣遮擋且接腕自然，前跨步雙腿完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "餐盤被雙手托住，供餐槽嵌檯面、飯勺置槽，腳踩走廊地磚。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小營養午餐供餐走廊、素白制服與口罩帽圍裙。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "9d4f77d283159a5606f4ebe8ad69b8bbc04cf9abace77d8d574dce986df4ccbe",
+  "previous_review_archive_path": "records/reviews/93e9eae57bbd5ff795a9629db643f94ee47097448c4e1e468efd0d6c63a54612.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容明明知道不對，卻故意去做。",
+    "syn": "知法犯法",
+    "ant": "知過必改"
+  },
+  "webp_src": "img/idioms/668-6d66ad17a124.webp",
+  "webp_sha256": "d2d222c9ccce0d8bfcd4f577cb14e258d2ecc8b220949f88120e247897818f70"
+}

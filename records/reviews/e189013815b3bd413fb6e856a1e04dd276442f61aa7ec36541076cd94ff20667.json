@@ -1,0 +1,67 @@
+{
+  "no": 660,
+  "kind": "regenerate",
+  "word": "鏡花水月",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/660.png",
+  "original_sha256": "5bec9da4720214c81b355592ae646a219b91ca38d2e3b030f4e69ad910f993a7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "孩子們伸手靠近舞台上的夢幻城堡景色，投影關閉後，原處只剩素白布幕，工作人員在旁調整燈光，孩子露出恍然神情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格伸手想觸碰花園城堡，下格投影關掉只剩白幕，明確顯示美景只是無實體影像。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：孩子們伸手靠近舞台上的夢幻城堡景色；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "伸掌男孩與女孩五指，身後雙臂連接，工作人員抬手調燈兩臂正常，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "投影機朝布幕，熄光前後同一支架布幕與燈具，物件落地落架。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣國小舞台體驗、普通制服與工作人員識別吊牌。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "0751817373268c8f6eb1f448d6b350c81a18857dfaae70e4a05ab7066fb4abe0",
+  "previous_review_archive_path": "records/reviews/313ff73ea5a45191e9bc833171fcd297de6d63907228e5c37b581e2dba39655e.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻空幻不實在。",
+    "syn": "空中樓閣、海市蜃樓、夢幻泡影",
+    "ant": ""
+  },
+  "webp_src": "img/idioms/660-5bec9da47202.webp",
+  "webp_sha256": "1c6101fd35f9d63ac846d6dcccf0b4679fe7193269d26fb4f2b3fc11591ca900"
+}

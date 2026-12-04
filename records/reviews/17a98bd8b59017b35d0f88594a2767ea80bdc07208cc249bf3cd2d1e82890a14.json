@@ -1,0 +1,67 @@
+{
+  "no": 671,
+  "kind": "regenerate",
+  "word": "江河日下",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/671.png",
+  "original_sha256": "62009528ad3c44b1530d830ac6506a25fda43f33d3b968bea22acb5079f49f33",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "菜圃的三幅連續畫面由茂盛漸變乾枯，漏水的管線始終未修；如今大人帶著工具蹲在枯葉旁，孩子們也焦急圍看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一花圃三階段由茂盛變黃再乾裂，未修漏管持續惡化，主景呈現結果與憂慮。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：菜圃的三幅連續畫面由茂盛漸變乾枯；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "大人握扳手與扶額、孩子指漏水或扶膝各五指，蹲姿膝腳方向與支撐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "破管缺口出水下墜成水窪，扳手被握、桶壺置地，支架插土。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區／校園食農菜圃，現代園藝便服及國小制服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "4ee965c5625e78699a6dc4cf0b1443f44d91778a413c6be0ecfb060b2fbfeef5",
+  "previous_review_archive_path": "records/reviews/b0172e99e2662a45ede46297c3422c828c5f8e689d5e2e32488493a802189e8e.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻情況日漸敗壞。",
+    "syn": "日陵月替、每下愈況",
+    "ant": "欣欣向榮、與日俱增、蒸蒸日上"
+  },
+  "webp_src": "img/idioms/671-62009528ad3c.webp",
+  "webp_sha256": "ff1945e76d5944fe4afdb03147f80460b0162585ec3b1daa30b2738fdd5cf180"
+}

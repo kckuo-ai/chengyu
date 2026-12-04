@@ -1,0 +1,67 @@
+{
+  "no": 685,
+  "kind": "regenerate",
+  "word": "風吹草動",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/685.png",
+  "original_sha256": "8453b1e53baa1f1755c84fe935bf5f783a6d47fed0e9b729729355f501a65674",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "暮色中的校園，老師與孩子們放輕動作蹲在步道旁，齊望灌木間輕晃的葉子；枝葉後只露出小貓耳朵，大家屏息留意。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "僅灌木少量葉片輕晃便引起全體警覺，貓耳藏在葉後解釋微小動靜，並非猛烈風雨。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：暮色中的校園；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前男孩兩掌各五指一手著地，女孩一手伸掌一手搭膝，老師張掌、後童掩口手自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "葉片與細枝連接、貓耳被灌木遮住，蹲跪人物膝腳及支地掌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小傍晚校園，制服、書包與老師識別牌，樹下步道與校舍。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "2256410f88ba1898f97816595ac2b20a4850b873746c00a467dc23f526375a82",
+  "previous_review_archive_path": "records/reviews/4f356ade8cfbc03705dd0e4ba9886dac0a6ecc624e8e8df08422a8a9dcbfb5df.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "風吹起，草木搖動。＆比喻輕微的動靜變化。",
+    "syn": "狗吠之警、狗吠之驚",
+    "ant": "風平浪靜、驚天動地"
+  },
+  "webp_src": "img/idioms/685-8453b1e53baa.webp",
+  "webp_sha256": "5dfb1d65a71be7d5bc779eccbd0a740ca00ec014496ac6831ceb54fa330cfefe"
+}

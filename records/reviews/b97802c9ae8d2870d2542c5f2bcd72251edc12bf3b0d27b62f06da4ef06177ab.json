@@ -1,0 +1,67 @@
+{
+  "no": 654,
+  "kind": "regenerate",
+  "word": "歷歷在目",
+  "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/654.png",
+  "original_sha256": "1b7af009aaf1f7d16900e95e5668785f095431a87da6603b7f7e8d2e26da24b8",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-04",
+  "review_batch": "batch-40-final-group-03-redraw-30",
+  "alt": "阿嬤坐在窗邊向女孩回憶往事，畫面浮現雨中共撐黃傘的兩名孩子，石橋、溪流和樹梢上的風箏都清楚可見。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "阿嬤說往事時回憶中的傘、橋、風箏及童年同伴細節清晰，並非只畫眼前觀看景色。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景：阿嬤坐在窗邊向女孩回憶往事；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主景阿嬤指向回憶、女孩雙手托臉各有正常指節，回憶孩童撐傘手有遮擋但連接自然，腿腳完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "傘骨收束傘桿、雙手握柄，石橋跨溪、風箏卡枝，茶杯與果盤落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家庭窗邊祖孫與童年國小制服、現代石橋聚落。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "5002fcdcf9cd328a15fceb489a1e3c3433248a529dd3f030af9597d995ba4920",
+  "previous_review_archive_path": "records/reviews/49ecc0415869ee7a77fc9ee199d9457a8133aab98af24fb9c19d79cf0fedb705.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+    "comparison_candidates": 111,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "清楚明白地呈現在眼前。",
+    "syn": "歷歷可見",
+    "ant": "霧裡看花"
+  },
+  "webp_src": "img/idioms/654-1b7af009aaf1.webp",
+  "webp_sha256": "41f2ef6ba9cdec76de6750480156abd3a07a1157e5233fb3b791daf27e735eb3"
+}
