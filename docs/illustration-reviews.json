@@ -934,22 +934,70 @@
     },
     "652": {
       "no": 652,
+      "kind": "regenerate",
       "word": "言過其實",
-      "path": "/workspace/generated_images/exec-453cccb3-176b-4fac-a56f-cc11c7ee3c52.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/652-r2.png",
+      "original_sha256": "82c6d9e13026449eaa243047030b8499ab721c8c43863209f3071708ed00b25d",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "學生誇口說小車可載大量書籍，幻想泡泡中的誇張載物量與桌上真實小車、單本書形成明顯反差，準確呈現言辭誇大而與事實不符。",
-        "anatomy": "三名學生可見手臂與腿部數量合理，手部自然，未見多餘肢體。",
-        "contact": "右側學生手指指向桌上的模型車；左側學生手臂姿勢自然，身體與桌面的遮擋合理。",
-        "physics": "實際桌面小車四輪位置對稱並接觸桌面，單本書置於旁邊；大量書籍只出現在清楚的幻想泡泡中，未暗示實際車體承載，風扇與桌面接地合理。",
-        "style": "鉛筆線條、柔和水彩、彩色鉛筆紋理及米白紙感符合要求。",
-        "text": "未見可讀文字、答案、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "教室裡，男孩得意地談論小風車能拉動大堆書本，同學卻指著桌上的小車與電扇核對，女孩在旁托腮聽著他的說法。",
       "issues": [],
       "regenerate": false,
-      "alt": "學生誇口說紙風車小車能載一大堆書，兩名同學看著桌上只放一本書的小車，露出懷疑神情。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "男子誇口泡泡內的小車拖動沉重書堆，實物只是電扇前的小玩具，同伴質疑指出事實落差。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：教室裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "主角張掌五指、另一掌貼胸，質疑男孩指物的折指與桌上張掌皆五指；女孩雙手托頰正常。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "泡泡是誇大想像，實景小車四輪落桌、風扇底座接桌且電線連續。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "現代台灣國小教室、白色上衣藍短褲裙與兒童比例。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "af55746a2cc439b9471bcf2522c5f7098713ed38c9987d4f456918d603023ddf",
+      "previous_review_archive_path": "records/reviews/c45b369678c1fd22783db6d6e96e23cbf764281858b107ac2991c9fcb09ab7af.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "指言辭虛妄誇大，與事實不相符。",
+        "syn": "誇大其詞、過甚其詞、誇誇其談",
+        "ant": "持平之論、言必有據"
+      },
+      "webp_src": "img/idioms/652-82c6d9e13026.webp",
+      "webp_sha256": "67672556037c9c4e6972799ff64ad27bd1abeddeef50e37f5fe797a57d37b17a"
     },
     "653": {
       "no": 653,
@@ -971,22 +1019,70 @@
     },
     "654": {
       "no": 654,
+      "kind": "regenerate",
       "word": "歷歷在目",
-      "path": "/workspace/generated_images/exec-e4cc4549-2296-4ad1-ae76-ad62c56ae47c.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/654.png",
+      "original_sha256": "1b7af009aaf1f7d16900e95e5668785f095431a87da6603b7f7e8d2e26da24b8",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_654",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "奶奶閉眼回想並清楚描述童年河畔石橋、紅風箏和黃傘下的手足，場景細節鮮明；思緒泡泡與現實區域明確區分，符合清楚地呈現在眼前。",
-        "anatomy": "奶奶手指自然伸向回憶，另一手置於桌面；孫女雙手托臉、肘部落桌，人物肢體連接與姿勢合理；回憶中的兩名孩童四肢比例自然。",
-        "contact": "茶杯置於杯墊，桌面器物均有支撐；回憶中手持黃傘姿勢自然，人物腳踏石路。",
-        "objects": "石橋、河面、樹、風箏、雨傘及室內桌椅結構合理，透視可辨。",
-        "style": "鉛筆線條、柔和水彩、彩色鉛筆紋理與米白紙張質感明顯。",
-        "text": "未見可讀文字、答案字樣、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "阿嬤坐在窗邊向女孩回憶往事，畫面浮現雨中共撐黃傘的兩名孩子，石橋、溪流和樹梢上的風箏都清楚可見。",
       "issues": [],
       "regenerate": false,
-      "alt": "奶奶微笑回憶童年往事，清楚講述河畔石橋、紅風箏和與手足共撐黃傘的情景，孫女專心聆聽。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "阿嬤說往事時回憶中的傘、橋、風箏及童年同伴細節清晰，並非只畫眼前觀看景色。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：阿嬤坐在窗邊向女孩回憶往事；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "主景阿嬤指向回憶、女孩雙手托臉各有正常指節，回憶孩童撐傘手有遮擋但連接自然，腿腳完整。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "傘骨收束傘桿、雙手握柄，石橋跨溪、風箏卡枝，茶杯與果盤落桌。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣家庭窗邊祖孫與童年國小制服、現代石橋聚落。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "5002fcdcf9cd328a15fceb489a1e3c3433248a529dd3f030af9597d995ba4920",
+      "previous_review_archive_path": "records/reviews/49ecc0415869ee7a77fc9ee199d9457a8133aab98af24fb9c19d79cf0fedb705.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "清楚明白地呈現在眼前。",
+        "syn": "歷歷可見",
+        "ant": "霧裡看花"
+      },
+      "webp_src": "img/idioms/654-1b7af009aaf1.webp",
+      "webp_sha256": "41f2ef6ba9cdec76de6750480156abd3a07a1157e5233fb3b791daf27e735eb3"
     },
     "655": {
       "no": 655,
@@ -1009,22 +1105,70 @@
     },
     "656": {
       "no": 656,
+      "kind": "regenerate",
       "word": "來龍去脈",
-      "path": "/workspace/generated_images/exec-1bc26917-7ffb-4de8-a089-5de7ce01c97b.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/656-r2.png",
+      "original_sha256": "72629a9acb187d07d3c6d97d55d80a7718da15aa445e999d6954119125a96c41",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "學生沿著圖示箭頭追查乾燥土壤、空水壺、日照和枯萎植株的連續線索，能辨認事件起因與結果，符合追溯事情首尾始末。",
-        "anatomy": "五位學生可見肢體數量合理，未見多餘手腳；指認、托腮、握筆和合掌姿勢自然。",
-        "contact": "講解者握筆指向圖表，另一手置於桌面；人物與椅子、桌面的接觸遮擋合理。",
-        "objects": "花盆、空水壺、窗框及枯萎盆栽穩定落在圖表中；箭頭順序易讀，桌面與背景透視一致。",
-        "style": "鉛筆輪廓、柔和水彩、彩色鉛筆顆粒及米白紙紋符合要求。",
-        "text": "沒有可讀文字、標誌、浮水印或答案文字。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "女孩在自然教室向老師解釋盆栽枯萎的經過，上方依序畫出搬進盆栽、放在日照窗邊、離開教室與葉片逐漸乾枯的情形。",
       "issues": [],
       "regenerate": false,
-      "alt": "學生沿著圖示線索追查植株枯萎的原因，從乾土、空水壺與日照推想到眼前的枯葉。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "四格呈現搬盆、放陽光處、離開未澆水、枯萎的首尾，主景口述原因，能見事情全程。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：女孩在自然教室向老師解釋盆栽枯萎的經過；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "搬盆雙掌貼兩側；主景女孩兩掌五指、老師托頰及另一手疊桌各五指；離開小景手自然垂下。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "盆底落窗台與桌面，壺始終閒置，植物葉片由綠轉褐的連續變化合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小自然教室的實驗桌、顯微鏡與普通制服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "a8553fbcda939b31220169c4479508ea69c09defee0e2812ef2c479ba2ee15a7",
+      "previous_review_archive_path": "records/reviews/c85e8dea71bfe41e0265f2e3b94637f434c71cca4d4427c123fc5be0cabd0f88.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "堪輿家用以形容山脈河流走向的術語。＆比喻事情的首尾始末。",
+        "syn": "前因後果、原始要終",
+        "ant": ""
+      },
+      "webp_src": "img/idioms/656-72629a9acb18.webp",
+      "webp_sha256": "49042c08d6b94ebaee59fa8ae81e7978c77a4b9ee867c32c98dacfe9ec18ce4e"
     },
     "659": {
       "no": 659,
@@ -1046,40 +1190,137 @@
     },
     "660": {
       "no": 660,
+      "kind": "regenerate",
       "word": "鏡花水月",
-      "path": "/workspace/generated_images/exec-d37bd296-61fb-43d8-a67b-a7add9ee8c48.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/660.png",
+      "original_sha256": "5bec9da4720214c81b355592ae646a219b91ca38d2e3b030f4e69ad910f993a7",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656/verify_660",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "真實的花枝與月亮及其水中倒影並置，落葉造成漣漪使倒影破碎，清楚呈現美麗但虛幻、不可觸及的影像。",
-        "anatomy": "孩子與成人肢體數量合理，孩子跪姿及成人蹲姿自然，未見多餘肢體。",
-        "safety_contact": "孩子在寬闊石岸上雙膝跪地，一手撐住地面，伸出的手指略越過岸線；成人就在身旁看護。姿勢穩定，沒有身體懸出岸邊。",
-        "reflection": "月亮倒影與空中月亮大致對應，花枝和孩子倒影呈現於水面；落葉漣漪擾動局部倒影，整體水面與岸邊透視合理。",
-        "style": "鉛筆輪廓、柔和水彩、彩色鉛筆質感與米白紙紋符合要求。",
-        "text": "未見文字、標誌、浮水印或答案文字。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "孩子們伸手靠近舞台上的夢幻城堡景色，投影關閉後，原處只剩素白布幕，工作人員在旁調整燈光，孩子露出恍然神情。",
       "issues": [],
       "regenerate": false,
-      "alt": "孩子與家人在公園池畔欣賞水中花枝和明月的倒影，落葉泛起漣漪，映像隨之破碎。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "上格伸手想觸碰花園城堡，下格投影關掉只剩白幕，明確顯示美景只是無實體影像。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：孩子們伸手靠近舞台上的夢幻城堡景色；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "伸掌男孩與女孩五指，身後雙臂連接，工作人員抬手調燈兩臂正常，無多肢。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "投影機朝布幕，熄光前後同一支架布幕與燈具，物件落地落架。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "現代台灣國小舞台體驗、普通制服與工作人員識別吊牌。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "0751817373268c8f6eb1f448d6b350c81a18857dfaae70e4a05ab7066fb4abe0",
+      "previous_review_archive_path": "records/reviews/313ff73ea5a45191e9bc833171fcd297de6d63907228e5c37b581e2dba39655e.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻空幻不實在。",
+        "syn": "空中樓閣、海市蜃樓、夢幻泡影",
+        "ant": ""
+      },
+      "webp_src": "img/idioms/660-5bec9da47202.webp",
+      "webp_sha256": "1c6101fd35f9d63ac846d6dcccf0b4679fe7193269d26fb4f2b3fc11591ca900"
     },
     "661": {
       "no": 661,
+      "kind": "regenerate",
       "word": "所向披靡",
-      "path": "/workspace/generated_images/exec-c808f975-d24f-4441-9faa-052762a45a30.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/661.png",
+      "original_sha256": "9e59f1c4207542ca36dcb5912a9320becb57f42abc6f35712de6e8d14e5bb21b",
       "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661",
-      "reviewed_at": "2026-11-05T09:35:43+00:00",
-      "checks": {
-        "meaning": "進攻球員帶球向前、隊友形成支援，對手朝兩側散開並退讓，清楚表現攻勢所到之處難以抵擋。校園足球情境安全且易懂。",
-        "anatomy": "可見球員各有兩臂兩腿，肩肘膝踝連接自然，跑步姿勢基本合理，未見多餘肢體。",
-        "ball_contact": "足球位於領先球員腳前並與鞋尖接近，符合控球帶球動作；球形及足球花紋合理。",
-        "physics": "跑動腳步落在草地上，前後球員尺度與球場透視一致；沒有碰撞或受傷情境。",
-        "style": "鉛筆輪廓、柔和水彩、彩色鉛筆顆粒及紙張質地清楚，顏色自然。",
-        "text": "畫面未見可讀文字、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "校園草地球場上，紅衣女孩帶球衝向前方，隊友緊隨其後；藍衣球員紛紛轉身閃避，後方球門就在進攻方向。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "紅隊帶球推進、藍隊各人驚慌背退而非正常迎戰，主攻者所到對方紛紛退散。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：校園草地球場上；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "六名孩子雙臂雙腿齊全，前方藍衣男孩兩張掌五指，跑動腳趾方向及著地交替自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "球貼地靠帶球鞋，球門立柱與球網連續，草地平面一致。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小校舍草地球場、素面運動服及國小身形。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "e1a5bb4b3966bf4a507d838f47bbad679e2d6737d85b38d24fe30147aaa18398",
+      "previous_review_archive_path": "records/reviews/34b504dfaf86a19443605b254d58518028916a6289d2df3d1ff772f1f6a118ad.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻力量所到之處，敵人紛紛潰敗逃散。",
+        "syn": "所向無敵、勢如破竹",
+        "ant": "三戰三北、望風披靡、落花流水、潰不成軍"
+      },
+      "webp_src": "img/idioms/661-9e59f1c42075.webp",
+      "webp_sha256": "8a27d6c8f2829db4345437d263770db1e811b5f492a8f56364d7a658fcf18860"
     },
     "662": {
       "no": 662,
@@ -1102,22 +1343,70 @@
     },
     "664": {
       "no": 664,
+      "kind": "regenerate",
       "word": "門當戶對",
-      "path": "/workspace/generated_images/exec-224a7a8c-98aa-4621-8bc5-0caa243320ba.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/664.png",
+      "original_sha256": "4170215c1b933feb0c277b232a9765bcf7785e95a83c8a95d29e80389a6a1afb",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656/verify_664",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "兩個家庭與年輕伴侶在同一客廳平等茶敘，服裝和家庭環境相近舒適，能呈現婚配雙方家庭背景相當，不是炫富或競逐。",
-        "anatomy": "六位成人的四肢比例和可見手部姿勢自然，沒有明顯多餘肢體或錯接手臂。",
-        "contact": "茶杯由手持或置於桌面，人物坐在沙發上，鞋子落地；桌椅與茶具接觸合理。",
-        "objects": "同一張茶几、茶壺與花束構圖平衡，雙方座位與背景家具一致，透視可接受。",
-        "style": "鉛筆輪廓、柔和水彩、紙張紋理及自然配色符合要求。",
-        "text": "沒有可讀文字、成語答案、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "兩家長輩在茶桌旁翻看各自的生活相簿，新人開心展示戒指；相簿裡有相似的店面、住家與家庭用餐畫面，孩子也在旁聽。",
       "issues": [],
       "regenerate": false,
-      "alt": "兩個家庭在客廳茶敘，年輕伴侶與雙方父母平等交談、分享茶點。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "新人戒指與兩家長輩談婚事，兩本相簿並列相似店面、住宅及生活條件，將相近家庭背景與結親連起來。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：兩家長輩在茶桌旁翻看各自的生活相簿；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "新人各抬五指秀戒，另一手扶茶碟；長輩握相簿與女孩托頰皆自然，照片人物無多肢。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "相簿摺頁、茶杯托盤與戒盒落桌，戒指位於無名指，照片透視可辨。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣家庭茶敘、窗外台北天際線、現代訂婚服裝與國小年齡孩童。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "8be1ca824ba1cf9fd847d046e33b4da845f71f9611de8e2c2ec7e4d506c886aa",
+      "previous_review_archive_path": "records/reviews/cc4fb2235a103901fd65023b7a77b9a97445403d641352793635e2bc6da75652.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容結親的雙方家庭經濟和社會地位相當。",
+        "syn": "秦晉之匹",
+        "ant": "齊大非耦"
+      },
+      "webp_src": "img/idioms/664-4170215c1b93.webp",
+      "webp_sha256": "bf471ee93480bad2ac66916fb8122ec0c74ac1a1d1bc21e0b78bb95e7412971a"
     },
     "665": {
       "no": 665,
@@ -1158,22 +1447,70 @@
     },
     "668": {
       "no": 668,
+      "kind": "regenerate",
       "word": "明知故犯",
-      "path": "/workspace/generated_images/exec-c4f76472-83b4-4a6b-9b6c-c5465d45c75a.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/668.png",
+      "original_sha256": "6d66ad17a1247794003cec2a8fcb8dca6ab72230ee1e7813085300bdd7af61b6",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656/verify_668",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "插隊學生看著地上的排隊線與牆上明確的排隊圖示，仍帶著得意神情跨到隊伍前方；後方同學驚訝，工作人員也看見，符合明知規則仍故意違反。",
-        "anatomy": "可見學生和工作人員的肢體數量合理，未見多餘手腳；插隊學生跨步姿勢自然。",
-        "contact": "所有持餐盤者以雙手穩妥托住餐盤；廚房人員手持餐具為餐盤取菜，未見手臂錯接。",
-        "physics": "餐盤水平、食物穩定；排隊線貼地，學生前後站位清楚；窗口及餐檯透視一致。",
-        "style": "鉛筆輪廓、柔和水彩、紙張質感及自然配色符合要求。",
-        "text": "指示牌僅有圖示，無可讀文字、成語答案、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "孩子們端著餐盤依序排隊，一名男孩帶著狡黠笑容跨到隊伍前面；供餐阿姨伸掌攔阻，牆上畫著大家守序取餐的示範。",
       "issues": [],
       "regenerate": false,
-      "alt": "學生看見排隊標線仍故意跨過隊伍插隊，後方同學驚訝望著他，廚房人員也注意到這個舉動。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "牆面排隊示範與身後隊伍明示規範，男孩回頭得意插隊並被攔，能見知道規則仍違反。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：孩子們端著餐盤依序排隊；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "阿姨攔阻張掌與搭檯手五指，孩子端盤手有盤緣遮擋且接腕自然，前跨步雙腿完整。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "餐盤被雙手托住，供餐槽嵌檯面、飯勺置槽，腳踩走廊地磚。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小營養午餐供餐走廊、素白制服與口罩帽圍裙。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "9d4f77d283159a5606f4ebe8ad69b8bbc04cf9abace77d8d574dce986df4ccbe",
+      "previous_review_archive_path": "records/reviews/93e9eae57bbd5ff795a9629db643f94ee47097448c4e1e468efd0d6c63a54612.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容明明知道不對，卻故意去做。",
+        "syn": "知法犯法",
+        "ant": "知過必改"
+      },
+      "webp_src": "img/idioms/668-6d66ad17a124.webp",
+      "webp_sha256": "d2d222c9ccce0d8bfcd4f577cb14e258d2ecc8b220949f88120e247897818f70"
     },
     "669": {
       "no": 669,
@@ -1197,61 +1534,136 @@
     "670": {
       "no": 670,
       "kind": "regenerate",
-      "path": "/workspace/scratch/idiom-work/670-regenerate-01d89556c4b6ed1acba0430d52d658fa84b82b8e4cdb9cb076f3941a0289e828.png",
+      "word": "落花流水",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/670.png",
+      "original_sha256": "bebd4b3308ca50b417dca4ee8b030f17b7ed9b6bfe642869a9ced2a3037185d8",
       "passed": true,
-      "reviewer": "independent-visual-review-2026-11-14",
-      "alt": "台灣國小躲避球比賽後一隊歡呼，另一隊坐倒在地、帽子水壺散落，顯示輸得一敗塗地。",
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "校園球場比賽結束，綠衣孩子坐倒或垂頭，帽子和水瓶散在腳邊；老師蹲下安慰，遠處藍衣隊伍正舉手開心慶祝。",
       "issues": [],
       "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "一隊高舉雙手歡呼，另一隊東倒西歪、帽子水壺散落且神情沮喪，清楚表現被打得大敗。"
+          "evidence": "綠隊垂頭散坐、球具散落，與藍隊慶祝對照，呈現比賽慘敗後零落的景象，並非只畫水與花。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
         },
         "composition": {
           "passed": true,
-          "evidence": "操場左右兩隊形成強烈勝敗對比，落花只作角落呼應，不掩蓋主要表意。"
+          "evidence": "主景：校園球場比賽結束；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "實際查看原圖，人物手臂連接肩膀、手指與雙腳姿勢自然。"
+          "evidence": "前景撐地女孩雙腿前伸，男孩抱膝及扶頭，教師蹲姿手搭肩，後景孩子兩臂舉拳拍掌皆連接自然。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "足球、畫具、小提琴盒與桌面接觸合理，三段透視一致。"
+          "evidence": "水瓶、帽子與球有地面接觸；撐地手掌支承身體，無漂浮道具。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "實際查看原圖，未見可讀文字、字母、數字、品牌或浮水印。"
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "現代台灣國小校園、素色校服與社團攤位構成台灣情境。"
+          "evidence": "台灣國小球場、素面綠藍運動服與兒童比例。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "實際查看所有人物服裝，均無紅領巾或紅圍巾。"
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
         }
-      }
+      },
+      "previous_installed_original_sha256": "01d89556c4b6ed1acba0430d52d658fa84b82b8e4cdb9cb076f3941a0289e828",
+      "previous_review_archive_path": "records/reviews/e8c1a6fcd008397370447431fb58066cf0570732e393e235c30f97a34aef715d.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容暮春殘敗的景象。＆形容零落殘敗，雜亂的景象。",
+        "syn": "水流花謝、一敗塗地、七零八落、土崩瓦解、潰不成軍",
+        "ant": ""
+      },
+      "webp_src": "img/idioms/670-bebd4b3308ca.webp",
+      "webp_sha256": "f6066d898dcd66d8f6e2e72a76988fdf8da075af78ba5371f8ea2b422cad7c1f"
     },
     "672": {
       "no": 672,
+      "kind": "regenerate",
       "word": "腦滿腸肥",
-      "path": "/workspace/generated_images/exec-2a1d3816-471c-484a-8900-ecbf79a6cece.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/672.png",
+      "original_sha256": "322c4aee56b60ea7df549fedbebc33d7be6b8fafcbc797ca6e364f6162e4b0ec",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656/verify_672",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "主管慵懶靠坐並伸手拿甜點，身旁同事則專心工作社區模型，清楚呈現飽食安逸、無所用心而徒有外觀的貶義；描繪克制，沒有以體型羞辱角色。",
-        "anatomy": "四人肢體比例合理，主管兩臂分別支頭與取點心；同事手部和姿勢自然，未見多餘肢體。",
-        "contact": "手指接觸甜點，主管背部與椅背、手臂與椅子支撐關係合理；同事用筆記錄、指示模型的動作正常。",
-        "objects": "桌椅、模型、杯盤及點心塔穩定放置，物品透視大致一致；圖表只有圖形，無可讀文字。",
-        "style": "鉛筆線條、柔和水彩、彩色鉛筆顆粒及米白紙紋符合風格要求。",
-        "text": "未見答案文字、可讀文字、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "公園規劃會議中，眾人忙著畫設計圖、調整樹木模型與討論方案，一位腹部圓胖的主管卻仰躺閉眼吃餅乾，面前仍放著點心。",
       "issues": [],
       "regenerate": false,
-      "alt": "主管靠在椅上伸手取甜點，神情自滿而不參與工作；同事在桌邊認真討論社區模型。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "其他成員專心規劃對比主管閉眼仰躺吃點心，呈現有職位卻不思考，而非僅嘲笑體態。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：公園規劃會議中；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "主管兩手各握餅乾，女講者張掌五指、另一掌撐桌，握筆與模型手指接腕自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "椅背托主管、點心盤放腹前腿面；模型樹被捏穩、紙張茶盤接桌，筆尖觸圖。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代公園規劃辦公室，窗外台北天際線與成人工作服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "d500a04a12267020f6e4e7d2acb77d17635309b5c7af232fcf3f08e5d25e0046",
+      "previous_review_archive_path": "records/reviews/8c7d4aaa20c16f19cc7b5343d692c66a05f38a2104e2d0b931739cc6edc594b9.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "頭部豐滿，肚腹肥胖。＆形容飽食終日，無所用心，以致徒有外觀而實無內涵。",
+        "syn": "大腹便便",
+        "ant": "形銷骨立、面黃肌瘦、骨瘦如柴、瘦骨嶙峋"
+      },
+      "webp_src": "img/idioms/672-322c4aee56b6.webp",
+      "webp_sha256": "68250af8f82e390de1b89e1d98815871768903563b60739b345bc644529418db"
     },
     "673": {
       "no": 673,
@@ -1291,80 +1703,204 @@
     },
     "675": {
       "no": 675,
-      "word": "萍水相逢",
-      "path": "/workspace/generated_images/exec-556ae76f-c75e-45ca-9203-b694d302953a.png",
-      "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_675_second",
-      "reviewed_at": "2026-11-05T09:40:33+00:00",
-      "checks": {
-        "composition": "只有兩位旅人，各自只出現一次；單一瞬間中相遇並歸還帽子，不再有重複人物或分鏡歧義。",
-        "meaning": "兩人原本陌生，在雨天月台因帽子被風吹落而偶然相遇，短暫交流後仍各自旅行，符合交情尚淺的詞義。",
-        "anatomy": "兩人皆有自然比例的兩臂兩腿，手臂連接肩肘，帽子交接時手部靠近但無明顯多餘肢體。",
-        "objects": "兩人的旅行袋由肩帶承托；帽子被雙方短暫共同扶住，接觸自然。月台立柱、屋頂與地面透視合理。",
-        "style": "鉛筆輪廓、柔和水彩、米白紙張紋理和自然配色符合要求。",
-        "text": "沒有可讀文字、標誌或浮水印。"
-      },
-      "issues": [],
-      "regenerate": false
-    },
-    "676": {
-      "no": 676,
-      "word": "愁眉不展",
-      "path": "/workspace/generated_images/exec-b0876d85-8d4c-44a9-aad1-345c7d3f65d7.png",
-      "passed": true,
-      "reviewer": "/root/idiom_gen_a/verify_650/verify_652/verify_656/verify_676",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "學生眉頭緊鎖、托頭並看著複習計畫，清楚表現憂愁；家長在旁安慰並提供具體讀書安排，情境自然。",
-        "anatomy": "學生手托頭、另一手握拳放桌，家長手搭肩並持筆，人物四肢連接自然，無多餘肢體。",
-        "contact": "家長手掌自然搭在學生肩膀，另一手的筆尖落在計畫卡；學生手臂與桌面接觸合理。",
-        "objects": "桌燈、筆筒、書本、空白紙張與圖示計畫卡均穩定，桌椅及透視合理。",
-        "style": "鉛筆輪廓、柔和水彩、彩色鉛筆紋理及米白紙張質感符合要求。",
-        "text": "紙張只見空白或簡單圖示，無可讀文字、答案、品牌或浮水印。"
-      },
-      "issues": [],
-      "regenerate": false,
-      "alt": "學生眉頭緊鎖地看著複習資料，家長在旁搭肩安慰並用圖示陪他整理讀書計畫。"
-    },
-    "677": {
-      "no": 677,
       "kind": "regenerate",
-      "path": "/workspace/scratch/idiom-work/677-regenerate-0774e3e1893dade1a3155b6b008c918b4d07365c5e82e26b81aa3258ae99bde5.png",
+      "word": "萍水相逢",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/675.png",
+      "original_sha256": "05f035438b2070510f8692bb825974214cff05dd7d82082191b3a38543770d2e",
       "passed": true,
-      "reviewer": "independent-visual-review-2026-11-14",
-      "alt": "台灣國小辯論課中孩子的海報被同學逐一指出問題，紅色叉號貼滿後只好垂下海報。",
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "兩名旅人在雨中的山區車站碰面，男子替女子撿起被風吹落的草帽，兩人微笑交談；列車抵站後，又各自往不同方向離開。",
       "issues": [],
       "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "孩子的海報被三名同學以照片、實物與圖示逐一指出問題，紅色叉號便條幾乎覆蓋整張海報，孩子愣住垂下海報，清楚表現論點被駁倒得一無是處。"
+          "evidence": "分從兩側進站、禮貌點頭、偶然拾帽後才交談，最後分開離去，顯示原不熟識而偶遇。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
         },
         "composition": {
           "passed": true,
-          "evidence": "教室辯論場景以垂下且貼滿紅叉便條的海報為視覺焦點，三名同學分列提出不同證據，沒有橋模型，主題明確。"
+          "evidence": "主景：兩名旅人在雨中的山區車站碰面；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "實際查看原圖，人物手臂連接肩膀、手指與雙腳姿勢自然。"
+          "evidence": "拾帽男子一手捏帽沿另一手扶膝，女子兩張掌五指，交談手連接正常；遠景走路手部分遮擋。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "足球、畫具、小提琴盒與桌面接觸合理，三段透視一致。"
+          "evidence": "草帽在拾取手中、行李背帶接肩，列車與月台平行、站亭有柱梁支撐。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "實際查看原圖，未見可讀文字、字母、數字、品牌或浮水印。"
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "觀察到台灣國小教室、國小年齡比例、制服與課桌椅及窗外校園環境，符合台灣現代教育場景。"
+          "evidence": "台灣山區小站、現代台鐵列車和成人旅行便服，帽上藍帶在帽身。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "逐一觀察所有人物頸部與服裝，均未見紅領巾或紅圍巾。"
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
         }
-      }
+      },
+      "previous_installed_original_sha256": "10c306d06ab8fbc4cbe7414c71ef5dad99828409994e63c92b6a2e0bad9fbc7b",
+      "previous_review_archive_path": "records/reviews/a8f9b68ad45809450bd8cd5719c0b13eb6ebb6cfa2d2647266859ed22dd2d574.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻兩個人本來不相識，因機緣巧合偶然相逢，亦指交情尚屬微淺。",
+        "syn": "邂逅相逢、邂逅相遇",
+        "ant": "青梅竹馬"
+      },
+      "webp_src": "img/idioms/675-05f035438b20.webp",
+      "webp_sha256": "b3d354fbc1a6b83b8e035542080eb986e613b5d044ac3ceed96ec4d19811e48c"
+    },
+    "676": {
+      "no": 676,
+      "kind": "regenerate",
+      "word": "愁眉不展",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/676.png",
+      "original_sha256": "01eaad8a28b334c9b9302d5b6532325293c44b8d69f47b30454419063b971e6b",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "男孩坐在書桌前扶著額頭，眉頭緊鎖地低頭看書；媽媽輕搭他的肩膀安慰，桌前另畫著書本、文具與熱茶三幅物品圖。",
+      "issues": [],
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "男孩眉間雙道深皺、嘴角下彎，即使媽媽安慰仍緊鎖眉頭，憂愁神情是主焦點。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：男孩坐在書桌前扶著額頭；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "男孩扶額張手與書上手、母親搭肩與桌上手均五指，兩臂連接自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "肘靠桌支頭、母親掌心搭肩，透明尺無刻度，杯碟與書具落桌。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣家庭學習桌，母親家居服、國小男孩藍邊制服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "81083d410c6a636e3e438c90bce43c53c7719dd5adcefd7fe0ea85ffe08241c0",
+      "previous_review_archive_path": "records/reviews/9b09139e306e5ba0db2931cea4b2f53d4b959b763c343e1b76a43dbf8da4cf42.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "雙眉緊鎖，很憂愁的樣子。",
+        "syn": "唉聲嘆氣、愁眉苦臉、愁眉淚眼、愁眉鎖眼、蹙額顰眉",
+        "ant": "眉飛色舞、眉開眼笑、笑逐顏開、喜形於色、興高采烈、歡天喜地"
+      },
+      "webp_src": "img/idioms/676-01eaad8a28b3.webp",
+      "webp_sha256": "6d251c2b608dca2a06deb3401158319c478b8d93963cc2733ec61e2d45afc0e4"
+    },
+    "677": {
+      "no": 677,
+      "kind": "regenerate",
+      "word": "體無完膚",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/677.png",
+      "original_sha256": "670d4c11c10e3036ca76e229e0036d41d925a330cbab95c990702562981aa937",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "教室裡，同學拿著積水、土壤與田地照片逐項指出問題，男孩的方案圖幾乎被灰紙蓋滿；他低頭站在老師旁，顯得沮喪。",
+      "issues": [],
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "同學以多種實證逐項否定方案，原海報多處被灰紙遮去、提案者垂頭，呈現被批駁得幾乎無一處成立。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：教室裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "指圖與持照片手各五指，男孩垂臂握拳、老師指圖及抱板手自然，坐姿有座椅支撐。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "灰紙四角圓圖釘固定且原圖仍露邊，土壤罐雙手托持，畫架與照片接觸合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小教室、素面白制服與班級簡報活動。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "0774e3e1893dade1a3155b6b008c918b4d07365c5e82e26b81aa3258ae99bde5",
+      "previous_review_archive_path": "records/reviews/a61e4271d58a537e905cbb8839cabc98f7a14b7c6502e47e27d77c07a2aeec14.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容受傷慘重。＆比喻遭人批評、駁斥得一無是處，面目全非。",
+        "syn": "皮開肉綻、遍體鱗傷",
+        "ant": "安然無恙、完美無缺"
+      },
+      "webp_src": "img/idioms/677-670d4c11c10e.webp",
+      "webp_sha256": "d10afdb49448652cb172a71ee0535201288149c279d54a3a0bb3ae0aa4e7ef84"
     },
     "678": {
       "no": 678,
@@ -1388,22 +1924,70 @@
     },
     "679": {
       "no": 679,
+      "kind": "regenerate",
       "word": "海底撈針",
-      "path": "/workspace/generated_images/exec-262aaf71-0a2f-4691-9f88-8bf11695fa3d.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/679-r2.png",
+      "original_sha256": "3a9c95ca535793d1e0f182905713c56c8b19f3749c3204235c97eb20ff9d227d",
       "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_677/verify_679",
-      "reviewed_at": "2026-11-05T09:52:40+00:00",
-      "checks": {
-        "meaning": "大片卵石淺灘襯托其中幾乎不易察覺的小針，人物伏身仔細搜尋，清楚呈現極難尋找。",
-        "safety": "水域看起來平靜且靠岸，搜尋者穿著面鏡、呼吸管和浮力背心，岸上有同伴照看；未見船隻、深海或危險動作。",
-        "anatomy": "水中人物兩臂、兩腿可見且肩肘膝踝連接合理，身體前傾姿勢自然；岸上同伴姿勢與手臂位置正常。",
-        "gear_and_contact": "面鏡、呼吸管及浮力背心位置合理，手伸入淺水接近卵石而非穿透石面；水線與身體相交自然。",
-        "objects_and_perspective": "海灘卵石透視及遠岸尺度合理，細針相較石頭尺寸小且辨識不突兀。",
-        "style": "有鉛筆輪廓、柔和水彩暈染、紙紋與自然配色。",
-        "text": "沒有可讀文字、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "夕陽照進教室，兩個孩子面對一排排裝滿小零件的大箱子苦苦尋找；女孩拿著目標零件的照片扶額，男孩捧著零件嘆氣。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "照片指定一枚不同結構零件，眼前卻有滿屋大量相似零件，孩子疲憊未找到，呈現難以搜尋。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：夕陽照進教室；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "女孩扶額與捏照片手各五指，男孩雙手捧零件指節自然，均兩臂無增生。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "零件在箱中有堆疊深度，箱子與分揀盤落桌，照片被拇指夾住。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣校園教室的整理活動，國小白衣藍領與兒童身形。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "3b5bb5ab0d4acbf6943c16944207c3e2cc3351b13fc0cca6dc86c812f5ec4fd2",
+      "previous_review_archive_path": "records/reviews/f22155b68f580850454d0cfba1a9ecffed7ec2bae6ec1c045dac76f08ef04e39.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻東西很難找到或事情很難做到。",
+        "syn": "挾山超海",
+        "ant": "手到擒來、反掌折枝、易如反掌、探囊取物、唾手可得、輕而易舉、甕中捉鱉"
+      },
+      "webp_src": "img/idioms/679-3a9c95ca5357.webp",
+      "webp_sha256": "b5fe7926706797c7eef953ff0633802159c428d2e7f514aaf6d3e01e4433abdc"
     },
     "680": {
       "no": 680,
@@ -1444,21 +2028,70 @@
     },
     "685": {
       "no": 685,
+      "kind": "regenerate",
       "word": "風吹草動",
-      "path": "/workspace/generated_images/exec-b233f81e-712d-4fc7-a5a9-fd25a13a7804.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/685.png",
+      "original_sha256": "8453b1e53baa1f1755c84fe935bf5f783a6d47fed0e9b729729355f501a65674",
       "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_677/verify_679/verify_685",
-      "reviewed_at": "2026-11-05T10:03:00+00:00",
-      "checks": {
-        "meaning": "細微風勢使草葉及枝梢晃動，觀察隊因此停下注意到草叢中的小鹿，符合輕微動靜引起留意。",
-        "anatomy": "四名觀察者各有自然的兩臂兩腿；蹲姿和指向手勢合理，背包及望遠鏡位置可接受，未見多餘肢體。",
-        "wildlife": "小鹿比例、耳朵與四肢自然，距離人群有安全間隔，沒有追逐或接觸。",
-        "physics": "人物鞋靴落地，草叢與樹枝朝一致方向輕動，步道和遠景透視合理。",
-        "style": "鉛筆線條、柔和水彩與紙張顆粒清楚，使用自然低飽和配色。",
-        "text": "沒有可讀文字、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "暮色中的校園，老師與孩子們放輕動作蹲在步道旁，齊望灌木間輕晃的葉子；枝葉後只露出小貓耳朵，大家屏息留意。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "僅灌木少量葉片輕晃便引起全體警覺，貓耳藏在葉後解釋微小動靜，並非猛烈風雨。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：暮色中的校園；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "前男孩兩掌各五指一手著地，女孩一手伸掌一手搭膝，老師張掌、後童掩口手自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "葉片與細枝連接、貓耳被灌木遮住，蹲跪人物膝腳及支地掌有支撐。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小傍晚校園，制服、書包與老師識別牌，樹下步道與校舍。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "2256410f88ba1898f97816595ac2b20a4850b873746c00a467dc23f526375a82",
+      "previous_review_archive_path": "records/reviews/4f356ade8cfbc03705dd0e4ba9886dac0a6ecc624e8e8df08422a8a9dcbfb5df.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "風吹起，草木搖動。＆比喻輕微的動靜變化。",
+        "syn": "狗吠之警、狗吠之驚",
+        "ant": "風平浪靜、驚天動地"
+      },
+      "webp_src": "img/idioms/685-8453b1e53baa.webp",
+      "webp_sha256": "5dfb1d65a71be7d5bc779eccbd0a740ca00ec014496ac6831ceb54fa330cfefe"
     },
     "687": {
       "no": 687,
@@ -1499,39 +2132,187 @@
     },
     "682": {
       "no": 682,
+      "kind": "existing",
       "word": "栩栩如生",
-      "path": "/workspace/generated_images/exec-b8100a86-9a39-42e5-9bc3-85f195c1f8ab.png",
-      "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_677/verify_679/verify_693",
-      "reviewed_at": "2026-11-05T10:15:35+00:00",
+      "path": "/workspace/chengyu-preservation/originals/803ca77a630d43121ecc61e85d2b7008841634f4256950d9fc6b6ae3f4150e47.png",
+      "original_sha256": "803ca77a630d43121ecc61e85d2b7008841634f4256950d9fc6b6ae3f4150e47",
+      "original_available": true,
+      "review_source_sha256": "803ca77a630d43121ecc61e85d2b7008841634f4256950d9fc6b6ae3f4150e47",
+      "webp_src": "img/idioms/682.webp",
+      "webp_sha256": "a05703afbe4c7b9a833f4a87f227aee843b727eb17b874a2385c3f7cda6c960f",
+      "passed": false,
+      "reviewer": "independent-visual-review-2026-11-29",
+      "review_batch": "full-audit-20261123/group-12",
+      "alt": "美術工作室裡，木雕鳥展開翅膀站在基座上，羽毛與眼睛十分逼真，女孩和兩位老師驚喜欣賞，窗外也停著一隻真正的小鳥。",
+      "issues": [
+        "meaning: 鳥雕羽毛、眼睛與站姿逼真，窗外真麻雀作對照，師生驚嘆，像活物的語義可辨；待木鳥雕塑構圖比對。 另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      ],
+      "regenerate": true,
       "checks": {
-        "meaning": "陶鳥羽毛、眼神及展翼姿態高度逼真，清楚表達作品如同活物；窗外真鳥作對照，使主題易懂。",
-        "sculpture": "鳥身比例、喙、雙翼、尾羽、雙足形態自然，底座及陶土工具痕跡可見，能辨別為靜止的陶塑。",
-        "human_anatomy": "三位觀賞者的臉部、手臂、手掌與姿勢自然，未見多餘肢體；人物與雕塑保持距離，沒有不合理接觸。",
-        "support_physics": "雕塑放在穩固矮展示台，底座承托合理；室內桌椅及窗框透視自然。",
-        "style": "鉛筆線條、水彩暈染、彩色鉛筆質地及米白紙紋符合要求。",
-        "text": "未見可讀文字、標誌或浮水印。"
+        "meaning": {
+          "passed": false,
+          "evidence": "鳥雕羽毛、眼睛與站姿逼真，窗外真麻雀作對照，師生驚嘆，像活物的語義可辨；待木鳥雕塑構圖比對。 另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "以美術工作室裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "女孩雙手交握、女教師合掌、男教師托腮五指或掌遮合理，肩肘連續，下身桌遮自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "鳥爪抓雕刻基座且基座落板、翅羽連軀幹，畫架筆桶落桌，窗外真鳥站枝。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代美術工作室、便服圍裙師生與國小女孩比例合宜。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+        }
       },
-      "issues": [],
-      "regenerate": false
+      "inspection": {
+        "full_image": true,
+        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+        "comparison": {
+          "all_sheets_actually_viewed": true,
+          "sheets": [
+            "compare-1.jpg",
+            "compare-2.jpg",
+            "compare-3.jpg",
+            "compare-4.jpg",
+            "compare-5.jpg",
+            "compare-6.jpg",
+            "compare-7.jpg",
+            "compare-8.jpg",
+            "compare-9.jpg"
+          ],
+          "sheet_count": 9,
+          "candidate_count": 213,
+          "extra_comparison_ids": [
+            633,
+            584,
+            648,
+            791,
+            682,
+            564,
+            696,
+            669,
+            626,
+            674,
+            601,
+            926
+          ],
+          "extra_sheets": [
+            "target-compare-1.jpg",
+            "target-compare-2.jpg",
+            "target-compare-3.jpg"
+          ],
+          "near_duplicates": {
+            "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+            "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+            "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+          },
+          "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+        },
+        "source_limit": "Original PNG available"
+      },
+      "meaning_reference": {
+        "meaning": "貌態逼真，彷彿具有生命力。",
+        "syn": "活龍活現、維妙維肖、躍然紙上",
+        "ant": ""
+      },
+      "latest_rejected_candidate": {
+        "batch": "batch-40-final-group-03-redraw-30",
+        "original_sha256": "81b10e11c24ddc61e685670875d49d3a1f089df56a10a9a43af004f70045b023",
+        "original_archive_path": "originals/81b10e11c24ddc61e685670875d49d3a1f089df56a10a9a43af004f70045b023.png",
+        "review_archive_path": "records/reviews/aeaab7f125746d3cf065a55cf65a965e44eea11798bd0cccbbfc348609b86dfb.json",
+        "passed": false
+      }
     },
     "691": {
       "no": 691,
+      "kind": "regenerate",
       "word": "狼狽不堪",
-      "path": "/workspace/generated_images/exec-accecf65-10f5-4f6b-979d-ba95427c0295.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/691.png",
+      "original_sha256": "5b668a09e86dc7b3f24e27dacc47434be9971e0c09245fbf2dccc252eebc7663",
       "passed": true,
-      "reviewer": "/root/idiom_gen_a",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "旅客淋濕、雨傘翻覆、行李箱倒下且衣物紙張散落，候車人與工作人員伸手協助，明確呈現窘迫困難。",
-        "anatomy": "旅客兩臂各持傘柄與行李拉桿，兩腿與鞋子完整；旁人伸手姿勢自然，無多餘肢體。",
-        "objects": "翻傘骨架連接傘柄，行李箱斜倒且物品落在地面，碎物受地面支撐；地面水痕與雨勢符合環境。",
-        "style": "鉛筆線條、柔和水彩和米白紙紋符合要求。",
-        "text": "散落紙張沒有清晰可讀內容，無成語答案、品牌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "大雨中的車站外，男子衣服濕透，手拿翻折的雨傘扶額發愁；行李箱倒地、衣物散出，兩名孩子幫忙撿拾，女子遞來毛巾。",
       "issues": [],
       "regenerate": false,
-      "alt": "旅客被大風吹翻雨傘、行李箱傾倒，衣物和紙張散落在車站地面。"
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "濕透、傘翻、箱倒輪落與衣物散地同時發生，男子窘迫無措，呈現極為困頓的處境。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：大雨中的車站外；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "男子握傘及扶額、女子遞毛巾、兩孩子拾衣握輪各五指，蹲跪腳膝有支撐。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "反折傘骨朝外且連傘桿；斷輪在手、開箱與衣服落地接水，毛巾被雙手持住。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣車站門廳、現代列車與機車背景，國小制服孩童及成人便服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "6583dc62bf8471edb866483c709ebe4e1cca44747c6b2398a7362e00857f11a0",
+      "previous_review_archive_path": "records/reviews/b7dfc93501205d74fa2cafd34ac4418d3a32f2f22104425d65d32c0c16b92edf.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻處境窘迫，進退兩難。＆比喻身心疲憊困頓。",
+        "syn": "左右兩難、狼狽萬狀、跋前躓後、進退維谷、狼狽萬狀",
+        "ant": ""
+      },
+      "webp_src": "img/idioms/691-5b668a09e86d.webp",
+      "webp_sha256": "a1b0766bd10f0809bbc89798b0be4c8fdf938f82353c3518065a7fca3a971ff9"
     },
     "693": {
       "no": 693,
@@ -1554,21 +2335,70 @@
     },
     "695": {
       "no": 695,
+      "kind": "regenerate",
       "word": "神魂顛倒",
-      "path": "/workspace/generated_images/exec-a2d0ab90-9a3a-4c12-a50e-28596089217e.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/695.png",
+      "original_sha256": "160b0c2b9945ff3bdcdb81509c46964b456515ed75ac42a6dee061faebae5ab1",
       "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_677/verify_679/verify_687/verify_689/verify_695",
-      "reviewed_at": "2026-11-05T10:14:51+00:00",
-      "checks": {
-        "meaning": "學生看到同學微笑後臉紅、出神，紙張滑落且背景帶柔和夢幻曲線，呈現因心緒迷亂而分心。情境天真、符合學齡學生。",
-        "anatomy": "主角雙手自然拿著筆記本，前臂、肩部與手掌連接合理；兩腿姿勢穩定，未見多餘肢體。遠景同學比例及姿勢可接受。",
-        "objects": "紙張自然飄落，書本被雙手托住，背包背帶位置合理；書頁沒有可讀文字。",
-        "perspective": "走廊窗戶與門框的遠近關係合理，人物雙腳踩在地面，沒有不自然接觸或安全風險。",
-        "style": "鉛筆線條、柔和水彩與米白紙張顆粒清楚，配色自然。",
-        "text": "未見可讀文字、品牌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "走廊上，男孩抱著書回頭望向微笑的女孩，臉紅而神情恍惚，連書裡的紙張散落都沒發現，其他同學照常走過。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "男孩受女孩吸引而臉紅回望、沒察覺散紙，分心程度超過一般觀看，呈現心意迷亂。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：走廊上；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "男孩雙臂抱書、女孩一手握書包帶，垂臂同學手接肩自然，腿腳交替行走正常。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "散紙由書間落下到地面、書被雙臂抱住，背包帶接肩，走廊透視連續。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小走廊、白色藍領制服與國小孩童身形。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "87bd1d9bc71e6fbbea558d95432d37e5a8c9d0ec05b783eb87327ed94fd11606",
+      "previous_review_archive_path": "records/reviews/dd9ef1f122605cdcc2e6d8812b63ff7792ed9ba614a897943b09d31c17cc3351.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻精神恍惚，心意迷亂。",
+        "syn": "心神不定、失魂落魄、神不守舍、神思恍惚、神魂撩亂、神魂飄蕩",
+        "ant": "心無二用、心無二想、全神貫注、專心一志、專心一意、專心致志、聚精會神"
+      },
+      "webp_src": "img/idioms/695-160b0c2b9945.webp",
+      "webp_sha256": "f41c8e24018969ecc8238c19372d471267ddfef7dfac7b2fe89691a54dab3cf9"
     },
     "697": {
       "no": 697,
@@ -1771,95 +2601,388 @@
     },
     "651": {
       "no": 651,
+      "kind": "regenerate",
       "word": "積重難返",
-      "path": "/workspace/generated_images/exec-2e2e7dae-82c2-478d-b9cf-5f2ddeb01d0f.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/651.png",
+      "original_sha256": "7c41ad7cf9a0ca253935606922b7060f3c997ad78d405e9d9075c3488afc5d3c",
       "passed": true,
-      "reviewer": "/root/idiom_gen_b/verify_659/verify_661/verify_677/verify_679/verify_693",
-      "reviewed_at": "2026-11-05T10:15:35+00:00",
-      "checks": {
-        "meaning": "多年累積的箱子、閒置椅子與器材占去儲藏室大半空間，管理員和學生商量整理方式，清楚呈現問題累積後難以處理。",
-        "stability": "箱子與物件堆放以低矮寬底為主，後方層架上的物品均有層板承托；沒有高而窄或明顯傾斜的堆疊，也無人推擠或攀爬。",
-        "safety": "人物站在清晰的安全通道旁查看，清潔推車裝載低矮並平穩落在輪子上，沒有倒塌或絆倒情境。",
-        "anatomy": "管理員與學生肢體比例自然，記錄板、手勢和站姿合理，未見多餘肢體。",
-        "perspective": "層架、地面通道、門框與物件透視自然，房間尺度一致。",
-        "style": "可見鉛筆輪廓、柔和水彩、彩色鉛筆顆粒與暖白紙紋。",
-        "text": "沒有可讀文字、標誌或浮水印。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "學校儲藏室的物品逐次堆高，老師與孩子如今合力整理，卻拉不動被繩索、椅架和箱子壓住的大收納盒，神情焦急。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "上方連續三景反覆把雜物塞入同一倉庫，主景眾人拉不動壓住的箱子，表現長年弊習累積後難以改正。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：學校儲藏室的物品逐次堆高；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "拉箱男孩雙手握邊各五指，戴眼鏡男孩兩手張開各五指，老師及女孩姿勢有支撐，無額外肢體。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "收納盒被椅架繩索與箱堆卡住，繩子垂落、椅腳與球被壓的位置合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代國小儲藏室，白衣藍邊制服與國小身形。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "85f64434b24aa907f08494448e75facee5a269f201e3342ad132ef5f98da7432",
+      "previous_review_archive_path": "records/reviews/a283efb5043400a9405af0f9242762599122e82704645fd1e5cd612d068c2165.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "長期累積成的不良習慣與弊病，難以改正。",
+        "syn": "根深蒂固",
+        "ant": "痛改前非"
+      },
+      "webp_src": "img/idioms/651-7c41ad7cf9a0.webp",
+      "webp_sha256": "42a403d2d8ee526c2e3adacd03799e6cceb21667c39566a6694003d408b0e63e"
     },
     "684": {
       "no": 684,
+      "kind": "regenerate",
       "word": "勞燕分飛",
-      "path": "/workspace/generated_images/exec-a91aa47f-f2e9-4401-8fc8-a3fd202f20f1.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/684.png",
+      "original_sha256": "a9c4155dc1ae6dc71d9af4ddbe71ce8ca6eaa5bdef6ee99db82023ec87027682",
       "passed": true,
-      "reviewer": "resume_even/review_684",
-      "reviewed_at": "2026-11-05T00:00:00+08:00",
-      "checks": {
-        "meaning": "兩人依依惜別後各自走向分岔出口，車站與列車清楚提示分離，符合親近的人被迫分別之意。",
-        "anatomy": "僅兩名成人，各自肢體自然；手腳數量與關節合理。",
-        "physics": "兩人各以手握行李伸縮拉桿；箱體輪子落地，站姿、地面接觸和透視可信。",
-        "style": "鉛筆線條、柔和水彩、彩色鉛筆質感與暖色紙紋清晰。",
-        "text": "沒有可讀文字、答案字樣或浮水印。",
-        "alt": "替代文字符合畫面，未洩漏成語答案。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "車站月台上，男子拖著行李箱登車，女子往出口走，兩人含淚回頭揮別；左上方的回憶裡，他們戴著婚戒緊緊相擁。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "擁抱與婚戒交代伴侶關係，主景含淚各往站內與站外離開，符合夫妻情人離別。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：車站月台上；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "揮手五指、另一手握箱把，回憶環抱手臂與指掌正常，腳步離地著地交替。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "行李輪接月台、拉桿被手握，列車在軌道、月台安全線與站柱透視合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代火車站與台鐵車型，成人夫妻穿現代便服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "f5630f8a67b4180e8b1313502f14a222a0e61b6f4736d2a1dba025300a77ca1c",
+      "previous_review_archive_path": "records/reviews/68d41fdced0c3eaf4a8d399ae9356098c34da9e8c204f042ca40cb6799c9507f.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻別離，多用於夫妻、情人之間。",
+        "syn": "分道揚鑣",
+        "ant": "形影不離"
+      },
+      "webp_src": "img/idioms/684-a9c4155dc1ae.webp",
+      "webp_sha256": "f4abd1fc109c83cb772753c639ca7519255aced03b8aa806f06c9ab708c39270"
     },
     "686": {
       "no": 686,
+      "kind": "existing",
       "word": "惡貫滿盈",
-      "path": "/workspace/generated_images/exec-5ee46d5b-b13c-40af-99bf-c67df4d1fe73.png",
-      "passed": true,
-      "reviewer": "/root/resume_even/review_686",
-      "reviewed_at": "2026-11-05",
-      "meaning": "反覆破壞花園的男子遭居民和安全人員當場制止，破損花盆、散落工具與記錄照片呈現累積惡行終遇後果。",
+      "path": "/workspace/chengyu-preservation/originals/465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6.png",
+      "original_sha256": "465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6",
+      "original_available": true,
+      "review_source_sha256": "465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6",
+      "webp_src": "img/idioms/686.webp",
+      "webp_sha256": "d4096b88ed759d0eda20fcf4ec8d7a151c2a06782eafbb1efaf5609c0f50b67c",
+      "passed": false,
+      "reviewer": "independent-visual-review-2026-11-29",
+      "review_batch": "full-audit-20261123/group-12",
+      "alt": "男子在破花盆旁驚慌縮手，警察拿出幾張破壞現場照片，居民生氣指向散落泥土與斷枝，後方其他盆器早已修補過多次。",
+      "issues": [
+        "meaning: 男子反覆破壞花盆被警察出示照片、居民指責，能讀惡作劇被逮，卻不足呈現罪大惡極與末日已到的嚴重意涵，容易淡化詞義。"
+      ],
+      "regenerate": true,
       "checks": {
-        "anatomy": "四人均可辨識，肢體數量與姿勢自然，未見多餘手腳。",
-        "physics": "破盆碎片與工具落地合理；警員持板姿勢、人物站姿及步道透視自然。",
-        "style": "鉛筆線條、柔和水彩與紙張紋理明顯，色彩柔和。",
-        "recognizability": "居民阻止破壞者、警員展示紀錄及多處修復痕跡清楚表達反覆作惡終受處置。",
-        "text": "未見可讀文字、標誌或浮水印。",
-        "alt": "替代文字符合畫面，未包含成語答案。"
+        "meaning": {
+          "passed": false,
+          "evidence": "男子反覆破壞花盆被警察出示照片、居民指責，能讀惡作劇被逮，卻不足呈現罪大惡極與末日已到的嚴重意涵，容易淡化詞義。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "以男子在破花盆旁驚慌縮手為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "警察一手托夾板一手指照、居民伸掌指破盆、男子畏縮雙手自然，五指或遮合理，肩肘相接、下身畫外。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "破盆碎片落地、先前盆有修補釘，照片固定板、鏟與手套落地，物件支撐自然。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代社區花園、警員制服無文字徽號、便服成人比例自然。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+        }
       },
-      "issues": [],
-      "regenerate": false
+      "inspection": {
+        "full_image": true,
+        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+        "comparison": {
+          "all_sheets_actually_viewed": true,
+          "sheets": [
+            "compare-1.jpg",
+            "compare-2.jpg",
+            "compare-3.jpg",
+            "compare-4.jpg",
+            "compare-5.jpg",
+            "compare-6.jpg",
+            "compare-7.jpg",
+            "compare-8.jpg",
+            "compare-9.jpg"
+          ],
+          "sheet_count": 9,
+          "candidate_count": 213,
+          "extra_comparison_ids": [
+            633,
+            584,
+            648,
+            791,
+            682,
+            564,
+            696,
+            669,
+            626,
+            674,
+            601,
+            926
+          ],
+          "extra_sheets": [
+            "target-compare-1.jpg",
+            "target-compare-2.jpg",
+            "target-compare-3.jpg"
+          ],
+          "near_duplicates": {
+            "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+            "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+            "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+          },
+          "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+        },
+        "source_limit": "Original PNG available"
+      },
+      "meaning_reference": {
+        "meaning": "比喻罪大惡極，末日已到。",
+        "syn": "死有餘辜、罪大惡極、罪不容誅、罪惡滔天、罪該萬死、罄竹難書",
+        "ant": "功德無量、諸惡莫作"
+      },
+      "latest_rejected_candidate": {
+        "batch": "batch-40-final-group-03-redraw-30",
+        "original_sha256": "08495801f79baf6e11d04d2c2e54afa79016494a2b260bebebb38371f5849d43",
+        "original_archive_path": "originals/08495801f79baf6e11d04d2c2e54afa79016494a2b260bebebb38371f5849d43.png",
+        "review_archive_path": "records/reviews/e1323ece51de04ab844f8cbcf930c92913dae630b13d057c32f9a7d88a3b5e9c.json",
+        "passed": false
+      }
     },
     "688": {
       "no": 688,
+      "kind": "regenerate",
       "word": "無中生有",
-      "path": "/workspace/generated_images/exec-cfbee88b-53df-4e36-914b-9e6852c1ecb5.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/688.png",
+      "original_sha256": "bc8b992f2a47e7df1fbfca8a1e7e98f4110a09c9c868c07031659292c34e48bf",
       "passed": true,
-      "reviewer": "/root/resume_even/review_688",
-      "reviewed_at": "2026-11-05T16:45:00+08:00",
-      "checks": {
-        "meaning": "一位學生誇張講述不存在的失竊，空展示櫃和桌上仍在的獎盃清楚揭穿說法。",
-        "anatomy": "三位學生各自四肢自然，指向動作及手指未見明顯異常。",
-        "objects": "獎盃穩放桌上，桌腳落地；展示櫃結構與教室透視合理。",
-        "style": "可見鉛筆輪廓、柔和水彩與紙紋。",
-        "text": "無可讀文字、品牌或水印。",
-        "alt": "描述符合畫面，未直接洩漏成語答案。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "男孩指稱女孩打破花盆，女孩驚訝攤手；同學拿出她一直坐著看書的照片，窗邊花盆仍完整，老師於是制止男孩的指控。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "男孩口述打破花盆，實景花盆完整且照片證明女孩讀書，後景男孩低頭，明確是憑空捏造指控。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：男孩指稱女孩打破花盆；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "女孩雙張掌與泡泡女孩兩手各五指，指責男孩手指及照片持握正常，教師攔阻掌五指。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "花盆完好置窗台；捏照片手搭邊，照片與實景同一窗盆，桌椅支撐清楚。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小教室、現代白色制服與成人老師。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "04a1f9dcf8c2ed6c2d70345bd7ecd7381f849f73423cc0cc7237428872f8491c",
+      "previous_review_archive_path": "records/reviews/99059b65819b4904990826f4ba13355727d97fd6ae226633d5f89966092618ab.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "指本無其事，憑空捏造。",
+        "syn": "捕風捉影",
+        "ant": "實事求是"
+      },
+      "webp_src": "img/idioms/688-bc8b992f2a47.webp",
+      "webp_sha256": "9fcd958792b87ca0f260b9fb6322a4517da306f0edbf9ceb6ff4a2eeb95a7838"
     },
     "690": {
       "no": 690,
+      "kind": "regenerate",
       "word": "唾手可得",
-      "path": "/workspace/generated_images/exec-ba14a7ba-5700-4593-950c-23a5ece2fcf6.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/690.png",
+      "original_sha256": "ca8ab8d7754378ffda4cb9b4c3d33c60cb74e7b8209edfc6d7d6d8b39f737663",
       "passed": true,
-      "reviewer": "/root/resume_even/review_690",
-      "reviewed_at": "2026-11-05T12:00:00+08:00",
-      "meaning": "孩子伸手即可從桌上滿籃蘋果中取一顆，清楚傳達容易取得。",
-      "checks": {
-        "anatomy": "兩名近景學生的可見手臂與手掌位置合理；女生伸手拿蘋果，男生雙手托腮，未見多餘肢體。",
-        "physics": "果籃完整置於桌面，蘋果由籃中支撐；伸手距離自然，桌面與背景攤位透視合理。",
-        "style": "鉛筆線條、水彩暈染、彩色鉛筆質地與紙紋可辨。",
-        "text": "無可讀文字、答案、標誌或浮水印。",
-        "alt": "替代文字符合畫面，未包含成語答案。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "校園活動的水果桌前，女孩輕鬆從近處的大籃子取起一顆蘋果，男孩在旁托腮微笑，兩名大人也站在孩子身後看著。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "充足蘋果放在觸手可及的矮桌，女孩毫不費力直接拿起，表現物品容易取得。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：校園活動的水果桌前；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "女孩握蘋果五指與桌邊另一手正常，男孩兩手托頰各五指，大人自然垂手。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "蘋果被拇指與其餘手指包住、籐籃托其餘水果，雙肘落桌，無漂浮。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小園遊活動、白色制服與現代家長教師便服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "469b634ed16074ea47b25e3cb4a94ce1ccb9127810290f9a0de967cba938a8fc",
+      "previous_review_archive_path": "records/reviews/7da45b2fd32bba19d0025eea40742c60efcda9f62dd0dd0872946da0f597d5be.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻事物很容易得到。",
+        "syn": "易如反掌、探囊取物、輕而易舉",
+        "ant": "荊天棘地、移山填海、談何容易"
+      },
+      "webp_src": "img/idioms/690-ca8ab8d77543.webp",
+      "webp_sha256": "1759312abd3b84d3678c64342260681f97171b25e1b93599cc2dde17c6a2b578"
     },
     "694": {
       "no": 694,
@@ -1882,53 +3005,204 @@
     },
     "699": {
       "no": 699,
+      "kind": "regenerate",
       "word": "斬草除根",
-      "path": "/workspace/generated_images/exec-14735c09-b581-49b7-8fdd-5eaf1ef3e53d.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/699.png",
+      "original_sha256": "dbdac810c33e6550051ea80ac6e14237703132edb8f99c9d2f0d44e368bb4bfb",
       "passed": true,
-      "reviewer": "/root/image_session_2/verify_699_new",
-      "reviewed_at": "2026-11-05T12:00:00Z",
-      "checks": {
-        "meaning": "園丁將入侵雜草連根拔起，表達除去問題根源以免復發。",
-        "anatomy": "人物可見雙臂與雙手，肢體自然，未見多餘手腳。",
-        "physics": "根系與植株連接合理，土壤、鏟子接觸關係可信，垃圾桶置地穩定。",
-        "style": "鉛筆輪廓、柔和水彩與米白紙紋明顯。",
-        "text": "無文字、浮水印或品牌。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "儲藏室漏水，師生擦乾後地面又積水；找到破裂的管線並修好後，大家搬回箱子，蹲下確認地板保持乾燥，開心笑了。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "擦地後復漏對比修管後持續乾燥，顯示處理源頭才能不留後患，沒有只畫拔草。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：儲藏室漏水；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "擦地孩子雙掌五指、轉閥與持工具的成人戴手套手合理，搬箱與蹲姿支地手接腕自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "修管前滴水、後管接頭完整乾燥；箱子雙人托底、推車四輪支地，扳手夾管接頭。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代國小儲藏室、制服與教師便服，無古代服裝。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "1371ffe66d5ba7357facff543ffc6366ebef6611cbc8a2732694f47edc57ca5d",
+      "previous_review_archive_path": "records/reviews/277abbb71d01bfbe017c708ebc00e8a41664efb24bd27334c155e163c980b2f5.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻除去禍根，不留後患。",
+        "syn": "寸草不留、杜絕後患、除惡務盡、趕盡殺絕",
+        "ant": "後患無窮、養虎遺患、養癰遺患"
+      },
+      "webp_src": "img/idioms/699-dbdac810c33e.webp",
+      "webp_sha256": "33c2847692a090b4b1ddd7b523706eaa67ad0ba337163d67589f365e9a85c166"
     },
     "698": {
       "no": 698,
+      "kind": "regenerate",
       "word": "流離失所",
-      "path": "/workspace/generated_images/exec-5010d326-1261-4cbb-bac4-b2b154169422.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/698.png",
+      "original_sha256": "7d5a7b82c9ec6c4f777432d17a9f31a29a940b8081af819aa9c4c75f0a0d98b4",
       "passed": true,
-      "reviewer": "independent_review_698",
-      "checks": {
-        "meaning": "Flood-damaged homes, a family leaving with belongings, and a welcoming shelter clearly convey displacement and seeking refuge.",
-        "anatomy": "Foreground parent and child have plausible limbs and poses; volunteer hand gestures are coherent.",
-        "contact_physics": "Feet and suitcase wheels meet the wet ground; the tent frame and tables appear supported.",
-        "style": "Pencil contours, soft watercolor and warm paper texture are visible.",
-        "text": "No readable text, answer text, logos or watermark."
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "土石流沖毀屋舍後，母子帶著沾泥的行李來到臨時帳篷，孩子抱緊布偶；志工蹲下遞上毛毯，後方的人正整理救援物資。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "毀損住家、泥濘行李與母子求援帳篷連接失去安居處所的因果，非單純旅行。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：土石流沖毀屋舍後；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "母親搭肩及握行李、孩子兩手抱偶、志工兩手托毯均接腕自然，蹲姿鞋底落地。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "毯子由雙手托、行李輪貼泥地，帳篷桿接頂布，倒屋斷梁及洪泥位置合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣山區災後臨時救援站，現代志工背心和母子便服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "dc1b6c57e18630a6378ed14ef59ee747db69c7bf00ea95ce6c5e8df9a9a137ed",
+      "previous_review_archive_path": "records/reviews/4bc5f5cf61344908573f0def1afe7b3ae904048a5edd4d4db533bb9ddb0e7821.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容轉徙離散，無處安身。",
+        "syn": "顛沛流離",
+        "ant": "安居樂業"
+      },
+      "webp_src": "img/idioms/698-7d5a7b82c9ec.webp",
+      "webp_sha256": "4c173584d999681f82f5821f185d8c45f14e9231be1dafc646d0d2e82b33da5c"
     },
     "700": {
       "no": 700,
+      "kind": "regenerate",
       "word": "莫衷一是",
-      "path": "/workspace/generated_images/exec-53cc19a7-972f-4523-a159-f6a00f7b4518.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/700.png",
+      "original_sha256": "eab34e01b1c896b6237f0bd0ff4b269d9ee4ffd86d77f43c5a30bb77a9509d46",
       "passed": true,
-      "reviewer": "verify_700",
-      "reviewed_at": "2026-11-05T12:30:00Z",
-      "checks": {
-        "meaning": "Five students point to distinct garden designs while the central student and teacher remain undecided, clearly showing several opinions without consensus.",
-        "anatomy": "Five students and one teacher; visible arms and hands appear naturally attached, with no obvious extra limbs.",
-        "contacts_physics": "Papers are held plausibly, pointing gestures align with the board, furniture is grounded and perspective is coherent.",
-        "style": "Pencil contours, soft watercolor, colored-pencil texture and warm paper grain are present.",
-        "text": "No readable text, answer, logo or watermark."
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "校園石桌旁，孩子們各拿球場、菜圃與花園的設計圖，指著同一塊空地熱烈爭論；老師與另外兩個孩子皺眉思考，仍未決定。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "三種互斥方案指同一空地，發言者意見不同、旁聽者困惑而未選定，呈現無法形成共同結論。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：校園石桌旁；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "指平面圖與持圖手各五指，眼鏡男孩張掌五指，教師托下巴及交臂自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "設計圖被捏持，總平面攤石桌，石椅承坐；圖內物件球框與花架結構合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小校園討論、白色藍邊制服與成人教師。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "7d3a0bff9aa020f76c045fc3d29c8c7dcf322d0273ff28e5e2d8e8fb38262b04",
+      "previous_review_archive_path": "records/reviews/0a583ed70dca054d8641db94a19b1e9bca542d494e12bf320a6d30e5acceb59a.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容眾說紛紜，無法得到一致的結論。",
+        "syn": "眾說紛紜",
+        "ant": "異口同聲、眾口一詞"
+      },
+      "webp_src": "img/idioms/700-eab34e01b1c8.webp",
+      "webp_sha256": "8e29708f15c38e43783d82197cb9920aec243c77059752bf803fe584f5438fdb"
     },
     "702": {
       "no": 702,
@@ -2361,39 +3635,137 @@
     },
     "692": {
       "no": 692,
+      "kind": "regenerate",
       "word": "朝秦暮楚",
-      "path": "/workspace/generated_images/exec-52704172-9e0f-4850-a76b-a31a8cfa607c.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/692.png",
+      "original_sha256": "585fa1201cbdd675a042e84b0247e1761f6eba3c7b47825296fdf2d02c78a829",
       "passed": true,
-      "reviewer": "independent-visual-review-692-resume",
-      "reviewed_at": "2026-11-06T02:55:00Z",
-      "checks": {
-        "meaning": "畫面左右兩組各有不同色帶與禮物，中央學生把紅色帶繫到手腕並轉向右側，兩邊同學不悅，呈現見利改換陣營的意思。",
-        "anatomy": "四名學生各自肢體安排合理；手臂、手腕、手指與表情沒有明顯多餘或錯位。",
-        "physics": "禮盒由人物雙手托住，色帶與手腕接觸位置可行，桌面物件有支撐。",
-        "style": "可見鉛筆線條、柔和水彩色層及米白紙張紋理。",
-        "content": "無可讀文字、成語答案、品牌、浮水印或不適合內容。",
-        "alt": "alt 與實際畫面相符，未含完整成語答案。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "園遊會裡，女孩先答應幫藍色攤位，看到點心便改投紅色攤位，接著又被玩具吸引轉去黃色攤位，留下不滿的原隊友。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "三格同一女孩反覆換腕帶改換立場，原隊友不滿，呈現見利忘承諾的反覆而非單純逛攤。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：園遊會裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "女孩三格各兩臂，握拳與取點心手自然，攤主張掌與托玩具手正常，無增生。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "腕帶離手動線清楚，點心盤落桌、玩具車與飛行器被托住，車頭短直紋是格柵結構。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小園遊會、素面分組制服與國小兒童比例；彩色帶在手腕非頸。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "4596cad046706bcb974a1c7deafbaa43519ce8c6f68f2fa815b542aa0ba35613",
+      "previous_review_archive_path": "records/reviews/f87075aeee8996b73b9edbbe39873db09c75a4877438bc9f59fe2b1428f54f6b.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻人心反覆無常。貶義。＆比喻人東飄西蕩，行蹤無定。",
+        "syn": "反覆無常、出爾反爾、見風轉舵、朝三暮四、朝梁暮陳、朝吳暮楚",
+        "ant": "忠貞不渝、始終不渝、始終如一"
+      },
+      "webp_src": "img/idioms/692-585fa1201cbd.webp",
+      "webp_sha256": "64b0042677e01913b997b76cadac1555fec8b63808d4f65867e7febecd359ef4"
     },
     "696": {
       "no": 696,
+      "kind": "regenerate",
       "word": "鬼斧神工",
-      "path": "/workspace/generated_images/exec-b87d29a7-83f2-4524-8783-2a459b9dcc40.png",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-2/696.png",
+      "original_sha256": "9cefcb1ab5b00f00803c305fd2773a76d9ac9cdbcd71fa555babe9fc15d8afe0",
       "passed": true,
-      "reviewer": "verify_696_resume",
-      "reviewed_at": "2026-11-06T02:47:06Z",
-      "checks": {
-        "meaning": "木匠正在細刻精緻的葉片與波浪木雕，孩子驚嘆技藝，符合工藝精巧之義。",
-        "anatomy": "木匠可見兩手，右手握鑿、左手扶木，手指和接觸位置合理；孩子以雙手托腮，姿勢自然。",
-        "physics": "雕刻工具的刃口貼著木面且遠離扶木手指；木塊由前方左右兩個夾具固定在工作檯上，木屑落在檯面。",
-        "style": "鉛筆輪廓、柔和水彩、彩色鉛筆疊色和米白紙紋清楚。",
-        "content": "沒有可讀文字、答案、品牌、浮水印或不合適內容。",
-        "alt": "準確描述師傅雕刻與孩子欣賞作品，沒有包含完整成語。"
-      },
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "陶藝工作室裡，職人托起一只精細鏤空花葉陶碗，陽光穿過碗身映出花紋，孩子與老師驚喜圍看，桌上另放著粗陶坯。",
       "issues": [],
-      "regenerate": false
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "複雜細緻花葉鏤空與透光投影及粗坯對比，呈現工藝精巧，職人托物無神怪字面。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：陶藝工作室裡；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "職人扶碗側與托底手各五指，前女孩伸手指物與扶桌手正常，後景托腮手自然。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "碗底被掌心托住且側邊另一手扶穩，鏤空花枝互接，光影落桌，陶坯有底面。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代陶藝教室，成人職人圍裙與國小制服參訪孩子。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "6a7ab11292748579ff7ca41f294b72832f7c9a81ef7803f764504175ee84ea52",
+      "previous_review_archive_path": "records/reviews/4fd45774a6f3d8236ce35c79b5acaee3bf804d46c840bdae47cf65b94b6345ef.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "形容技藝精巧，達到鬼神靈妙的境界。褒義。",
+        "syn": "出神入化、巧奪天工、神施鬼設",
+        "ant": "粗製濫造"
+      },
+      "webp_src": "img/idioms/696-9cefcb1ab5b0.webp",
+      "webp_sha256": "9c2b451ebb3ac6402d4a724f5c00fb84ad016cb34fc7543db9b1929c50362d6b"
     },
     "718": {
       "no": 718,
@@ -49552,6 +50924,258 @@
       },
       "webp_src": "img/idioms/579-18d7bf0a76e1.webp",
       "webp_sha256": "21ff90ab0a605ea2d37f105fb3456a11ba9e4f1bf442e19924e151360de01677"
+    },
+    "650": {
+      "no": 650,
+      "kind": "regenerate",
+      "word": "言簡意賅",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/650-r4.png",
+      "original_sha256": "4accbe3ed6fef3d359e92f4081b527845ca7fad95924c87926fedc210a87a573",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "社區庭院中，講師先抱著厚疊紙張解說，居民皺眉捧著空罐；換成三幅物品圖後，她便將罐子放進正確的回收桶。",
+      "issues": [],
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "左格厚紙說明仍令居民困惑，右格只用瓶盒罐三物圖便完成分類，簡短與完整結果都有呈現。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：社區庭院中；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "兩格講師各兩臂，右格一手指圖一手扶板；居民抱罐及投罐的手連接自然，站立雙腳落地。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "扶板手搭板頂，圖板雙腿落地，罐被手捏持且桶穩放地面。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "現代社區庭院、志工背心與長者便服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "4e9ddb4f64eb1124e8801da5010f1e42118ae34e1768887d5e4ad58c7b67e273",
+      "previous_review_archive_path": "records/reviews/e9db9afbb09a2672a709435939fda805e2e2581239e3844b8b54a2d61fa405a9.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "言辭簡單而意思完備。",
+        "syn": "要言不煩",
+        "ant": "拖泥帶水、長篇大論、連篇累牘"
+      },
+      "webp_src": "img/idioms/650-4accbe3ed6fe.webp",
+      "webp_sha256": "12bfe84f053b47803618c31113def90195d96dc122d4a8f43782fcd806844cd6"
+    },
+    "657": {
+      "no": 657,
+      "kind": "existing",
+      "word": "窮途末路",
+      "path": "/workspace/chengyu/img/idioms/657.webp",
+      "original_sha256": "c939bbbd3809e99a0a754601f3af237fb8b424ee297f24ad888aac632eb65541",
+      "original_available": false,
+      "review_source_sha256": "ef81675d343e1d035b7459acdf29f68d4eacffdb7d8172ee1f223ac14519607c",
+      "webp_src": "img/idioms/657.webp",
+      "webp_sha256": "ef81675d343e1d035b7459acdf29f68d4eacffdb7d8172ee1f223ac14519607c",
+      "passed": false,
+      "reviewer": "independent-visual-review-2026-11-28",
+      "review_batch": "full-audit-20261123/group-10",
+      "alt": "男子提著旅行袋站在被路障和瓦礫堵住的鐵門前，扶額低頭擔憂，右側卻另有樓梯，通向亮著燈、有人交談的室內。",
+      "issues": [
+        "meaning: 男子前方鐵門鎖住又有路障，但右側明亮樓梯仍可通向有人交談的屋子，畫面實際留著可走的出路，反而接近困境尚有轉機，不能表達無路可走。",
+        "hands_feet_pose: 主角扶額與提袋掌五指或袋帶遮自然，遠景店內三人談話掌指糊成細點，原尺寸無法逐手核實五指，退回。"
+      ],
+      "regenerate": true,
+      "checks": {
+        "meaning": {
+          "passed": false,
+          "evidence": "男子前方鐵門鎖住又有路障，但右側明亮樓梯仍可通向有人交談的屋子，畫面實際留著可走的出路，反而接近困境尚有轉機，不能表達無路可走。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "以男子提著旅行袋站在被路障和瓦礫堵住的鐵門前為主要焦點，人物表情、動作及關係集中，手機縮圖可辨主要故事，背景未擋核心。"
+        },
+        "hands_feet_pose": {
+          "passed": false,
+          "evidence": "主角扶額與提袋掌五指或袋帶遮自然，遠景店內三人談話掌指糊成細點，原尺寸無法逐手核實五指，退回。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "門鏈掛鎖接兩門、路障站架落瓦礫前，樓梯扶手接牆柱、袋由手提，實體物支撐合理。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "逐區檢查全圖及原尺寸人物衣物、器材、紙張、背景與泡泡，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣現代都市老巷、公寓、鐵門施工路障和一般便服旅行袋，無古裝。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "逐一看過主景、遠景與回想人物頸部，均為普通衣領、連帽衣或圍裙肩帶，無紅領巾或紅圍巾。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+        }
+      },
+      "inspection": {
+        "full_image": true,
+        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+        "comparison": {
+          "all_sheets_actually_viewed": true,
+          "sheets": [
+            "compare-1.jpg",
+            "compare-2.jpg",
+            "compare-3.jpg",
+            "compare-4.jpg",
+            "compare-5.jpg",
+            "compare-6.jpg",
+            "compare-7.jpg",
+            "compare-8.jpg",
+            "compare-9.jpg"
+          ],
+          "sheet_count": 9,
+          "candidate_count": 207,
+          "extra_comparison_ids": [
+            "552",
+            "492",
+            "564",
+            "682",
+            "584",
+            "633",
+            "64",
+            "217",
+            "264",
+            "696",
+            "768",
+            "1481",
+            "1601"
+          ],
+          "extra_sheets": [
+            "target-compare-1.jpg",
+            "target-compare-2.jpg",
+            "target-compare-3.jpg"
+          ],
+          "near_duplicates": {
+            "564": "另實際對照現行682栩栩如生與696鬼斧神工：同為木雕鳥／枝葉主體放桌前，工匠與驚嘆孩童圍繞、鉛筆工具桶木屑及窗櫃背景；尤其與682木鳥故事近似可互換，依避免重複構圖要求退回。",
+            "584": "另實際對照現行633有志竟成：都用中央完成的木橋承重、旁邊失敗小橋與孩子驚喜比較，石頭換金屬砝碼仍是相同核心道具和敘事模板，依重複橋模型要求退回。"
+          },
+          "notes": "50張全圖及每張完整原尺寸分格實際看過；207張現行構圖候選九張表及三張額外大圖對照均實際看過。552與492雖同為家中動怒，但前者紅臉握拳咬牙、後者跳腳大吼，主要姿勢及人物配置有差別，未視幾乎相同。591抱球手及鞋另放大，確認手五指、鞋是兩塊配色無完整字母；671扳手和1450頭管徽章另放大確認類字／品牌疑義。已刪除的歷史WebP不當成現行比較圖。"
+        },
+        "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+      },
+      "meaning_reference": {
+        "meaning": "形容無路可走，處於十分窮困的境況。",
+        "syn": "山窮水盡、日暮途窮、走投無路、坐困愁城、道盡途窮",
+        "ant": "天無絕人之路、前程萬里、柳暗花明、康莊大道、陽關大道"
+      },
+      "latest_rejected_candidate": {
+        "batch": "batch-40-final-group-03-redraw-30",
+        "original_sha256": "3861369a38d04696b1faf52a24bae767b58cea18a0701b7ea859cabe040c8fa8",
+        "original_archive_path": "originals/3861369a38d04696b1faf52a24bae767b58cea18a0701b7ea859cabe040c8fa8.png",
+        "review_archive_path": "records/reviews/58ee5ee932e857576bf896a7ac7ba82f3c91f4afc869c924c40808193897f587.json",
+        "passed": false
+      }
+    },
+    "671": {
+      "no": 671,
+      "kind": "regenerate",
+      "word": "江河日下",
+      "path": "/workspace/idiom-review/batch-40-final-group-03-redraw-30/extracted-1/671.png",
+      "original_sha256": "62009528ad3c44b1530d830ac6506a25fda43f33d3b968bea22acb5079f49f33",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-04",
+      "review_batch": "batch-40-final-group-03-redraw-30",
+      "alt": "菜圃的三幅連續畫面由茂盛漸變乾枯，漏水的管線始終未修；如今大人帶著工具蹲在枯葉旁，孩子們也焦急圍看。",
+      "issues": [],
+      "regenerate": false,
+      "checks": {
+        "meaning": {
+          "passed": true,
+          "evidence": "同一花圃三階段由茂盛變黃再乾裂，未修漏管持續惡化，主景呈現結果與憂慮。 已核對MOE釋義、近義與反義，並實看111張既有候選及本批互比，未見近乎相同可互換的核心構圖。"
+        },
+        "composition": {
+          "passed": true,
+          "evidence": "主景：菜圃的三幅連續畫面由茂盛漸變乾枯；核心表情、動作與物件集中，手機縮圖可辨，分幕順序清楚。"
+        },
+        "hands_feet_pose": {
+          "passed": true,
+          "evidence": "大人握扳手與扶額、孩子指漏水或扶膝各五指，蹲姿膝腳方向與支撐合理。"
+        },
+        "objects_contact_perspective": {
+          "passed": true,
+          "evidence": "破管缺口出水下墜成水窪，扳手被握、桶壺置地，支架插土。"
+        },
+        "text_brand_watermark": {
+          "passed": true,
+          "evidence": "全圖及原尺寸全部像素逐區查看衣鞋、書紙、器具、背景、照片泡泡，無可讀文字、字母數字及類字標記，無品牌水印或不適內容。"
+        },
+        "style": {
+          "passed": true,
+          "evidence": "全圖與原尺寸可見鉛筆細線、柔和透明水彩、色鉛筆顆粒及米白紙紋；草綠、淡藍、暖棕有層次，非鮮豔扁平或3D。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣社區／校園食農菜圃，現代園藝便服及國小制服。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "各幕及回想照片中所有人物頸部均普通襯衫、圓領衣或圍裙肩帶，沒有紅領巾或紅圍巾。"
+        }
+      },
+      "previous_installed_original_sha256": "4ee965c5625e78699a6dc4cf0b1443f44d91778a413c6be0ecfb060b2fbfeef5",
+      "previous_review_archive_path": "records/reviews/b0172e99e2662a45ede46297c3422c828c5f8e689d5e2e32488493a802189e8e.json",
+      "inspection": {
+        "full_image": true,
+        "native_detail_crops": true,
+        "native_size": [
+          1536,
+          1024
+        ],
+        "detail_crops": "All source pixels actually viewed in unresized512px tiles,including every hand,foot,bubble and label.",
+        "comparison_candidates": 111,
+        "comparison_confirmation": "comparison-confirmation.json"
+      },
+      "meaning_reference": {
+        "moe_meaning": "比喻情況日漸敗壞。",
+        "syn": "日陵月替、每下愈況",
+        "ant": "欣欣向榮、與日俱增、蒸蒸日上"
+      },
+      "webp_src": "img/idioms/671-62009528ad3c.webp",
+      "webp_sha256": "ff1945e76d5944fe4afdb03147f80460b0162585ec3b1daa30b2738fdd5cf180"
     }
   }
 }
