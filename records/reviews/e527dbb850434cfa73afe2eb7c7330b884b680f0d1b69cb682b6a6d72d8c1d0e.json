@@ -1,0 +1,112 @@
+{
+  "no": 967,
+  "kind": "existing",
+  "word": "不可思議",
+  "path": "/workspace/chengyu/img/idioms/967.webp",
+  "original_sha256": "6d4c2a00f2a00cb23209b8805c4b957f1e89b2a472f42f0a52acb23c334dbbd6",
+  "original_available": false,
+  "review_source_sha256": "06ee9de42fc4462191a27a28f5f8da3304c7fb80702c0848b5e4dd93ca76a0a5",
+  "webp_src": "img/idioms/967.webp",
+  "webp_sha256": "06ee9de42fc4462191a27a28f5f8da3304c7fb80702c0848b5e4dd93ca76a0a5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-17",
+  "alt": "科學館裡孩子睜眼張嘴，看磁浮列車模型離開軌道懸起，講解員拿磁鐵說明，旁邊磁環裝置也互相排斥。",
+  "issues": [
+    "hands_feet_pose: 前景扶欄、捧臉與講解攤掌五指自然，持磁鐵手依物遮擋；後方參觀者小手無法逐一確認指數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "無接觸懸浮的列車和磁環令孩子驚訝，符合出乎常情難以想像的感受；有原理解說不妨礙初見驚奇。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以科學館裡孩子睜眼張嘴為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "前景扶欄、捧臉與講解攤掌五指自然，持磁鐵手依物遮擋；後方參觀者小手無法逐一確認指數。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "磁浮模型以線圈軌道和磁環作物理說明，浮空是展示原理，透明罩、支柱及模型底座結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代科學館、講解員白袍與國小參觀者比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 182,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        294,
+        394,
+        545,
+        913,
+        119,
+        228
+      ],
+      "extra_current_full_image_ids": [
+        965
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [],
+      "near_duplicates": {
+        "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
+      },
+      "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻出乎常情，令人無法想像，難以理解。",
+    "syn": "匪夷所思、難以置信",
+    "ant": "可想而知、合情合理"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-48-final-group-09-redraw-30",
+    "original_sha256": "5a262f061ed5c067f70470114888d81ba3599969b147b300cb216a7b8b62bc6f",
+    "original_archive_path": "originals/5a262f061ed5c067f70470114888d81ba3599969b147b300cb216a7b8b62bc6f.png",
+    "review_archive_path": "records/reviews/21b6546bc439957e01f7c5e9957f16aba72fdbcf6e086c901dfafc1ebdab4389.json",
+    "passed": false
+  }
+}

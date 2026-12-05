@@ -1,0 +1,118 @@
+{
+  "no": 984,
+  "kind": "existing",
+  "word": "目光如豆",
+  "path": "/workspace/chengyu/img/idioms/984.webp",
+  "original_sha256": "58d25680e2bc5d529f8c329369a8623548ae332227df5cbcda40b05448feb814",
+  "original_available": false,
+  "review_source_sha256": "ef83bdaa115fde82cbb25bf99c774c4b7289383c00360918b5db7446a2973b88",
+  "webp_src": "img/idioms/984.webp",
+  "webp_sha256": "ef83bdaa115fde82cbb25bf99c774c4b7289383c00360918b5db7446a2973b88",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "男子只拿小望遠鏡看手中折價券，旁人指向整體城市規畫與災害風險圖，桌上鋪著地圖、圖冊和藍圖。",
+  "issues": [
+    "text_brand_watermark: 折價券中央有清楚百分比符號，藍圖與捲紙上另有細小字碼和仿註記。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "只盯眼前折扣而忽略全局發展和風險，視野短淺可理解，非單純用小鏡看東西。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男子只拿小望遠鏡看手中折價券為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握鏡、持券及同伴指圖、托腮握筆手五指自然遮擋，無多手腳，肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鏡筒貼眼、券由指夾，圖冊地圖平放桌面，盆杯和展板有支撐，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "折價券中央有清楚百分比符號，藍圖與捲紙上另有細小字碼和仿註記。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代社區規畫討論、成人便服與城市模型合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容目光短淺，見識狹窄。",
+    "syn": "鼠目寸光",
+    "ant": "目光如炬、高瞻遠矚"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-48-final-group-09-redraw-30",
+    "original_sha256": "6660f690d87b451c1657ff97f44e0c22a17c33cf742615047ba15f1a6a4c1f94",
+    "original_archive_path": "originals/6660f690d87b451c1657ff97f44e0c22a17c33cf742615047ba15f1a6a4c1f94.png",
+    "review_archive_path": "records/reviews/60f5d1a6ba74d129f0e8c9e45ae77a6e1cf170da77161cc944944ef73920eda8.json",
+    "passed": false
+  }
+}

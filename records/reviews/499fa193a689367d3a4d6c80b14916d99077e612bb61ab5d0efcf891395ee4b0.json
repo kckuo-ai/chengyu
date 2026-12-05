@@ -1,0 +1,118 @@
+{
+  "no": 895,
+  "kind": "existing",
+  "word": "將計就計",
+  "path": "/workspace/chengyu-preservation/originals/19c65c7d9828544091e37cd87f65d3ee81f518c6ef79f88df69fecc735597b49.png",
+  "original_sha256": "19c65c7d9828544091e37cd87f65d3ee81f518c6ef79f88df69fecc735597b49",
+  "original_available": true,
+  "review_source_sha256": "19c65c7d9828544091e37cd87f65d3ee81f518c6ef79f88df69fecc735597b49",
+  "webp_src": "img/idioms/895.webp",
+  "webp_sha256": "ad615640d31b6661dc7347dd81bfb924e70cf2d308ecad19a3fe516b90fa288b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "孩子們圍著桌上迷宮操作遙控車，一名女孩拿鏡面板擋在岔路口，兩名同學交頭接耳，旁人驚訝觀看。",
+  "issues": [
+    "meaning: 可見兩人密談與女孩放鏡子，但缺少對方原計策及反用計策使其受制的結果，容易看成一般迷宮競賽。",
+    "objects_contact_perspective: 黃車正對直立鏡面，倒影卻越過鏡框延續另一條綠色實體道路，實物、鏡像和通路關係不清。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "可見兩人密談與女孩放鏡子，但缺少對方原計策及反用計策使其受制的結果，容易看成一般迷宮競賽。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以孩子們圍著桌上迷宮操作遙控車為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩拿鏡與握遙控器的手五指自然分配，其餘扶桌、掩嘴與合掌皆未見增生肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "黃車正對直立鏡面，倒影卻越過鏡框延續另一條綠色實體道路，實物、鏡像和通路關係不清。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代教室科學活動、背心制服及兒童比例符合臺灣情境。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "利用對方的計策，順水推舟，反施其計。",
+    "syn": "",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-46-final-group-07-redraw-30",
+    "original_sha256": "e908de3479b4118b5b85c3189acf19d9b9300669c663633eb88eea6ffe747f56",
+    "original_archive_path": "originals/e908de3479b4118b5b85c3189acf19d9b9300669c663633eb88eea6ffe747f56.png",
+    "review_archive_path": "records/reviews/6ac62e861ba93717cb5d9a7acfb79383230d93ba687fdb6edbde7e3111dc03c5.json",
+    "passed": false
+  }
+}

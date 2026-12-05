@@ -1,0 +1,118 @@
+{
+  "no": 976,
+  "kind": "existing",
+  "word": "立竿見影",
+  "path": "/workspace/chengyu/img/idioms/976-16b10a7aeb8b.webp",
+  "original_sha256": "16b10a7aeb8bfe5fb81071e9b44df49adb216e7cc5ea5bc0821c6d67ed68f07f",
+  "original_available": false,
+  "review_source_sha256": "8085fa0266006c6557a69acd6cc916ba8bc3e77d9dc13ddd66de95987726505c",
+  "webp_src": "img/idioms/976-16b10a7aeb8b.webp",
+  "webp_sha256": "8085fa0266006c6557a69acd6cc916ba8bc3e77d9dc13ddd66de95987726505c",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-18",
+  "alt": "女孩替枯垂盆栽澆水，旁邊同學注視，右上小圖呈現植株恢復挺立、女孩拍手，陽光照出支竿與葉影。",
+  "issues": [
+    "meaning: 澆水後恢復只交代前後狀態，沒指出效果迅速，且另加竹竿與影子容易停留字面，無法排除隔日才回復。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "澆水後恢復只交代前後狀態，沒指出效果迅速，且另加竹竿與影子容易停留字面，無法排除隔日才回復。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩替枯垂盆栽澆水為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "澆水握把、扶盆及同學托腮、回想拍掌手指五指自然遮擋，無額外肢體，肩肘相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "壺嘴向盆內灑水，花盆穩放托盤，支竿繫莖與陽光投影方向合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "臺灣現代國小窗邊教室、便服與兒童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 177,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        892,
+        891,
+        633,
+        755,
+        385,
+        690,
+        1054,
+        16
+      ],
+      "extra_current_full_image_ids": [
+        1025,
+        977,
+        985
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        978,
+        993
+      ],
+      "near_duplicates": {
+        "977": "另實看現行892烏合之眾較大圖：同為公園黃背心志工、前左拿板指揮者、中央集中垃圾與多名拿清掃工具而茫然的人，核心構圖與表情配置可互換；需換掉這套公園清掃構圖。"
+      },
+      "scope_limit": "177 current candidates in8sheets plus8 enlarged existing comparisons in2extra sheets and current1025/977/985 full images actually viewed;not a new review of all1466. Shared gardens or work tables alone were not treated as near-identical compositions.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻迅速收到成效。",
+    "syn": "其應若響",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-48-final-group-09-redraw-30",
+    "original_sha256": "e7def933ccbc1a4cc7f83f77ff65492407f780361249a36b8ee4bfe30a157f87",
+    "original_archive_path": "originals/e7def933ccbc1a4cc7f83f77ff65492407f780361249a36b8ee4bfe30a157f87.png",
+    "review_archive_path": "records/reviews/ad05b39160dd5f03b7f361e6a5978e8326e9b19645c5bcd1b8b1e25171f3c1f4.json",
+    "passed": false
+  }
+}

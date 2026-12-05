@@ -1,0 +1,117 @@
+{
+  "no": 889,
+  "kind": "existing",
+  "word": "紙醉金迷",
+  "path": "/workspace/chengyu-preservation/originals/f37c69a952a9ea9446b623be49723e6ee2530b72bdbd88e6d9418c11ebbaad29.png",
+  "original_sha256": "f37c69a952a9ea9446b623be49723e6ee2530b72bdbd88e6d9418c11ebbaad29",
+  "original_available": true,
+  "review_source_sha256": "f37c69a952a9ea9446b623be49723e6ee2530b72bdbd88e6d9418c11ebbaad29",
+  "webp_src": "img/idioms/889.webp",
+  "webp_sha256": "633220e0bade2c5cc7dc9034e1a8df67dd16ef9e079764b953a8b8936fa23758",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "男孩坐在華麗商場的紅絨椅上，身邊堆滿精品購物袋、甜點和新衣鞋，仍伸掌想拿金色耳機與手機，桌上的錢包已經空了，四周燈光閃亮。",
+  "issues": [
+    "hands_feet_pose: 主角伸掌五指與握袋手自然、翹腿由椅承身；遠景多層商場人群手只見小色塊，原尺寸不能確認每手五指，依不確定退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "豪華購物、堆滿奢侈品甜點仍繼續伸手、空錢包與著迷神情，奢侈浮華享樂清楚，非單純景物金黃。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩坐在華麗商場的紅絨椅上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "主角伸掌五指與握袋手自然、翹腿由椅承身；遠景多層商場人群手只見小色塊，原尺寸不能確認每手五指，依不確定退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "商品在展示台、甜點盤有支架、購物袋與鞋盒落地、椅承坐姿，金屬鞋扣是實物結構，無可辨字品牌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代百貨商場、國小男孩比例自然；題材描寫負面沉迷，不是教學鼓勵消費，無紅頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻奢侈浮華的享樂生活。",
+    "syn": "花天酒地、燈紅酒綠",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-46-final-group-07-redraw-30",
+    "original_sha256": "6a502fea31d7733c567ac6f436aad9c78707f569dafc42e216b57fccff741532",
+    "original_archive_path": "originals/6a502fea31d7733c567ac6f436aad9c78707f569dafc42e216b57fccff741532.png",
+    "review_archive_path": "records/reviews/3db37a8b21bcd2bf054c8ee4dca6802573a42cc189334b8e198838c0ceac216e.json",
+    "passed": false
+  }
+}
