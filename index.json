@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Content-addressed original PNGs and source/review records. Preservation is not a new visual approval.",
   "source_repository": "kckuo-ai/chengyu",
-  "main_commit": "c3fc0c1c3b38867f5d383f0e35a1359245d890f5",
+  "main_commit": "787f1e17fa5c9fffefe6e42ab2e3777c03b57ee5",
   "originals": {
     "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2": {
       "sha256": "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2",
@@ -17093,12 +17093,14 @@
         "718"
       ],
       "review_record_paths": [
+        "records/reviews/5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605.json",
         "records/reviews/915696a05f4749fa814392d288a38c335ca3916de4f93c08119ca0d79860ec73.json",
         "records/reviews/eaafecd8b80236b02f3031155b731b5e2c5a285cd8a99e659dc380270a4482a0.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/6768a38480768f853b77e0ab1ec211f62e02fbf644142b819dba5b971bc7e9a4.json",
+        "records/reviews/5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605.json",
         "records/reviews/915696a05f4749fa814392d288a38c335ca3916de4f93c08119ca0d79860ec73.json",
         "records/reviews/eaafecd8b80236b02f3031155b731b5e2c5a285cd8a99e659dc380270a4482a0.json"
       ]
@@ -17761,12 +17763,14 @@
       ],
       "review_record_paths": [
         "records/reviews/177e9e27270c60b3908d256e67cee156e518235fd472438d62b7c28eb5971015.json",
+        "records/reviews/94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9.json",
         "records/reviews/cd8d147acb8556e9226b74c6d83fe7973d0319fa0367005594a97b5c809eaf3c.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/083961c76ff9139c052a0cd1a053f1e20adcf2d8f3b0f51762b3b40bbffe5f8a.json",
         "records/reviews/177e9e27270c60b3908d256e67cee156e518235fd472438d62b7c28eb5971015.json",
+        "records/reviews/94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9.json",
         "records/reviews/cd8d147acb8556e9226b74c6d83fe7973d0319fa0367005594a97b5c809eaf3c.json"
       ]
     },
@@ -17968,12 +17972,14 @@
         "767"
       ],
       "review_record_paths": [
+        "records/reviews/18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8.json",
         "records/reviews/5c1ad324d8f6bbf285dba70df0fad321eb6bef2a2556e5f59e4b0a869f0ee577.json",
         "records/reviews/a2e88d8daf07171fb749d2884d2a130f5461edfe69da6b2cd2679930c9a55b29.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/41e3c3880598d3bf3252d81d19758169982726eaafcad1435fbb5a287f081972.json",
+        "records/reviews/18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8.json",
         "records/reviews/5c1ad324d8f6bbf285dba70df0fad321eb6bef2a2556e5f59e4b0a869f0ee577.json",
         "records/reviews/a2e88d8daf07171fb749d2884d2a130f5461edfe69da6b2cd2679930c9a55b29.json"
       ]
@@ -18696,13 +18702,15 @@
       ],
       "review_record_paths": [
         "records/reviews/48fde475cb410353ef8891c4a107dc0448cb7e6e74b97dfe2417394704429401.json",
-        "records/reviews/a628e5a214bf0b6b858e100f9823d8de222c8765cfd45776cf1e94533d981325.json"
+        "records/reviews/a628e5a214bf0b6b858e100f9823d8de222c8765cfd45776cf1e94533d981325.json",
+        "records/reviews/e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/d2cb30eb24dc0f156c08879ae23040d46490e4ee33fa9929c68114251e1beec6.json",
         "records/reviews/48fde475cb410353ef8891c4a107dc0448cb7e6e74b97dfe2417394704429401.json",
-        "records/reviews/a628e5a214bf0b6b858e100f9823d8de222c8765cfd45776cf1e94533d981325.json"
+        "records/reviews/a628e5a214bf0b6b858e100f9823d8de222c8765cfd45776cf1e94533d981325.json",
+        "records/reviews/e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9.json"
       ]
     },
     "2bc0443205f22c9737f43df6cdf82456b95af7048e6bd8ec262a1add1bbe7de6": {
@@ -18826,12 +18834,14 @@
       ],
       "review_record_paths": [
         "records/reviews/1223878b8ff8db0b5ef6eff67bd57b201d1af8cfcd2d60943a5b4dd09ecc758e.json",
+        "records/reviews/ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c.json",
         "records/reviews/ef152a35dfb798462ea2254250089bbd40fef56b2bb21830a63f013675472396.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/a9cd117538f44f2a3d878c0644c591e1988f9a0f9524ef23cc01531ddc755071.json",
         "records/reviews/1223878b8ff8db0b5ef6eff67bd57b201d1af8cfcd2d60943a5b4dd09ecc758e.json",
+        "records/reviews/ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c.json",
         "records/reviews/ef152a35dfb798462ea2254250089bbd40fef56b2bb21830a63f013675472396.json"
       ]
     },
@@ -19034,12 +19044,14 @@
       ],
       "review_record_paths": [
         "records/reviews/150e8378c145483fe513898f906c542c95115559db98b6527e61d841fcf6a881.json",
+        "records/reviews/31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f.json",
         "records/reviews/929949550b4f2204ba4f79bd65e46559057c0fc40a4b4ab116b839a5b71579a6.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/ca55f4be400730d23f8b4dd18281b6115256eee1e5215ef82091fb3f1cf798c6.json",
         "records/reviews/150e8378c145483fe513898f906c542c95115559db98b6527e61d841fcf6a881.json",
+        "records/reviews/31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f.json",
         "records/reviews/929949550b4f2204ba4f79bd65e46559057c0fc40a4b4ab116b839a5b71579a6.json"
       ]
     },
@@ -24821,13 +24833,15 @@
       ],
       "review_record_paths": [
         "records/reviews/0b602b3c49a9881721f1295d792a579aadab04848957dfb6e5ee87e2545ba90f.json",
-        "records/reviews/91c37ce9a69066bb00b3b31cbcb7ede013df72d991ec9617e7e5cd81e085fa4d.json"
+        "records/reviews/91c37ce9a69066bb00b3b31cbcb7ede013df72d991ec9617e7e5cd81e085fa4d.json",
+        "records/reviews/d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/c0f8ecfbbbae67831796586b2b7998014334e91680bd29dd10a60ee8e1f2a496.json",
         "records/reviews/0b602b3c49a9881721f1295d792a579aadab04848957dfb6e5ee87e2545ba90f.json",
-        "records/reviews/91c37ce9a69066bb00b3b31cbcb7ede013df72d991ec9617e7e5cd81e085fa4d.json"
+        "records/reviews/91c37ce9a69066bb00b3b31cbcb7ede013df72d991ec9617e7e5cd81e085fa4d.json",
+        "records/reviews/d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f.json"
       ]
     },
     "ee757db9fbd535ab98bb8ab0ecab77cd02c158a644f51673a6f3a1b5e1ffa624": {
@@ -25185,13 +25199,15 @@
       ],
       "review_record_paths": [
         "records/reviews/4833077b300ed53ad944f15591a69eeb0ccd0219f509ad77b041179aec38f647.json",
-        "records/reviews/dc5104359bfdee6a3e26393ed895b085ad30f173f4b8341a61f89679cced20f4.json"
+        "records/reviews/dc5104359bfdee6a3e26393ed895b085ad30f173f4b8341a61f89679cced20f4.json",
+        "records/reviews/dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/7c0bd1d9a95e3e822dd48ab0872a2fc3974913fcab92ad766dbf33d13ce89364.json",
         "records/reviews/4833077b300ed53ad944f15591a69eeb0ccd0219f509ad77b041179aec38f647.json",
-        "records/reviews/dc5104359bfdee6a3e26393ed895b085ad30f173f4b8341a61f89679cced20f4.json"
+        "records/reviews/dc5104359bfdee6a3e26393ed895b085ad30f173f4b8341a61f89679cced20f4.json",
+        "records/reviews/dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569.json"
       ]
     },
     "bfc9a122eec3084e21f2110284d6f83fc827ee6ee6fa645bacaa780c3346de6b": {
@@ -25211,13 +25227,15 @@
       ],
       "review_record_paths": [
         "records/reviews/59f81bb4d4b2fdeca811d055e8822be2b73c5604c16b156dd3ef813d40e601ee.json",
-        "records/reviews/e587faa3510ef4c152901e3a837450e65857a1eba8275d7bfe4a544e4afc4b90.json"
+        "records/reviews/e587faa3510ef4c152901e3a837450e65857a1eba8275d7bfe4a544e4afc4b90.json",
+        "records/reviews/ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3.json"
       ],
       "review_record_status": "existing_review_record_identified",
       "related_records": [
         "records/prompts/208ccd337e86dcec92e7b3d53894a5e2a35f855f701143b698e966c77bcbbd7b.json",
         "records/reviews/59f81bb4d4b2fdeca811d055e8822be2b73c5604c16b156dd3ef813d40e601ee.json",
-        "records/reviews/e587faa3510ef4c152901e3a837450e65857a1eba8275d7bfe4a544e4afc4b90.json"
+        "records/reviews/e587faa3510ef4c152901e3a837450e65857a1eba8275d7bfe4a544e4afc4b90.json",
+        "records/reviews/ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3.json"
       ]
     },
     "4ac441ec40efca32fdb1fcd52a5773cf636511323e016d47f90f8449e4f4e591": {
@@ -95691,6 +95709,138 @@
       "path": "records/source/f465f9c3e41ce733c5e3563cb6959cf2944c39989effceb917f29858ee26ae51.json",
       "bytes": 81901,
       "provenance": "records/provenance/f4.json#f465f9c3e41ce733c5e3563cb6959cf2944c39989effceb917f29858ee26ae51"
+    },
+    "185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62": {
+      "sha256": "185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62",
+      "path": "records/source/185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62.json",
+      "bytes": 822,
+      "provenance": "records/provenance/18.json#185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62"
+    },
+    "c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e": {
+      "sha256": "c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e",
+      "path": "records/source/c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e.json",
+      "bytes": 107998,
+      "provenance": "records/provenance/c7.json#c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e"
+    },
+    "f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84": {
+      "sha256": "f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84",
+      "path": "records/source/f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84.json",
+      "bytes": 822,
+      "provenance": "records/provenance/f7.json#f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84"
+    },
+    "cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a": {
+      "sha256": "cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a",
+      "path": "records/source/cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a.json",
+      "bytes": 98995,
+      "provenance": "records/provenance/cc.json#cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a"
+    },
+    "d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e": {
+      "sha256": "d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e",
+      "path": "records/source/d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e.json",
+      "bytes": 292,
+      "provenance": "records/provenance/d6.json#d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e"
+    },
+    "ffb4d55fc23790f334476e544e17f806424931ccbf4f7b45da4d2cc6df0ee946": {
+      "sha256": "ffb4d55fc23790f334476e544e17f806424931ccbf4f7b45da4d2cc6df0ee946",
+      "path": "records/source/ffb4d55fc23790f334476e544e17f806424931ccbf4f7b45da4d2cc6df0ee946.json",
+      "bytes": 257567,
+      "provenance": "records/provenance/ff.json#ffb4d55fc23790f334476e544e17f806424931ccbf4f7b45da4d2cc6df0ee946"
+    },
+    "962768b1b8393d0c0a7f1a57ec77eaee9e234fb93d7335614fa34c49a739d630": {
+      "sha256": "962768b1b8393d0c0a7f1a57ec77eaee9e234fb93d7335614fa34c49a739d630",
+      "path": "records/source/962768b1b8393d0c0a7f1a57ec77eaee9e234fb93d7335614fa34c49a739d630.json",
+      "bytes": 6748,
+      "provenance": "records/provenance/96.json#962768b1b8393d0c0a7f1a57ec77eaee9e234fb93d7335614fa34c49a739d630"
+    },
+    "96dda70ddcf6be12b415dea094d82511c56f5293bc56e7329ad01431ea940398": {
+      "sha256": "96dda70ddcf6be12b415dea094d82511c56f5293bc56e7329ad01431ea940398",
+      "path": "records/source/96dda70ddcf6be12b415dea094d82511c56f5293bc56e7329ad01431ea940398.json",
+      "bytes": 830,
+      "provenance": "records/provenance/96.json#96dda70ddcf6be12b415dea094d82511c56f5293bc56e7329ad01431ea940398"
+    },
+    "a708b08d303daef5887fc1cc3754bbb2263671a257f2b0a1fc375ff58f78b7ac": {
+      "sha256": "a708b08d303daef5887fc1cc3754bbb2263671a257f2b0a1fc375ff58f78b7ac",
+      "path": "records/source/a708b08d303daef5887fc1cc3754bbb2263671a257f2b0a1fc375ff58f78b7ac.json",
+      "bytes": 162854,
+      "provenance": "records/provenance/a7.json#a708b08d303daef5887fc1cc3754bbb2263671a257f2b0a1fc375ff58f78b7ac"
+    },
+    "d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f": {
+      "sha256": "d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f",
+      "path": "records/reviews/d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f.json",
+      "bytes": 5829,
+      "provenance": "records/provenance/d4.json#d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f"
+    },
+    "5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605": {
+      "sha256": "5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605",
+      "path": "records/reviews/5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605.json",
+      "bytes": 5826,
+      "provenance": "records/provenance/5e.json#5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605"
+    },
+    "dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569": {
+      "sha256": "dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569",
+      "path": "records/reviews/dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569.json",
+      "bytes": 5698,
+      "provenance": "records/provenance/df.json#dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569"
+    },
+    "ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3": {
+      "sha256": "ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3",
+      "path": "records/reviews/ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3.json",
+      "bytes": 5685,
+      "provenance": "records/provenance/ed.json#ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3"
+    },
+    "94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9": {
+      "sha256": "94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9",
+      "path": "records/reviews/94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9.json",
+      "bytes": 5588,
+      "provenance": "records/provenance/94.json#94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9"
+    },
+    "18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8": {
+      "sha256": "18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8",
+      "path": "records/reviews/18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8.json",
+      "bytes": 5878,
+      "provenance": "records/provenance/18.json#18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8"
+    },
+    "e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9": {
+      "sha256": "e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9",
+      "path": "records/reviews/e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9.json",
+      "bytes": 5545,
+      "provenance": "records/provenance/e7.json#e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9"
+    },
+    "ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c": {
+      "sha256": "ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c",
+      "path": "records/reviews/ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c.json",
+      "bytes": 5581,
+      "provenance": "records/provenance/ec.json#ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c"
+    },
+    "31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f": {
+      "sha256": "31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f",
+      "path": "records/reviews/31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f.json",
+      "bytes": 4815,
+      "provenance": "records/provenance/31.json#31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f"
+    },
+    "e5848aee9627fdaaa1b103a0853d31db574853afc0a8eed4b694b76cace6b0e5": {
+      "sha256": "e5848aee9627fdaaa1b103a0853d31db574853afc0a8eed4b694b76cace6b0e5",
+      "path": "records/source/e5848aee9627fdaaa1b103a0853d31db574853afc0a8eed4b694b76cace6b0e5.json",
+      "bytes": 699,
+      "provenance": "records/provenance/e5.json#e5848aee9627fdaaa1b103a0853d31db574853afc0a8eed4b694b76cace6b0e5"
+    },
+    "0937a7a1ace14d71d8908aabda26f61eef754876e2fc0b7edaf53f204234852e": {
+      "sha256": "0937a7a1ace14d71d8908aabda26f61eef754876e2fc0b7edaf53f204234852e",
+      "path": "records/source/0937a7a1ace14d71d8908aabda26f61eef754876e2fc0b7edaf53f204234852e.json",
+      "bytes": 28818,
+      "provenance": "records/provenance/09.json#0937a7a1ace14d71d8908aabda26f61eef754876e2fc0b7edaf53f204234852e"
+    },
+    "ceff998f18de0fc833cc9700df7c29a38e1f6530165c40479c46a2a9eaad0dad": {
+      "sha256": "ceff998f18de0fc833cc9700df7c29a38e1f6530165c40479c46a2a9eaad0dad",
+      "path": "records/source/ceff998f18de0fc833cc9700df7c29a38e1f6530165c40479c46a2a9eaad0dad.json",
+      "bytes": 17532,
+      "provenance": "records/provenance/ce.json#ceff998f18de0fc833cc9700df7c29a38e1f6530165c40479c46a2a9eaad0dad"
+    },
+    "a6e13c094a09476d09e1ee7a80b201ea6092b40d29c19de675ee523b9e17f312": {
+      "sha256": "a6e13c094a09476d09e1ee7a80b201ea6092b40d29c19de675ee523b9e17f312",
+      "path": "records/source/a6e13c094a09476d09e1ee7a80b201ea6092b40d29c19de675ee523b9e17f312.json",
+      "bytes": 94933,
+      "provenance": "records/provenance/a6.json#a6e13c094a09476d09e1ee7a80b201ea6092b40d29c19de675ee523b9e17f312"
     }
   },
   "website_entries": {
@@ -101983,20 +102133,13 @@
     },
     "657": {
       "word": "窮途末路",
-      "webp": "img/idioms/657.webp",
-      "original_sha256": "c939bbbd3809e99a0a754601f3af237fb8b424ee297f24ad888aac632eb65541",
-      "original": "originals/c939bbbd3809e99a0a754601f3af237fb8b424ee297f24ad888aac632eb65541.png",
+      "webp": "img/idioms/657-ee606b876da2.webp",
+      "original_sha256": "ee606b876da2b1cbe2239056e0aa3232497764d6b4c791de3a8ea679daf16a73",
+      "original": "originals/ee606b876da2b1cbe2239056e0aa3232497764d6b4c791de3a8ea679daf16a73.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/1c2f89368d08d301b1470127ec445997b7ac08b95f434a11bb8f8b630b2190eb.json",
-      "review_status": "failed_independent_visual_review_retained_pending_replacement",
-      "current_prompt_path": null,
-      "latest_rejected_candidate": {
-        "batch": "batch-40-final-group-03-redraw-30",
-        "original_sha256": "3861369a38d04696b1faf52a24bae767b58cea18a0701b7ea859cabe040c8fa8",
-        "original_archive_path": "originals/3861369a38d04696b1faf52a24bae767b58cea18a0701b7ea859cabe040c8fa8.png",
-        "review_archive_path": "records/reviews/58ee5ee932e857576bf896a7ac7ba82f3c91f4afc869c924c40808193897f587.json",
-        "passed": false
-      }
+      "current_review_path": "records/reviews/1b5d1b4c0afa19f0aa1a3d7494f873a0f157d3ae6ae50fb814f680b27ae2ee54.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/42cf0e7a7085941d637fbb43ec06dc225f7d2bcd7c37a4fe460ddb68090369ae.json"
     },
     "658": {
       "word": "櫛風沐雨",
@@ -102220,20 +102363,13 @@
     },
     "682": {
       "word": "栩栩如生",
-      "webp": "img/idioms/682.webp",
-      "original_sha256": "803ca77a630d43121ecc61e85d2b7008841634f4256950d9fc6b6ae3f4150e47",
-      "original": "originals/803ca77a630d43121ecc61e85d2b7008841634f4256950d9fc6b6ae3f4150e47.png",
+      "webp": "img/idioms/682-433b07b1be72.webp",
+      "original_sha256": "433b07b1be729d416a85fbcb37c3756da1af198ee438ff57a95a7166e81e45e9",
+      "original": "originals/433b07b1be729d416a85fbcb37c3756da1af198ee438ff57a95a7166e81e45e9.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/1eb9e281b32eeacfa836ef0a9eb6579c59eb15b8fe53959a6180c3437cd8aac3.json",
-      "review_status": "failed_independent_visual_review_retained_pending_replacement",
-      "current_prompt_path": "records/prompts/9c3f9377108d07ceeb09d473500c3f65744892267188f6200e6046e77d7ab292.json",
-      "latest_rejected_candidate": {
-        "batch": "batch-40-final-group-03-redraw-30",
-        "original_sha256": "81b10e11c24ddc61e685670875d49d3a1f089df56a10a9a43af004f70045b023",
-        "original_archive_path": "originals/81b10e11c24ddc61e685670875d49d3a1f089df56a10a9a43af004f70045b023.png",
-        "review_archive_path": "records/reviews/aeaab7f125746d3cf065a55cf65a965e44eea11798bd0cccbbfc348609b86dfb.json",
-        "passed": false
-      }
+      "current_review_path": "records/reviews/4b4cbd102aa2b1888d828a272379b3a4d71344e8370cff815ea139bf71124cf4.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/75e1f9dcdc93da8e9158ac40eae2ce350b6fb58cb9bff66d47fb4230a14447c7.json"
     },
     "684": {
       "word": "勞燕分飛",
@@ -102257,20 +102393,13 @@
     },
     "686": {
       "word": "惡貫滿盈",
-      "webp": "img/idioms/686.webp",
-      "original_sha256": "465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6",
-      "original": "originals/465b75ce9cc9d1096b9d6f663665b8dd95694fed2f2c8274579f8db026fa87c6.png",
+      "webp": "img/idioms/686-38afcde35235.webp",
+      "original_sha256": "38afcde352356db47cd49ab86a73816dc775f5a6e7bffcdd2197bc3d0bfa546c",
+      "original": "originals/38afcde352356db47cd49ab86a73816dc775f5a6e7bffcdd2197bc3d0bfa546c.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/87e8de9c48d32f9ed246aa2e6c1123276b87ffa13751609d22deda637de730b9.json",
-      "review_status": "failed_independent_visual_review_retained_pending_replacement",
-      "current_prompt_path": "records/prompts/808475f4fdd2949ffdbe2d6fa1e06d8099b2e6121985ba06e474948903a9215b.json",
-      "latest_rejected_candidate": {
-        "batch": "batch-40-final-group-03-redraw-30",
-        "original_sha256": "08495801f79baf6e11d04d2c2e54afa79016494a2b260bebebb38371f5849d43",
-        "original_archive_path": "originals/08495801f79baf6e11d04d2c2e54afa79016494a2b260bebebb38371f5849d43.png",
-        "review_archive_path": "records/reviews/e1323ece51de04ab844f8cbcf930c92913dae630b13d057c32f9a7d88a3b5e9c.json",
-        "passed": false
-      }
+      "current_review_path": "records/reviews/03e832b0468d3e4e55eac527e7ee25114b4acb30be9dfab310a017a0b615894a.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/26be2275c26ae68c990dbf446cc5d2533ad32e4e39c50685b61a85836f1cf54c.json"
     },
     "687": {
       "word": "倚老賣老",
@@ -102424,23 +102553,23 @@
     },
     "702": {
       "word": "提綱挈領",
-      "webp": "img/idioms/702.webp",
-      "original_sha256": "94538be46c3bb0637dc9b50a8a69cb9c741c9b5c9bb43eb9de833d2e581ca6e8",
-      "original": "originals/94538be46c3bb0637dc9b50a8a69cb9c741c9b5c9bb43eb9de833d2e581ca6e8.png",
+      "webp": "img/idioms/702-4a9228a4df0a.webp",
+      "original_sha256": "4a9228a4df0ab5d584e4c532e3ee7c574bb4ed889312280bbb2383a4ccc4f058",
+      "original": "originals/4a9228a4df0ab5d584e4c532e3ee7c574bb4ed889312280bbb2383a4ccc4f058.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/54eb9a3afb5d2a507c809f68124ccc9313dad50e9a716952996e8e6fc857bcdf.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/07ccec4e8a519410d81e9dd5aaf34cda6e4774cdfc8a7aaf6198180ef0f6d315.json"
+      "current_review_path": "records/reviews/9a6e54c2b2308f5f2e32878e616d9341bd0f2370f0602e1ddb40cf145d1c3315.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/d0f74a3e6cfd21c36b2647d46827db392afcc0c41b7919df1dafd2354ca838d1.json"
     },
     "703": {
       "word": "無病呻吟",
-      "webp": "img/idioms/703.webp",
-      "original_sha256": "0b907eaab342802d24a8a1a6628c8c42fe72b0f1a3b6941d18927eab23647109",
-      "original": "originals/0b907eaab342802d24a8a1a6628c8c42fe72b0f1a3b6941d18927eab23647109.png",
+      "webp": "img/idioms/703-0b67da7d1442.webp",
+      "original_sha256": "0b67da7d1442ef195e8e8bc031aa0c9a87c195532954c7dc939291c5004ed927",
+      "original": "originals/0b67da7d1442ef195e8e8bc031aa0c9a87c195532954c7dc939291c5004ed927.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/161ce9bd0f7d2632f36af6b40155c019af052f74d13a7580c494191c7eabe707.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a40d3864a8b6f6aa20b86df4f0ce686c37fef88176fd285654fd8949728ebafb.json"
+      "current_review_path": "records/reviews/1b8b7a961602013bfc5ce976ea8aca0fb6fbc871375c6bd14d4c0c61c1e0f1f9.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/6f39c964bcbc1bd4b43086407e79bebcfaf331e5b92b380d2fc569c45499e34c.json"
     },
     "704": {
       "word": "喜出望外",
@@ -102468,9 +102597,16 @@
       "original_sha256": "0186a53d21894138cfe20653dbfa038d35590f2d4af9b39ad5e82daa8e57e194",
       "original": "originals/0186a53d21894138cfe20653dbfa038d35590f2d4af9b39ad5e82daa8e57e194.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/91c37ce9a69066bb00b3b31cbcb7ede013df72d991ec9617e7e5cd81e085fa4d.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/c0f8ecfbbbae67831796586b2b7998014334e91680bd29dd10a60ee8e1f2a496.json"
+      "current_review_path": "records/reviews/d4bd0aeadaec41793e87b4155ea629efcdee7f6aba6b560c0a277965dea7015f.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/c0f8ecfbbbae67831796586b2b7998014334e91680bd29dd10a60ee8e1f2a496.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-41-final-group-04-redraw-30",
+        "original_sha256": "161f9e0bc65de68c9483154a31842c697ef6791c4305167da5bd7d2c20e49499",
+        "original_archive_path": "originals/161f9e0bc65de68c9483154a31842c697ef6791c4305167da5bd7d2c20e49499.png",
+        "review_archive_path": "records/reviews/db2688b0a9c081b6d7aa2c3d81b217cc0abbb51ff526854bdf7e7f992500822a.json",
+        "passed": false
+      }
     },
     "707": {
       "word": "垂頭喪氣",
@@ -102484,33 +102620,33 @@
     },
     "708": {
       "word": "虛有其表",
-      "webp": "img/idioms/708.webp",
-      "original_sha256": "26ddbc6eeb82ae5b618235e4306b3e07324a9e9de02f32faf6914ea17269f86b",
-      "original": "originals/26ddbc6eeb82ae5b618235e4306b3e07324a9e9de02f32faf6914ea17269f86b.png",
+      "webp": "img/idioms/708-c159426fb992.webp",
+      "original_sha256": "c159426fb9920dd3e64201343f006d6d61eab11397a4524df923c88f6f865f90",
+      "original": "originals/c159426fb9920dd3e64201343f006d6d61eab11397a4524df923c88f6f865f90.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/ab02fcef53e73728c0b6083857814de3c1fda1a0615c0f87d8773496aa5085c6.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/f7af39d7a1ea5993c569502e377f4929639de5cbfdf4c4a3d43f8c6378c0feae.json"
+      "current_review_path": "records/reviews/4e08f41947563cab43214e8aa57f9fde76935853c0a590db866fe4911527fc95.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/09e30e0ff655b7c52b8fd08d5e27e23366b6819690d1dd89d6d152162170770a.json"
     },
     "709": {
       "word": "搖尾乞憐",
-      "webp": "img/idioms/709.webp",
-      "original_sha256": "8e323c1b8790f135a125b6f88bf690b33194c3b9462996a18c099ff97a6c68ea",
-      "original": "originals/8e323c1b8790f135a125b6f88bf690b33194c3b9462996a18c099ff97a6c68ea.png",
+      "webp": "img/idioms/709-6e420071db2b.webp",
+      "original_sha256": "6e420071db2bdaf10090f43afaab20eee5c4deae5d046584afdacd352858e9af",
+      "original": "originals/6e420071db2bdaf10090f43afaab20eee5c4deae5d046584afdacd352858e9af.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/e225232a4f0a564c9725e83d2085e21f2c2f73110d617f8263bea74da71e7029.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/d6feeaeef6e9b074e86c72dd008888628786b09e9128b8201885734cb434f132.json"
+      "current_review_path": "records/reviews/2e6b6fe4eefffa2734a3ddef7037cbcb55efb7a7e03bd3f916fbc994a9687454.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/d9cf7bce1fd9c53a48f477958fc5d09b36be2d961b26f22cef181716e529d721.json"
     },
     "710": {
       "word": "改過自新",
-      "webp": "img/idioms/710.webp",
-      "original_sha256": "3d7e572cf32cf35fdf0f26cbaed83af3f1424a3e4eba5ea6d795c8dd02c4416f",
-      "original": "originals/3d7e572cf32cf35fdf0f26cbaed83af3f1424a3e4eba5ea6d795c8dd02c4416f.png",
+      "webp": "img/idioms/710-a0f61e312f80.webp",
+      "original_sha256": "a0f61e312f80a4a5ab0953e1196d70f2e84141d6df106e4e8121cc28b4664c8b",
+      "original": "originals/a0f61e312f80a4a5ab0953e1196d70f2e84141d6df106e4e8121cc28b4664c8b.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/fd7a1e55099e704df6acadd16114cb863a4870ab5f0eae97c064eb497ab73f2c.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/db759682da6736a5050815d10a742cdccd15391987286506e77b03f3fb466d29.json"
+      "current_review_path": "records/reviews/67e6c2760882850f100b4a1c8660fee9ebea1e245c570b2163bd1cbb596ec05d.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/ea1879b738d3ba254440f3934bc500584ceffa47d8f80f3e12fb056a667ce10c.json"
     },
     "711": {
       "word": "流連忘返",
@@ -102524,33 +102660,33 @@
     },
     "712": {
       "word": "邯鄲學步",
-      "webp": "img/idioms/712.webp",
-      "original_sha256": "8966807b999c190a56dce9105521ecc7f6c50994bd460710c1603a78c0a97f08",
-      "original": "originals/8966807b999c190a56dce9105521ecc7f6c50994bd460710c1603a78c0a97f08.png",
+      "webp": "img/idioms/712-988e12eddbbc.webp",
+      "original_sha256": "988e12eddbbc54b6633ffc48609bbba80dafc09d8ebe2d113a9d9b2011c213c2",
+      "original": "originals/988e12eddbbc54b6633ffc48609bbba80dafc09d8ebe2d113a9d9b2011c213c2.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/e465f21707c797b2b77ebe2aa356de5bdca392672fe2f03afd4e509f33932589.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/b8ff42bb22e02c9f1151503fd84de5814a0e1b033e4e4ef7ded0ec45f2a50f3a.json"
+      "current_review_path": "records/reviews/a428b56de6c3fe6cd088461eff2ae6fbc622f5a6777543d57b2de2eefd1ec034.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/60e3c436de15ba62538e7b7fd14106e9468ad8022d2b30be028f834ae0f40575.json"
     },
     "713": {
       "word": "月下老人",
-      "webp": "img/idioms/713.webp",
-      "original_sha256": "9d3a9f229633428847c3a226ff34fa824fb2b6e0443b7e06a6ee262c4fe93f7f",
-      "original": "originals/9d3a9f229633428847c3a226ff34fa824fb2b6e0443b7e06a6ee262c4fe93f7f.png",
+      "webp": "img/idioms/713-1cd0587dd6f7.webp",
+      "original_sha256": "1cd0587dd6f78d9107f046afb41e449fc81bc75a89d9d4460bcb8a764cf0b713",
+      "original": "originals/1cd0587dd6f78d9107f046afb41e449fc81bc75a89d9d4460bcb8a764cf0b713.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/c7c8af94436f449156a9ddb7dee566780f0d2c02dfae88e6a0677cdebcaef73e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/8f89ead8a9ca1875d5031fdea3e67a7f993ad29c6d4cbc258f2820af578bbfd9.json"
+      "current_review_path": "records/reviews/58754956f70bc3b9a941aa61bc7edf74e106e413c5bd31d849b01eb48ab66c43.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/9d385a9fec1c7a7f05201cf23dd7e8778106bc1065adf42fa8f24d4aadf1f745.json"
     },
     "714": {
       "word": "馬首是瞻",
-      "webp": "img/idioms/714.webp",
-      "original_sha256": "2ce7c2f1a83a9c389bee11078c926ffad72854ae5b76b1e759af55b5c5bd9456",
-      "original": "originals/2ce7c2f1a83a9c389bee11078c926ffad72854ae5b76b1e759af55b5c5bd9456.png",
+      "webp": "img/idioms/714-8a9b6268f3f3.webp",
+      "original_sha256": "8a9b6268f3f3da292086a0188c8787b209be58fdf0fb437e0851af4ff56d6d91",
+      "original": "originals/8a9b6268f3f3da292086a0188c8787b209be58fdf0fb437e0851af4ff56d6d91.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/8b6a500de8317f7c5b6afd1bfbace1c25d76a3bcb9722f23be988c0185d68000.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/9f73cb4aa99b18d5b1a18d4a11be89c0f8cbb81d7f8b36b00f9bb890c89daa0c.json"
+      "current_review_path": "records/reviews/61c7abebfb8aab6e82c3d544312cd3437f13cbce4a9e17ffaef1d47f24956463.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/73974306c41fe95b4fbf596d1a4441049774de807c356bb033e117b7eb9bd554.json"
     },
     "715": {
       "word": "疲於奔命",
@@ -102564,23 +102700,23 @@
     },
     "716": {
       "word": "害群之馬",
-      "webp": "img/idioms/716.webp",
-      "original_sha256": "756f9aa2ccec01661eb235677da01c025bc9d988ec2b0fffe3a8f2a866bd527a",
-      "original": "originals/756f9aa2ccec01661eb235677da01c025bc9d988ec2b0fffe3a8f2a866bd527a.png",
+      "webp": "img/idioms/716-a94766c91db8.webp",
+      "original_sha256": "a94766c91db8b0cac59fa87ecd0a228631b5b6c5c358d1de0318ff5946ae005e",
+      "original": "originals/a94766c91db8b0cac59fa87ecd0a228631b5b6c5c358d1de0318ff5946ae005e.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/ab99e74f1d728a09879e89cc88c4be411ec1f073e65c8b2600a4dd55e03315ba.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/d4521d8e1bad4ec2a412ac34a602f25c34e3eaee6455be81db056c22a564bb0b.json"
+      "current_review_path": "records/reviews/e756b3cfda56d3d75b8048f253aefa7be47cdc76f58ef4ef3a6b437481983db8.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/64d6939f116ccb3a487680599c3b08346a6f33c820f19f473ca5e684f37868c3.json"
     },
     "717": {
       "word": "鹿死誰手",
-      "webp": "img/idioms/717.webp",
-      "original_sha256": "c59e5a7e3e5bab22e1349daf609f138b5c8504d326119d08207c38a6396cfafe",
-      "original": "originals/c59e5a7e3e5bab22e1349daf609f138b5c8504d326119d08207c38a6396cfafe.png",
+      "webp": "img/idioms/717-e293c08ba80b.webp",
+      "original_sha256": "e293c08ba80b1297469943ac64e42b24f1cdb124899339b9a472c08f4d7d3d32",
+      "original": "originals/e293c08ba80b1297469943ac64e42b24f1cdb124899339b9a472c08f4d7d3d32.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/e797a51729447a65093e2950193dd9e4cd44c8680e43710e2f87f66b2be1f6ed.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/4668ec5825de07454741b171c330291fb51a33eab340bba7962ec4c04ca68cea.json"
+      "current_review_path": "records/reviews/34e05702debf8f9dbe87cccb5e0db1692fa4a998f54b91fe4cc20b496616ddbd.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/acf33a6d17fdd6ac509315a70726ed9ac983735ec5cb848e0f4bb272ca4a83e4.json"
     },
     "718": {
       "word": "捨生取義",
@@ -102588,9 +102724,16 @@
       "original_sha256": "80a1e1139f38f23c578da8106143bc57457f96519721430820c93a8169139217",
       "original": "originals/80a1e1139f38f23c578da8106143bc57457f96519721430820c93a8169139217.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/915696a05f4749fa814392d288a38c335ca3916de4f93c08119ca0d79860ec73.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/6768a38480768f853b77e0ab1ec211f62e02fbf644142b819dba5b971bc7e9a4.json"
+      "current_review_path": "records/reviews/5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/6768a38480768f853b77e0ab1ec211f62e02fbf644142b819dba5b971bc7e9a4.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-41-final-group-04-redraw-30",
+        "original_sha256": "b199b19ae46d752d23fb01c0da4b1bd5643a348e92e170167f391b996d0e9eae",
+        "original_archive_path": "originals/b199b19ae46d752d23fb01c0da4b1bd5643a348e92e170167f391b996d0e9eae.png",
+        "review_archive_path": "records/reviews/b4a4918d710b15bfe026f370dfab6f6c0305932437f0d7418a681624075982aa.json",
+        "passed": false
+      }
     },
     "719": {
       "word": "隨機應變",
@@ -102618,9 +102761,16 @@
       "original_sha256": "e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2",
       "original": "originals/e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/dc5104359bfdee6a3e26393ed895b085ad30f173f4b8341a61f89679cced20f4.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/7c0bd1d9a95e3e822dd48ab0872a2fc3974913fcab92ad766dbf33d13ce89364.json"
+      "current_review_path": "records/reviews/dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/7c0bd1d9a95e3e822dd48ab0872a2fc3974913fcab92ad766dbf33d13ce89364.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-41-final-group-04-redraw-30",
+        "original_sha256": "820f4c199f35aa2a912211dcd5d839d60f7817333e3791288c59e45661939d29",
+        "original_archive_path": "originals/820f4c199f35aa2a912211dcd5d839d60f7817333e3791288c59e45661939d29.png",
+        "review_archive_path": "records/reviews/bb828d64716de86aa84e42d92a7b4257606e2de6d9a31d9688bd05c8c79eb251.json",
+        "passed": false
+      }
     },
     "724": {
       "word": "期期艾艾",
@@ -102628,9 +102778,16 @@
       "original_sha256": "bfc9a122eec3084e21f2110284d6f83fc827ee6ee6fa645bacaa780c3346de6b",
       "original": "originals/bfc9a122eec3084e21f2110284d6f83fc827ee6ee6fa645bacaa780c3346de6b.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/e587faa3510ef4c152901e3a837450e65857a1eba8275d7bfe4a544e4afc4b90.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/208ccd337e86dcec92e7b3d53894a5e2a35f855f701143b698e966c77bcbbd7b.json"
+      "current_review_path": "records/reviews/ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/208ccd337e86dcec92e7b3d53894a5e2a35f855f701143b698e966c77bcbbd7b.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-41-final-group-04-redraw-30",
+        "original_sha256": "806b466babaf4ae054b861cb97259dcf930a72d8f584a1e13ab79c762e304ed7",
+        "original_archive_path": "originals/806b466babaf4ae054b861cb97259dcf930a72d8f584a1e13ab79c762e304ed7.png",
+        "review_archive_path": "records/reviews/7c06bc04b8f1620d8412878f039bcbb448a52c14a0307dba1728a86fa8c96c24.json",
+        "passed": false
+      }
     },
     "725": {
       "word": "應接不暇",
@@ -102644,43 +102801,43 @@
     },
     "726": {
       "word": "殃及池魚",
-      "webp": "img/idioms/726.webp",
-      "original_sha256": "f58e4a9369f3edb3a268d6c87203f9c2e722fd823299b4cf515eee4ea01cccb5",
-      "original": "originals/f58e4a9369f3edb3a268d6c87203f9c2e722fd823299b4cf515eee4ea01cccb5.png",
+      "webp": "img/idioms/726-1f06b8910951.webp",
+      "original_sha256": "1f06b8910951bc252f2e61bebfa2dcfd91a3e55aa36974645f901c47a4f03d7c",
+      "original": "originals/1f06b8910951bc252f2e61bebfa2dcfd91a3e55aa36974645f901c47a4f03d7c.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/2a25c2d0c162812ac18b89a3950667749c2459cf15235e13571cbac23ac30c56.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/4c3375d3b48d2bdfe0565b04f17a1748056fd225ffe321b65b8ef2ba491c919d.json"
+      "current_review_path": "records/reviews/cc61c047eb86fce56ea55ecb00eef8b1f8b107c2d3ab21a911e508f5e5807e39.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/d10b40cb38dfba4ab742285e2ef89759c605d280a97a44a6ca7979c7ec3f5e78.json"
     },
     "727": {
       "word": "患得患失",
-      "webp": "img/idioms/727.webp",
-      "original_sha256": "4cc5b5698a8ea2aa981ecf804ee4f5ea350d4a8db09d81273e3f59c1ad14fb02",
-      "original": "originals/4cc5b5698a8ea2aa981ecf804ee4f5ea350d4a8db09d81273e3f59c1ad14fb02.png",
+      "webp": "img/idioms/727-f8d858d26e39.webp",
+      "original_sha256": "f8d858d26e39a0e59c6fd9b7badd35f18e5d81aff666dcf568d2169f82879feb",
+      "original": "originals/f8d858d26e39a0e59c6fd9b7badd35f18e5d81aff666dcf568d2169f82879feb.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/742d78ecf559579ab4ea5d3082496ec974d427cb67722b2a6b928b68c2e95203.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/e83fdc47a2d27d1de489571fa71f4f02c435a8d6e21bb85811b6fa5db1f6297a.json"
+      "current_review_path": "records/reviews/65456f34a96ba4113672d665da3f6e45ed45a67c3aed9b7845b8ab3ce0564a03.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/ed4b74ff11aa0fe416dc892d8643457c10df310856d162af0ff922e571175fd7.json"
     },
     "728": {
       "word": "瞻前顧後",
-      "webp": "img/idioms/728.webp",
-      "original_sha256": "fb8d05748864f4431ed5bb7627432014d33bc5af1a136f741493abff1e33edea",
-      "original": "originals/fb8d05748864f4431ed5bb7627432014d33bc5af1a136f741493abff1e33edea.png",
+      "webp": "img/idioms/728-08102040d332.webp",
+      "original_sha256": "08102040d332ba1755bd675f95c652d55736360a95d682d0e7977586e58dc343",
+      "original": "originals/08102040d332ba1755bd675f95c652d55736360a95d682d0e7977586e58dc343.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/555d8543e188449c42dd753d661c700c3905f27e684c07d9f9c6acc8e2f1178e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a33071020efbb626db9da63659c546af932488d4f79c3d4926a41e8c5557701f.json"
+      "current_review_path": "records/reviews/aa6a378fba04055032500fef82393e0fe7ed347b70f7f41abe4f4cfa82334feb.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/a1fd617271be9e357af6d97ca83d3d40f83dbf5c7e02cd6b3238d8a28484c99d.json"
     },
     "729": {
       "word": "鞠躬盡瘁",
-      "webp": "img/idioms/729.webp",
-      "original_sha256": "3762a06fb3093adb984e3a8bd9ae1fe5026e51627255e93301015d2562ff1317",
-      "original": "originals/3762a06fb3093adb984e3a8bd9ae1fe5026e51627255e93301015d2562ff1317.png",
+      "webp": "img/idioms/729-058b4438aa3f.webp",
+      "original_sha256": "058b4438aa3fa841a26783ce1f90983bf396e77cc53d24f4e4fce5951c2a1a1c",
+      "original": "originals/058b4438aa3fa841a26783ce1f90983bf396e77cc53d24f4e4fce5951c2a1a1c.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/aba52c8451c63ac17c4982ae9801b02d905a4620bd23886df5d4c4dcf09f5daf.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/520282e53b72655164a2fd0f6b441a9981ea485f2af54aa54de8be3807eb2e26.json"
+      "current_review_path": "records/reviews/fca548ff582f36940a327b2829d9bc492d9a2ad7c06da6e2c648abfda4373a44.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/7b43c0aac450fd76f32af61839538184d7bccbdae7cb2c47250d741af1921c56.json"
     },
     "730": {
       "word": "愛莫能助",
@@ -102694,23 +102851,23 @@
     },
     "731": {
       "word": "長袖善舞",
-      "webp": "img/idioms/731.webp",
-      "original_sha256": "5b329d58ca34461823bb960a9db82595cbadef5b4c7ae8867974a52f9dcd8dab",
-      "original": "originals/5b329d58ca34461823bb960a9db82595cbadef5b4c7ae8867974a52f9dcd8dab.png",
+      "webp": "img/idioms/731-e46016d44eaf.webp",
+      "original_sha256": "e46016d44eaf634952c283baf410c84d62fa0712fffba2f7ba8284f317548303",
+      "original": "originals/e46016d44eaf634952c283baf410c84d62fa0712fffba2f7ba8284f317548303.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/d93abc44efed2f241f9394654560e5e03f0d7b5f48ee1a840ea50e68b44ad72d.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/dcd3b4f5febb2e0c88867fcae080ccf719963112aa60fb554fe03684d4dee923.json"
+      "current_review_path": "records/reviews/99c0a5c342c93e82cef352d8418481fb2fc85868c71c0b9e8c6f6cb858c54615.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/525f5c4dcd2d1a4b7fd7d083dc57686d4d8369ed3aff85a44c19a52658d084c5.json"
     },
     "732": {
       "word": "樹倒猢猻散",
-      "webp": "img/idioms/732.webp",
-      "original_sha256": "7361db198ceb62e8c1b6612cb61794373d39e6f8648db6956e35a6560b763c9f",
-      "original": "originals/7361db198ceb62e8c1b6612cb61794373d39e6f8648db6956e35a6560b763c9f.png",
+      "webp": "img/idioms/732-d13cc5f6895d.webp",
+      "original_sha256": "d13cc5f6895d6d8a19c939ba3a89bc037c8485cdf550867d531091639d926ee6",
+      "original": "originals/d13cc5f6895d6d8a19c939ba3a89bc037c8485cdf550867d531091639d926ee6.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/888645f5a68de194f732209c5fbcc83efe147d2cba9117a3cd8fc2bc5bb5a096.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a725c6a4a299dc6deb55b5de96a3e20cc3956ef5bcd3088637d7224a2eee43fe.json"
+      "current_review_path": "records/reviews/a3a0c23247d2c0eb81f72b96f7724646345f87d845af4357430216725c07f0bf.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/a44f50889bf1b6bbf6c7de0b3b8a8bd5767f026c5e6893946ad40959a931676c.json"
     },
     "733": {
       "word": "洗耳恭聽",
@@ -102724,13 +102881,13 @@
     },
     "734": {
       "word": "靡靡之音",
-      "webp": "img/idioms/734.webp",
-      "original_sha256": "df04c9da751f33cbf188871cdbe01ccb51b3e441efa3db1b7de14d275d50b2f0",
-      "original": "originals/df04c9da751f33cbf188871cdbe01ccb51b3e441efa3db1b7de14d275d50b2f0.png",
+      "webp": "img/idioms/734-7d2c0546cb6d.webp",
+      "original_sha256": "7d2c0546cb6d870379c7c2dc283bdc62f032c2020441a063abdfd1f1a609f2b9",
+      "original": "originals/7d2c0546cb6d870379c7c2dc283bdc62f032c2020441a063abdfd1f1a609f2b9.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/a4cad5f65f5680381816f492d6581d25b2829df6189e728c55422997a62c5f9c.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/ea3fe7e26d60c69013ca2d50fe07e17a01a87518fe5f80bd56a2a4741940be90.json"
+      "current_review_path": "records/reviews/3f7bbb7fdae0c0323f8f25ad51896b08e75813b554e2961c67d6a313c4d00b25.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/28205cbef98586e39f30145e08bb2ea95159797b22363ab7b3a8a826da28325a.json"
     },
     "735": {
       "word": "不勝枚舉",
@@ -102814,13 +102971,13 @@
     },
     "745": {
       "word": "仁至義盡",
-      "webp": "img/idioms/745.webp",
-      "original_sha256": "ced26b504e1b085b4078ee67f5c7d43d9ee8aa253564130e53a6f8305b69ff1b",
-      "original": "originals/ced26b504e1b085b4078ee67f5c7d43d9ee8aa253564130e53a6f8305b69ff1b.png",
+      "webp": "img/idioms/745-de2017de77da.webp",
+      "original_sha256": "de2017de77da24ecd4bcad07f4fc2dfbde70774e884a888d890c1bb3fb146f1b",
+      "original": "originals/de2017de77da24ecd4bcad07f4fc2dfbde70774e884a888d890c1bb3fb146f1b.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/d6a112300ec32e4a1fa05f3ea4b8665b197c1d2489139d70608132b4753a738e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a2956c4a2120857b349134b059bf7f75fe1f6ac0e92d41666aeb27caf8f3ea66.json"
+      "current_review_path": "records/reviews/c62950e7648e67df55f1eb0835c2e15fd01bd6950430628c0fb3ad6667895502.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/8c4a9fdbde4f372bff432021a37d92dc60d7e75279db9953ed51206d0335d463.json"
     },
     "746": {
       "word": "悲天憫人",
@@ -102864,43 +103021,43 @@
     },
     "750": {
       "word": "半斤八兩",
-      "webp": "img/idioms/750.webp",
-      "original_sha256": "3d2bdadce94ba5ebf243cc0c12034888d0d42552c517ce00630c160f20ba4822",
-      "original": "originals/3d2bdadce94ba5ebf243cc0c12034888d0d42552c517ce00630c160f20ba4822.png",
+      "webp": "img/idioms/750-bc722bfe2d0e.webp",
+      "original_sha256": "bc722bfe2d0ea23b194211f9df94f2595f4f3b30f0c9d2390355ef96f5ebb500",
+      "original": "originals/bc722bfe2d0ea23b194211f9df94f2595f4f3b30f0c9d2390355ef96f5ebb500.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/1850b5d99191735cd8c4ebb36f0d22dab839f49b5f03b84f1c2521f597d8ff6e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/02136e9d84d1676fe4f0eadb0ff19d370279392d2f32350e67631f5df0b3188e.json"
+      "current_review_path": "records/reviews/1914d4673b72132808e162a9bee2bd9c1a81e6b9bd1fd5b45ffb470a1a9adc0b.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/7c819fcd1bb9208b0b61a88c2accb8d36d16f4b02c6c529bf415bb7b6b084328.json"
     },
     "751": {
       "word": "浮光掠影",
-      "webp": "img/idioms/751.webp",
-      "original_sha256": "3523de6cd89e483a0535bfeb72f6ca3c091f0c72fd32b0b44bd3ae1ba7c79934",
-      "original": "originals/3523de6cd89e483a0535bfeb72f6ca3c091f0c72fd32b0b44bd3ae1ba7c79934.png",
+      "webp": "img/idioms/751-21b8668c59ab.webp",
+      "original_sha256": "21b8668c59abab7be96d200a18400958294047605d7bc6b69188dbccbee1dbbe",
+      "original": "originals/21b8668c59abab7be96d200a18400958294047605d7bc6b69188dbccbee1dbbe.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/c1c7b7cd4f0053cfe330d9846effe5ce681d2ab9ebd0ab47cae650e84d287757.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/659c034c54566d74fb4c78eb781eaa7aa20a60215c0d40e2761403917d859918.json"
+      "current_review_path": "records/reviews/9f7950faa510c1efc34d4ba6716a3a7191f0317c7d1c8659e2b7d2a2b9edcf34.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/cdfbe6222e75edb38806f67776d580fa48d275064d04d8821364c1c0b973a803.json"
     },
     "752": {
       "word": "無所事事",
-      "webp": "img/idioms/752.webp",
-      "original_sha256": "5149fb263f2927d2d4f9afc602f1a00270ae750070f2bfa19801959936704719",
-      "original": "originals/5149fb263f2927d2d4f9afc602f1a00270ae750070f2bfa19801959936704719.png",
+      "webp": "img/idioms/752-b9c3cf5f16ac.webp",
+      "original_sha256": "b9c3cf5f16ac6c5063b2746ddb02bdde41254ae3c0117125a7be425155a63dd4",
+      "original": "originals/b9c3cf5f16ac6c5063b2746ddb02bdde41254ae3c0117125a7be425155a63dd4.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/4a27afa13ba7ce6c434dad5428fbd6e3e69c6276a5dddcfafdc55b27f5d54305.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/afbf8446b6b33103d54931506a842e1d512dbe6faa485e0205f63f40580d7300.json"
+      "current_review_path": "records/reviews/0b594fe1061a1bf93cee147e7771d816435aac6f2345eff6aa2d291873f9ecab.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/ba83af377f9e4a0922a8fac6e01c82ccf9ebbc86d988716cf27d1abff90df547.json"
     },
     "753": {
       "word": "無的放矢",
-      "webp": "img/idioms/753.webp",
-      "original_sha256": "0bd6de8c9352b37aecfd3af41dde990f7fabd39c6d7461fdeb53df177c3a21fd",
-      "original": "originals/0bd6de8c9352b37aecfd3af41dde990f7fabd39c6d7461fdeb53df177c3a21fd.png",
+      "webp": "img/idioms/753-d36040b6bfc4.webp",
+      "original_sha256": "d36040b6bfc42915c8a024b857ddd6c59edddd9523ad118b7ee8ebaefc006ef5",
+      "original": "originals/d36040b6bfc42915c8a024b857ddd6c59edddd9523ad118b7ee8ebaefc006ef5.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/87cf6f68d90db220fd6084a156f4d8c3f79d71d06e0b0b3f1477d83d3e8ede88.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/b08a5f8d78756e7b475ee288ceaad08d8bae51c3b315a69fb9bf3cb120128f57.json"
+      "current_review_path": "records/reviews/004d54b92bbe11a31f953fa833bd8a72f312cd30177d870f8cc0d2e41dd7a5e8.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/857b294b9328238e7ea4558dde7bd6e60eb74c885a0e8c82aa33c9150b3fbc9c.json"
     },
     "755": {
       "word": "美不勝收",
@@ -102914,23 +103071,23 @@
     },
     "756": {
       "word": "絕無僅有",
-      "webp": "img/idioms/756.webp",
-      "original_sha256": "7b1685be65a535ba64ba8b5c4e22c1334240f61abb8b406f1de4dd6c4bb564c6",
-      "original": "originals/7b1685be65a535ba64ba8b5c4e22c1334240f61abb8b406f1de4dd6c4bb564c6.png",
+      "webp": "img/idioms/756-28d7363b2d04.webp",
+      "original_sha256": "28d7363b2d04b817723b59fcde6f29ec621ac14bb467a63219d00efa5dcfc105",
+      "original": "originals/28d7363b2d04b817723b59fcde6f29ec621ac14bb467a63219d00efa5dcfc105.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/6442e7d607ea2df49712016a0dfd0a970c2c0b7d3fa2dbc30a4607d784c4435a.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/2c9b47a4274f56c38c83d6d3d3489b7806fc88d1e734367933226cd973c02ad8.json"
+      "current_review_path": "records/reviews/6a96a0154dd5c400a95a1eb9db98a7a53a0f32731db4b8c854e4cefbbe1b4351.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/5699a59211346e611315e2df0c505bf6ca568ed05832f8b6a4fa758f2f23a9d3.json"
     },
     "757": {
       "word": "山高水長",
-      "webp": "img/idioms/757.webp",
-      "original_sha256": "5c85d88aab528021a1dbf37bd521cd2582cbe67362c8f70f7f6ada94a1bcc31c",
-      "original": "originals/5c85d88aab528021a1dbf37bd521cd2582cbe67362c8f70f7f6ada94a1bcc31c.png",
+      "webp": "img/idioms/757-e9a957a487ee.webp",
+      "original_sha256": "e9a957a487eedb4d2662d60b202cef286d9f908234d9d87366d41596b41d1c41",
+      "original": "originals/e9a957a487eedb4d2662d60b202cef286d9f908234d9d87366d41596b41d1c41.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/f85b225ff04cbe95bcec27451676ccdf46238e41bab6c916b186e141d2c5cbe6.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/5a711d4d5e7289a7d48cacf994b8989565c2f29483c0a8ab59abe2f5a22c9781.json"
+      "current_review_path": "records/reviews/698f578dbc58b3e61396657145ae5329f16ba32a55a7049dedf245b2c5117ba8.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/f4d76cbe66a9d5a71614b54f16a16a7309e87aa4abc232ab7f80f22b2c5c20c1.json"
     },
     "758": {
       "word": "另眼相看",
@@ -102938,29 +103095,36 @@
       "original_sha256": "c9a528d6b842fc6508498010b0c5c346d0661e24ab822e5327bfe124ddc6959f",
       "original": "originals/c9a528d6b842fc6508498010b0c5c346d0661e24ab822e5327bfe124ddc6959f.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/cd8d147acb8556e9226b74c6d83fe7973d0319fa0367005594a97b5c809eaf3c.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/083961c76ff9139c052a0cd1a053f1e20adcf2d8f3b0f51762b3b40bbffe5f8a.json"
+      "current_review_path": "records/reviews/94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/083961c76ff9139c052a0cd1a053f1e20adcf2d8f3b0f51762b3b40bbffe5f8a.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-41-final-group-04-redraw-30",
+        "original_sha256": "cebddaef5e4ba338e019c6345af871759a16b7959623e75a40a86ef902493d12",
+        "original_archive_path": "originals/cebddaef5e4ba338e019c6345af871759a16b7959623e75a40a86ef902493d12.png",
+        "review_archive_path": "records/reviews/104286fabef1f6610166137493df312f0abe7953a417fc25f32a2338f65f96f5.json",
+        "passed": false
+      }
     },
     "760": {
       "word": "小家碧玉",
-      "webp": "img/idioms/760.webp",
-      "original_sha256": "928b2fccb2f630dd9b5b9a1b80bcd8ab80937db4f46333b244f7441ebe830149",
-      "original": "originals/928b2fccb2f630dd9b5b9a1b80bcd8ab80937db4f46333b244f7441ebe830149.png",
+      "webp": "img/idioms/760-fa642d355101.webp",
+      "original_sha256": "fa642d355101c110192ae1fdc4826e3547c7104e36173d9253c4acedccbef566",
+      "original": "originals/fa642d355101c110192ae1fdc4826e3547c7104e36173d9253c4acedccbef566.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/abde80be1798a92a89cd124746cbd85a3e5086f76f9dfcdc8dc50f65514bdf64.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/58362141e4a9e2c64a3d5e082e321643ba5f3341acec734358f65c3babaad43e.json"
+      "current_review_path": "records/reviews/c2aacd24b5ff4a3432124e7221286dacdb805b7ea1a7e89b956d6fb5c6d95906.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/31f777fc567e44e3be6fd4201c1077ba27b27caf4f8953f76011dc407676ef1c.json"
     },
     "761": {
       "word": "世態炎涼",
-      "webp": "img/idioms/761.webp",
-      "original_sha256": "488daaf8dab57fc251dac7d3d174ad88528404e2662e643ab758ebcfb94dc31c",
-      "original": "originals/488daaf8dab57fc251dac7d3d174ad88528404e2662e643ab758ebcfb94dc31c.png",
+      "webp": "img/idioms/761-9d5f55a4d74e.webp",
+      "original_sha256": "9d5f55a4d74e31864e28dc66110dab298d11b5e0d0b53f02cbc1a933a811df07",
+      "original": "originals/9d5f55a4d74e31864e28dc66110dab298d11b5e0d0b53f02cbc1a933a811df07.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/d005bc691b04adf52dde77e056e4a752cd57009dc46c90e75885c15f0544098d.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/66a9f2b782f673d63c5f04cd97823453abf375ffbe6196aabcf43a209ef3a735.json"
+      "current_review_path": "records/reviews/106716a5149ffec1d440baec6e6ce9ebcb16bed957fd4d8d640b8a2212fc5f2b.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/31ded0776fb1bfb1e35bf2abc7098e2767ac5b532fe5bb9696994b525fec1565.json"
     },
     "762": {
       "word": "隔岸觀火",
@@ -102984,33 +103148,33 @@
     },
     "764": {
       "word": "八拜之交",
-      "webp": "img/idioms/764.webp",
-      "original_sha256": "61652f6c9509126b8f278b7f9e940842026539a7850c1b1220520ba42e10cb69",
-      "original": "originals/61652f6c9509126b8f278b7f9e940842026539a7850c1b1220520ba42e10cb69.png",
+      "webp": "img/idioms/764-745ffa70a1f8.webp",
+      "original_sha256": "745ffa70a1f8e9eb10d772c7763b6642d1dcb6647e5b209b0951c1f56783b716",
+      "original": "originals/745ffa70a1f8e9eb10d772c7763b6642d1dcb6647e5b209b0951c1f56783b716.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/de3d68eca00becaa015e36eab27a0d12d30747bb0e298af50c24a91f9986ec32.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/bff38bfbacb22fabd3b2282aef477b40db5aa99ea8cf1c13a4aff063149b1c85.json"
+      "current_review_path": "records/reviews/55c3a295e0a9e6b6796d335774f2869f7f3be2a8c1edee58cbcb033be0571232.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/2d545f61c292089ee016aa587ab317fe94bdbd93803fe5afe10241cb8e325a17.json"
     },
     "765": {
       "word": "萬象更新",
-      "webp": "img/idioms/765.webp",
-      "original_sha256": "7ebf76763214c5751ab07da6e88fd0bf26c193d63d37312c90e1e54f24afb8bc",
-      "original": "originals/7ebf76763214c5751ab07da6e88fd0bf26c193d63d37312c90e1e54f24afb8bc.png",
+      "webp": "img/idioms/765-87ee4e7014cd.webp",
+      "original_sha256": "87ee4e7014cdfbbeb7df0251cf8ce19f1ec106ebb6beccf3c51dee428b704d78",
+      "original": "originals/87ee4e7014cdfbbeb7df0251cf8ce19f1ec106ebb6beccf3c51dee428b704d78.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/82ddd668b73e284f8910e9e146734cddf2b2dcf5ac4ba8e3c2cfd55d4cab0030.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/f2bb4df9abd59fe6824661533dc104651a05fe414f517684e8e6bd51ef30ad45.json"
+      "current_review_path": "records/reviews/2cea5038ffb8d0ec67e26ada77c525aeddcaee214818b01b0b513d10f1300558.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/04d26a27921d8ee3f2e070de68a3b6e0e94573e27ed241f2a521918deb9bd751.json"
     },
     "766": {
       "word": "三姑六婆",
-      "webp": "img/idioms/766.webp",
-      "original_sha256": "61488415d714c443da222a868737415a6bddee61f5c11f47cc514c00cda04f35",
-      "original": "originals/61488415d714c443da222a868737415a6bddee61f5c11f47cc514c00cda04f35.png",
+      "webp": "img/idioms/766-dcaccd562389.webp",
+      "original_sha256": "dcaccd562389ad52c96d735c6692b66cb900d5bc1d196fb85e3098f23028270e",
+      "original": "originals/dcaccd562389ad52c96d735c6692b66cb900d5bc1d196fb85e3098f23028270e.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/c1fedd8543926babc35ccef405e5f32d6e7124a3af8b7b801eb8e0ded367eaae.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/4304b62e900b55e73ee9a59e3434e552876d111a721ece4ed83cfc38c9731556.json"
+      "current_review_path": "records/reviews/bc13abbac0d9dab31d617f0456dbce325b423365f0847e80497468ce0588a5fa.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/ae474db189c6527a5c8d7fb709978b114a7e3e044b312465f59510ead94665d5.json"
     },
     "767": {
       "word": "死有餘辜",
@@ -103018,9 +103182,16 @@
       "original_sha256": "03cb0853dd497679ce21d22b6d0f665581914e80cd78ac95b91c83d7db95944c",
       "original": "originals/03cb0853dd497679ce21d22b6d0f665581914e80cd78ac95b91c83d7db95944c.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/5c1ad324d8f6bbf285dba70df0fad321eb6bef2a2556e5f59e4b0a869f0ee577.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/41e3c3880598d3bf3252d81d19758169982726eaafcad1435fbb5a287f081972.json"
+      "current_review_path": "records/reviews/18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/41e3c3880598d3bf3252d81d19758169982726eaafcad1435fbb5a287f081972.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-42-final-group-05-redraw-30",
+        "original_sha256": "cc2fc2814889fe29c29c2e7addb00b85ea502db7740decc85ec8d8bc29b56850",
+        "original_archive_path": "originals/cc2fc2814889fe29c29c2e7addb00b85ea502db7740decc85ec8d8bc29b56850.png",
+        "review_archive_path": "records/reviews/fc0ea6519c95d749bacfe1dfcdff050e3dfb064588a895a8027661cbcbb6b078.json",
+        "passed": false
+      }
     },
     "768": {
       "word": "巧奪天工",
@@ -103104,33 +103275,33 @@
     },
     "778": {
       "word": "憤世嫉俗",
-      "webp": "img/idioms/778.webp",
-      "original_sha256": "17f55fc27ac3bb6904f6333be40b5692ac15ec91735445abd0c91ee0d0325da8",
-      "original": "originals/17f55fc27ac3bb6904f6333be40b5692ac15ec91735445abd0c91ee0d0325da8.png",
+      "webp": "img/idioms/778-ed770778e1f0.webp",
+      "original_sha256": "ed770778e1f05ef6da74479b8a6c16b169c37a5ae5adbc6c7bfd734d98b06ea8",
+      "original": "originals/ed770778e1f05ef6da74479b8a6c16b169c37a5ae5adbc6c7bfd734d98b06ea8.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/5e5d515b6013d5a27864f0971087d9291402a90b1040d160d6487880106b0f8e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/1ae5c2a6c4c420fb092cb7679a7e668bfd33d6c1c1b1a964a1ee548446121037.json"
+      "current_review_path": "records/reviews/528e9c53fd402703a97a47c936c5782e446f05b1aeaecc4f541694ca46e1981b.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/a10d50335521c439f35f31a4a611ef8dfe39baff8cb81eb6f636a3adc72dc949.json"
     },
     "779": {
       "word": "價值連城",
-      "webp": "img/idioms/779.webp",
-      "original_sha256": "d1febc3eeec9e4d83dd9967dd9e44e5cce1938d232b8a30e6d3236a046dca26d",
-      "original": "originals/d1febc3eeec9e4d83dd9967dd9e44e5cce1938d232b8a30e6d3236a046dca26d.png",
+      "webp": "img/idioms/779-6e0b3e60bd07.webp",
+      "original_sha256": "6e0b3e60bd07aa4d67dbe81aa92704694917a76589ca17b42fb575ffcdda6f42",
+      "original": "originals/6e0b3e60bd07aa4d67dbe81aa92704694917a76589ca17b42fb575ffcdda6f42.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/46ebbdb7869b1cc1aef123bf12a8989f0bab7e2f275acbf35ec3517c94398d6b.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/14b2a38dfd15b98b37bce5a2d60503f55439e8ca00bf85fb355e7f7b0e1f5eda.json"
+      "current_review_path": "records/reviews/13d1b1b2b06d5aa5d23a6af2bf20c4257ebdb9bde7002dacf4f59acdd3c8545a.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/f939c099ebfd7241502b36f26ba443fd7aa58b9342fa734de6bde4f2aef3b0ce.json"
     },
     "780": {
       "word": "事過境遷",
-      "webp": "img/idioms/780.webp",
-      "original_sha256": "c06f501d60040655b0f0dbcebba1f78be013f5b6e22b4017cef750af06980e8f",
-      "original": "originals/c06f501d60040655b0f0dbcebba1f78be013f5b6e22b4017cef750af06980e8f.png",
+      "webp": "img/idioms/780-950155602f70.webp",
+      "original_sha256": "950155602f70d961e56d8afa09232a66576d41d9bd39a71417b34849d0092905",
+      "original": "originals/950155602f70d961e56d8afa09232a66576d41d9bd39a71417b34849d0092905.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/eb4c7841f09012fc42d2b6ff34b5ec7d3ae763b8abc35083410716ea6bcc7160.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/9c5d1cff0ac31e00f80c7ec4965e5b68c17e12e213bfef413d249f4d98a27b85.json"
+      "current_review_path": "records/reviews/0bf4c2c00bc5be5d2f49c81339097445a58cef9acf8c5574443aa910d683f45e.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/d6a07118c4ce977b3c5e1053614c3ffd71f774e2e47702f59d26281800ca96c9.json"
     },
     "781": {
       "word": "三言兩語",
@@ -103144,13 +103315,13 @@
     },
     "782": {
       "word": "兵荒馬亂",
-      "webp": "img/idioms/782.webp",
-      "original_sha256": "d704d97a7eb1de9db9084ac12cfc77d46a33a3992a774dad5e4c5b06ed611e3d",
-      "original": "originals/d704d97a7eb1de9db9084ac12cfc77d46a33a3992a774dad5e4c5b06ed611e3d.png",
+      "webp": "img/idioms/782-dcde1f14b2ef.webp",
+      "original_sha256": "dcde1f14b2ef0d37e7fedd6e05ac9b856128f3a7f30815f1f226686374ce3cbf",
+      "original": "originals/dcde1f14b2ef0d37e7fedd6e05ac9b856128f3a7f30815f1f226686374ce3cbf.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/6480a4bcb84f7046f4b78b4febb6d6e257e7768edda7bdd6e6d8cc3a77955cb6.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/ed080ab9a6d0cf402a964f362ef9acc64f47277954486cd9bce228939500c611.json"
+      "current_review_path": "records/reviews/a41c4298a2d0b76c22e6f2ccd0910b06c7b547ffd1438ff18da41e4fedc14b93.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/1bf5f30159240f08c9e7d561189cea6e8a35ee5b3f4f4baa1dd4cca9aa5921e2.json"
     },
     "783": {
       "word": "一瀉千里",
@@ -103174,13 +103345,13 @@
     },
     "785": {
       "word": "暮鼓晨鐘",
-      "webp": "img/idioms/785.webp",
-      "original_sha256": "2509c720eec7425cf72cb20a3df7f6e6360d7fd67a8de28cca86af28e2e36779",
-      "original": "originals/2509c720eec7425cf72cb20a3df7f6e6360d7fd67a8de28cca86af28e2e36779.png",
+      "webp": "img/idioms/785-d3bfa96a2ba2.webp",
+      "original_sha256": "d3bfa96a2ba2bb8fe04694ba5dd3c6a9c9d993af3ec5e36c696b262a74321fad",
+      "original": "originals/d3bfa96a2ba2bb8fe04694ba5dd3c6a9c9d993af3ec5e36c696b262a74321fad.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/da175595285ab41bb9e0a2130423384af4580aecd1644d968793e2f69f250536.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/06e181359779b94de569874e9bb81eb30742a80399c16ea44827c4ce4781d92a.json"
+      "current_review_path": "records/reviews/d28978c2f33470753a0919159bd01b807b837a6428c9268feaf15f95dec29458.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/c1d74ea476e7ce1522775acf12d3421b031e819e03b70db890b51d283fe5aa36.json"
     },
     "787": {
       "word": "夜長夢多",
@@ -103194,73 +103365,73 @@
     },
     "788": {
       "word": "赤子之心",
-      "webp": "img/idioms/788.webp",
-      "original_sha256": "8d7375d7bfb86b9785b4f8ad924bfee3542aba23d742451597579e0b0abd0d04",
-      "original": "originals/8d7375d7bfb86b9785b4f8ad924bfee3542aba23d742451597579e0b0abd0d04.png",
+      "webp": "img/idioms/788-876115b5c774.webp",
+      "original_sha256": "876115b5c774c06e4f8e8f201ab53691f13003a66876c9278268df863d105eb8",
+      "original": "originals/876115b5c774c06e4f8e8f201ab53691f13003a66876c9278268df863d105eb8.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/198f64ab53baed6c9dec5ba60e2fa5e7fc564df6a05eb372b53b3f18a5540233.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/821dfaaa6130cb774cfa58525cf8f6effa9b5d67d1357c894fe9bd80c92fd91a.json"
+      "current_review_path": "records/reviews/26159f0e0534a2f7f44fe4637a1062dbcbeca50b53b16e6249331b7c838adbf0.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/4726bb530e4a6c028b427205e08a9860087e238caaae981416339195e5881821.json"
     },
     "789": {
       "word": "咎由自取",
-      "webp": "img/idioms/789.webp",
-      "original_sha256": "c5e9f773eb38fe83e79faba06ed4a25c4fa4f4d9dcd76700286670996d03b219",
-      "original": "originals/c5e9f773eb38fe83e79faba06ed4a25c4fa4f4d9dcd76700286670996d03b219.png",
+      "webp": "img/idioms/789-aeff4a957dc2.webp",
+      "original_sha256": "aeff4a957dc258c4e94777a390bf9ea305f5db40e648b098151f42792133b851",
+      "original": "originals/aeff4a957dc258c4e94777a390bf9ea305f5db40e648b098151f42792133b851.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/2bad622d72b9f5ef016394049dec14663a4d7be12be8e2bd32ac45f34c0c1d67.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/5923b6c7e8fe64fbbe8de502bfc3807b42f254587f9564a878e4038f184351db.json"
+      "current_review_path": "records/reviews/92766e24b5a6d3d8809d06d6429a064d7ed70d7f41e77a63497e794217d55843.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/6092a34416bacf55c51caefe55b08d83b00618523cf3f5a3b56c35977b73a2c1.json"
     },
     "790": {
       "word": "醉生夢死",
-      "webp": "img/idioms/790.webp",
-      "original_sha256": "88c9c9eb438d041bb803e29b30f672050fa574465357141c1fb12e6edf43420e",
-      "original": "originals/88c9c9eb438d041bb803e29b30f672050fa574465357141c1fb12e6edf43420e.png",
+      "webp": "img/idioms/790-0e10adec3b4a.webp",
+      "original_sha256": "0e10adec3b4a8e75832b7abde3824101854e230f2b7e0002158ee2eabec905b3",
+      "original": "originals/0e10adec3b4a8e75832b7abde3824101854e230f2b7e0002158ee2eabec905b3.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/20436bff841771d6b70868533fe1ceb77b4aa865f0f2116444134d38d26a020b.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/1ef4ee58a66226304b869090625d688c85a0941cef43372bcd9abb69f8fbbfa8.json"
+      "current_review_path": "records/reviews/6534a6693c26ec7dcefaf5a542945cbeb7ad04f1c5184a5d8bdcdf32d99adc56.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/f3a8ae4b851fa89785753dd27d6c8e4bc0887208e2b12607beefd1ebae4ea567.json"
     },
     "791": {
       "word": "秀外慧中",
-      "webp": "img/idioms/791.webp",
-      "original_sha256": "a75f1d30793446cd32f8c128b0704b5c58935a9aa00e2e539ec073f290b40ab2",
-      "original": "originals/a75f1d30793446cd32f8c128b0704b5c58935a9aa00e2e539ec073f290b40ab2.png",
+      "webp": "img/idioms/791-4e377fcedb18.webp",
+      "original_sha256": "4e377fcedb18152e0e02cab1d82ba1ab2e580eae2e513352e092ee089bc72b8a",
+      "original": "originals/4e377fcedb18152e0e02cab1d82ba1ab2e580eae2e513352e092ee089bc72b8a.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/105d38d05fc48f56cafc3440d12b575ecadd6b8924d2cffbc6c1e09232a22647.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/295ca07ccbc20a9cfa2e240f5e64b0df76a26ca1b54b895e91d4dd3ce09e3de8.json"
+      "current_review_path": "records/reviews/5bb7d6871b05c0e65e03a73d6ef62b51cca0a7247d42402444aebda3c22377bf.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/eb0117fde156bb2b993feff4066d0b07bfd60edbae21c969879f9cce2cedf0ff.json"
     },
     "792": {
       "word": "遺臭萬年",
-      "webp": "img/idioms/792.webp",
-      "original_sha256": "c10cd4f83242cc67bee6cdda43c1eec60f0757f66e1c6a11c9a791bc3b1cd8be",
-      "original": "originals/c10cd4f83242cc67bee6cdda43c1eec60f0757f66e1c6a11c9a791bc3b1cd8be.png",
+      "webp": "img/idioms/792-15aef89c378d.webp",
+      "original_sha256": "15aef89c378d39a01bc76d260db7da894df43f05bdc82130994f6cc260e70955",
+      "original": "originals/15aef89c378d39a01bc76d260db7da894df43f05bdc82130994f6cc260e70955.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/b64d649ce1d01878e1d6b584ff1fb5b68055228d4e83f8e1c454cc28b070b9ca.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/b34a3d4f3b542eb158e7d0196ea44712b0bbf9d03b92beeaa9a5276ad5246419.json"
+      "current_review_path": "records/reviews/e162a472ea1a158621007177b99f6d19a3b34794851b058780f357150aa92bf4.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/df23c70c1d31f3919551ff01572c5348cc8a3019e53974e40d564c22d9f8a3e5.json"
     },
     "793": {
       "word": "夙夜匪懈",
-      "webp": "img/idioms/793.webp",
-      "original_sha256": "10942f146527c1ab1bd27df726078af7b2389bbb52359a00a62b07f07e0d5f4e",
-      "original": "originals/10942f146527c1ab1bd27df726078af7b2389bbb52359a00a62b07f07e0d5f4e.png",
+      "webp": "img/idioms/793-febe27754ba8.webp",
+      "original_sha256": "febe27754ba824e91f7ec2c560988943d6634644f25a6ab1e491f0452baac7c7",
+      "original": "originals/febe27754ba824e91f7ec2c560988943d6634644f25a6ab1e491f0452baac7c7.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/f6d2e88461981d3ddb385f994c8b0127dc5ac7bb2365e4dad34862f2e20fef69.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/176e257f08c9a7c3b6eed05d3dd970b1ae721c9dcbf45451529cec31b1498b68.json"
+      "current_review_path": "records/reviews/b74f2f89d485aa930f4e424915e5274f5591177b87411669aa5fc47403df6372.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/5a392b7c71171c77bd3578ab7047878558b97affb401c5871f74590a7aac0229.json"
     },
     "794": {
       "word": "豁然貫通",
-      "webp": "img/idioms/794.webp",
-      "original_sha256": "564387bdf492789522072a014db4a16dfcb6614d93a19fcd1bf07e2761f149d9",
-      "original": "originals/564387bdf492789522072a014db4a16dfcb6614d93a19fcd1bf07e2761f149d9.png",
+      "webp": "img/idioms/794-45899f69314b.webp",
+      "original_sha256": "45899f69314bbafeffc880b4ddf40e22eed2b64a34e55d8ad552f148f3ff805a",
+      "original": "originals/45899f69314bbafeffc880b4ddf40e22eed2b64a34e55d8ad552f148f3ff805a.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/d4d7010dcce9a1aa65d818943170c26182e324b87a176caec0492ae7bf988c53.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/5fd2d667a8dc3e434ffa68a021f59c86a2efd5863bb1d9553a9028633ad09106.json"
+      "current_review_path": "records/reviews/47bbf91943d3dbbf9f3c324d7c3683b5ecffd1fe81e7431733117dad87ca1630.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/c99ab77d4e1511aa085d0051f69866e8c911a14d110fabc309fde713fc750e6c.json"
     },
     "795": {
       "word": "夙興夜寐",
@@ -103278,9 +103449,16 @@
       "original_sha256": "88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7",
       "original": "originals/88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/a628e5a214bf0b6b858e100f9823d8de222c8765cfd45776cf1e94533d981325.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/d2cb30eb24dc0f156c08879ae23040d46490e4ee33fa9929c68114251e1beec6.json"
+      "current_review_path": "records/reviews/e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/d2cb30eb24dc0f156c08879ae23040d46490e4ee33fa9929c68114251e1beec6.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-42-final-group-05-redraw-30",
+        "original_sha256": "1ea51c31035c51bd148e37dcdb6d34a9acc0252cc6162bf6baaf85d34a44105f",
+        "original_archive_path": "originals/1ea51c31035c51bd148e37dcdb6d34a9acc0252cc6162bf6baaf85d34a44105f.png",
+        "review_archive_path": "records/reviews/05ace2a58990b92901bb7206b1795d5da910ab4880afa8a899720aacfd3d90cd.json",
+        "passed": false
+      }
     },
     "797": {
       "word": "含飴弄孫",
@@ -103294,13 +103472,13 @@
     },
     "798": {
       "word": "作壁上觀",
-      "webp": "img/idioms/798.webp",
-      "original_sha256": "a8bd152e1678435b05c712e3bb4dc9241c2dccc116ab26f512ea3ab585974861",
-      "original": "originals/a8bd152e1678435b05c712e3bb4dc9241c2dccc116ab26f512ea3ab585974861.png",
+      "webp": "img/idioms/798-07296e5c062c.webp",
+      "original_sha256": "07296e5c062cd49e9576c8b745609dee0d9a70f2e4b6ee90361b6e449db03266",
+      "original": "originals/07296e5c062cd49e9576c8b745609dee0d9a70f2e4b6ee90361b6e449db03266.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/91c69736970cbb62c833c313ffab2d7d1d73737af0985ec63b53d6c48dcc68d1.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/2138130185c973d8b07ca2b7cbb505586e459c24c979ecf209333e89707bd3d8.json"
+      "current_review_path": "records/reviews/2901ade9a6d1d85ea23d13d300e833cee5c39cecae241bd954725ad1b07cbf35.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/6ea8cc098171827200cf999e6110f57eeaff445e103a332775fd2e4f51b6310b.json"
     },
     "799": {
       "word": "鉤心鬥角",
@@ -103314,13 +103492,13 @@
     },
     "800": {
       "word": "正本清源",
-      "webp": "img/idioms/800.webp",
-      "original_sha256": "5c9ac4b073aa6c6f7a89f55df49d95d3d97ab6fb1c5cc164795facb64b1c125d",
-      "original": "originals/5c9ac4b073aa6c6f7a89f55df49d95d3d97ab6fb1c5cc164795facb64b1c125d.png",
+      "webp": "img/idioms/800-da80963d1724.webp",
+      "original_sha256": "da80963d17249c025d702a20bfc04bc8a1ade4e94b2b0f1b67811c38214ed834",
+      "original": "originals/da80963d17249c025d702a20bfc04bc8a1ade4e94b2b0f1b67811c38214ed834.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/2aaa4072ee1cb41972eda0be4bff34efd2e0df418dfc0dc1292798cd42a04be4.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a71be07e7b6ffc8cb20779a77f3ce84abaf5e64043425df3c70814fac7e7848e.json"
+      "current_review_path": "records/reviews/70bfbbc555f0bd623c359d0119c3e2b8194665e50d1fd443c99911355d9c71bf.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/e7f79937db81057faa4fa4bba13b7f1c18c79940964d6f0fea0ebeab85b30a15.json"
     },
     "801": {
       "word": "顛撲不破",
@@ -103328,9 +103506,16 @@
       "original_sha256": "f54401d51759898c1e43358d4a70c6e7c2c6dc3451f724949c449c26a060953f",
       "original": "originals/f54401d51759898c1e43358d4a70c6e7c2c6dc3451f724949c449c26a060953f.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/1223878b8ff8db0b5ef6eff67bd57b201d1af8cfcd2d60943a5b4dd09ecc758e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/a9cd117538f44f2a3d878c0644c591e1988f9a0f9524ef23cc01531ddc755071.json"
+      "current_review_path": "records/reviews/ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/a9cd117538f44f2a3d878c0644c591e1988f9a0f9524ef23cc01531ddc755071.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-42-final-group-05-redraw-30",
+        "original_sha256": "d9e3d028172b1b5a3fb58bdb8a742132e87d977a18bb9071520c56ed49dfa143",
+        "original_archive_path": "originals/d9e3d028172b1b5a3fb58bdb8a742132e87d977a18bb9071520c56ed49dfa143.png",
+        "review_archive_path": "records/reviews/0158097b3d2e7d2f348aed258da3720f00ae1eb0e554cf371e8ca185f57e06bb.json",
+        "passed": false
+      }
     },
     "802": {
       "word": "聲淚俱下",
@@ -103354,43 +103539,43 @@
     },
     "805": {
       "word": "眼高手低",
-      "webp": "img/idioms/805.webp",
-      "original_sha256": "046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6",
-      "original": "originals/046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6.png",
+      "webp": "img/idioms/805-44575bba9ec5.webp",
+      "original_sha256": "44575bba9ec5137ddaa14db2c21ad76110687f3b1df567f3636d239db566b7b9",
+      "original": "originals/44575bba9ec5137ddaa14db2c21ad76110687f3b1df567f3636d239db566b7b9.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/5f131db2d280ebd7d7a1c5ca61c9c0684e3088a24a6fb7b2c190070071eea92e.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/2fb638fac5854cba7c71251b2fe0fc9c06a93dc6c2bad9e349c65277b257038b.json"
+      "current_review_path": "records/reviews/9b10866e57d6949ed57ec1c39467148ea627a1247d64ec9299dbcfd77bcfcadb.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/806a3a96311d705858e875747fda0fdd9cf6377bb0adccb241bc7190d9deace9.json"
     },
     "806": {
       "word": "圖窮匕見",
-      "webp": "img/idioms/806.webp",
-      "original_sha256": "ebe28c5ba707cb7ca2163cf12759b2a58c420afa0c8032e51893301bd1f65c72",
-      "original": "originals/ebe28c5ba707cb7ca2163cf12759b2a58c420afa0c8032e51893301bd1f65c72.png",
+      "webp": "img/idioms/806-57b086fe436a.webp",
+      "original_sha256": "57b086fe436a492a48f0e2f4e8056e518d423dacfa6ac52aaffdfc4b851a6c04",
+      "original": "originals/57b086fe436a492a48f0e2f4e8056e518d423dacfa6ac52aaffdfc4b851a6c04.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/3a47829488907d3aa1fdf93196c1a7648a824800b0c1d7c23591221b2de6625a.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/958ce7bee1d2fc8b7b8fc7ee160a8ec658c4390d8279376642d20f9057ffeecf.json"
+      "current_review_path": "records/reviews/83e6992276405d1be9da743354c4bf95b1b083f3cacad7fabb527a8a22e9e1de.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/79b2aa84bf73a445abc65424baf7e19e7e6f7e1a39ba19649cc680783371b7c1.json"
     },
     "807": {
       "word": "名正言順",
-      "webp": "img/idioms/807.webp",
-      "original_sha256": "aeb38caca9c54acfd391b11b4cbe048f278e33aebf4ffb90429e88d86f751813",
-      "original": "originals/aeb38caca9c54acfd391b11b4cbe048f278e33aebf4ffb90429e88d86f751813.png",
+      "webp": "img/idioms/807-06305e9c46ad.webp",
+      "original_sha256": "06305e9c46ad77d597d18cc859ac5482923df0395d75dd7e5d153630854e88ff",
+      "original": "originals/06305e9c46ad77d597d18cc859ac5482923df0395d75dd7e5d153630854e88ff.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/7a2faf82bee58f3cce4c84f05dff5eca9eff19306d4bbe5e509a21764897a085.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/599d08592523a6aee83416bd462070b2e545f9861a0ba6e5b7a67862f842cc4d.json"
+      "current_review_path": "records/reviews/ae4bdafb4ea1b95b99ff0cdb7b760eaf6306b661423518c63910f55dc9634981.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/f060cd0512645b3146772463a7de576297a0f5b66c81780150e87e43432ba197.json"
     },
     "808": {
       "word": "光怪陸離",
-      "webp": "img/idioms/808.webp",
-      "original_sha256": "f4a681128fce8b25e4e68fe62bd033261e1b7478d1b3626ac8fc8d6d9b0f2423",
-      "original": "originals/f4a681128fce8b25e4e68fe62bd033261e1b7478d1b3626ac8fc8d6d9b0f2423.png",
+      "webp": "img/idioms/808-a1c869333aed.webp",
+      "original_sha256": "a1c869333aed3bdfd73e8ff455994d18cea81dae8e6ed515c3b60a3c3ce46ed6",
+      "original": "originals/a1c869333aed3bdfd73e8ff455994d18cea81dae8e6ed515c3b60a3c3ce46ed6.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/a51414b2b0af402bc250fa8a2884ddb47839acbea5310530ebb40f376ece7f6a.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/692ab79ba13e5d5d17ac115f10be827399b4c7061ddc3a739aabe4c82672453f.json"
+      "current_review_path": "records/reviews/3cd93693e0b12aa04ec92fbc27e19ebb9d9994985e9e2f04414b437b48da65a1.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/cdda697a0b033800a20abb8cc94a47823b80eea3718ab5a434be23edfeb6d759.json"
     },
     "809": {
       "word": "兢兢業業",
@@ -103408,39 +103593,46 @@
       "original_sha256": "ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a",
       "original": "originals/ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/929949550b4f2204ba4f79bd65e46559057c0fc40a4b4ab116b839a5b71579a6.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/ca55f4be400730d23f8b4dd18281b6115256eee1e5215ef82091fb3f1cf798c6.json"
+      "current_review_path": "records/reviews/31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/ca55f4be400730d23f8b4dd18281b6115256eee1e5215ef82091fb3f1cf798c6.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-42-final-group-05-redraw-30",
+        "original_sha256": "c2be3c3125455856c42ed09d60f2dc9f7ea06b361fa585885d23fe9a5d54b755",
+        "original_archive_path": "originals/c2be3c3125455856c42ed09d60f2dc9f7ea06b361fa585885d23fe9a5d54b755.png",
+        "review_archive_path": "records/reviews/2ce3770db420b6bcda3e23e2f837d334d36cf598173b65c9ff187602d1d2dea7.json",
+        "passed": false
+      }
     },
     "811": {
       "word": "各自為政",
-      "webp": "img/idioms/811.webp",
-      "original_sha256": "9537b8851097eea32d8a59973a10032dee5355aff4c39e044878bf91b55083c4",
-      "original": "originals/9537b8851097eea32d8a59973a10032dee5355aff4c39e044878bf91b55083c4.png",
+      "webp": "img/idioms/811-71a98024ab9b.webp",
+      "original_sha256": "71a98024ab9b758f7effd5a5b501f7c5868466b43dcd59d30e528f7a0f74ce24",
+      "original": "originals/71a98024ab9b758f7effd5a5b501f7c5868466b43dcd59d30e528f7a0f74ce24.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/b0828f0f9f32ebdab316925c7231dc3d86ec70b3f36790cb79c4d555fc7718b8.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/ae20b75b91552f203dfd06e16cb7518a7bf2be5273f8d30f62cff0a8eaf69f16.json"
+      "current_review_path": "records/reviews/a8192c23bdcafec79d7d43ab555585103a6a9ad9f24a83874b377778b2138f9f.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/81c430beeae44f7e99e6273de1a6c16b7373423ece8eeb1d3eda6602e872b37c.json"
     },
     "813": {
       "word": "通權達變",
-      "webp": "img/idioms/813.webp",
-      "original_sha256": "68fd41facbdfe79b4c6a088baa418c1d7433fcd30beb81015f8bb3c8d748d337",
-      "original": "originals/68fd41facbdfe79b4c6a088baa418c1d7433fcd30beb81015f8bb3c8d748d337.png",
+      "webp": "img/idioms/813-fdca31164d3d.webp",
+      "original_sha256": "fdca31164d3d4d1f5ee78af61b03402f2d954156b95b1101216f2fb792faef97",
+      "original": "originals/fdca31164d3d4d1f5ee78af61b03402f2d954156b95b1101216f2fb792faef97.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/051cb721d3e584f606b232ab74f887701030dabf5e3b0edae8c7d71bc441fd23.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/6d5f1fb1d4697998884ebb38d6eca3190d0c5e0bb141c88f43bc6b6244c26664.json"
+      "current_review_path": "records/reviews/990a5d79af955abafbe9a55bdb112446f8ea14c61cc3f4c5ff33de340dde2b70.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/d02a897ae31915606a949d881006f2a62094bd9cd4f62590f1582d92dbd62139.json"
     },
     "814": {
       "word": "望穿秋水",
-      "webp": "img/idioms/814.webp",
-      "original_sha256": "4a98878e94f252ec5bfbcef650890a3bd40dc973a3f6b1e187e9ed6e64bb64a6",
-      "original": "originals/4a98878e94f252ec5bfbcef650890a3bd40dc973a3f6b1e187e9ed6e64bb64a6.png",
+      "webp": "img/idioms/814-27ece4dc4daf.webp",
+      "original_sha256": "27ece4dc4daf007b90fbd97caf0583366391a658a3c87ea8d9f033d483a77722",
+      "original": "originals/27ece4dc4daf007b90fbd97caf0583366391a658a3c87ea8d9f033d483a77722.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/4666e0cd0294736e0116b8977774cf633f2db04fbb7f9077b4d7f7ced8fb00e8.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/c9a79039a89f129447453e9d41811b6cc76bece61499e6e5f41db18a7c3e876b.json"
+      "current_review_path": "records/reviews/c45ca2f802a2257eb0de79300aed8b64e7c7692828cc5d9d2b3c9a81acd594a6.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/f132a0086129d834fa3495daf94bd81df09f773fa7f76b93a3826ca277616da7.json"
     },
     "815": {
       "word": "高抬貴手",
@@ -103484,13 +103676,13 @@
     },
     "819": {
       "word": "引經據典",
-      "webp": "img/idioms/819.webp",
-      "original_sha256": "befcf2b7e49a62e65b44601cb8d06bcd528d5640c3f44588b67cebf96f9b9996",
-      "original": "originals/befcf2b7e49a62e65b44601cb8d06bcd528d5640c3f44588b67cebf96f9b9996.png",
+      "webp": "img/idioms/819-777d8c6b416c.webp",
+      "original_sha256": "777d8c6b416c40266372788d6f9938eb92b685db77ab6df72efc2a0c2b77537f",
+      "original": "originals/777d8c6b416c40266372788d6f9938eb92b685db77ab6df72efc2a0c2b77537f.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/0627cbf372f830c1682fe562f3e07ca2639286a4a5a4e3340f65c88eeeb134c5.json",
-      "review_status": "record_preserved_requires_future_review",
-      "current_prompt_path": "records/prompts/25490797b0dc4f1478abd6f3857c50a1cb96cc4bc468bcdabd13874459fd24e2.json"
+      "current_review_path": "records/reviews/1294c46bdb55726f05562d5c391b2da82bc7ac0814067c7f159b7377cf5a5dbd.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/da14f9c3d590f89610835ed507f77bb9fed5b64d0b6eae4ae229f7e87f9b1e75.json"
     },
     "820": {
       "word": "有條不紊",
