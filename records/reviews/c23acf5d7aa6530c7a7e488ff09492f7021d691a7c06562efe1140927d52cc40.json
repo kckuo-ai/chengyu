@@ -1,0 +1,67 @@
+{
+  "no": 734,
+  "kind": "regenerate",
+  "word": "靡靡之音",
+  "path": "/workspace/idiom-review/batch-41-final-group-04-redraw-30/extracted-2/734.png",
+  "original_sha256": "4d1e99bcc050352fd0ef162dabf9b352cb8db5160fcbad382d21e511bb03869d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-41-final-group-04-redraw-30",
+  "alt": "男子原本專心製作建築模型，受到奢靡宴樂表演吸引後，沉迷耳機、吃喝與睡覺；如今他托腮發呆，家人在旁憂心看著。",
+  "issues": [
+    "composition: 多個音樂、吃喝、睡眠及工作小景同時塞入畫面，手機尺寸下音樂如何導致消沉的連續因果太細碎。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "專注工作轉為沉迷奢靡宴樂音樂，最後喪失工作意志；耳機及歌唱畫面連接音樂與頹廢結果。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": false,
+      "evidence": "多個音樂、吃喝、睡眠及工作小景同時塞入畫面，手機尺寸下音樂如何導致消沉的連續因果太細碎。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握耳機、吃點心、歌唱張掌與扶桌手正常，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "耳機與杯盤模型有支撐，音符為音樂示意。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及全部原尺寸像素逐區檢視人物衣鞋、器具、書紙、泡泡與背景，無可讀文字、字母數字或類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代成人工作室與宴樂影片；無紅色頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "df04c9da751f33cbf188871cdbe01ccb51b3e441efa3db1b7de14d275d50b2f0",
+  "previous_review_archive_path": "records/reviews/6d75f7b85d13f833990915a703d35262c2115975d92787331fc57ced1b355856.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "指頹廢淫蕩、足以使人喪志的音樂。",
+    "syn": "亡國之音、鄭衛之音、濮上之音",
+    "ant": "陽春白雪"
+  }
+}

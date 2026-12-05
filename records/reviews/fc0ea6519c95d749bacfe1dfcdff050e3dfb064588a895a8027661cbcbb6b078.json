@@ -1,0 +1,67 @@
+{
+  "no": 767,
+  "kind": "regenerate",
+  "word": "死有餘辜",
+  "path": "/workspace/idiom-review/batch-42-final-group-05-redraw-30/extracted-1/767.png",
+  "original_sha256": "cc2fc2814889fe29c29c2e7addb00b85ea502db7740decc85ec8d8bc29b56850",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-42-final-group-05-redraw-30",
+  "alt": "博物館展板畫出軍事領袖策畫戰事、房屋被毀與居民流亡，之後他被上銬帶走；末格家屬仍在瓦礫間哀悼，老師帶孩子觀看。",
+  "issues": [
+    "meaning: 戰爭罪行與受害嚴重可見，但僅畫被捕、未交代死亡後仍不足抵償罪責，易與罪大惡極或惡貫滿盈混淆。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "戰爭罪行與受害嚴重可見，但僅畫被捕、未交代死亡後仍不足抵償罪責，易與罪大惡極或惡貫滿盈混淆。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景焦點與人物表情、手勢、物件關係清楚；已看手機比例全圖，分幕閱讀順序可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主景老師搭肩、孩子垂手與托腮五指，畫中指揮及銬腕手連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手銬接腕、地圖在桌，倒屋廢墟與包袱有支撐，展板固定牆面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及全部原尺寸像素逐區檢視人物衣鞋、器具、書紙、泡泡與背景，無可讀文字、字母數字或類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代博物館師生，歷史戰爭作展板教學而非主景古裝。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "03cb0853dd497679ce21d22b6d0f665581914e80cd78ac95b91c83d7db95944c",
+  "previous_review_archive_path": "records/reviews/a2e88d8daf07171fb749d2884d2a130f5461edfe69da6b2cd2679930c9a55b29.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "形容罪惡深重，死都不足以抵罪。貶義。",
+    "syn": "罪大惡極、罪不容誅、罪該萬死",
+    "ant": ""
+  }
+}

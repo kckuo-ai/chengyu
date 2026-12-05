@@ -1,0 +1,67 @@
+{
+  "no": 805,
+  "kind": "regenerate",
+  "word": "眼高手低",
+  "path": "/workspace/idiom-review/batch-42-final-group-05-redraw-30/extracted-2/805.png",
+  "original_sha256": "650f122bd455b44ad435df0394f7bd1638eb7ada5794ec035705084dcaebf21a",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-42-final-group-05-redraw-30",
+  "alt": "男孩得意展示華麗多層鳥屋的設計圖，實際做出的簡單鳥屋卻歪斜鬆散；老師指出屋頂問題，另一名女孩抱著端正作品比較。",
+  "issues": [
+    "composition: 同一男孩在同一未分隔教室同時得意展示設計與蹲看失敗作品，時序沒有清楚分格，容易看成兩個不同孩子。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "要求華麗複雜設計，實作簡單鳥屋卻失敗，標準與能力落差有前後對照。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": false,
+      "evidence": "同一男孩在同一未分隔教室同時得意展示設計與蹲看失敗作品，時序沒有清楚分格，容易看成兩個不同孩子。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握設計板、指圖與扶額手正常，未把重複人物誤當多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "歪鳥屋是失敗作品，示範與工具都有桌面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及全部原尺寸像素逐區檢視人物衣鞋、器具、書紙、泡泡與背景，無可讀文字、字母數字或類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木工教室與圍裙師生。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "046c0ffe9a015240373cf38479ccbe109aa969efb864bce86756e8fc3cb276b6",
+  "previous_review_archive_path": "records/reviews/5b42b5564186641d985f1915720252704b28baa0821fd3ae2cf3299e7d350660.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻要求標準高，而實行能力低。貶義。",
+    "syn": "才疏意廣、志大才疏、智小謀大",
+    "ant": "腳踏實地"
+  }
+}

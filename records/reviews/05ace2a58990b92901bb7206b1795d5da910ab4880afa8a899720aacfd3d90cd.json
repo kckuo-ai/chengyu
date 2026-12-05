@@ -1,0 +1,67 @@
+{
+  "no": 796,
+  "kind": "regenerate",
+  "word": "一板一眼",
+  "path": "/workspace/idiom-review/batch-42-final-group-05-redraw-30/extracted-2/796.png",
+  "original_sha256": "1ea51c31035c51bd148e37dcdb6d34a9acc0252cc6162bf6baaf85d34a44105f",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-42-final-group-05-redraw-30",
+  "alt": "木工課中，女子依序照著組裝圖裝層架，零件整齊分類，孩子在旁遞木板，老師微笑看著；她正用螺絲起子固定木板。",
+  "issues": [
+    "objects_contact_perspective: 螺絲起子落在中層板中央，板下空無相接木件或角碼，鎖附位置無法固定兩側結構；接合示範不合理。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "依三步圖與分類零件逐項組裝，採有條有理、循規操作義。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景焦點與人物表情、手勢、物件關係清楚；已看手機比例全圖，分幕閱讀順序可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握起子與扶側板手五指，孩子雙手遞板、老師交臂手接肩自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "螺絲起子落在中層板中央，板下空無相接木件或角碼，鎖附位置無法固定兩側結構；接合示範不合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及全部原尺寸像素逐區檢視人物衣鞋、器具、書紙、泡泡與背景，無可讀文字、字母數字或類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小木工教室、成人教師及制服兒童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7",
+  "previous_review_archive_path": "records/reviews/48fde475cb410353ef8891c4a107dc0448cb7e6e74b97dfe2417394704429401.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻人言行謹守法規，有條有理。",
+    "syn": "",
+    "ant": ""
+  }
+}

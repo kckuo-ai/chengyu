@@ -1,0 +1,65 @@
+{
+  "no": 702,
+  "kind": "regenerate",
+  "word": "提綱挈領",
+  "path": "/workspace/idiom-review/batch-41-final-group-04-redraw-30/extracted-1/702.png",
+  "original_sha256": "999bbd9bd53323399f01d697f499973782d6d2abfd7da91f74c52868a178986b",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-41-final-group-04-redraw-30",
+  "alt": "教室裡，女孩把散亂的出遊物品圖卡歸為三個主要準備項目，向同學逐一說明；老師在旁觀看，孩子們漸漸明白如何整理。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "散亂物品歸為三個主要重點，眾人隨著圖卡整理出遊準備；總綱與細項有層級。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景焦點與人物表情、手勢、物件關係清楚；已看手機比例全圖，分幕閱讀順序可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角兩張掌五指，持板與握筆、托腮手接肩自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖卡落桌，分類箭頭為示意；圖板夾持與桌椅有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及全部原尺寸像素逐區檢視人物衣鞋、器具、書紙、泡泡與背景，無可讀文字、字母數字或類字標記，無品牌水印或不適內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室及制服兒童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "94538be46c3bb0637dc9b50a8a69cb9c741c9b5c9bb43eb9de833d2e581ca6e8",
+  "previous_review_archive_path": "records/reviews/bb00c965ec02811a4d10b3d09ffbb045cc1d52cf55c021304a1fee948bfe43fb.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "比喻抓住事理的重點。",
+    "syn": "綱舉目張",
+    "ant": "不得要領"
+  }
+}

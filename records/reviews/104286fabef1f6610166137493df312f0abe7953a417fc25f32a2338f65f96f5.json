@@ -1,0 +1,67 @@
+{
+  "no": 758,
+  "kind": "regenerate",
+  "word": "另眼相看",
+  "path": "/workspace/idiom-review/batch-41-final-group-04-redraw-30/extracted-2/758.png",
+  "original_sha256": "cebddaef5e4ba338e019c6345af871759a16b7959623e75a40a86ef902493d12",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-41-final-group-04-redraw-30",
+  "alt": "女孩在手作教室展示親製的高架菜箱，老師特地彎腰近看，眼神驚喜，同學在旁鼓掌；桌上的草圖與工具交代製作過程。",
+  "issues": [
+    "text_brand_watermark: 前景筆筒裡黃色直尺有一列微小類字／數字筆畫，不能確認完全無數字或類字標記；應換成無刻度素尺。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師專注彎腰欣賞女孩成果，與同伴掌聲凸顯特別重視，採另加重視義。 已核對教育部釋義、近反義及191張既有圖與本輪互比，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景焦點與人物表情、手勢、物件關係清楚；已看手機比例全圖，分幕閱讀順序可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩兩張掌五指，教師雙手扶膝、同學拍掌手完整，站坐姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜箱腳架落台面，草圖工具接桌，植物莖與支架合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景筆筒裡黃色直尺有一列微小類字／數字筆畫，不能確認完全無數字或類字標記；應換成無刻度素尺。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見鉛筆細線、柔和水彩透明層、色鉛筆顆粒與米白紙紋；非鮮豔扁平、照片或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木工與食農教室，現代工具及制服兒童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "實看各人物與小景頸部，均為普通衣領、圍裙或識別牌肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "previous_installed_original_sha256": "c9a528d6b842fc6508498010b0c5c346d0661e24ab822e5327bfe124ddc6959f",
+  "previous_review_archive_path": "records/reviews/177e9e27270c60b3908d256e67cee156e518235fd472438d62b7c28eb5971015.json",
+  "inspection": {
+    "full_image": true,
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "detail_crops": "Every source pixel actually viewed unresized in512px tiles,including all hands,feet,bubbles and marks.",
+    "comparison_candidates": 191,
+    "comparison_confirmation": "comparison-confirmation.json"
+  },
+  "meaning_reference": {
+    "moe_meaning": "以特別的眼光或態度相待，以示重視或歧視。",
+    "syn": "刮目相看",
+    "ant": "一視同仁"
+  }
+}
