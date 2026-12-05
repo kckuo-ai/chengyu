@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "b8ee669bf87306e3200ee4831955ae9af4f76a43",
+      "commit": "70df534dfb070f6d0255c25253be23d4b08dbd2d",
       "index_path": "index.json"
     }
   },
@@ -28,18 +28,18 @@
     "originals_missing": 209,
     "review_records": 1235,
     "review_missing": 231,
-    "review_legacy": 463,
-    "review_eight_checks": 772,
-    "unique_task_idioms": 695,
+    "review_legacy": 455,
+    "review_eight_checks": 780,
+    "unique_task_idioms": 687,
     "action_counts": {
       "original_archive_missing": 209,
-      "review_legacy_checklist": 463,
-      "P3_optional_review": 25,
+      "review_legacy_checklist": 455,
+      "P3_optional_review": 23,
       "review_record_missing": 231,
       "alt_contains_idiom_bigram": 14,
-      "review_unresolved": 13,
+      "review_unresolved": 5,
       "prompt_record_missing": 3,
-      "legacy_format_review": 91,
+      "legacy_format_review": 89,
       "P2_style_review": 48,
       "red_neckerchief_review": 10
     }
@@ -3478,18 +3478,6 @@
       "original_available": false
     },
     {
-      "no": 706,
-      "word": "花言巧語",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/706.webp",
-      "original_sha256": "0186a53d21894138cfe20653dbfa038d35590f2d4af9b39ad5e82daa8e57e194",
-      "original_available": true,
-      "original_archive_path": "originals/0186a53d21894138cfe20653dbfa038d35590f2d4af9b39ad5e82daa8e57e194.png"
-    },
-    {
       "no": 707,
       "word": "垂頭喪氣",
       "actions": [
@@ -3523,18 +3511,6 @@
       "original_archive_path": "originals/b24f8a6ea25065bbfa35c5dab3c237cbfd588f1ea9fa7fd4b74fdfbb115cf4a0.png"
     },
     {
-      "no": 718,
-      "word": "捨生取義",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/718.webp",
-      "original_sha256": "80a1e1139f38f23c578da8106143bc57457f96519721430820c93a8169139217",
-      "original_available": true,
-      "original_archive_path": "originals/80a1e1139f38f23c578da8106143bc57457f96519721430820c93a8169139217.png"
-    },
-    {
       "no": 719,
       "word": "隨機應變",
       "actions": [
@@ -3555,19 +3531,6 @@
       "original_sha256": "559138ef9e2d3c930423a9738148ad962e072855d247152c1edf331ed468c861",
       "original_available": true,
       "original_archive_path": "originals/559138ef9e2d3c930423a9738148ad962e072855d247152c1edf331ed468c861.png"
-    },
-    {
-      "no": 722,
-      "word": "分庭抗禮",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved",
-        "P3_optional_review"
-      ],
-      "src": "img/idioms/722.webp",
-      "original_sha256": "e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2",
-      "original_available": true,
-      "original_archive_path": "originals/e2fe6a25f07bc0ce0984a36f804fd14d20eaa5baaeefdc64bbb11918a78387c2.png"
     },
     {
       "no": 724,
@@ -3766,19 +3729,6 @@
       "original_archive_path": "originals/ee6446b417d2faea93da3e7e06a891c52dc89085b213274f222404198b2ed4e5.png"
     },
     {
-      "no": 758,
-      "word": "另眼相看",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved",
-        "P3_optional_review"
-      ],
-      "src": "img/idioms/758.webp",
-      "original_sha256": "c9a528d6b842fc6508498010b0c5c346d0661e24ab822e5327bfe124ddc6959f",
-      "original_available": true,
-      "original_archive_path": "originals/c9a528d6b842fc6508498010b0c5c346d0661e24ab822e5327bfe124ddc6959f.png"
-    },
-    {
       "no": 762,
       "word": "隔岸觀火",
       "actions": [
@@ -3800,19 +3750,6 @@
       "original_sha256": "4d6e74e9bd7693d49cf15e05e598c581352b31f7150a720141068aa70e89ac13",
       "original_available": true,
       "original_archive_path": "originals/4d6e74e9bd7693d49cf15e05e598c581352b31f7150a720141068aa70e89ac13.png"
-    },
-    {
-      "no": 767,
-      "word": "死有餘辜",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved",
-        "legacy_format_review"
-      ],
-      "src": "img/idioms/767.webp",
-      "original_sha256": "03cb0853dd497679ce21d22b6d0f665581914e80cd78ac95b91c83d7db95944c",
-      "original_available": true,
-      "original_archive_path": "originals/03cb0853dd497679ce21d22b6d0f665581914e80cd78ac95b91c83d7db95944c.png"
     },
     {
       "no": 768,
@@ -3968,18 +3905,6 @@
       "original_archive_path": "originals/59d9c091905c909088a558805dece5b1ba176643a499ec79f30523fde49731c4.png"
     },
     {
-      "no": 796,
-      "word": "一板一眼",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/796.webp",
-      "original_sha256": "88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7",
-      "original_available": true,
-      "original_archive_path": "originals/88d5e521dc68362e61284d3a5554c8ddb18bacd96d6f77b03626420ae03822a7.png"
-    },
-    {
       "no": 797,
       "word": "含飴弄孫",
       "actions": [
@@ -4000,19 +3925,6 @@
       "original_sha256": "6923a673471ff5f5dd1589a12d9e043321290886df05539ecfa03721c21a1c91",
       "original_available": true,
       "original_archive_path": "originals/6923a673471ff5f5dd1589a12d9e043321290886df05539ecfa03721c21a1c91.png"
-    },
-    {
-      "no": 801,
-      "word": "顛撲不破",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved",
-        "legacy_format_review"
-      ],
-      "src": "img/idioms/801.webp",
-      "original_sha256": "f54401d51759898c1e43358d4a70c6e7c2c6dc3451f724949c449c26a060953f",
-      "original_available": true,
-      "original_archive_path": "originals/f54401d51759898c1e43358d4a70c6e7c2c6dc3451f724949c449c26a060953f.png"
     },
     {
       "no": 802,
@@ -4046,18 +3958,6 @@
       "original_sha256": "113d64b798b6e7f4c1e72d6bcc48336f42d8b47725cf3e79dfdd7d766990c5df",
       "original_available": true,
       "original_archive_path": "originals/113d64b798b6e7f4c1e72d6bcc48336f42d8b47725cf3e79dfdd7d766990c5df.png"
-    },
-    {
-      "no": 810,
-      "word": "金科玉律",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/810.webp",
-      "original_sha256": "ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a",
-      "original_available": true,
-      "original_archive_path": "originals/ef30582637d3157cacc0373d88e63ac5555904171c3f256921f45bcd06d1553a.png"
     },
     {
       "no": 815,
