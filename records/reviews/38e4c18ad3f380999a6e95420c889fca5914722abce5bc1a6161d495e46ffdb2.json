@@ -1,0 +1,55 @@
+{
+  "no": 956,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/956.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "733c4583557f02d9ee7d7764691f2791417f463e2c5cb5fa083e5163f2c475d3",
+  "alt": "老師捧著重新長出綠葉的盆栽，男孩握拳驚喜，上角照片顯示同一缺口花盆裡的苗原本已枯垂，桌上放著澆水壺。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "舊照片中同一缺口花盆苗已枯垂，現在老師捧出重新長綠葉的苗、孩子驚喜，幾無希望轉回生機清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "同盆缺口與前後枯綠對照，近景葉片和欣喜人物突出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師雙掌五指托盆底及側，男孩握拳手指正常，肩臂連續，下半身桌擋自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "盆內苗植土中、老師雙手支撐重量，澆壺托盤毛巾落桌，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "相片與花盆、器具及衣物無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然棕綠水彩、鉛筆彩鉛顆粒及米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小菜圃、白藍制服男孩與圍裙老師，場景人物比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "老師米色襯衣圍裙、男孩藍衣領，皆無紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2c31b3a2fd08703624a50c37b5be3481d469baa35422d89d98091293acd9a9ef.json",
+  "webp_src": "img/idioms/956-733c4583557f.webp",
+  "webp_sha256": "4f3acf3d4ad217f8492a908b41d7bb4cac7740a7d800a92cf32448d6a042c9a8"
+}

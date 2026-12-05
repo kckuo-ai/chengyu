@@ -1,0 +1,55 @@
+{
+  "no": 891,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/891.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "887a83618415564b95113985fc96efdf102205f063eee1f557fe1f4526fe1c40",
+  "alt": "男孩強拉機器車的固定繩，同伴急忙阻止，繩斷車壞後母親掩面、同伴難過，另一名原本不滿的男孩卻拍手大笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩不聽同伴阻止強拉固定繩，車壞後母親掩面難過、對手由不滿變拍手大笑，自身失當使親痛敵快的雙重結果清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格同一場地與綠領對手，主角母親敵手表情對照明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拉繩握拳與按桌、母親掩面及對手拍掌指數正常，肩臂相連，桌下腿未呈現。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩由固定柱連車，拉扯後斷繩與散車零件落桌，雙手各握繩端有接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "獎盃無字、制服與零件無字母數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和綠棕水彩與鉛筆彩鉛紋理、米白紙面可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技比賽桌與制服兒童，便服母親在旁，比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物白藍或白綠領、母親粉衣，無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9af6875dc4955723626a2c0a04549a3e4b3be7229470ef42982446ed2fe0292f.json",
+  "webp_src": "img/idioms/891-887a83618415.webp",
+  "webp_sha256": "da0ceed1d66b2e95f3b057ae5838cee72247652ff1dd06ebf6bddec08c73c332"
+}

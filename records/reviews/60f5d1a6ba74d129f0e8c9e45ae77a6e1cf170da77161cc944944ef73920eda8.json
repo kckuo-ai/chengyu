@@ -1,0 +1,55 @@
+{
+  "no": 984,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/984.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "6660f690d87b451c1657ff97f44e0c22a17c33cf742615047ba15f1a6a4c1f94",
+  "alt": "家具店裡男孩伸手想拿壞椅子上的玩具，母親蹲下指著裂開的椅腳，父親在旁托腮觀察，旁邊另有一張完好椅子。",
+  "issues": [
+    "meaning: 不通過：只見男孩伸手拿壞椅上的玩具、母親指裂腳，未交代只圖眼前小利而忽略長期價值的選擇，亦可讀為沒注意安全的輕舉妄動，見識短淺的引申義不明。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：只見男孩伸手拿壞椅上的玩具、母親指裂腳，未交代只圖眼前小利而忽略長期價值的選擇，亦可讀為沒注意安全的輕舉妄動，見識短淺的引申義不明。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "裂腳與玩具焦點清楚，但長短期得失關係未畫出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩手伸拿扶椅、父親抱臂托腮、母親指裂縫五指正常，肩臂連續，腳踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "壞椅腳有裂縫仍受地面承重，玩具落椅座，母親指點不穿物，其他家具結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "玩具為普通無品牌機器人車恐龍，衣鞋店窗無文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木紋暖棕水彩、鉛筆彩鉛米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家具店窗外機車與街景，制服國小男孩和便服父母比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體衣領無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/170dda4dad967e274ccabf3c3f11694944eb8b9bc59686f5f06e48fcaf6e5fd1.json"
+}

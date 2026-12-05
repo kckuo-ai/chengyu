@@ -1,0 +1,55 @@
+{
+  "no": 966,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/966.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "102acf407a839dce9e308b4697743573f634e7875f38685bc4b6be590f67c32a",
+  "alt": "木作課上老師指著桌上的木屋圖，男孩張臂描述雲上的房子、火箭腳踏車和飛城，旁邊女孩托腮疑惑地聽著。",
+  "issues": [
+    "meaning: 不通過：木作課老師指實際木屋圖，男孩卻張臂談雲上房、飛車與飛城；核心構圖和884胡思亂想同為老師指桌面手作、男孩幻想飛行單車與雲上建物，近乎可互換，未建立獨立的言論離題線索。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：木作課老師指實際木屋圖，男孩卻張臂談雲上房、飛車與飛城；核心構圖和884胡思亂想同為老師指桌面手作、男孩幻想飛行單車與雲上建物，近乎可互換，未建立獨立的言論離題線索。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "人物及泡泡清楚，但主焦點與884高度重複，易誤認相近成語。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩雙掌各五指、教師指圖按桌、女孩托腮手正常，肩臂相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "現實木料落桌、圖紙平放，幻想飛物在泡泡內有清楚界線，不當真實物理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖上只有屋景、工具衣物無字數品牌，泡泡無文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然棕藍水彩、鉛筆彩鉛紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木作教室與制服學童、圍裙教師符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人白衣藍領、教師棕圍裙，無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a59685686caf24ca669389a2f79cb8363a49915a1e5c0764dce2f448ba641043.json"
+}

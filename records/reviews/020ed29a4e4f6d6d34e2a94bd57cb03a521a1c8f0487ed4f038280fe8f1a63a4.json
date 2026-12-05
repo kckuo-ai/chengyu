@@ -1,0 +1,55 @@
+{
+  "no": 928,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/928.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "b4760f230af2f6b1698cb53351e9e92f12ab9ae2e20392df21ca0ea86e038459",
+  "alt": "畢業生抱著風力發電模型和卷軸，母親拍肩鼓勵，前方道路延伸向遠山，上方泡泡呈現他未來在風場工作的景象。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "畢業生抱風力模型望向開闊長路，想像未來管理大片風場與展示大模型，表現前程遠大、發展空間寬廣。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "人物在左、開闊前路與未來泡泡在右上，手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親拍肩豎拇指正常，男孩托模型抓卷軸五指自然，泡泡成人雙掌與敬望手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型底板由手托、畢業卷有緞帶固定，風車軸連葉片有底座，想像中設備合結構。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "卷軸、工程夾板與模型建物無文字數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍天與草綠水彩、暖棕鉛筆彩鉛紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校門畢業服與都市山路，現代風電職涯圖像，母子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "畢業白色領飾與母親粉外套，無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9a3e1d54dacce07c72789f55da982af7c30c5038ba08677b4a2b922ec0e984f4.json",
+  "webp_src": "img/idioms/928-b4760f230af2.webp",
+  "webp_sha256": "0054f13786d8fe9cfe0d43a36237a4034dc599b5736a18cd4dc1be6d055d5ee3"
+}

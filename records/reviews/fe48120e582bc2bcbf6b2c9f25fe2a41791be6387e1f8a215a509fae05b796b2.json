@@ -1,0 +1,55 @@
+{
+  "no": 945,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/945.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "34084a7d3ad13dac8f5da56b1a3b61b0fc5961579105b341b5a4b02c757f8599",
+  "alt": "機器車剛離開起點便成功夾住第一個藍積木，兩名學生握拳歡呼，後方老師拍手，長賽道上還排著未挑戰的障礙。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "機器車尚在起點條線旁就成功夾起第一站藍塊，後面長賽道障礙尚未進行，師生歡呼，事情一開始成功清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景起點成功夾取、後方待挑戰賽道拉長，手機仍辨第一關。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子握拳指節正常、跪蹲腳踝合理，老師拍掌雙手正常，肩臂連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "夾爪接觸藍塊兩側，機械臂關節與底盤相接，輪落起點，障礙臺橋有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "賽道無數字、旗與制服無字數品牌，元件無標字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠跑道暖木鉛筆線、水彩彩鉛米白紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小禮堂科技活動、白藍運動制服與教師便服，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "旗是黃色、孩童藍領，均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/3cdae7633993a22b298cb7e2332adbfa08ae722ce873b909e3b6944a7968e8fa.json",
+  "webp_src": "img/idioms/945-34084a7d3ad1.webp",
+  "webp_sha256": "5bfe20f08f838bf280f1a8289e472bb4ad60bc16ad7af102fc4f11627e2cc6b0"
+}

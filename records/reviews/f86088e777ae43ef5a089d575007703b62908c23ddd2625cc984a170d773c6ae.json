@@ -1,0 +1,55 @@
+{
+  "no": 998,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/998.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "9841417cfcd1668f4fbd94b937c8d5e125104c04968f77239f41df10e4320328",
+  "alt": "男孩原本虛弱躺在病床掛點滴，經醫師照顧後已能坐起微笑接過水杯，母親在旁合掌感謝，醫師抱著夾板關心他。",
+  "issues": [
+    "text_brand_watermark: 不通過：左上病床牆面黃綠醫療氣體接口下有細小O2/英文字母形標籤，原尺寸可見，禁止文字數字類字；須將接口標籤完全去除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩原臥病神弱、掛點滴，醫師診治後能坐起微笑接水，母親合掌感謝，重病恢復與醫師功勞清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左上病重與主景康復同床醫師對照，手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "醫師握筆夾板與遞杯、母親撫額合掌、男孩接杯按被手指正常，肩肘連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "點滴桿掛袋、床欄固定，杯在醫師與孩子雙手間交接，藥袋藥瓶托盤落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：左上病床牆面黃綠醫療氣體接口下有細小O2/英文字母形標籤，原尺寸可見，禁止文字數字類字；須將接口標籤完全去除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍病服與米白床單水彩、鉛筆彩鉛紙紋符合，非3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代醫院病房、白袍聽診器醫師與國小病童、母親比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "醫師藍襯衣、母親粉內衫與孩子淡藍領口皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2cbd2800cb777df41b30d2b6eecdac0f2dbbe37cc8aa3120ca40f9dda36dc1b7.json"
+}

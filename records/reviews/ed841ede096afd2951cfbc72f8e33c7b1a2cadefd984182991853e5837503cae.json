@@ -1,0 +1,55 @@
+{
+  "no": 939,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/939.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "990b7488e853d05c67b3a14068634cdb9e9409a9b7e0a0708533d8c36b6fce1e",
+  "alt": "女孩捧著斷成兩截的陶貓流淚，旁邊同學擔心地伸手安慰，另一個男孩卻指著她破損的作品，仰頭開懷大笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩因陶貓斷裂哭泣，旁女孩關心，右男孩反而指著破作仰頭大笑，對他人不幸為樂與同理形成對照。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央悲傷與右大笑表情強烈，破作品在前景清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手持破貓、安慰攤掌與指物手均五指合理，肩肘正常，坐姿桌下遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "陶貓斷口對應、兩段分由雙手托持，碎屑與工具落在墊布上，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "陶貓只有眼口鬍鬚非文字，工具制服均無字數商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕陶土水彩、鉛筆線與彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小陶藝教室與白藍制服兒童，水槽桌椅比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人白藍領口無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b5a322621c503bd1b81412f7ed10e1dd9bf3f1b3049937c006c3425a63ceb68b.json",
+  "webp_src": "img/idioms/939-990b7488e853.webp",
+  "webp_sha256": "db6f7e9fa10ae07525cba962e9e1d343be6a9aced25cc00c616da77726343d5e"
+}

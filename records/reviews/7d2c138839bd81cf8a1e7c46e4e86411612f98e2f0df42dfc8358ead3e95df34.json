@@ -1,0 +1,55 @@
+{
+  "no": 988,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/988.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "ab08b75944f1daf20407117664c075ee9190dfd6a5d83ec63b025d3b8412006b",
+  "alt": "長者晴天先說明沙包擋水板和上坡避難路線，洪水來時屋門已加固，家人沿樓梯走向高處涼亭，他在後方豎拇指。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "白髮長者晴天向青年交代擋水板沙包及高處撤離路線，雨洪來時門口防水、家人安全上坡，老練周全計慮深遠清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下晴雨同屋、沙包與階梯貫串，兩種防範結果可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者指路按包與豎拇指五指正常，青年握筆托腮與後景扶欄，肩肘連續、登階腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "沙包擋板受地面門槽支撐，階梯欄杆固定、背包貼背，洪水在低處方向合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "夾板、屋門與衣物無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草綠棕木與淡藍雨水水彩、鉛筆彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣河岸聚落及山坡避難亭、便服長者成人與制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全部人物衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/386f8bf35c4f0c4ed9aad4d45c176692ebae68056f1cc8abc5bc0f2c6b5d7794.json",
+  "webp_src": "img/idioms/988-ab08b75944f1.webp",
+  "webp_sha256": "a9e9168ffe3cb7d239b4a2ef31263653e6c5dc1d626d68277ee1dda736596a75"
+}

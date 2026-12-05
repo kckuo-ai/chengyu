@@ -1,0 +1,55 @@
+{
+  "no": 950,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/950.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "eddc0ab5b25ab731d6060e32de2030f59be235118e6f25b299badb730f5d8672",
+  "alt": "男孩在課桌前抓著一疊接得很長的空白紙，紙張垂過椅子鋪到地上，老師拿著小卡，吃驚地伸手看著他。",
+  "issues": [
+    "meaning: 不通過：男孩展示的是完全空白的長紙與空白紙疊，教師拿空白小卡；只能看出紙很長，不能判定文章冗長，亦可能折紙或紙工活動，未呈閱讀負擔。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：男孩展示的是完全空白的長紙與空白紙疊，教師拿空白小卡；只能看出紙很長，不能判定文章冗長，亦可能折紙或紙工活動，未呈閱讀負擔。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "長紙橫跨桌地很突出，但沒有文章或閱讀訊息。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩手抓紙、教師持卡與攤掌五指正常，肩肘連續，坐站腳著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "長紙從手前疊落經桌沿和椅子到地面有支撐，課桌椅透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙卡、黑板與制服鞋均無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡棕紙與紫外套水彩、鉛筆彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與白藍制服男孩、便服教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人衣領無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6bfb1961cbb495a7a19e92486de0b64f4d4a51a0bb86c83dcc1c44a4c1b5f2dc.json"
+}

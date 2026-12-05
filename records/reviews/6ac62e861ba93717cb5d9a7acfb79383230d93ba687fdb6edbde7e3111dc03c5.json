@@ -1,0 +1,55 @@
+{
+  "no": 895,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/895.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "e908de3479b4118b5b85c3189acf19d9b9300669c663633eb88eea6ffe747f56",
+  "alt": "男孩在地面放好紙箱機關，女孩按著藍色玩具車並調整斜木板，最後箱中出現黃車，男孩驚訝，女孩安坐旁邊。",
+  "issues": [
+    "meaning: 不通過：男孩設箱、女孩移木板，末格箱中卻是前兩格未出現的黃車，原藍車消失；看不出對方計策如何被順勢反用，較像調整機關後換車測試。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：男孩設箱、女孩移木板，末格箱中卻是前兩格未出現的黃車，原藍車消失；看不出對方計策如何被順勢反用，較像調整機關後換車測試。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格固定場地，但藍車變黃車中斷因果，手機閱讀亦無法補足。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人蹲跪姿合理、肩肘連續，男孩驚訝張掌各五指，女孩抓板與按車手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱和木板有地面支撐，女孩手接觸斜板，車輪落軌道；沒有明顯穿插漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙箱、車、木板與制服沒有字數品牌標誌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然棕綠水彩、鉛筆彩鉛顆粒及米白紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園廣場，白藍制服兒童以低矮玩具機關遊戲，比例適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格兩人衣領均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/bdf91377da48dde4dc4f2492f316972b28a24f4f32dc0bf573f96976463de5e7.json"
+}

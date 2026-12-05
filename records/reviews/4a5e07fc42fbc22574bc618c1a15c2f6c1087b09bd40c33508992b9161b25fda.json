@@ -1,0 +1,55 @@
+{
+  "no": 944,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/944.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "c1a664ce3adce8425b689828ad4eeb42c8b3d3717d06587dcb384c645f87836b",
+  "alt": "女孩指紅色色卡，中央男孩便塗紅；另一同學提出藍色，他改塗藍，女孩再指綠色，他又笑著跟著換成綠筆。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩先主張紅色、另一男孩改主張藍色，女孩又指綠色；中央男孩每次立刻跟著改塗色，無主見只迎合他人可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格同位置、紙色隨最後發言者改變，焦點連續。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握筆、指卡、托腮和抓頭手指正常，肩肘相連，桌下未見多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆尖接觸紙面、卡片落桌，筆盒與筆筒有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙面是亂線塗色色塊而非字，卡片書脊與筆桿無字數品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低飽和彩鉛塗色配柔棕水彩、細鉛筆米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術教室、白藍制服學生，國小年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格所有人衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a8dc078b1d795341db46ad004d72d3463ecff6b2fb3bf593e33b7448db552edd.json",
+  "webp_src": "img/idioms/944-c1a664ce3adc.webp",
+  "webp_sha256": "9b13bbdae6cb5686b0d3ecafcb005394b355c19e191797fdf2b1de027e6c522e"
+}

@@ -1,0 +1,56 @@
+{
+  "no": 940,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/940.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "310c017940ba0798e26ee1f3ba51f4252e958d436423babdde2dc818f3459c88",
+  "alt": "老師看著男孩把水瓶放入藍色分類箱，他另一隻手卻在桌下把零食袋丟進混雜廢棄物的紙箱，同學在旁吃驚觀看。",
+  "issues": [
+    "meaning: 不通過：桌上正確把塑膠瓶放藍箱，桌下丟的是通常可屬一般垃圾的零食袋，未直接顯示偷偷亂丟本應分類的同類瓶罐，暗地違反規定的關鍵仍有歧義。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。",
+    "text_brand_watermark: 不通過：老師後方書櫃書脊有細長O形與U形類字標記；須將所有書脊改素色，包裝袋也保持完全無字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：桌上正確把塑膠瓶放藍箱，桌下丟的是通常可屬一般垃圾的零食袋，未直接顯示偷偷亂丟本應分類的同類瓶罐，暗地違反規定的關鍵仍有歧義。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "桌上被老師看到與桌下隱藏箱對照明確，但物件不能充分證明違規。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩放瓶與丟袋手指正常，肩臂連續，老師彎身與同學扶椅姿勢合理、鞋底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓶口入箱、袋由手拿向箱，三分類箱與雜物箱有桌地支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：老師後方書櫃書脊有細長O形與U形類字標記；須將所有書脊改素色，包裝袋也保持完全無字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠藍黃水彩分類盒、鉛筆彩鉛紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室回收活動、白藍制服與米色教師外套、書櫃符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師與兩孩童衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9474a6b6cd06a1a44b5bae5ccc975dbfeac0b097c74750a06a9a09bcc35534eb.json"
+}

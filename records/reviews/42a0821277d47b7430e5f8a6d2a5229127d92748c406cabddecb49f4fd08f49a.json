@@ -1,0 +1,55 @@
+{
+  "no": 923,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/923.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "7219d3d4d1b7231e5b80c5a42b270f3c3ed7da1fad4a37dc2ec70d0bab1905fa",
+  "alt": "老師先仔細查看女孩作品的製作照片，完成評定後闔上記錄本，把獎牌掛在成品盒前，女孩托著臉開心地笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師先檢視作品與各階段照片，之後闔上記錄本並給完成品獎牌，採事情最後已有結論之義，非依一張過程草率評定。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格查閱到闔本頒獎，作品和師生固定可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師持照托腮與末格捏緞帶雙手正常，女孩握手托腮指數合理，肩臂連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片受手與桌支撐，實作盒有隔板，獎牌由緞帶提起靠盒，閉本落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "記錄本與書脊空白、獎牌只有小圖案無數字字母，無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕水彩與鉛筆線彩鉛顆粒紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、教師與制服女孩評作品，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "米色外套與白藍制服領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ac7f8e3834775b55cbf230b48c1e742116c9902df2106fb7fcdc6ad682467d7b.json",
+  "webp_src": "img/idioms/923-7219d3d4d1b7.webp",
+  "webp_sha256": "d289196482fca14972cb6e80a65f4c9bb21f8ce5ccda43dcbee96c6a274f4d1a"
+}

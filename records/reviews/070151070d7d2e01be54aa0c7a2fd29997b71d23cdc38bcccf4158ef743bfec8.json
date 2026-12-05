@@ -1,0 +1,55 @@
+{
+  "no": 888,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/888.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "a4720056cfae8023218de29d86373e663bbee31bf235619dd721d70975336975",
+  "alt": "男孩穿著樹葉戲服，坐在鏡前用刷子替臉頰上色，老師和同學在旁觀看，右側他走上有山林布景的舞台鞠躬。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左側男孩穿樹葉戲服對鏡上妝，右側同一服裝的男孩登臺鞠躬，直接呈現化妝登台演戲本義。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右妝前與舞台對照，樹葉服裝一致，手機仍識化妝與上台。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "鏡中持刷手五指合理，現實手臂位置對應，台上雙手各五指放膝前，鞋底貼舞台。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "化妝刷接觸面頰，鏡框與桌上筆筒有支撐，舞台布景與地板透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "化妝盤、瓶罐與服裝無字數品牌，布景只有山樹。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕綠葉水彩和彩鉛描邊、鉛筆紙紋可辨，舞台紅簾仍柔和。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小戲劇教室與小舞台，制服同學與教師陪伴，演員為適齡兒童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "演員樹葉披肩為綠色，無任何人物戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8084664a40e49a5b8c87719095c32f5797ad8a63aa1118d5b04f3607d0309d84.json",
+  "webp_src": "img/idioms/888-a4720056cfae.webp",
+  "webp_sha256": "4578e697ec3124f30ed4f4f4a47960b1ec802d76fdd66bf501fa5a4c2c7e3596"
+}

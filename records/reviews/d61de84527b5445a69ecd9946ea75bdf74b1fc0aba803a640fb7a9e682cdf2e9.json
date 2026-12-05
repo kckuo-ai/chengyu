@@ -1,0 +1,55 @@
+{
+  "no": 942,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/942.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "66a25493b28b2edd50b2025ca2e7d2314e22036fb774dc651ca895209aa90b81",
+  "alt": "男孩守著能運轉滾球的精巧機組，卻無人欣賞，參觀者只看旁邊華麗城堡，男孩托腮失落，母親蹲下輕拍他的肩。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩的滾球機有電動提升與連續軌道、球在運作，參觀者卻只看旁邊華麗城堡，男孩失落受母親安慰，才能未受賞識清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左功能機組、中間失落男孩、右背對參觀者與華麗展品，對照可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩托腮兩手、母親拍肩按膝及成人托腮抱臂正常，腿腳比例自然鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "提升鏈與軌道支架相接、球受軌道支撐，模型落桌；折椅與成人站姿支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "機組展板空白、成人包與衣鞋無字數品牌，城堡為普通原創結構。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕灰水彩、鉛筆彩鉛紙紋明顯，非3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科學展與制服學生、便服家長及參觀者，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全部便服與制服頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/dd07fb3390fe898ef5e47954190bfaea005c2dd70d7c7b89bb953fffb0047621.json",
+  "webp_src": "img/idioms/942-66a25493b28b.webp",
+  "webp_sha256": "2489982386a06b62c014899edf7126fcae2061d683a41f5aba9a23d9a8c6a032"
+}

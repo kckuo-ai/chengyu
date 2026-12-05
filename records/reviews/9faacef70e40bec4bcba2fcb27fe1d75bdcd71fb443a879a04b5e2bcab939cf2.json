@@ -1,0 +1,55 @@
+{
+  "no": 935,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/935.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "0b5424dfdc2ff1acaf9500bb146f154f6f6e407aac4c9e33fe4fd91e7e926665",
+  "alt": "供餐區男孩穿紅外套插到前方，一手推開拿餐盤的同學，一手兇狠指著菜色，供餐人員舉掌制止，其他學生吃驚。",
+  "issues": [
+    "text_brand_watermark: 不通過：兩名男孩深藍鞋側均出現三道平行白斜條，具有可辨識運動品牌三條紋樣式；須改無標記鞋面。其餘餐具制服無字數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩插到前排推開同學、兇狠指餐菜，供餐人員舉掌制止，凶橫不講理可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "紅外套人物跨步擋路最突出，後方同學受驚與制止掌清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "推人掌五指、指菜手正常，同學托餐盤與供餐手指正常，肩臂連續，鞋底貼地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手掌接觸被推者胸肩，托盤由手握，夾子接菜盤、鋼檯有腳落地。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：兩名男孩深藍鞋側均出現三道平行白斜條，具有可辨識運動品牌三條紋樣式；須改無標記鞋面。其餘餐具制服無字數。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "紅外套仍是柔和鉛筆水彩彩鉛，米白紙紋清楚，無3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小供餐區、不鏽鋼餐檯與制服孩童、戴髮帽口罩人員符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅色是有袖外套而非領巾，所有頸部無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/276e237be0b890c13cf3692093b831c77498cf85d97fd7634e833a62f9c79a3c.json"
+}

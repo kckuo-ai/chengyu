@@ -1,0 +1,55 @@
+{
+  "no": 962,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/962.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "e877abbf78488f4cbd6d157bf85c628b3d60dacc4f46354589d2469d731b4b95",
+  "alt": "軍營廣場上一名軍人站在前方，身後整齊方陣延伸到遠處，右邊也排著長列軍用卡車，呈現龐大的集結規模。",
+  "issues": [
+    "meaning: 不通過：已實際對照網站228投鞭斷流，兩圖都以大軍營場排列密集方陣、軍車長列與遠山校舍展示兵力龐大，核心構圖及辨義線索近乎相同，可互換成語；換制服與前景人物不足以區分。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：已實際對照網站228投鞭斷流，兩圖都以大軍營場排列密集方陣、軍車長列與遠山校舍展示兵力龐大，核心構圖及辨義線索近乎相同，可互換成語；換制服與前景人物不足以區分。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景一人提供比例、後方密集方陣與車列展示規模，手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角垂掌各五指、肩臂連續雙靴落地；近排士兵雙臂和雙腿成對，遠排遮擋符合透視未見多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "軍車輪胎與帆布車斗連貫、腳與影子接地，列隊與車隊透視收斂合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "軍服車身帽旗無字數與品牌徽號，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草綠迷彩以水彩鉛筆彩鉛手繪，紙紋可見非照片3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代軍營校閱廣場與迷彩服成人，不將成人畫作國小兒童，場景符合詞義。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有軍人領口均無紅領巾或紅圍巾，旗綠色。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/76c3401891f4114f5480652095474b49bc781d9dc74674be2227fa12c0d2d5cc.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 875,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/875.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "3c866769736f09215bf4d12440e53626d56494895e29e7d511946eabf99a4758",
+  "alt": "校園菜圃的土乾裂、菜苗垂落，女孩掀起帆布，露出關閉的水龍頭、空桶和鬆脫的水管，男孩張手露出恍然神情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩掀布直接露出未接水管的關閉水龍頭與空桶，眼前乾裂土和枯苗的缺水原因已清楚揭露。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "掀布動作指向露出的水源，枯苗與乾土在前景明顯。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩蹲地雙掌各五指，女孩一手抓布一手按膝，肩臂正常，雙鞋踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水龍頭連水泥底座，綠軟管接頭確實鬆離，布由手與設備支撐，桶落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "布、桶、接頭和運動服沒有文字數字商標，無浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低飽和草綠和暖棕水彩、細鉛筆與彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園菜圃與體育服國小學生，水槽校舍符合現代場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白色藍邊運動服均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/3b788574634a22bb6b6b91a3e42564853fc3dbf53f0892bde7a58d0c822dc8e1.json",
+  "webp_src": "img/idioms/875-3c866769736f.webp",
+  "webp_sha256": "a319b3a61f24698df5631482f7cd75c5b27e327d6c1c13c30ebc2c567eada55e"
+}

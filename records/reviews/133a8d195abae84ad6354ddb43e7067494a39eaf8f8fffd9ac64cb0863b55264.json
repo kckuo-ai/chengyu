@@ -1,0 +1,55 @@
+{
+  "no": 911,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/911.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "527bad7d73673bf213a65aaf928838faf64f0e94455bf18166ff28767a6ea16a",
+  "alt": "男孩把萬花筒貼近眼睛，母親扶著前端旋轉，上方連線呈現五種不斷改變的彩色幾何花紋，兩人開心探索。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "母親旋轉萬花筒端環，男孩觀看，同一筒延伸出五種不同花紋視覺示意，圖案隨轉動不斷變化。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "人物握筒與五大圖紋集中，放大圖細節手機可識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩雙掌五指托筒、母親雙手旋環指節正常，肩肘連續，手臂在桌沿有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筒體兩端同軸、目鏡貼眼，端環由手扶轉；花紋是連線示意而非實物漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花紋全為幾何色塊，不含字母數字，筒與展櫃無品牌標字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低飽和彩色水彩與鉛筆線、彩鉛顆粒米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣親子科學館展示區，制服男孩和便服母親比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母子米白與白藍衣領皆無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/85161bdd00f0be28b49b4fe74f90b3e8f1fb8c9290da277d2944b6de7e2394c5.json",
+  "webp_src": "img/idioms/911-527bad7d7367.webp",
+  "webp_sha256": "566d807249426be718f4bfbb112e10a0bd399239b3c1c47834818ded0ed2ce97"
+}

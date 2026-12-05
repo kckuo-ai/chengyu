@@ -1,0 +1,55 @@
+{
+  "no": 922,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/922.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "ac39ebf7ae442bbad02bbfe6c3c1775c76ae7f79e25455a200e34ec19ecdee4b",
+  "alt": "科學展上，成人拿著混濁水杯詢問男孩，男孩攤手介紹分層過濾器，泡泡畫出過濾步驟與清水瓶，成人豎起拇指。",
+  "issues": [
+    "hands_feet_pose: 不通過：左側同一灰西裝成人同時出現托混濁水杯、豎拇指、下方握夾板三隻手與三段前臂，並未畫第二位成人，屬多肢。男孩雙手正常。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人以混濁水提出疑問，男孩立即攤手以分層過濾和清水瓶圖像回答，成人豎拇指，問答連貫流利可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左提問右回答、中央過濾器與泡泡圖相互對應，手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "不通過：左側同一灰西裝成人同時出現托混濁水杯、豎拇指、下方握夾板三隻手與三段前臂，並未畫第二位成人，屬多肢。男孩雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "過濾瓶由左右金屬桿固定，杯在底座上，器具重力方向正常；夾板多手問題另列肢體。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "夾板、架上白紙和圖像泡泡無文字數字，無品牌浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍布幕與暖棕鉛筆水彩、彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科學展示，制服男孩對便服成人說明，比例適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "成人灰西裝藍識別帶非頸巾、男孩白藍領口，無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ad2867ef286ec28c58b509416dd3beace5ebcd2eed89dfa7564fd955a8ba7acd.json"
+}

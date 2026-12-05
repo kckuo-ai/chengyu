@@ -1,0 +1,55 @@
+{
+  "no": 958,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/958.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "0c7ebb446dba4ea1a33297e533933a06a3162dcf00b211d53d7ab6d7b83c6ee9",
+  "alt": "戶外用餐桌旁，男孩打開只剩兩枚硬幣的錢包，窘迫地抓頭，女孩面前已有便當和水瓶，攤手關心他為何沒買餐。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩開錢包只剩兩枚硬幣、面露窘迫抓頭，身前無餐，同行女孩已有便當並關心，錢不夠用清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "幾乎空錢包與現成便當對比，手機可識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抓頭、扶開錢包與女孩攤掌五指正常，肩臂連續，坐姿腿鞋合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢包開口受手撐、硬幣在底部，餐盒水瓶落桌，書包背帶受手握。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "兩硬幣無數字面值，餐盒瓶車身及衣物無字數品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍制服水彩與暖木鉛筆彩鉛米白紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校外教學戶外用餐區、運動外套與背包國小生、公車校舍符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人深藍外套白領，無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2b81685c39e40a69751aca44420cd64efbbd8d3db9f38467e9d08ffb87b2ece2.json",
+  "webp_src": "img/idioms/958-0c7ebb446dba.webp",
+  "webp_sha256": "a81322bebe7f6916d5d2d0ee51c5e1e39d69289a9da67b5e3a67c14220c1167a"
+}

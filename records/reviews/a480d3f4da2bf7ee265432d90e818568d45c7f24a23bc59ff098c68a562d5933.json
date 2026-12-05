@@ -1,0 +1,55 @@
+{
+  "no": 985,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/985.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "9852689b16c201cfe4e697026ca5808c1533954b4dd9478cdb4f2ad70531860e",
+  "alt": "兩隊原本爭奪圈內三顆球，最後三球全進了橘隊的箱子，藍隊面對空圈低頭失落，橘隊在裁判旁歡呼慶祝。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原兩隊爭三球，現在藍隊圈空、三球全被橘隊收進箱、藍隊全員垂頭，全部資源失去而非小挫折清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "空圈、失落全隊與對手滿箱歡呼並列，手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手按膝、舉拳拍掌、教師張掌均指數正常，肩臂連續，鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球在透明箱受底面支撐、箱落地，前後同三顆球數量一致，圈線透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球與運動服無文字數字品牌，教師帽素面。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草綠水彩與柔藍橘制服、鉛筆彩鉛紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場團體遊戲與教師哨子、適齡兒童體育服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "隊服圓領及教師白領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f4d52981cbdd0f53cef7707d7cb480d8f0c4e2da74a76fb40e8ae7a4ef74260f.json",
+  "webp_src": "img/idioms/985-9852689b16c2.webp",
+  "webp_sha256": "1d2a171b0d475f8d255419e68bab49576119213e243a36568b08102a0efdd2bc"
+}

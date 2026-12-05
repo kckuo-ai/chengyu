@@ -1,0 +1,55 @@
+{
+  "no": 963,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/963.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "95750dcb0fcdc3aae663a4ca0db6b3d308d607b17728332579b68d4c3273f161",
+  "alt": "男孩在校門前的斑馬線旁等候，先轉頭看左側來車，再看右側接近的公車，穿黃背心的導護站在身旁提醒注意。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一男孩站過街線前，左格轉頭看左側車、右格再看右側公車，呈左右觀察本義，不是猶豫不決。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格身體位置不變只改頭向，左右來車輔助，手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "導護揮掌五指，男孩雙手抓帶、肩臂連續，站姿鞋底貼人行道。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "車輪在路面、欄柱與窗門透視自然，導護與孩子留在斑馬線外。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "車牌全白、車頭僅抽象格柵、服帽與背心無文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠棕水彩、鉛筆彩鉛紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校門騎樓斑馬線、黃導護背心與白制服國小男孩，街景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "導護黃背心與孩子白藍衣領，無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ad8545dc20a925207ad33ba1b1f1364c4b25a01bbd50359d468f83986ee5ce66.json",
+  "webp_src": "img/idioms/963-95750dcb0fcd.webp",
+  "webp_sha256": "ccfb326de65a2931eea61d65b184e36bc58544ee054d91b1c13c36939bb96eb8"
+}

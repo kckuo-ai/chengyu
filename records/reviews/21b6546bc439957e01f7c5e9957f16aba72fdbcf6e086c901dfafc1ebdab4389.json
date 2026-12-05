@@ -1,0 +1,55 @@
+{
+  "no": 967,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/967.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "5a262f061ed5c067f70470114888d81ba3599969b147b300cb216a7b8b62bc6f",
+  "alt": "科學館裡男孩和女孩瞪大眼睛看著懸浮列車，導覽員手拿磁環說明，旁邊透明盒展示上下分離的兩個圓環。",
+  "issues": [
+    "objects_contact_perspective: 不通過：右前兩個同軸磁環上環無導桿、固定軸或穩定控制裝置，單靠畫出的上下排斥箭頭不能維持自由磁環懸浮；列車也高懸離軌、欠缺導引關係，實驗結構拿不準依規退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "學生看見沒有輪子接軌的懸浮列車與分離磁環，瞪眼張嘴驚奇，出乎常情難想像的反應明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "列車與磁環示教盒在前，兒童驚訝表情集中。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "成人持磁環與攤掌、男孩握欄、女孩托腮均五指正常，肩肘連續，鞋底接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "不通過：右前兩個同軸磁環上環無導桿、固定軸或穩定控制裝置，單靠畫出的上下排斥箭頭不能維持自由磁環懸浮；列車也高懸離軌、欠缺導引關係，實驗結構拿不準依規退回。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "火箭列車與展櫃均無文字數字品牌，磁環箭頭不是字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍灰水彩與棕鉛筆彩鉛紙紋可辨，非3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣科學館、制服國小學生與藍背心導覽員，比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "導覽識別帶藍色，所有人物無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9205ec9fd4dcb90989b1410f5fe0fa0cd793beef426f5e1d1b7365670a0cf93b.json"
+}

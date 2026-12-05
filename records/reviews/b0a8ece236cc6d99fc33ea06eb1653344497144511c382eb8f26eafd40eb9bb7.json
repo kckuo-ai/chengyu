@@ -1,0 +1,55 @@
+{
+  "no": 997,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/997.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "86e8eb3d7586af01713fe41e96a91cf3d4a41bdbd166d1fa19c35d9bf011ddf0",
+  "alt": "巷弄裡有人發現屋內鍋子起火，大聲指向煙火示警，鄰居扶著拄杖老婦離開，另一名男子拿著滅火器趕來協助。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "鄰居見屋內起火指示警，另一人扶老婦離開、男子拿滅火器到場，互相警戒與相助守護社區可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "指火、扶老、備滅火器三角色分工清楚，火源可見。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "扶肩扶臂與持杖、提滅火器雙手指數合理，肩臂連續，行走鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "火在鍋內、煙上升，滅火器筒與握把軟管連接，拐杖點地、老婦受攙扶。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "滅火器全紅無標籤字數、門窗衣物無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕巷弄與柔綠水彩、鉛筆彩鉛米白紙紋清晰。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區巷弄、木窗磚房與便服鄰居、制服孩童符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅物是滅火器，所有人物頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/47bb81991a0bc5625e05e78b5ca3a3ee81c580c97aee9c91dcf4243f8b8976dd.json",
+  "webp_src": "img/idioms/997-86e8eb3d7586.webp",
+  "webp_sha256": "d6a67c1861bf81dc0afac60ef3ae2f772f0b291b22494ff29b6fce97cde06ff5"
+}

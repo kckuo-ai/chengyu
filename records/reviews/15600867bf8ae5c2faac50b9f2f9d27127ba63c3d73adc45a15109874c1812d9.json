@@ -1,0 +1,55 @@
+{
+  "no": 903,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/903.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "2f1a9fdf9287a1e7f687a0f713acaf918a7286e16636a87d52ac69e6eea78ba6",
+  "alt": "公益攤位前，母親和男孩笑著打開錢包，把硬幣投入透明募款罐，穿黃背心的志工合掌感謝，桌旁放著米和麵包。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "親子自願把錢包硬幣大量倒入公益募款罐，志工合掌致謝、旁置米麵包，樂於捐助錢財明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "親子倒錢與透明罐居中，志工感謝手勢輔助辨公益。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人抓開錢包與捏錢手指正常，志工雙掌五指，肩臂連續，腰下畫外。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "硬幣由開口往罐內下落，罐落桌面，錢包受雙手握持、米麵包袋放桌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "硬幣兩面無數字字紋，錢包、物資袋與黃背心無品牌文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕黃水彩、透明罐鉛筆線和彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園公益攤位，制服國小男孩與便服母親、志工黃背心符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母親米衣、孩童白衣、志工黃背心，頸部均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e7ccb8b309706127342fcc1f9e6dc62c9eb81ee9e1508a9f023c8b2a905ed218.json",
+  "webp_src": "img/idioms/903-2f1a9fdf9287.webp",
+  "webp_sha256": "6b5bf96f5c9e48f590437a466f43b4650e5d816432c79c80f7c940a6e4367ffc"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 970,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/970.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "d6f483f6baf8ee784636b820add26c90dc3344fa5cb8c7ef12f2ce60c47123dd",
+  "alt": "男孩先抱住所有手作材料不肯分享，後來同學和家長都背對他離開，他孤單坐在空桌旁伸手挽留，周圍椅子無人。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩先霸占所有材料並斥責同伴，後同學與成人全離開、自己伸手挽留無人理，行為招致眾人疏離孤立清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上角原因與主景空椅、背離人群形成前後關係。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "搶材料雙臂與主景張掌五指正常，肩肘連續，離開者步行腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "材料籃落桌、剪刀插筆筒，男孩手抓盒，空椅與桌腳落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "材料包、書包與家具無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕木桌與淡綠水彩、鉛筆彩鉛紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣親子手作教室、制服學生與便服成人，孩童比例適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人制服便服領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/63b84bde8527eb827bfd9302e66283ff88fd891df19e1ef495e4e3dca7a67355.json",
+  "webp_src": "img/idioms/970-d6f483f6baf8.webp",
+  "webp_sha256": "55a5ca078a2cf74810fd5eafe816e6402bb137cb35e536cf7ffe1d27d28777d6"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 994,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/994.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "9c6dc0e8b05096de5bfb601a31fedc6ca283fe8cc697530c22d0e33482c024b4",
+  "alt": "男孩和女孩穿過木棚入口，沿曲折石徑走入花園，女孩指向前方瀑布和盛開花叢，遠處一家人也繼續往深處走。",
+  "issues": [
+    "hands_feet_pose: 不通過：前景女孩同時有左側垂手、右側垂手及從右肩向前指景的第三隻手臂；三隻手均可見，屬多肢。其餘人物步行姿勢正常。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "曲徑從木棚通向瀑布花園，女孩驚喜指向深處、同行被美景吸引前行，進入美妙境地的本義可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "棚門框景、曲路與花瀑引導視線，手機仍看見深入美景。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "不通過：前景女孩同時有左側垂手、右側垂手及從右肩向前指景的第三隻手臂；三隻手均可見，屬多肢。其餘人物步行姿勢正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "木棚欄杆與石步道結構連續，瀑布沿石坡流下、背包帶接肩，無懸浮道具。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "棚、制服與書包沒有文字數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草木多層柔和水彩、細鉛筆彩鉛及米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣植物園木棚、溫室與熱帶植物，制服孩童和便服家庭符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人白衣領口無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1a84eac318ebd73e8d8b1893205419da14025bfc43fd5cbd2d94a2d39dbd46cb.json"
+}

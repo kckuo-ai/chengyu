@@ -1,0 +1,55 @@
+{
+  "no": 876,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/876.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "2c90439cddff2b3b8453aa94a1027aa884de5cbbc9d399ecb8cf31401c33a067",
+  "alt": "校園科技展上，年幼女孩展示能夾起積木的機器車，年長男孩抱著較簡單的風扇車，和老師一起欣賞她的成果。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "較小女孩展示能夾積木的機器車，較年長男孩持較簡單風扇車並與教師欣賞她，後輩才能出眾可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "女孩與夾爪動作居中，長幼對照明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩指點手指、男孩雙手托車和老師托下巴正常，肩臂連續，腰下桌緣遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "夾爪兩側接觸木塊，機械臂關節相接，四輪落桌，男孩雙手托住車底。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "兩車電路元件與電池為幾何零件，無文字數字，衣服與桌面無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡水彩木車與服裝、鉛筆輪廓和彩鉛紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園科技展，國小女孩與較年長學生、教師比例可分。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白衣藍邊、老師淡紫外套，皆無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/10852b825afd0456143b098bdae558e48699e5f9e52e25bcd8e26209250ef4dd.json",
+  "webp_src": "img/idioms/876-2c90439cddff.webp",
+  "webp_sha256": "3351361682b07742984a3436fb0f28571c0f0fdf6bddda878318b9af337711e9"
+}

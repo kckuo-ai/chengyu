@@ -1,0 +1,55 @@
+{
+  "no": 954,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/954.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "7c142243ddd97396b88bbf5023eeec20fc138307e92b1c0391ec8c2fb3e13f03",
+  "alt": "女孩過去因模型失敗被同學取笑，現在站在完成的木製機械車旁，張開雙臂開心大笑，同學轉而在旁拍手祝賀。",
+  "issues": [
+    "objects_contact_perspective: 不通過：中央木夾爪兩側仍張開，黃球與左右爪尖間有空隙卻懸空停在盒上，無托座與接觸支撐；成功抓取的關鍵物理不成立，須夾緊接觸球面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左上女孩多次機械模型失敗受嘲笑，主景成功後張臂暢笑、同學轉為拍手，長期壓抑後釋放明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "灰暗受嘲小景對明亮成功大景，情緒轉變易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙掌各五指張臂接肩、三同伴拍掌手正常，上角抱膝與抱臂姿勢自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "不通過：中央木夾爪兩側仍張開，黃球與左右爪尖間有空隙卻懸空停在盒上，無托座與接觸支撐；成功抓取的關鍵物理不成立，須夾緊接觸球面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "木模型、書脊與衣服無文字數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕綠水彩、鉛筆線和彩鉛米白紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技手作教室與白制服兒童，年齡比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人制服領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/10f04ebf0ea8a047402a62e591608da32c671cb710a51588e04975104f55f7fb.json"
+}

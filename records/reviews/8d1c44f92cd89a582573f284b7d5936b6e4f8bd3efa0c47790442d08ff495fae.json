@@ -1,0 +1,55 @@
+{
+  "no": 948,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/948.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "c78619cfe02d12e5fb56c185f809e4af473a0d1f3e72516d38f372d298c447fc",
+  "alt": "老人帶著行李回到紅磚老家，手拿幼年在同一屋前的照片，老婦張臂迎接，上方呈現他年輕離鄉、城市工作再返家的過程。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上方青年離鄉、城市工作到年老攜行李回原紅磚院三段人生，主景拿幼年同屋照片回來，久居異地返故鄉清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "同一三合院與行李串起前後，主景迎接與老照片易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老人持照抓箱把、婦人伸雙掌五指正常，肩臂自然，前景腿由畫框遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱包落地、伸縮把由手握，照片與舊屋相符，行李堆疊有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片、行李、筆電與院門均無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "紅磚淡棕水彩與細鉛筆彩鉛顆粒、米白紙紋明顯。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣紅磚三合院與城市工作圖、便服長者，童年照片年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人生階段衣領與老婦外套均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2a34c6f43d4388991b48e49cdd38657d795748d82c402ee30747d6129d9aad23.json",
+  "webp_src": "img/idioms/948-c78619cfe02d.webp",
+  "webp_sha256": "6d37e28e144d31ea974f3cec026180bdb5315a171f39c733b0f9a7a7ce48f288"
+}

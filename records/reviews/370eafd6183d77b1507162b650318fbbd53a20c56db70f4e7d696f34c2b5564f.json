@@ -1,0 +1,55 @@
+{
+  "no": 886,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/886.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "31c6d6ad116f292ba6806bf8e91079d002f9a2069155dac7333c190680e92e33",
+  "alt": "老師與男孩在博物館看守城畫作，畫中將軍持破盾舉劍，帶領士兵迎向城外大軍，居民躲在後方城門內。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "展畫中將士守破城牆、舉劍迎向大軍，身後保護居民且盾已破損，明確英勇作戰效命沙場，非臨陣退逃。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央將軍劍與盾最大，師生看展連接兒童讀者，縮圖仍辨守城。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "將軍握劍握盾手指正常，士兵握槍持旗肩臂接續，前景孩童兩手拉書包、教師托腮合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "劍柄受手握、盾受臂支撐，旗桿與槍結構連貫，城牆碎石有堆疊支撐；無血腥。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展櫃無標籤，旗與甲衣無文字類字商標，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "城牆暖棕水彩與鉛筆彩鉛顆粒，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "前景現代台灣博物館教師與國小制服學生；古代裝備為史事展畫，可依題義保留。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "前景與畫中人均無紅領巾圍巾，將軍為藍披風。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e5bbead451c9e11d1af437e7664d3c86a8f80866c20ca338769737c725aa2d2f.json",
+  "webp_src": "img/idioms/886-31c6d6ad116f.webp",
+  "webp_sha256": "7a65cb5e5c1f6bb45b1721c584c2eb020e2dba3426bf4f3cc8a40734d27a9e22"
+}

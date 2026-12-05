@@ -1,0 +1,55 @@
+{
+  "no": 986,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/986.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "6dc262ec617ed0c598c85d14b8a87d4b0db4f3c9cf4b646dc848013eb559fbba",
+  "alt": "打掃教室時，一名男孩吃力提起滿水桶，另一名男孩輕鬆笑著擦桌，老師指向水桶，後方兩名同學驚訝地觀看。",
+  "issues": [
+    "meaning: 不通過：一名學生提重桶、另一人輕鬆擦桌，卻沒有後者拒絕重活或把重活推給別人的動作；也可能只是分工不同，不能確定主動避難選易，亦易看成幸災樂禍。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：一名學生提重桶、另一人輕鬆擦桌，卻沒有後者拒絕重活或把重活推給別人的動作；也可能只是分工不同，不能確定主動避難選易，亦易看成幸災樂禍。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "重桶吃力與擦桌笑對比清楚，但缺避開的因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "提桶雙手五指、擦桌兩掌與教師指點叉腰正常，肩肘連續，屈膝站姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水桶提把受雙手拉、桶底略離地且有水溢出，毛巾接桌，桌椅與掃具落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣鞋、桶與書脊無可辨字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕與淡藍水彩、鉛筆彩鉛紙面顆粒可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室打掃、白藍制服孩童與教師外套，比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有衣領與教師外套無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/08e52e45b6fd81557b82ebc75c07e41e7f9fcd85719889bdabaff67101287129.json"
+}

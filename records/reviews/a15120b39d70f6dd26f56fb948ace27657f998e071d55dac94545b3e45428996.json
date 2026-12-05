@@ -1,0 +1,55 @@
+{
+  "no": 960,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/960.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "246763999876ec2c22f7f14a9eb6e4d2f805ec62393fb3f1f9020da36ed2151a",
+  "alt": "家長和兩名學生拿著木雕師的照片，興奮認出眼前戴帽工匠，工匠微笑揮手，身旁展示照片裡同一座飛鳥木雕。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "家長與孩子都已持同一木雕師照片，見本人即興奮上前介紹，顯示聲望廣為人知而非第一次才知道手藝。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "照片人物與眼前工匠同帽同雕像，大眾認出關係明顯。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "工匠揮掌五指、另一手扶桌，親子持照與介紹張掌正常，肩肘連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片由手抓邊，雕像有底座落臺、木屑刀具落桌，工具插桶合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片無姓名字、帽衣圍裙與工具無品牌數字文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木雕棕黃水彩與鉛筆彩鉛紙紋明顯。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園文化展、制服兒童與便服家長、木雕工匠符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人衣領與工匠圍裙頸帶皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a4f71c9cada370f0f6e04143d6155f567426ece697c94dc25152b13ede50d580.json",
+  "webp_src": "img/idioms/960-246763999876.webp",
+  "webp_sha256": "f79607571085ac9f7a791a92a299d533815d83cba1d55912f6621330eb358090"
+}

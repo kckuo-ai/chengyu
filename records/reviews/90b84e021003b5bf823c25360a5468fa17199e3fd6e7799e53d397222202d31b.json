@@ -1,0 +1,55 @@
+{
+  "no": 912,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/912.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "5e40262a4f756941a2fd6634b5e137b92e27d28352478e5c1e9e9edd94eff4cb",
+  "alt": "校園裡壯男孩抱著滿盒彈珠，還伸手撿走地上的珠子，同伴抱臂站在身後，瘦小男孩坐著抓緊空布袋大哭。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "壯大男孩撿走彈珠並已抱滿盒，另一壯男抱臂助威，瘦小男孩握空袋哭泣，強者欺凌吞併弱者可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "強弱體格、滿盒對空袋的主次清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "撿珠掌五指、抱盒手與抱臂正常，小孩雙手抓袋，肩臂連續；蹲跪坐姿腳正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手指夾拾地面珠、盒由臂掌托住，空袋受雙手拉開，無浮空。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "盒、彈珠、袋、制服與鞋均無字數品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然棕綠水彩、鉛筆彩鉛紙紋與低飽和色調一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場校舍與都市地標，制服孩童年齡比例可分。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人白藍衣領皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/33c53856ef2554f728215b31fb67ddd3ffdcacc88c6d7084a20ccf0a0bcb687d.json",
+  "webp_src": "img/idioms/912-5e40262a4f75.webp",
+  "webp_sha256": "6ac331c17e3cdefad78c7094c7b739a62475fe183c98ae62544e0f6b98263a49"
+}

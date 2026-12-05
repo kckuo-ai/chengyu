@@ -1,0 +1,55 @@
+{
+  "no": 999,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/999.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "376a4816da0a964834ddd0c33e6adda62c0ac3834548d044e7a3975f24989475",
+  "alt": "孩子們驚喜指著改造後的校園，原本龜裂空地如今有綠樹、花徑、菜圃和遊具，上角舊景與同一排校舍形成強烈對照。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "昔日同校牆裂地荒、主景變綠蔭花園菜圃和遊具，保留同校舍定位卻整體環境巨變，非只小修補。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上角荒地對主景大片整建成果，孩童指向變化突出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩指景握拳、女孩指景另一手按牆，均兩臂五指正常，肩臂連續，腳在畫外。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "遊具階梯滑道繩網連接支柱、環樹椅有腿、菜圃架插土，石徑透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "校舍無招牌、遊具衣物無字母數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草綠淡棕多層水彩、鉛筆彩鉛米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園改造、制服兒童與現代遊具菜圃符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8bb73b32ccf7b30296e765daa16116fb6c23675202b0c69f75b45f1489c03bca.json",
+  "webp_src": "img/idioms/999-376a4816da0a.webp",
+  "webp_sha256": "2b7204f8cdf8992eafbd205f352f9a81394eac064dad52e4c824709179c8f17b"
+}

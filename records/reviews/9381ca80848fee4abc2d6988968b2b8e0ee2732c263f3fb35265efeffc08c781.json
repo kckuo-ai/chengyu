@@ -1,0 +1,55 @@
+{
+  "no": 947,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/947.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "d1d1826ba0458112d062503afc08ee10d65ca3c943945509223ef01f6b37d789",
+  "alt": "雨後攤位倒塌、貨物濕了，男孩蹲下修好帳棚支柱，女孩把書與玩具重新擺好，旁邊曬著清洗過的布熊和桌布。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先遇雨與倒塌帳篷、貨物濕掉的困難，主景修好腳架、曬乾玩具並重整攤位，克服障礙讓活動能繼續。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左上受挫、前景維修與右側恢復擺攤形成前後對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩雙手抓杆握扳手五指正常，女孩雙手理書，蹲站姿腳踏地、肩肘連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "扳手對準底座固定處，柱與斜撐相接，布熊以夾子掛晾，桌與工具箱落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書脊為素色和短裝飾帶，未見字數；帳棚與衣鞋無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "雨後柔棕綠水彩、鉛筆彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會、白制服學生修理低矮攤位，校舍操場場景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白制服領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9217fdd2d89bc52af260822217f51d696e1601ebcc2c52702c791bf2d63ad7c3.json",
+  "webp_src": "img/idioms/947-d1d1826ba045.webp",
+  "webp_sha256": "205ad1c0d5d956fa7d04219de4eb9cccbb6ee8f1ae70cc278b7dfc09288e1bfc"
+}

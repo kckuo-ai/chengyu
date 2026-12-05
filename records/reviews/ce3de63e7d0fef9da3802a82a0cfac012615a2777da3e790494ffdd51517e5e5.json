@@ -1,0 +1,55 @@
+{
+  "no": 926,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/926.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "7cb0271395f52eff0cfdb29769bb6fee4ddc0bf8baeda0c7db5959371ee6b37d",
+  "alt": "水管接縫不斷滴水，男子流汗拖著地上的積水，旁邊婦人指向上方尚未關閉的閥門，提醒他處理真正的漏水來源。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "漏水管持續滴水，男子只拖地仍汗流，婦人指向上游閥門提示根源未關，暫解積水不能止漏可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "漏管、拖把水窪與指閥手形成明確三角因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子雙手握桿、婦人一手叉腰一手指閥，肩臂五指合理，拖鞋腳趾五趾且著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "漏點在管接縫，水滴落水窪，拖把頭接地、管以金屬扣固定牆面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水管閥門、衣物與拖把無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕與柔藍灰水彩、鉛筆彩鉛紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭洗衣陽台水泥槽、成人居家服拖鞋場景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "米色圍裙與便服頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5d1835fea5686e8e7cf9872978566962e41ea701cbb3a660df7612218d45eeff.json",
+  "webp_src": "img/idioms/926-7cb0271395f5.webp",
+  "webp_sha256": "d0c9ea27648e5cb319cd2e94e5cd726d8392cc6b06f8e10379db7d5a2ccdc3a7"
+}

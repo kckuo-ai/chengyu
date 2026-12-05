@@ -1,0 +1,55 @@
+{
+  "no": 915,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/915.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "36de09d12393faf4b3ae3bf3fb20ae5b4ae73bc3458104a3abc02324deefbc1e",
+  "alt": "花盆被風吹落時男孩只是路過，後來三名同學接連傳說他推倒花盆，指著他質問，男孩提著水瓶驚訝地攤手。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "首幅風把花盆吹落、男孩只是路過；下方三人反覆傳說他推盆並一起指控，假事被眾人認定，非真實見證。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方真相與下方三個重複謠言泡泡對照清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指人單指與說話攤掌均正常五指，提水瓶手抓把，肩臂連續、四人鞋貼地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花盆傾倒有土粒與風線，水瓶由手提，廊道與窗臺透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只有圖像、箭頭與感嘆短線，無文字數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和棕綠水彩、鉛筆描邊彩鉛米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小開放走廊與制服學生，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全部白藍制服領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/015b92cc10b2bb0df7546698f151829748540aff3fbe9652b015ead9fa539bc5.json",
+  "webp_src": "img/idioms/915-36de09d12393.webp",
+  "webp_sha256": "112f2d7fc34379dcf3e165acaf522be2eb4e319d144f95366bbabf5b1cd5f43d"
+}

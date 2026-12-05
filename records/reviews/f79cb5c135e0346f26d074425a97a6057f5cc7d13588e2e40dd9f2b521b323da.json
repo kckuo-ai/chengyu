@@ -1,0 +1,55 @@
+{
+  "no": 897,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/897.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "6f3cf63392fc57245fea49fee34c2949f166af2eed3eef2829b53e4019516ad9",
+  "alt": "道具室裡男孩披著藍色披風，驚慌抱頭跑出門，同學吃驚地看著；下一格他已消失，走廊只留下一串遠去的鞋印。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩驚慌抱頭衝出道具室，下格只剩通向遠處的鞋印，同學探頭找不到他，逃得無影無蹤明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格由正在逃到消失的廊道，焦點連續。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "奔跑男孩雙手抱頭、腿前後擺，瞬間騰空符合跑步；同伴按桌扶門五指正常，肩臂連接。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "披風從肩上向後飄，道具箱與桌有支撐，下格衣物留桌地上，鞋印沿廊道。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "箱、鏡、戲服與足印無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "棕木與柔藍水彩、鉛筆線和彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小戲劇道具室與校舍走廊，制服兒童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "奔跑者披風是藍色金邊，所有人頸部無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/db194b542b99e5b81000879777e6da0669cbc22b5cdfd642d92e327f424eae37.json",
+  "webp_src": "img/idioms/897-6f3cf63392fc.webp",
+  "webp_sha256": "ccdec510374c7924ee01573b5f0281e261e7579b86c67dab57fd6cc47f55e725"
+}

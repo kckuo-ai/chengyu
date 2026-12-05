@@ -1,0 +1,55 @@
+{
+  "no": 973,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/973.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "2b209f5a6ea1c01160d92e04ca5d02042c7123b3885aa73158c05faa572207ec",
+  "alt": "老人低頭看著舊照片裡熱心扶人的情景，眼前另一位老人跌坐街邊、菜籃翻倒，路人卻拿著水果背對他走遠。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "老人拿舊照看過去熱心扶助跌倒者，眼前另一老人跌坐菜籃翻倒卻路人拿果離去無人扶，今昔厚道差異與感嘆清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景舊照片和後方冷漠現景並置，老人垂眉神情突出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照雙手、跌坐按地與路人持果手指正常，肩肘連續，步行鞋踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜籃側倒蔬果散地，跌坐者一腳支地，照片受雙手抓邊，店木窗透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片、衣袋與街屋無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕老街水彩、鉛筆線彩鉛紙紋明顯。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣老街紅磚騎樓與都市山景、便服長者和路人，現代照片回憶交代時代。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有便服人物頸部均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/03a8de8df4b22e2aefea96a5201e531d5b5d001b8698e7444bc77ac485a25e2f.json",
+  "webp_src": "img/idioms/973-2b209f5a6ea1.webp",
+  "webp_sha256": "e412681e866427416b57663011f5f381573fa46c96a38910febb50d1dcc85497"
+}

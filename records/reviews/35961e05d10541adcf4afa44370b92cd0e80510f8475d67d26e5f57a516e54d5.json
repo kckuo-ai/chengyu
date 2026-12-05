@@ -1,0 +1,55 @@
+{
+  "no": 900,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/900.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "bdae7af106b56353da9bc77ef74d8928171916153a392fe530e23db94dae2ecf",
+  "alt": "科技教室裡，男孩興奮伸手要按機械臂的綠色按鈕，老師一手按住他的肩，另一手指向設備，桌上放著尚未接好的電線。",
+  "issues": [
+    "objects_contact_perspective: 不通過：機身電源端畫成牆式母插座，線一端插入其中、另一端卻又是兩片外露的公插頭，形成不合理的雙公頭供電結構；應改固定出線或正確器具電源入口，且只留一個公插頭。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "孩子興奮未檢查便伸手按機器按鈕，教師按肩制止並指示，輕率動作可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景按鈕與伸手、後方機械臂及老師警示形成焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師按肩與指點五指合理，男孩雙臂接肩、兩鞋踏地，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "不通過：機身電源端畫成牆式母插座，線一端插入其中、另一端卻又是兩片外露的公插頭，形成不合理的雙公頭供電結構；應改固定出線或正確器具電源入口，且只留一個公插頭。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "透明罩、零件盒與衣鞋無文字數字品牌，插座孔不是文字，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍棕水彩與淡黃機械臂有鉛筆彩鉛紙紋，非3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技教室、工作圍裙教師及白藍制服兒童，安全罩為現代設備。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人衣領無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/499eff3d61c12e3168710a3e9ff9b9d06c897858621c2f8d0ff351d2180e827d.json"
+}

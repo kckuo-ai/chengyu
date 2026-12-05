@@ -1,0 +1,55 @@
+{
+  "no": 924,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/924.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "dcca5dbb2b3cca493ee17f98e8571f82a91abd049fc784978e01a37c11a2deab",
+  "alt": "男孩戴著金色獎牌跳躍歡呼，落地時扭到腳，下一格坐在長椅上擦淚，同學蹲著替他包紮的腳踝敷冰袋。",
+  "issues": [
+    "text_brand_watermark: 不通過：男孩運動鞋外側有明確白色分叉Y形符號，上下格可見，符合禁止字母形標記的範圍；須改無符號鞋面。獎牌與制服未見字數。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩戴獎牌跳躍大笑卻扭到腳，下格戴同一獎牌包紮哭泣，過度歡樂轉悲哀因果清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格喜悅與哭泣、同一腳受傷連貫，手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "舉拳指節合理，腳側翻接地，下格一手拭淚一手按椅，女孩雙手扶冰袋正常，肩臂相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "受傷腳放毛巾小凳上，冰袋受女孩手支撐，長椅落地，獎牌貼身。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：男孩運動鞋外側有明確白色分叉Y形符號，上下格可見，符合禁止字母形標記的範圍；須改無符號鞋面。獎牌與制服未見字數。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "草綠與跑道淡棕水彩、鉛筆彩鉛紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場與白藍運動服兒童，鞋襪年齡比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "獎牌掛帶藍色，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/dcccd8abe073f97748f59867eef7d0b5fbb4ff8a8882ef41a5b246557a021931.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 937,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/937.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "9d147efbebcd70b45aecb901cf308f91f1b7cf94ded195c0c9af30b00de8aa4b",
+  "alt": "音樂教室裡，男孩試敲華麗龍紋大鼓，卻發現只有空框和竹架；另一名男孩笑著敲響旁邊外觀樸素的小鼓。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "華麗龍紋大鼓只有外框和內骨架、無鼓皮不能發聲，旁邊樸素小鼓卻能奏響，外表威風而無實質明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大空框對小實鼓，表裡反差大，手機能看透大鼓。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "左孩童握鼓槌與扶框手正常，右雙手握鼓棒五指合理，肩臂相連，鞋底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "大鼓明確露出竹撐骨架、空面，槌敲空處；小鼓棒接鼓皮、鼓座承重，結構有意對照。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "樂器與衣鞋無字數品牌，鼓架只是雲紋裝飾，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木色水彩與柔黃紅彩鉛、鉛筆線米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小音樂教室與白藍運動制服、傳統鼓樂器符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩男孩白藍領口皆無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b04d9d0542c59f98517482c9834fddf4b43391e988a3e3a2ef10aa8303f7a58b.json",
+  "webp_src": "img/idioms/937-9d147efbebcd.webp",
+  "webp_sha256": "a4d2f8b83005e0f04ec9505a6c18495e1112eed78155e5550970ea3e9cd09783"
+}

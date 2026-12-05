@@ -1,0 +1,55 @@
+{
+  "no": 930,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/930.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "9b77e9e02cdbb3f40652cedb84f63a1cafe9e4807bebe950e2e0c4b569e04b34",
+  "alt": "女子先向男子展示海景和花卉照片，下一格把照片推旁、指向屋頂漏水的照片，男子拿起填縫工具，露出明白的表情。",
+  "issues": [
+    "meaning: 不通過：同一女子先展示海景、花與廟宇等無關照片，下格才指漏水照片請修繕；完整順序是在繞圈後終於切題，無法呈現一開始就直截了當，與反義拐彎抹角混淆。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：同一女子先展示海景、花與廟宇等無關照片，下格才指漏水照片請修繕；完整順序是在繞圈後終於切題，無法呈現一開始就直截了當，與反義拐彎抹角混淆。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格照片與工具清楚，但敘事前半無關閒聊反而主導讀法。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照雙手、托腮及下格指照與握工具手均正常，肩臂連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片平置桌面或受手托，男子握膠槍與刮刀有接觸，椅桌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有風景漏水、無題字，工具與衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠棕水彩與鉛筆彩鉛米白紙紋可辨。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區中庭、修繕人員便服背心與居民現代服裝符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人便服衣領無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/3b28b7e006478d21aaa7d8d83b0a0be40df79091657b565a2fb9b43d118b8396.json"
+}

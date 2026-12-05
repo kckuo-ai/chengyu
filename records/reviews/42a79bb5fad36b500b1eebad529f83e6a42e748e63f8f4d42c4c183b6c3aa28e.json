@@ -1,0 +1,55 @@
+{
+  "no": 961,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/961.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "4bd690135bcdbc557db285eefc9aaea9716d411249bc3e00c0ca87d3216e04ea",
+  "alt": "女孩抱頭站在混亂的活動準備室，布幕破了、架子倒了，桌上還堆著未裝的餐盒與未做的裝飾，老師攤手指著各項工作。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩同時面對倒櫃、布幕破損、裝飾未做和餐盒未裝等多類事務而抱頭，教師攤手也指多項，頭緒紛繁可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "多項未完成物件環繞女孩，混亂焦點清楚但不擋人物。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙手抱頭指數正常，教師兩掌五指、肩臂連續，女孩和教師雙鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "斜木架靠牆、布幕由夾固定桿，紙卷餐盒與花籃落桌，梯架有支腳。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "所有餐盒書盒與材料無字數品牌、無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "粉彩紙與柔棕藍水彩、鉛筆彩鉛米白紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小活動準備教室、制服女孩與便服老師年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白藍制服與紫外套米裙，頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c03fc9b215f07bd08d120a174aebeb8c17c3c0b68e87e9c0e5f3a9a45e897641.json",
+  "webp_src": "img/idioms/961-4bd690135bcd.webp",
+  "webp_sha256": "d215367be9b60c0228f575245b5ba1b88cd641f53c51500f7866e7712781db78"
+}

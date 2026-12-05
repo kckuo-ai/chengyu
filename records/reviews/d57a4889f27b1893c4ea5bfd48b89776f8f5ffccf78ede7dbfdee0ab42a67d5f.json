@@ -1,0 +1,55 @@
+{
+  "no": 909,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/909.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "26ecc5d217f7d35fd79405380692732eeada3281949f3ff59e501ce60ce1704b",
+  "alt": "教室裡男孩把畫有幾何圖形的紙遞給女孩，女孩皺眉伸直手臂、舉掌堅決拒絕，後方同學停下筆吃驚地看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩遞來有幾何圖的答案紙，女孩皺眉立刻平伸手掌拒絕，神情堅決毫不猶豫，清楚表現果斷。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "右側拒絕掌與嚴正臉部最大，遞紙方向相對，手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指，另一手壓紙桌緣，男孩遞紙與同學握筆手指正常，肩肘連續，坐姿腿部自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "答案紙受兩端手與桌緣支撐，筆橡皮鉛筆盒平放，桌椅透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙上僅三角圓方形，黑板與書脊均無文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕綠水彩、細鉛筆輪廓及彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室課桌椅與白制服兒童、運動鞋符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人白襯衣領口無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d8829613ec258b2b65bb25e2295ab892a99a2b78b78e373f9a40f6d372d0229c.json",
+  "webp_src": "img/idioms/909-26ecc5d217f7.webp",
+  "webp_sha256": "a41a3be44dbe5e74e64e08282df350115dd5d1ec0a5c3d569692cde807b6a587"
+}

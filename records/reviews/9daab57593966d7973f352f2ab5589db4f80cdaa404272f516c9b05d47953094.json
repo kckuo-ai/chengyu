@@ -1,0 +1,55 @@
+{
+  "no": 887,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/887.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "b66eb8a53c4edb9cb370156a8c1989de5dbde18a079e3762af8039a0f8f4e7c6",
+  "alt": "女孩翻開鳥兒整理巢穴的繪本，向桌旁的男孩說明，上方呈現凌亂與整齊鳥巢，男孩領會後把散放的書疊好。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩藉繪本中鳥整理巢的故事暗示，沒有直接指責；男孩領悟後把攤開書本整理成疊，旁喻與真正目的相連。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "書頁與上方放大的鳥巢故事一致，右下整理書本的結果清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩抓書頂與托書底的手指自然，男孩托腮及整理雙掌正常，肩臂相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本有書脊與厚頁，女孩兩手支撐，右下手托按書堆落桌，鳥足棲枝。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全部封面書脊只有圖畫或素色，無字數品牌，泡泡無文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠水彩、細鉛筆和色鉛筆顆粒、米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小圖書角、白藍制服同學與窗外操場。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白色藍領制服無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d64c9d9b8c018a2509f920a57abb645603175ae790d6525749a7a506d7ab8795.json",
+  "webp_src": "img/idioms/887-b66eb8a53c4e.webp",
+  "webp_sha256": "0f089c2af85f4b5945601adacecc73adf180fb56a713db204d3d34e7f0867d38"
+}

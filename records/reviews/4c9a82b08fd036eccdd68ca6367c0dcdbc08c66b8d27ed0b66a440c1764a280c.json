@@ -1,0 +1,55 @@
+{
+  "no": 977,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/977.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "05f31f8ea57c2152eb5857a12bd8576a45264795ca29d1790aecfa6f4d2833ba",
+  "alt": "體育館裡三名學生朝不同方向拉扯大軟墊，始終移不到虛線位置，老師攤手無奈，另一名男孩卻坐在旁邊玩球。",
+  "issues": [
+    "meaning: 不通過：多人反向拉墊、教師攤掌無奈及一人另玩球，與本批892多人反向拉盛葉布、成人無奈和一人另掃地的核心構圖近乎相同，可互換為烏合之眾，未獨立建立人心渙散的原因。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：多人反向拉墊、教師攤掌無奈及一人另玩球，與本批892多人反向拉盛葉布、成人無奈和一人另掃地的核心構圖近乎相同，可互換為烏合之眾，未獨立建立人心渙散的原因。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "反向拉大墊雖清楚，但主動作及角色配置和892高度重複。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "三拉墊者雙手抓角五指正常，教師雙張掌、另童拋球雙手合理，肩臂連續，蹬地腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "墊受三方拉力扭皺但仍落地，球在拋接動態，球架與推車有輪腳支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球、墊、球架與衣鞋無文字數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木地板柔棕水彩與淡藍墊、鉛筆彩鉛米白紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小體育館、制服學童與教師哨帶，比例適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "師生領口均無紅領巾圍巾，藍哨帶不是領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b414b7b1a734dc37a7f8186a8526eac8f569d8b0db3e8e4cfbf7b1616ef8a302.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 969,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/969.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "a732ee31e3fefa50099be9645a637d72caa407dd8ca1b53880ab92af92d0c412",
+  "alt": "孩子原以為老人連簡單拼圖都不會，現在卻看見他笑著解開複雜繩結，男孩吃驚俯身，女孩合掌露出佩服神情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "回想中老人對簡單拼圖抓頭顯笨，實際卻從容解複雜繩結令孩子驚服，表面愚拙而內有智慧的反差可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左上初印象和主景解難形成大反差，手上繩結為中心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老人抓帽、持片與主景拉繩指結五指正常，孩童雙掌按桌或合掌，肩臂連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "粗繩跨木桿成結、由手拉動，繩末落底板，木架與拼圖有桌面支撐，未見穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "繩架、拼圖、衣服與帽無字數品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然棕綠水彩、鉛筆彩鉛顆粒米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區樹下木亭、便服長者與白藍制服國小學生，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "格衫背心與白藍制服領口無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/48e6952f017157d894c165ff960fcfc2603f1ca579343df64af1783fd121e7f5.json",
+  "webp_src": "img/idioms/969-a732ee31e3fe.webp",
+  "webp_sha256": "55af06b6c6e49f6664e060ed6150c3aa4f7af49b3d73f6b89ddc1f45cab58e9d"
+}

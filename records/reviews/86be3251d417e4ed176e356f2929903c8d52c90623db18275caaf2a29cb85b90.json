@@ -1,0 +1,55 @@
+{
+  "no": 953,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/953.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "76978c64265ed7a6c5481b2272dba2d692517391019188f95bc9a9da0ce933ef",
+  "alt": "河邊白鷺的翅膀被塑膠袋纏住，四周散著瓶罐餐盒，老師和兩名學生皺眉握拳，拿著夾子與垃圾袋準備清理救鳥。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "師生看見白鷺被塑膠袋纏住、河邊垃圾散落，皺眉握拳發怒並帶夾子準備清理，憤怒來自保護受害鳥與環境公義。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "受困鳥與三人怒容相對，垃圾及清理工具說明原因。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "戴手套握拳、握夾、提袋五指合理，肩臂連續，蹲姿腳落草地，鳥兩腿踩石。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "塑膠袋纏羽翼，鳥足抓石，夾子鉸接連桿完整，垃圾袋受手提、瓶罐落岸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶罐包裝皆空白無字數品牌，衣服手套無標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "河水淡藍綠與草木水彩、鉛筆彩鉛紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣都市河堤步道、公寓與校園淨溪師生、運動制服與手套合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師米外套與孩童白藍衣領，無紅頸巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5250fc88ad9edb6463739f9fc39c8bf1c01178a76f3dd6ad55c9699af6e6f1e0.json",
+  "webp_src": "img/idioms/953-76978c64265e.webp",
+  "webp_sha256": "f88394a1564a7b764e2ae0f978e472978996a199ae3a1567bbb15db5b3921d02"
+}

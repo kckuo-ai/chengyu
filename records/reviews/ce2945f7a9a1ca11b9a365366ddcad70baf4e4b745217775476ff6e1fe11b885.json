@@ -1,0 +1,55 @@
+{
+  "no": 874,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/874.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "97b66471fdcdb612fc529c6d6729290fd84ce715ed7b4295374cb83c5fc4d30e",
+  "alt": "美術教室裡，女孩完成一座彩色紙花拱架，笑得瞇起眼睛並張開雙臂，男孩坐在旁邊拍手欣賞作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩完成紙花作品後眉眼彎起、張嘴大笑並張臂得意，同伴拍手，喜悅得意的神情本身清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大張雙臂與臉部表情居中，作品為前景焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩兩張掌各五指，肩部連接正確，男孩兩手拍掌指節正常，坐姿受桌遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙花拱架與底座相接，彩紙膠水平置桌面，無浮空物件。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "膠水瓶與紙張全空白，背景畫作沒有標題，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "紙花與制服有水彩彩鉛疊色，鉛筆輪廓和米白紋理可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小美術教室、白藍制服兒童，窗外台灣校舍。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩個白衣領口皆無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/aaa5e9c364d5f8d4e5efc3cec509f3f4fc6975cc24a9f2b118e7152d6ecaf2db.json",
+  "webp_src": "img/idioms/874-97b66471fdcd.webp",
+  "webp_sha256": "27cc07482e5af1942a3c70bdd5512f16e12e85a86c5e92c0995e87dc430afee2"
+}

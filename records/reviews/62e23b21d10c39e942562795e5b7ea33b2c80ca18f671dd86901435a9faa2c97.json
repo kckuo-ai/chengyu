@@ -1,0 +1,55 @@
+{
+  "no": 884,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/884.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "61e10557e6b91d6251b365247d279a8dc80131716eec62efd7dab067f675a382",
+  "alt": "男孩托腮看向想像泡泡，裡面有雲上大橋、長翅膀的腳踏車和魚氣球，老師則指著他桌上尚未完成的紙橋。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩面對實際紙橋作業卻托腮幻想雲上大橋、長翼單車與魚氣球，思緒脫離眼前可做的工作，妄想性質清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大泡泡與桌面小紙橋反差，老師指現實作業，手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托腮手、平放前臂與老師指點手指正常，泡泡中男孩雙掌各五指且雙臂接肩。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "現實紙橋折柱站桌面，剪刀膠水平放；飛行單車與雲橋明確限於想像泡泡，不當真實物理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡及紙張全無字，膠水剪刀無商標數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍泡泡水彩、淡棕鉛筆與彩鉛紙面紋理可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術手作教室，白藍制服男孩與教師圍裙適合現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師白襯衣藍圍裙與男孩白藍領口，無紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d090a6c8e02167adeb86fbb8dc143b3644601ed601fb165e77506ff2d26dd0a6.json",
+  "webp_src": "img/idioms/884-61e10557e6b9.webp",
+  "webp_sha256": "70c489ace48db447c28fd9d71ad52a138a84645b4ab50e7c5a8dab4bba07a24e"
+}

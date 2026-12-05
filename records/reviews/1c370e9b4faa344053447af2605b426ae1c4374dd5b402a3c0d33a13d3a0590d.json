@@ -1,0 +1,55 @@
+{
+  "no": 920,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/920.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "69dbac7acaa2787cd0c7cdae9c1904e34ad078803d9699e2fbfb78d8b5c95e7a",
+  "alt": "媽媽拿著掃把，伸手指向地上的衣物請男孩幫忙，男孩卻躺在沙發上吃零食，笑著舉掌拒絕，身旁放著一碗點心。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "母親拿掃把指向滿地衣物請幫忙，男孩卻躺沙發吃零食並舉掌拒絕，貪安逸不勞動清楚，母親未縱容。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "躺姿與站掃地母親、地上髒衣形成對比。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指、捏薯片手正常，母親持掃把與張掌合理，肩肘接續，腿交疊自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "沙發承身、零食碗與杯盤受支撐，掃把落地、衣物散地面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "零食、杯、衣服與家具皆無字數商標，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "沙發淡綠、圍裙淡粉水彩與鉛筆彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家庭客廳、白藍制服國小男孩與便服母親，窗外都市校舍山景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母親粉圍裙不是紅頸巾，男孩衣領亦無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/93ad1947df15f07373984ec55e75c54aeb5f87ff39a6902c9f4d64ab2755ffcd.json",
+  "webp_src": "img/idioms/920-69dbac7acaa2.webp",
+  "webp_sha256": "83562661c14cf188e5ffb24c47ae0c181169f7bfe6142da91c43a58bbaefa06b"
+}

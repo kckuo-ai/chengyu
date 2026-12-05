@@ -1,0 +1,55 @@
+{
+  "no": 972,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/972.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "f565b88573415f14a90e1f451dd4a82a5901550143237e5ee58643dcf3b9c552",
+  "alt": "藍隊在樹下休息喝水，等橘隊跑到疲累坐下，才一起精神飽滿地衝向旗點，老師在旁鼓勵，對手已無力追趕。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "藍隊先在樹蔭喝水休息、隊長示意等候，橘隊反覆跑到疲累，藍隊才精神充沛衝向旗點、橘隊無力追，養精蓄銳待疲敵的因果清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格同樹與兩色隊服，先休息後衝刺的策略易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "喝水握瓶、攤掌五指與跑步握拳正常，肩臂連續；起跑鞋推地，騰空符合跑姿。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水瓶由手握、旗桿固定石座，運動鞋與草地支撐動態自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "隊服只有平行裝飾線無字數品牌，水瓶旗與鞋素面。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然綠藍水彩與鉛筆彩鉛紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場團體遊戲、教師哨子與適齡兒童運動服符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "藍橘隊圓領、教師白衣藍哨帶，無紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0e5f693272cfe5db9427f5ce517780591293e2fe683cb77375c2fea2adad1112.json",
+  "webp_src": "img/idioms/972-f565b8857341.webp",
+  "webp_sha256": "3c0a97ba08b4cc1654319b0f482ee6db191f545ee556fcf2eeed43a59ced2ff9"
+}

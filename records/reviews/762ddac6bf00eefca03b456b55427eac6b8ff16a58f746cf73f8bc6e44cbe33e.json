@@ -1,0 +1,55 @@
+{
+  "no": 929,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/929.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "0dbd9c17ebbffcf3517548ec04493e3b55bbb162f46a619250fb4d9d1596075c",
+  "alt": "男子為撿地上一枚硬幣而彎身伸手，手中的菜籃跟著翻倒，水果滾出、雞蛋摔破，背書包的男孩驚訝張開雙手。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子只盯一枚硬幣興奮伸手，拿籃手同時翻倒滿籃水果和雞蛋，為微小利益失去更多物資因果清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "硬幣在伸手方向、損失在前景，大小價值對照明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子握籃與伸手五指正常，男孩兩張掌各五指，蹲姿一膝折一腳踏地，肩肘合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "提把受手拉、籃口向下使物品灑落，破蛋液在地面、硬幣落地，物理合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "硬幣無面值數字，店面無標牌，衣鞋無文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕果色水彩與鉛筆彩鉛紙紋可見，色彩柔和。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣街市騎樓、水果攤與便服父子，國小孩童背書包比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "父子便服衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8b47ed6e446dc06f4fbd711a36b2ad45f12a481fd067a5ecbc3cceabd582989b.json",
+  "webp_src": "img/idioms/929-0dbd9c17ebbf.webp",
+  "webp_sha256": "748a92a4cb7564ee768d53c0d511a6be23ab8d7b5be4228ffaa0d940a543ac4b"
+}

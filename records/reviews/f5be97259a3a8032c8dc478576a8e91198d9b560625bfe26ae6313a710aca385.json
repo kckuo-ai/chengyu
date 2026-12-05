@@ -1,0 +1,55 @@
+{
+  "no": 987,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/987.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "161356111fd5f714cc38278eb92cc18968f488a7c0eb014c10a04f81bc0d0b5a",
+  "alt": "女孩原本和同學開心用餐，鏡頭對向她時卻托臉噘嘴、拿紙巾假裝拭淚，旁邊同學驚訝看著，相機拍下她的姿勢。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "回想女孩和同學自在大笑，鏡頭對她時立刻刻意噘嘴、托臉假拭淚，旁人驚訝，裝腔作勢與自然反應對照明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "近景不自然姿勢與相機螢幕、左上真實狀態連結易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩托臉與捏紙巾五指正常，同學持匙、攝影者雙手持機，肩肘連續坐姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "相機螢幕呈同一姿勢、帶子垂下；匙與餐盤碗接桌，紙巾捏在指間接眼角。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "相機按鈕無文字品牌數字，餐具衣物與背景皆無字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和暖棕水彩、鉛筆彩鉛紙紋明顯。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小用餐教室、白藍制服國小學生與不鏽鋼餐盤符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體白藍領口無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/77da4ce11cde3e926f3a4bb401f736da20aa5b6488ad1c6291c50f9989d27673.json",
+  "webp_src": "img/idioms/987-161356111fd5.webp",
+  "webp_sha256": "4af45f25c0fce593561e0957723ce0337753180ef0f29f57c8db8ac972d84508"
+}

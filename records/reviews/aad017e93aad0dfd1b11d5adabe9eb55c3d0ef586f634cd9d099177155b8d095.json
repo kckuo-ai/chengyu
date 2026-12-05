@@ -1,0 +1,55 @@
+{
+  "no": 879,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/879.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "e3e8ef9b6b529756ad86f750a5a767450df396a49f7496f35d9f32481bee2a5a",
+  "alt": "菜圃旁兩名女孩蹲著交談，一人認真把手放胸前，另一手伸向幼苗，對方抱著澆水壺微笑聽她作出保證。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩一手按胸、另一掌指向要照顧的苗，表情認真對同學作保證，對方抱澆壺信任聆聽，誠懇誓言明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩人近距離對坐，貼胸與指苗手勢為焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人蹲姿腳掌落地，貼胸手、張掌五指與抓壺雙手正常，肩肘連續。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "握壺手接觸提把、另手托壺身，鏟子落土上，苗株植入土壤。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣鞋、壺、鏟與菜圃無字母數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然草綠與暖棕水彩、鉛筆和彩鉛紋理可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園種植園，兩女孩穿白藍制服短褲與運動鞋。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩名女孩白色衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/112cf099786b00150a39449ac08818f99b30de7f2297fc930b807e0f3233e72c.json",
+  "webp_src": "img/idioms/879-e3e8ef9b6b52.webp",
+  "webp_sha256": "9737a3d79d0916b152c248a32e00cd927b7a2166a2a323300c335ff1c78e0487"
+}

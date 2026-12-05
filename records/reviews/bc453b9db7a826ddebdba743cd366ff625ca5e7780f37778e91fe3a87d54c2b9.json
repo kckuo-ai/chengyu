@@ -1,0 +1,55 @@
+{
+  "no": 979,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/979.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "165d3aeb4a8abaf110e1f43b61905893302063d7a1ff2d1d5d5582a735686a4b",
+  "alt": "老師晴天先帶孩子準備雨布和繩索，暴雨來時一起拉緊棚布、用重塊固定支柱，保住桌上模型，旁邊攤位卻被雨淋濕。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "老師晴天先教孩子準備雨布繩索並檢查棚架，暴雨時即拿同一物資加固保護模型、旁攤受淋，預先規劃有效解危清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上角事先準備與主景大雨保護的同帳棚前後對照易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師雙手拉繩與扶架、孩子綁繩與握柱手正常，肩肘相連，鞋在地面跪蹲合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩環柱並繫重塊，棚架交叉桿接續、雨布擋水，模型落桌且乾燥，其他攤受雨一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "物資與棚布模型、制服無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "雨線淡藍水彩、棕木鉛筆與彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場園遊會，制服兒童與圍裙教師，暴雨校舍場景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有衣領無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f11ed5511452c3e128664909ad74d4f48352a1fc0c608e3ab42c59efd51ba313.json",
+  "webp_src": "img/idioms/979-165d3aeb4a8a.webp",
+  "webp_sha256": "e117ab6aef14e5e87b7eebbda5822f03e8fae1891c5a568e9bb6ba2ef157a36f"
+}

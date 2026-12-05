@@ -1,0 +1,55 @@
+{
+  "no": 993,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/993.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "1de85f6aca30df84db357c820cc941e98a16fa82f65ebb844e03126c5d1b6670",
+  "alt": "男孩和女孩在水岸欣賞燈會，魚、星星、月亮和蓮花造型花燈亮起，粉黃紫藍光影交錯，映得水面繽紛閃耀。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "水上燈展有蓮花魚星月多種造型與粉黃紫藍多色光影倒映，景色鮮麗複雜光彩奪目清楚，不是單一顏色。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主燈群和水面反光大面積呈現，孩童指點作比例，手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩指燈與垂手、女孩合掌五指正常，肩肘連續，所有可見鞋底落岸邊。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花燈有水上底臺與桿支，魚燈有細支架，吊燈掛樹、水面倒映方向自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "燈面為花紋與幾何格線、沒有字數品牌，衣鞋無標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "夜色較豐富仍為鉛筆細線、柔和透明水彩彩鉛紙紋，非發光3D模型。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣元宵水岸燈會、制服國小學童與便服親子，安全繩欄符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白制服領口無紅領巾圍巾，粉色只是書包。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e97882d6d1d4e4a8859df4998b0f23a3b163425aee6be32f8f90aede8559843b.json",
+  "webp_src": "img/idioms/993-1de85f6aca30.webp",
+  "webp_sha256": "3ec69973480551531057625f90b024779866ea4e4f666a86602631b38897f30d"
+}

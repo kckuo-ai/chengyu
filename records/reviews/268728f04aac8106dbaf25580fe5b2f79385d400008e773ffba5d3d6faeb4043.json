@@ -1,0 +1,55 @@
+{
+  "no": 996,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/996.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "1069e662a097100807e84409eb278ddb0beb992933d3ad5c3d1c97adaa4d3aa6",
+  "alt": "白髮老人替鄰居修傘，又扶起跌倒的男孩，家長和學生向他鞠躬致敬，上方小景還呈現他送餐照顧長者、歸還錢包。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "白髮老人長期修傘、照顧病長者、歸還錢包，又扶跌倒孩子，眾人鞠躬致敬，年高且德行受重視清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "多項善行小景與主景扶童、旁人尊敬形成證據，而非只有年老外貌。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老人扶肩握手與持傘、孩童按地、鞠躬者垂掌五指正常，肩肘連續，蹲坐腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雨傘由雙手遞接、孩子手被握扶起，工作籃與餐盤有支撐，錢包返還有雙方接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "錢包、傘補丁、衣鞋與器具無字數品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠棕水彩與細鉛筆彩鉛紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區榕樹下修傘與現代家庭、制服學生成人長者比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體衣領無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4089987b36d97409a851707b40084b0bff40a139b812bb0566f59ee1d161be64.json",
+  "webp_src": "img/idioms/996-1069e662a097.webp",
+  "webp_sha256": "bcb3db68250b3bb3cb24872d7f8d6bec8b237d2258b5fe912e8e65e1e9279ac0"
+}

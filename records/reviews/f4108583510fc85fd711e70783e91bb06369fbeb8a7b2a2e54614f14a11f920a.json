@@ -1,0 +1,55 @@
+{
+  "no": 899,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/899.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "4d332a68a2616a610fca59c282d1d55a5f220ec2818451407a00667f965effbd",
+  "alt": "街邊麵包店起初只有一盤餐包，父女接著製作更多種類，最後櫃檯擺滿整籃麵包，女孩笑著把商品交給顧客。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一麵包店由少量餐包到增加品種及設備、最後滿籃商品與顧客，生意持續進步擴展而非單次成功。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格同門面與親子，麵包數量及花木變化清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "烤盤隔熱手套合理，攪拌揉麵與交籃手指正常，肩肘連續，腰下在櫃後。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "托盤雙手承重，攪拌球入盆、夾子夾麵包，烤架與籃在檯面、交貨雙方接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "烤箱面板僅小色塊無字數，包裝籃制服皆無品牌文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "麵包暖黃棕水彩與細鉛筆彩鉛、米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣街邊烘焙店、圍裙家長與制服女孩一起工作，場景服裝現代。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "頭巾為米白淡花紋、圍裙棕色，所有頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4da04f21fb66dcc9e1793ddc738b2c1f750caf0004ab9c741b40396c8cb65702.json",
+  "webp_src": "img/idioms/899-4d332a68a261.webp",
+  "webp_sha256": "0ecc309f001526e59969ca6ec24aba233e6b122c8a4a204e1d90d4a263eb0e39"
+}

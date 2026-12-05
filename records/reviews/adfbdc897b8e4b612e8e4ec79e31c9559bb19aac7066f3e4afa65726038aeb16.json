@@ -1,0 +1,55 @@
+{
+  "no": 921,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/921.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "79c20dc24850dbee52177a36cf12badab148f98b5261dbe472d8af0ade194d77",
+  "alt": "男孩坐在沙發上張嘴等媽媽餵水果，爸爸蹲在旁邊替他綁鞋帶，他一手枕在頸後、一手伸出，地上擺滿各種玩具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "已是國小年齡的男孩悠閒坐沙發伸手索取，母親餵水果、父親代綁鞋帶，玩具環繞，父母過度寵愛縱容清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中心孩子與左右代勞父母形成服務環繞關係，手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子伸掌五指、另一手枕頸，父親雙手綁鞋、母親持叉托盤正常，蹲跪腿姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "叉尖接水果、手指抓鞋帶交結、盤由手托、玩具落地；鞋仍穿腳上。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "所有玩具為普通熊恐龍積木與圓形機器人，無可辨既有角色、字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕與柔綠水彩、細鉛筆彩鉛顆粒紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳與國小制服男孩，父母便服年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母親粉圍裙、父親藍衫、男孩白藍領口，無紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f2fbe1a47ecbb1c466b5d229640cab4925669fa29ec501bacde66f54289587dd.json",
+  "webp_src": "img/idioms/921-79c20dc24850.webp",
+  "webp_sha256": "9d8530e9a448ca3d4731ac97531966f5d41c894d8ac092a6dceeaf8e1eab7c31"
+}

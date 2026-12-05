@@ -1,0 +1,55 @@
+{
+  "no": 927,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-1/927.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "97097d55aab9ee9c8d29deabe6deb709ee67ed1992d4d5b894a9b040842e20ea",
+  "alt": "雨天母親把窗戶關緊，冷風仍從窗縫、通風孔和門底吹進屋內，紙張被吹起，男孩裹著毯子指向門邊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "窗戶已關、風仍從窗縫、通風孔與門底各空隙鑽入，孩子裹毯指門，採任何空隙都鑽進去的本義，非僅一處漏風。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三股藍色風線與被吹紙窗簾清楚，手機可辨多入口。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親雙手抓窗把與按框、孩子抓毯指門手指正常，肩臂連續，鞋襪踩地或蜷坐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "風線由各縫進入，紙張飄起與窗簾同向，窗框門鉸與把手連接合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙張空白、家具與衣物無字數品牌，風線不形成字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍風線與棕木水彩、鉛筆彩鉛及米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣雨天都市家庭窗外公寓鐵窗，母子居家衣物與場景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "孩子裹藍灰格毯、母親灰圍裙，皆非紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/eff41a8a241182f3023d9934386913013428488975def390bc3248d1e2cae71e.json",
+  "webp_src": "img/idioms/927-97097d55aab9.webp",
+  "webp_sha256": "7b72094bba69a851e304f6847ca4b90a026db35053d200788f70ee73dcc226d0"
+}

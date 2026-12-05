@@ -1,0 +1,55 @@
+{
+  "no": 989,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-2/989.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "0061ecb06d5d42f6a48e82f05985d4a83047d263b2aa398bca733d1c2be18076",
+  "alt": "四名學生原本合力搭好布袋戲臺，現在卻各自抱著戲偶和布景，生氣地往不同方向離開，拆散的舞臺木架倒在中央。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原四人合力完成布袋戲臺，現各抱自己道具憤怒朝不同方向離開、戲臺拆散倒地，團體分裂瓦解清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左上完整共同舞臺與主景拆臺分走，人物方向分歧明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "四人抱道具、抓框與持布袋戲偶五指正常，肩臂連續，步行雙腿方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "道具受臂彎抓持、木臺板倒地支撐、布簾垂框，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "戲偶為普通傳統角色無可辨商標IP，布景衣鞋無字數品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "紅藍布幕柔和水彩、棕木鉛筆彩鉛米白紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園布袋戲活動、制服學童比例適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "人物衣領與戲偶頸部無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/7a19b68ef172c994e488aa1c99c16eedb8fb380c2a75db9b5ed99c2451acd87b.json",
+  "webp_src": "img/idioms/989-0061ecb06d5d.webp",
+  "webp_sha256": "0c79c69d832a16c373aee46c84fda3b8c7ca6355acdd7381853a35377d7efda3"
+}

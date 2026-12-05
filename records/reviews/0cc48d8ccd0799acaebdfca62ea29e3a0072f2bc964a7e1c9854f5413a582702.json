@@ -1,0 +1,55 @@
+{
+  "no": 892,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/892.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "70688e60a5fa65586c4ed0c4c0ca306807d2aa1c106be2095a85f07db8bde447",
+  "alt": "社區清掃時，男子和男孩朝相反方向拉扯盛著落葉的布，女孩在後面亂掃，婦人揮手喊叫，地上仍散滿葉子。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "臨時清掃的人各行其是：兩人反向拉盛葉布、女孩亂掃、婦人喊叫無人聽，團隊無組織紀律可辨。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "反向拉布佔前景、掃葉及喊叫在後，手機仍見混亂。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拉布者雙手各抓布角，肩臂連續、雙腳反向蹬地，婦人攤掌各五指、女孩雙手握掃把正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "布受兩端拉力中間下垂盛葉，掃把接地掃起葉子，動態與支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "街屋、衣鞋與清掃用具均無字母數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "街樹與葉片淡水彩、鉛筆描邊及彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區磚步道與涼亭、成人居民和白藍制服學生，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "格衫男子、紫外套婦人及制服孩童皆無紅頸巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1b72b6df4c3357c2bd61ba8c084df8954e2aa91ba07803b6d76fd9eafbc9eaf2.json",
+  "webp_src": "img/idioms/892-70688e60a5fa.webp",
+  "webp_sha256": "e98adfa74222a4721d7780d00d02dad971a2b226baa452207c00733a9216a0b7"
+}

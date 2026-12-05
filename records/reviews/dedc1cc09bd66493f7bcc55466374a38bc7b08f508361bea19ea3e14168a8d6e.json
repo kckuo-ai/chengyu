@@ -1,0 +1,55 @@
+{
+  "no": 938,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/938.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "19266421278ea9089737c53c3067132963655d3350c55b2f97489bb2990fb06b",
+  "alt": "男孩笑著接過同學遞來的掃把，放學鈴響後，其他孩子背書包離開，他仍留在教室，低頭把課桌旁的紙屑掃乾淨。",
+  "issues": [
+    "text_brand_watermark: 不通過：右格課桌側邊擋板有近似1L的灰色刻痕，原尺寸可辨字母數字形；左格桌側也有類字刮痕。應畫成乾淨素面。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩主動接下掃把，下課其他人走了仍留下完成清掃，承擔自己責任而不推卸清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右交接與留下掃地兩格，紙屑與掃把貫串。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交掃把雙手抓桿、末格雙手握柄五指正常，肩肘連續，站鞋貼地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "掃帚頭接地推紙屑，課桌椅金屬腳落地，書包靠地支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：右格課桌側邊擋板有近似1L的灰色刻痕，原尺寸可辨字母數字形；左格桌側也有類字刮痕。應畫成乾淨素面。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡棕桌面、草綠黑板有鉛筆水彩彩鉛紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與白制服學生，放學鈴、課桌椅符合現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物白色衣領無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/92566ccfd22332b4f7aa200ee59258c3a70a3cd4b2b458edd3adb0bd7e195b50.json"
+}

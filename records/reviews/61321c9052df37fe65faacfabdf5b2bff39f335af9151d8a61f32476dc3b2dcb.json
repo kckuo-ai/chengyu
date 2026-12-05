@@ -1,0 +1,55 @@
+{
+  "no": 894,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/894.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "38001cb12f517d87b7bbd75b26e3db60660517ba886a46e6a8ab3cca975296b5",
+  "alt": "男孩舉著大小球落地示意圖自信說明，女孩用兩顆球實際驗證，兩球同時落上軟墊，男孩低頭垂手、不再說話。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩先張嘴自信指大小球不同落地時間的圖，女孩以實驗呈同時落地，他隨即垂手閉嘴流汗，主張被反駁後無話可說。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格說理與反證對照，男孩由高昂到低頭的表情為核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩抓紙指圖與末格垂手五指正常，女孩放球雙掌各五指、肩臂連續，坐姿比例自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "兩球落向軟墊有撞擊線，紙圖放桌，實驗器皿在層架有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地球儀和圖解沒有標字，紙上只有球與箭頭，制服無文字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍綠水彩、細鉛筆與色鉛筆紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室白制服學生，水槽與窗外校舍符合場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白衣藍邊領口無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6f17d0ed879ec378bb2b2605c3b9998796fc5b6dbf424b59cbc5926cdafd64a7.json",
+  "webp_src": "img/idioms/894-38001cb12f51.webp",
+  "webp_sha256": "111bf79c169446c4cf229c3950f3674b38fd4605e93e4ea19fea98a2de9110ac"
+}

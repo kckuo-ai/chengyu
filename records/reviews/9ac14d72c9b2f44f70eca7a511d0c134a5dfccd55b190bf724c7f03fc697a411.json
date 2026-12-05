@@ -1,0 +1,55 @@
+{
+  "no": 883,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/883.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "c1ab3ebd475aca8d6a01323530da5d1e92f41903e74306f7a8aeac70017d7cd4",
+  "alt": "媽媽提醒男孩收拾散落的玩具，他一度把車子整齊放進櫃子，後來又攤滿地玩耍，媽媽站在門口失望地抱著手臂。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "母親先提醒滿地玩具，男孩整理入櫃，最後又把玩具攤滿地、母親失望抱臂，明確是整理後重犯原毛病。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "同一櫃子三格前後對照，整齊與凌亂差別大。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "盤腿、跪地與側坐男孩肢體正常，雙手推車五指可辨，母親雙掌與抱臂無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "玩具車輪落地或層板，男孩手壓車頂，櫃籃均有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "玩具、籃、衣服與牆畫均無字數商標，無浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡棕水彩家具與粉色圍裙有鉛筆彩鉛層次及米白紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳，制服國小男孩與穿圍裙母親比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母親粉紅圍裙在軀幹而非頸巾，兩人頸部無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/bd5f68b6b1129b008bc4d9ca327ae8cc54efea082b144fe89bc1e07cab254681.json",
+  "webp_src": "img/idioms/883-c1ab3ebd475a.webp",
+  "webp_sha256": "76402147a65aa1ca7db9b54f4183a71e0d10a06076a4c9ffdd15f60fd21e2770"
+}

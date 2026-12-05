@@ -1,0 +1,55 @@
+{
+  "no": 976,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-48-final-group-09-redraw-30/extracted-1/976.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-48-final-group-09-redraw-30",
+  "original_sha256": "e7def933ccbc1a4cc7f83f77ff65492407f780361249a36b8ee4bfe30a157f87",
+  "alt": "洗手臺下的水管原本不斷滴水，母親蹲下旋緊接頭後，水滴立刻停止，男孩指著修好的地方驚喜微笑，盆裡還留著積水。",
+  "issues": [
+    "text_brand_watermark: 不通過：兩格鏡面下角有細小可辨類字印記，左近似YUAR、右近似排列文字，另角也有小字形污記，屬禁止文字類字/水印；須全部清除。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格母親旋緊漏水接頭，右格水滴立刻停止、男孩指著乾處驚喜，處理後迅速見效清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "相同水盆與管件前後對照，滴水有無明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親雙手旋管、男孩轉水龍頭與指接頭五指正常，肩臂連續，蹲站腳踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水槽與U管牆管連接、接頭由手旋緊，水盆落地；鏡牌文字問題另列。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：兩格鏡面下角有細小可辨類字印記，左近似YUAR、右近似排列文字，另角也有小字形污記，屬禁止文字類字/水印；須全部清除。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔棕磁磚與淡粉圍裙水彩、鉛筆彩鉛米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家庭浴室水槽、母親家務服與白藍制服男孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人領口與圍裙均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/75c349453a5a359b22e7a5b26a20fbc33e2a4aee2ddd7ca75c90cd5fbe050576.json"
+}

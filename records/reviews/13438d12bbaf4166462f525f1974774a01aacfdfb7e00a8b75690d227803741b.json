@@ -1,0 +1,55 @@
+{
+  "no": 867,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/867.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "8ee42b950368914ea4068c3f430206140e4840e1b4a9f2cd56e04fc776d348b8",
+  "alt": "女孩在教室製作小車，從早晨的木板輪子，到裝上馬達，再到傍晚完成能繞過積木的太陽能小車。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "晨間小車底板、中午加馬達、傍晚升級太陽能避障車，同一天技術連續快速創新，非只是時光消逝。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格由簡到複雜，天色與車體變化易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩按板、握起子、握拳兩手正常五指，肩肘連續，腰下在畫外。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "車輪軸與底盤連接，起子接觸馬達安裝螺絲，面板有柱撐，車輪在桌面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "電路板是小元件幾何塊，無可辨文字數字，書盒與制服無標字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "車木紋、柔藍制服與窗景有鉛筆線水彩彩鉛紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技教室白藍制服女孩，窗外校舍自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格白制服藍衣領，無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/66d7db8f51be6643828406f58d7692512cad5c695d496f56fd44acb9ad1fcdd7.json",
+  "webp_src": "img/idioms/867-8ee42b950368.webp",
+  "webp_sha256": "71bfea5cde91cb7728d238c4f4c52217dca7c8ac332a3cc98f233d17f2c5ad2f"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 943,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/943.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "378ca945bb4d4cb3899344795a308cc73d1cbdfd7ffded12222c280fa81dc2a5",
+  "alt": "三名同學原本平均分到相同積木，男孩卻哭喊著推倒桌上的作品，兩旁同學驚訝退開，緊抱各自手裡的積木。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "泡泡先示三人積木平均分配，主景男孩仍大哭推倒作品、同伴退避，公平條件下無理吵鬧的因果明確。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方公平前提與中心哭鬧動作突出，手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩掌五指、肩臂連續，兩同伴抱積木手正常，站姿鞋貼地無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "積木隨推掌傾倒、正在落下有動勢，其他積木在桌或臂彎受支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "積木無凸字標誌、制服與家具無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和彩鉛積木與水彩紙紋、鉛筆輪廓符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小遊戲教室、白藍制服適齡孩童與校舍。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人衣領無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4b4e891ce8743464effd94cb9d921ab64118da9414e2b99764e93e3c48be418d.json",
+  "webp_src": "img/idioms/943-378ca945bb4d.webp",
+  "webp_sha256": "9ea1e5a2b67d066d0735548c8f645a73dbec9f4de374f6a4544bd4e82b3654d9"
+}

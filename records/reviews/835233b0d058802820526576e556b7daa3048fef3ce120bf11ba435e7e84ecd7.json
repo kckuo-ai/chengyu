@@ -1,0 +1,55 @@
+{
+  "no": 885,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/885.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "1a61f3f9fce0f12b850310fcff154e2bf3926371595f16df166eef0e02c87523",
+  "alt": "白髮爺爺把拐杖和外套留在公園長椅旁，笑著跨步揮動球拍，男孩在對面彎膝準備接住飛來的羽球。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "白髮皺紋老人把拐杖留在椅旁，精神奕奕跨步打羽球、與孩子同樂，年老仍充滿活力。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "老人揮拍與孩子接球形成主動對照，背景拐杖輔助。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老人握拍手指正常、另一掌五指，前腳實踏地後腳抬跟，男孩雙臂接肩屈膝準備。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球拍網面與長柄連貫，手抓握柄，羽球在飛行路徑，拐杖斜靠椅有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球拍、鞋、長椅及衣服均無字數品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和草綠水彩、暖棕筆線與彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區公園涼亭與校舍，祖孫穿運動服，老人與國小身形可分。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白藍運動服衣領皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2465d05463857154d3abab175e830d31ad2cb86b04b17359c4f00c759d6ca7d6.json",
+  "webp_src": "img/idioms/885-1a61f3f9fce0.webp",
+  "webp_sha256": "81e49e7252be69cb6b9d0f6c4f57a85bb614d1722f826c272d1435249f9651b3"
+}

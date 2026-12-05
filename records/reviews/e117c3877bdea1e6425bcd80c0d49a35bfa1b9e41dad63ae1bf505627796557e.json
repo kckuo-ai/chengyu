@@ -1,0 +1,55 @@
+{
+  "no": 896,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-2/896.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "2f387890d0acd782e8c96170641cb7c9668d967a1c6b6f19e12860a4e02e7132",
+  "alt": "兩名學生捧著簡易機器車向同學請教，擁有精巧機械臂車的男孩抬起下巴、抱著一隻手臂，另一手攤掌拒絕。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩有較精巧機械臂車，卻抬下巴攤掌拒絕同學求教；同學拿簡易車虛心請益，依仗才能傲慢待人的關係清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央傲慢男孩與右側大車、左側求教二人形成對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指、抱臂正常，兩同學托車與詢問掌指數正常，肩臂相連且腳踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "三車輪軸與夾爪連接，托車手在底部，大車穩落桌面，機械臂有關節支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "電路只有零件色塊，展板空白、制服與鞋無字數品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "棕木水彩與淡藍制服鉛筆線、彩鉛顆粒紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技展教室、同齡白藍制服學童，服裝場景符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人白色衣領無紅頸巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0d6e1459dc7b939cacd1ca36c9f1ac3ed4e8d1ab02be49df80ab4335358d33f4.json",
+  "webp_src": "img/idioms/896-2f387890d0ac.webp",
+  "webp_sha256": "21b42eeea44db75b081823628483dfe8bf6bf56c005e5f98804fe6a3299c940e"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 869,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/869.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "486eed4c1a3f3664598bce2b69ba0f61b20fc9ed31bc5295accc388146772b17",
+  "alt": "同一個陽台上，父母陪男孩種下幼苗，接著送他背書包上學，最後孩子長高、盆栽成樹，天空也從晨光變夕陽。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一陽台三格太陽東升到西落，孩子與盆栽迅速由幼小到長成，壓縮多年歲月的流逝。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "同盆栽與家人固定位置，日光與身高變化可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父母扶膝摸頭、孩子抱書包皆手指正常，肩臂相連；站鞋貼地，蹲姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹幹植於同一盆土，澆水壺放地面，書包背帶與手接觸自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "台北地標為無字輪廓，衣鞋與盆器均無字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡水彩天色與暖棕筆線、彩鉛紙面顆粒清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣都市陽台可見台北高樓與山，家人年齡比例隨格改變。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有家人便服頸部均無紅色領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/de172c548a040ac05ec21ac6fdf2c362d7fe4a038639ce535b3d447b0983bb73.json",
+  "webp_src": "img/idioms/869-486eed4c1a3f.webp",
+  "webp_sha256": "cc501c6b4c3c607252c510b886be5667fe8915c1b93c17125fa5fe4371cc0f6f"
+}

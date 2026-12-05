@@ -1,0 +1,55 @@
+{
+  "no": 941,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-47-final-group-08-redraw-30/extracted-2/941.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-47-final-group-08-redraw-30",
+  "original_sha256": "d6a190dca2143a42c057263162fcfed4c95e20947f7e3e3052997f6603299dc1",
+  "alt": "男孩用水流推動葉輪，女孩用手搖動轉輪，兩套裝置各自帶動發電機，桌上的兩顆燈泡都亮起，兩人互相豎起拇指。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "一人用水流轉輪、一人手搖輪，各驅動發電機讓燈泡同亮，不同作法收到相同功效清楚。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右對稱機組與中間兩顆亮燈，方法差異焦點集中。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩豎拇指與按桌、女孩握搖柄豎拇指五指合理，肩臂連續，坐姿雙腳落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水落葉輪入槽，皮帶連輪軸與發電機，導線到燈座，女孩握柄轉輪；裝置有底座落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "發電機與衣鞋均無字數標籤品牌，背景盒素色，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍水槽與暖木水彩、鉛筆描線彩鉛紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室、水槽小模型與白藍運動制服兒童，比例符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人白藍衣領無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8d01c4d55b535665c27b99df47e938468b33b782f972952d285de662728a9d21.json",
+  "webp_src": "img/idioms/941-d6a190dca214.webp",
+  "webp_sha256": "c481b3662bf7131c7a4c3e42960e14076dec66d6722e49798b77ff05127e9395"
+}

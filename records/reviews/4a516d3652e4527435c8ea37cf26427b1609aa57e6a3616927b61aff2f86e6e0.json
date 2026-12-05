@@ -1,0 +1,55 @@
+{
+  "no": 865,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-46-final-group-07-redraw-30/extracted-1/865.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-46-final-group-07-redraw-30",
+  "original_sha256": "924ff18803c1eb6ee271994857f57d963d4e702c7192bed145e21bd20ae03346",
+  "alt": "男孩在沙發上張開雙臂，想像和媽媽在樹下野餐吃水果，媽媽恰好提著蓋有格紋布的野餐籃走進家門。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩想像與媽媽野餐吃西瓜，媽媽正提同款籃子到家，男孩張臂歡呼，來意恰合心意。 已實際比較243張既有插圖及本批90張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "想像泡泡與母親籃子形成對照，兩大人物清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩掌各五指、肩臂連續；媽媽握籃自然，鞋底踏地，泡泡中盤腿比例正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雙手接觸提把，籃布受籃緣支撐，沙發與桌櫃落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只有野餐畫面，籃、衣服、家具均無字數與商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕鉛筆、淡水彩與彩鉛顆粒及米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳，國小制服男孩與便服母親比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白制服藍邊與米色衣紫圍裙，所有頸部無紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 243,
+    "comparison_record": "batches-46-47-48/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/681b4a1d7f6158542cbb3e79f8866cda0f49ca28bb023f0d55aa0f309811bd38.json",
+  "webp_src": "img/idioms/865-924ff18803c1.webp",
+  "webp_sha256": "2572ae708b4179e9e0d873da9401e3c0064f7836302d6086df2a72f46e0ea5d4"
+}
