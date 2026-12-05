@@ -1,0 +1,54 @@
+{
+  "no": 718,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/718.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "8abeb9e17830a2d7aa93ff17a156d6f48788d7bc045c817470e7075c83c8dbfd",
+  "alt": "老師帶學生低頭看三幅歷史圖畫，男子保護文件，面對槍口仍交給警員，最後以黑框照片與白花紀念他的犧牲。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三幅歷史教學圖連續呈現保護證據、遭槍威脅仍交出資料給警員、最後同一人黑框遺照及民眾致哀，明示為公義付出生命，非僅勇敢檢舉或貪生退讓。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "牆上三框按左中右順序，藍繩文件貫串前後，中央槍口與末格遺照清楚；前景師生低頭呼應。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "左圖威脅者攤掌五指，傳遞文件者與警員手臂接肩、手掌托住文件；前景人物背身低頭，肩背自然，畫框外腰下未呈現，不見額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "牛皮文件與藍繩在前兩框及末框警員臂彎一致；雙方手確實接觸包裹，遺照與花束受平台支撐，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "逐框查看文件封皮、書脊、制服及牆面均無字母數字；無品牌水印。槍械是無血腥的歷史威脅敘事，無傷口與死亡現場。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖棕鉛筆與水彩描出木框、人物衣褶，紙紋與色鉛筆顆粒遍及牆面，色調柔和。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "前景現代台灣校園制服學生與教師看歷史展板；框內舊式服裝服務於為義犧牲的教學敘事，兒童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "前景師生白制服與米色上衣，歷史人物棕外套、深藍制服，均無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/5e4b5bb740dfd818bad4636a3ecfc67974615af7e4690403b942dba086610605.json",
+  "webp_src": "img/idioms/718-8abeb9e17830.webp",
+  "webp_sha256": "0659a30dfcb4a28acfdfc149e19052176325552ae790bbba1e631ab2c0d060bb"
+}

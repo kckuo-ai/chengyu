@@ -1,0 +1,54 @@
+{
+  "no": 796,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/796.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "c67867d113de590d5cff046a4be59bcb85ae363497da08bfa3a4618ad01de1e9",
+  "alt": "木作老師按照三步圖組裝書架，一手按住橫板，一手從側面旋緊螺絲，學生在旁遞板，桌上零件整齊分類放置。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師依無字三步示意圖組架，零件依規格整齊分類、按先底後頂的流程施工，表現依規矩有條理，非任意拼裝。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央橫向旋緊螺絲的手勢最大，背景三步圖與右側成品輔助，縮小仍辨規律步驟。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師握螺絲起子與按住板端手皆五指，肩肘連貫；左男孩雙手支板、右女孩托腮，手掌正常；下半身被工作桌遮擋，無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "起子水平穿向左側板外面的螺絲，螺絲軸線對齊頂部橫板端面；另一手按住接合處，已修復前次對空板中心鎖螺絲；板件、成品與工具有桌面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "三步圖僅木板結構與方向箭頭，工具、圍裙及螺絲盒均無字母數字品牌水印，圖釘與孔洞不是類字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖木色與淡藍制服保留鉛筆輪廓、柔和水彩和彩鉛紋理，背景米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木作教室，老師工作圍裙、孩子白色藍邊短袖制服，窗外校舍球架與年齡比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師及四名學童領口均無紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/e77445785268b6a1189c7f30630b14cfeb87ae84cea46706f2f28b288801c0f9.json",
+  "webp_src": "img/idioms/796-c67867d113de.webp",
+  "webp_sha256": "6afde7949ffd67205a9d21798c8ecaa6912f0346bd9a9e3d73f1ffbb55a0d9c1"
+}

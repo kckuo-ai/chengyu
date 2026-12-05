@@ -1,0 +1,54 @@
+{
+  "no": 801,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/801.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "6a92ace6c7535b9c2fb43bef103fce9ff4665341cc9833a4ff86fcc8d3993de3",
+  "alt": "男孩起初疑惑地看著落球，接著更換材質和高度反覆試驗，結果都落到軟墊上，女孩又放開方塊檢驗相同現象。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "首格男孩疑惑看物體落下，接著換木、石與塑膠球且改變高度反覆挑戰，結果全向下落到軟墊；照片匯整相同結果，再試方塊仍下落，呈理論經挑戰仍成立，不只單次地科課。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "先疑問、中排三次試驗、末排結果與再試，藍墊貫串；手機看得見反覆落下的方向。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師跪姿手按木板，男孩蹲姿雙鞋落地、放球手五指自然展開；末格托腮雙手與女孩放方塊手正常，肩臂接續無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球與方塊離開手往下墊子方向落，動態線在上方；不同高度架子有斜撐及底座，照片固定於板，支架落地；無逆重力漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片與示意圖沒有文字公式或數字，制服與地面球架無字品牌水印；動態線為平行線無字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "樹葉、校舍以柔和水彩，人物衣物與木架有鉛筆線、彩鉛顆粒，紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園操場旁教師帶國小制服學童進行安全落物實驗，鞋襪、短褲及裙子適齡。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師淡紫外套與白制服孩童皆無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/ecb86a3f7b0b92af9dc843acb97ee382978f080ad15404c00795a4fd855fa38c.json",
+  "webp_src": "img/idioms/801-6a92ace6c753.webp",
+  "webp_sha256": "8a91838015a8ee72bd689d26f36f3c10329ff9fff943bf76ac279a4410fb4097"
+}

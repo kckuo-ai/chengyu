@@ -1,0 +1,54 @@
+{
+  "no": 758,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/758.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "41a4c4b5a3dc61e886894bf58354f35297fd8653a9f8cf7560329edee1fb124b",
+  "alt": "木作教室裡，老師彎身仔細欣賞女孩完成的架高種植箱，旁邊男孩拍手，桌面放著設計草圖、刨刀和無字木料。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師特地彎身近看女孩製作的架高種植箱，女孩站在旁而同學鼓掌，對她作品格外重視的態度明確；不是一視同仁地逐桌巡看。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大種植箱居中、教師俯身視線與女孩相對，背景工具弱化，手機仍能辨老師特別關注。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師兩掌各五指自然按膝，女孩雙臂從袖口垂下、五指自然彎曲，男孩拍掌手指完整；教師鞋底貼地，未見增減肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱體四腿站在桌面，榫接、厚木邊與泥土植物一致；刨刀平放桌面，木料堆疊有接觸支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "前景筆筒只有無字鉛筆與刷子，已移除有類字的黃尺；設計圖僅結構線、無標註，牆上工具與衣服無字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木紋以暖棕鉛筆和彩鉛描繪，窗外葉色柔和，紙紋遍布米白留白，無扁平鮮亮色塊。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園木作教室與窗外操場，白色藍邊制服女孩男孩呈國小比例，教師穿工作圍裙。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人領口與圍裙帶均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/94ed4cb1a8ba6ef53e1b0f42f1483823a1e7091f5867c2d1a5ac3d0351f769a9.json",
+  "webp_src": "img/idioms/758-41a4c4b5a3dc.webp",
+  "webp_sha256": "50e6d69ac2d09f5d9f4f26346d6bcc40377e6d484acd02ede172e3ae489763b0"
+}

@@ -1,0 +1,54 @@
+{
+  "no": 724,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/724.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "3bde6f3cd002083091fc2617bc9892ad4e9f5596f17818aeb0e3b1c7610ffc70",
+  "alt": "教室裡男孩拿著模型飛機向同學發表，先皺眉張嘴，再閉眼流汗，老師在旁陪伴，最後他微笑繼續介紹模型。",
+  "issues": [
+    "三格只有男孩先張嘴皺眉、再閉眼流汗、最後微笑說話；中格閉口不見反覆卡在同一發音的連續動作，仍可理解成怯場後恢復自信，無文字時不能確定是口吃結巴。拿不準依規退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "三格只有男孩先張嘴皺眉、再閉眼流汗、最後微笑說話；中格閉口不見反覆卡在同一發音的連續動作，仍可理解成怯場後恢復自信，無文字時不能確定是口吃結巴。拿不準依規退回。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "每格男孩與模型機均居中，旁人注視方向一致；三格縮小後情緒順序仍清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "上中格攤掌五指，持機手握在機身底，末格五指貼胸；肩肘連續，師生坐姿自然，未見額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型機起落架與螺旋槳結構連貫，持機手掌接觸底部；桌椅落地部分受畫面遮擋，桌上前臂有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全尺寸查看嘴周與汗滴，無前版數字形吐氣；機身僅色帶、書脊空白，無文字數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和草綠黑板、暖棕髮與桌椅，鉛筆線、彩鉛顆粒及米白紙面清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室白制服兒童圍桌發表模型，米色外套教師蹲身陪伴，兒童與成人比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格全部學生白衣領，教師白襯衣米色外套，無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/ed38aed63b814cde3bbada1078dc2c0e234eae51f3a842c7ef6941a7d580efd3.json"
+}

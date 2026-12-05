@@ -1,0 +1,54 @@
+{
+  "no": 722,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/722.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "f313b4891b091aef31d291082e2f8a819f3f879c680a0fbce1b185744f83607f",
+  "alt": "校園裡兩隊學生各有老師陪同，男女代表隔著桌子同時鞠躬，左右座椅、紙杯和白紙排列一致，彼此微笑致意。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩隊同人數各有老師陪同、左右桌椅紙杯完全對等，代表同時同幅度鞠躬，呈平等禮節相待，無一方俯首聽命。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央對稱桌面留空，左右鞠躬代表輪廓明確，手機尺寸能看出互敬而非單方面受禮。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩代表垂掌五指清楚，旁站者可見手指正常，手臂均從短袖肩部連續；站立者雙腳鞋底貼地，鞠躬從髖部前傾。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "六張椅子與兩張課桌金屬腳落地，杯紙平放在桌面；桌腳、椅背與地面透視一致，無穿插漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "原尺寸逐查八人衣襟與雙臂，白制服無前次藍色類字印記；紙張空白、杯無字、鞋面無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "校舍與樹葉以柔和水彩鋪色，制服及地面保留鉛筆線、彩鉛顆粒與米白紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園操場旁、國小學生白上衣藍短褲或裙配白運動鞋，成人身高與兒童比例區別自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "八人領口均為白衣領，無紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/dfd7259661f5803a57fffbbd57df02291c3e3d8bc627335cc4bef5d772265569.json",
+  "webp_src": "img/idioms/722-f313b4891b09.webp",
+  "webp_sha256": "636cc7ab7e79a269de71ef71aeb6aa8bc5e5d5b9784eed8738ff67ec1cea0432"
+}

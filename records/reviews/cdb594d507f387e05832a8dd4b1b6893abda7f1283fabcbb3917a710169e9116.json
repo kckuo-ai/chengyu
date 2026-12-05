@@ -1,0 +1,54 @@
+{
+  "no": 810,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/810.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "8a3c9c56e5b779978f2a8ce5120035b6f4b193545d3bf75a40704b10bb12d31a",
+  "alt": "男孩指時鐘催促實驗，老師仍要求戴好護目鏡並束髮，下一格他想拿下眼鏡，老師舉掌制止，繼續指向安全圖。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格男孩指時鐘催促，老師仍指護目鏡與束髮圖要求準備；下格男孩想取鏡，老師舉掌阻止並繼續指同一規範，自己也全程配戴，顯示不可隨時間壓力或方便變更的信條。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格固定實驗桌與安全圖，催促、準備、試圖取鏡與阻止動作清楚；手機仍識護目鏡和拒絕掌。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師指圖手與下格制止掌各五指，男孩抬手靠近眼鏡有肩肘連接，女孩上格雙手束髮下格雙手按桌；遮擋外無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "護目鏡帶繞頭、女孩髮束與髮圈接觸，金屬盤蓋與把手有厚度落在桌面，試管有木架支撐，無漂浮器材。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "時鐘無數字與刻字，只用兩根指針；安全圖只有眼鏡、束髮圖，器皿無刻度類字，服裝與牆面無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "自然草綠黑板與暖棕衣物用柔和水彩，鉛筆線和彩鉛層次、米白紙紋可辨，無3D或亮色平塗。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室水槽與窗外校舍、白制服男女學童，教師亦戴護目鏡，以安全收納托盤呈現現代課堂。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師米色外套及學童白衣領均無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/31c769ae7b298b041118f61f8c0e85defb85249854188b2e07412ec2fc53ba0f.json",
+  "webp_src": "img/idioms/810-8a3c9c56e5b7.webp",
+  "webp_sha256": "55623ceb7ad68c9f7e28424d11be21c97bf0537c41d8422b8a82663252244187"
+}

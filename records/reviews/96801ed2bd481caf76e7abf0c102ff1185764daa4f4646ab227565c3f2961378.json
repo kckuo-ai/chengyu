@@ -1,0 +1,54 @@
+{
+  "no": 767,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-45-redraw-9/extracted/767.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-05",
+  "review_batch": "batch-45-redraw-9",
+  "original_sha256": "9e35e91796c6fd8ec2ae6d827cab1f0ebb06ac774d57cce09966cca92b7de9e2",
+  "alt": "歷史展板呈現軍官焚村、被捕與死亡照片，另一格家人抱照哭泣，參觀的親子露出憤怒表情，舉掌拒絕原諒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左框軍官命令焚毀村莊、平民哭逃，中框同一軍官被捕後以黑帶遺照表示已死，右框跨代家人仍失去親人悲泣，前景掌心拒絕原諒；死後傷害仍無法彌補的因果較單純罪大惡極明確。 已實際比較26張既有圖與本批9張，未見核心構圖近乎相同可互換。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左災難、中死亡、右跨代悲傷三框連續；前景拒絕手勢對應加害者，手機縮圖仍可識讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "左框逃跑男孩攤掌五指、軍官單指指令；中框雙手銬住有肩臂，右框父親握照母親掩面，前景兩拒絕掌均五指；身體比例與姿勢正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "中框手銬連接腕部，照片與白花放桌上；右框相片受手指承握，廢墟斷牆有地面支撐，無浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展板、制服、帽章、照片、背包無可讀字母數字品牌；火災無傷口屍體，死以遺照表示，非血腥畫面，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "橄欖綠軍服與暖棕展板用低飽和水彩，細鉛筆輪廓和彩鉛顆粒、米白紙紋明顯。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣家庭與白制服國小兒童在歷史展場；框內舊時村莊與軍服為史事圖像，成人兒童比例可分。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有展場人物與歷史框內人物頸部均無紅領巾紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both 1536x512 strips; all 1536x1024 pixels inspected",
+    "composition_comparison": "comparison-candidates.json; viewed existing illustrations and within-batch scenes"
+  },
+  "previous_review_archive_path": "records/reviews/18a6850f0d44591eabab2a70353d7023b2f5376ef1df618735d481dec69cdbb8.json",
+  "webp_src": "img/idioms/767-9e35e91796c6.webp",
+  "webp_sha256": "5afa2b58c2e986f5bf4ecad6f9de9d51d4ecb52e4ce8b07fed22ab2ddc9aa16d"
+}
