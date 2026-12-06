@@ -1,0 +1,55 @@
+{
+  "no": 849,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/849.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "eb5de3a783f501e04de8fdf00c4eb67e7049f85b19586a5d0be991a540873356",
+  "alt": "男孩放學剛推門進屋，家人忽然一起舉手歡迎，母親端出點著蠟燭的蛋糕，他還抱著課本背著書包，驚訝得張大了嘴。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "家人準備派對藏在屋內，孩子剛進門仍抱課本驚訝張口，毫無預備下遭遇驚喜明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "門口驚訝主角與屋內齊舉手家人及蛋糕對照，焦點集中。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "眾人張掌五指、母親雙手托盤、主角抱書兩臂連肩正常，雙鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "蛋糕盤有雙掌支撐、蠟燭插蛋糕，禮盒放桌、門扇鉸鏈合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "蛋糕無祝福字或數字蠟燭、彩旗與禮盒無商標字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家客廳、祖父母父母和制服學童年齡比例分明。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0a52727269777f69847fd3635af87d7e9b08bb5266f2d14cb87ca155e25bd922.json",
+  "webp_src": "img/idioms/849-eb5de3a783f5.webp",
+  "webp_sha256": "4da7bd30ee7e73eb6159794e783e7b982da6c68bde41f3a45ede55c6c2392acb"
+}

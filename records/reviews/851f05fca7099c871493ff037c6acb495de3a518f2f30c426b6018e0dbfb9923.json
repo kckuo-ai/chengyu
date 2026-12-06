@@ -1,0 +1,55 @@
+{
+  "no": 863,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/863.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "ad0e266495f0c17d63412a823b6484c7f03457b0e4d311a80198795656dfba0a",
+  "alt": "戶外下著大雨，男子仍撐傘守著淋濕的折椅，不肯改變安排；同伴站在門口，指向乾燥明亮、座椅已備妥的室內邀他進去。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "大雨仍固守戶外排椅，另一人邀到已備妥室內座椅卻不理，明顯不因情況改變而變通。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "雨中固執者對照乾燥室內與邀請者，適合手機閱讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持傘握把、按椅背及邀請雙掌五指自然，雙腿著地沒有多腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "折椅交叉支架完整，傘面傘骨連柄，雨水積椅面地面、室內乾燥。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "背心口袋和會場無標語編號，傘及椅子無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校舍或社區會場，兩位成人志工比例和服裝自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1d0562027ef220809b06d3f100afd14b49b51c9dcbcacb8a582fd909d7b949f8.json",
+  "webp_src": "img/idioms/863-ad0e266495f0.webp",
+  "webp_sha256": "df6d875631d3514a6a04fbfba41b6ce6f3c8fd70140bc8a85d5d7d4f9b941722"
+}

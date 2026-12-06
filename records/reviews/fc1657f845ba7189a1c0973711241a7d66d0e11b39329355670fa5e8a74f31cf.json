@@ -1,0 +1,55 @@
+{
+  "no": 562,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/562.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "6e20470af309774aa9200652c234440210121e85ed588ba8f96a064a82c31d7b",
+  "alt": "老師帶孩子觀看三幅戰爭圖畫：住家遭轟炸損毀，一家人背著行李逃難，暫住帳篷又遇戰火，只能繼續離開尋找安全處。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "戰機破壞家屋、軍車旁逃難、帳篷再次遭戰火波及，同一家人衣色一致，持續戰爭造成連續災禍明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "展板三幅從左至右敘事，教師指引孩子觀看，軍事與逃難焦點清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師展示掌五指，孩子托腮或背手自然，展圖家人持包手臂無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "展板立柱和橫腳支地，軍車輪、屋架及帳篷結構合理，行李有手持支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "軍機軍車無號碼品牌，展板全為圖畫無文字，沒有血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小和平教育展示，教師與國小生體型自然；戰地只在教學畫板內。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8be55f16583f54e4796792f51b719710815b8ae40f2ace7c5a7c28dbb69db972.json",
+  "webp_src": "img/idioms/562-6e20470af309.webp",
+  "webp_sha256": "5d118546705af4448bf51bb4ef444612c266699a2be72dec44546f32143b64f2"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 834,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/834.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "2149ecd404b88593cbcdb7d4016b07723ad5a3728432cc0a8fa3f02e2494dde1",
+  "alt": "男子先與盤髮女子在家用餐，之後帶行李到另一住處送禮給長髮女子，兩人坐在沙發親暱靠肩，桌上放著禮盒和花。",
+  "issues": [
+    "meaning: 上格與盤髮女子用餐、下格向長髮女子送禮並親暱，僅髮型服裝不同，沒有明確證據是妻子與另一位伴侶；也可能同一女子或正常交往返家，無法確定外遇義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "上格與盤髮女子用餐、下格向長髮女子送禮並親暱，僅髮型服裝不同，沒有明確證據是妻子與另一位伴侶；也可能同一女子或正常交往返家，無法確定外遇義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格連續同一男子，送禮與靠肩清楚，但人物關係缺辨識線索。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人持碗筷、交禮、搭肩和挽臂各兩手自然，持箱手有提把，坐姿無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "餐盤桌椅、行李箱輪和扶手、禮盒及沙發接觸合理，花瓶落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "禮盒無品牌、室內無照片文字，服裝及行李無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住宅與公寓、窗外台北景，全部成人比例自然，親暱合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c5b4f29d1d72e98f5fd1ec3c681a6bd6e054fcb6bf6aa97d8a1552f2338e3fd4.json"
+}

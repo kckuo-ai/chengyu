@@ -1,0 +1,55 @@
+{
+  "no": 825,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/825.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "be1db386b5c2e8c842f2f50cc065a67d58cc7e394389ddf450b6b660bc6a1abb",
+  "alt": "男孩把書放在櫃台上，低著頭、彎腰輕聲向老師說話，一手按在胸前，老師溫和聆聽，後方兩名同學安靜坐著看書。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩低頭彎腰、手按胸小心開口向教師說話，表情恭順且無高聲張揚，符合說話恭順小心義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "男孩與教師在櫃台兩側，低頭身段和小心口型為焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩按胸及放書手五指，教師雙手交疊有正常腕臂連接，雙腳站穩。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本由櫃台承托，背景同學持書與桌椅接觸合理，盆栽平放。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "封面為風景無文字，書背、制服、鞋面沒有品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小圖書室、制服學童與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4f29b8770876fedff9058b0da76e22ae3ab7e37d7286eb63b74a9c4530ce87f4.json",
+  "webp_src": "img/idioms/825-be1db386b5c2.webp",
+  "webp_sha256": "7f493e07281c5e6eaea3be04552b524696f6523837978f85adce74e1169d0e09"
+}

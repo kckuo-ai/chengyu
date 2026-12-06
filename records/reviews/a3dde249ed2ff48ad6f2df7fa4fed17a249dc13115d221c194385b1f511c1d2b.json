@@ -1,0 +1,55 @@
+{
+  "no": 850,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/850.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "9ba2161fd37efff4ed8850acedf4f2c52e52df6c6003c3dc69258c37a8487d2d",
+  "alt": "女孩在閱讀課上湊近男孩耳邊，用手遮著嘴悄悄說話，男孩側頭微笑聆聽，兩人面前攤著風景圖冊，其他同學安靜讀書。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩靠近男孩耳旁遮口小聲說、男孩側頭聽，背景同學安靜看書，低聲私語義明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩人靠頭耳語佔前景，遮口手勢和耳旁距離清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩遮口手五指、另一手平放桌，男孩置桌雙手自然，未見額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本攤開落桌，紙頁、椅子和背景持書接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書中只有風景圖，封面無字，制服及筆具沒有品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小閱讀教室，學齡制服孩子與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/699f6923c9c62d2531b458d0608837b6f0e70c1fda3d70dce0395016251e97da.json",
+  "webp_src": "img/idioms/850-9ba2161fd37e.webp",
+  "webp_sha256": "938138f3d7b713e850dca42c248a9ecf904870087d43ea5fe9a4355d965302d8"
+}

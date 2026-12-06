@@ -1,0 +1,55 @@
+{
+  "no": 584,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/584.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "f66ac9a7e6003228d18e711f5fbc6fd942161d03d7efc0dea759497e907db746",
+  "alt": "桌上三個水果蛋糕排在一起，中央作品層次整齊漂亮，兩旁卻塌陷歪斜，女孩開心握拳，老師和同學驚喜欣賞她的成果。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "中央蛋糕結構完整層次均勻，兩側都塌陷，師生一致讚賞中央作品，明顯展示沒有其他作品能比。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三個蛋糕並排，中央完整作品與女孩反應為焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指向、合掌、握拳與按桌手臂各兩隻，近景掌指自然，無多手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "蛋糕和水果由盤底托住，兩側塌陷有奶油流至盤內，玻璃碗落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工具、盤子、制服及蛋糕無數字字母品牌，水果為一般形態。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園烘焙教室、成人圍裙師長與國小制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c535d7a8b7367466b635ad630b81c7b1606e2f1b00243896232dbac00c6e7b81.json",
+  "webp_src": "img/idioms/584-f66ac9a7e600.webp",
+  "webp_sha256": "abb7405c10548cca39a528a9715e948f02342ce13d948ad34fc0a0d9f144a89a"
+}

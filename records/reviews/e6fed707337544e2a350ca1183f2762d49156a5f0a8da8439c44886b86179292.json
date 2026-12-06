@@ -1,0 +1,55 @@
+{
+  "no": 616,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/616.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "d0f458a2abcfa538467c07cccbdc993aff26ab7c9f3a989e54fd281ef054a63e",
+  "alt": "父親坐在書桌旁指著植物流程圖耐心說明，男孩卻緊閉雙眼、雙手摀住耳朵不願聽，桌上放著尚未完成的作業和遊戲控制器。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "父親指著作業提出說明，男孩故意閉眼雙手摀耳，拒絕聽意見明確，不是聽力障礙。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "父親解說手勢與孩子摀耳表情為中心，遊戲控制器作背景誘因。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父親攤掌五指、指紙一手，男孩摀耳兩臂連肩、鞋子接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "流程圖放桌、控制器平放，椅子與桌腳支撐自然，檯燈有底座。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "控制器按鍵只有純色無ABXY，紙上只有植物箭頭和空框，無品牌文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣住宅書桌與台北窗景，親子比例、國小制服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/79be656bf96705a016be1064ef135ff48be1621a424b6f752f8961322e1d0763.json",
+  "webp_src": "img/idioms/616-d0f458a2abcf.webp",
+  "webp_sha256": "2946fdc3ce697f5bf067984571823a4dc54980029dbd4fe8c6b29e7ca71d05fe"
+}

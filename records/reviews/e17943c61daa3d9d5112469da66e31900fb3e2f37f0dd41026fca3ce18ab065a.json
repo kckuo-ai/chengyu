@@ -1,0 +1,55 @@
+{
+  "no": 828,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/828.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "1c74333c76b5704d5c6f257144940fb9023e660ea7c81a29c3b9c92aa1905adb",
+  "alt": "寒冷山屋裡，青年替奶奶披上厚外套，桌上送來熱騰騰的便當和湯，奶奶雙手捧碗欣喜微笑，窗外可見結霜的屋簷。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "青年替長者披厚外套，同時送上熱飯與湯，分享衣食以示關懷的動作清楚，並非僅一同用餐。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "披衣青年與捧湯長者為中心，餐盒與冬日窗景說明需求。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩手抓住外套左右領、長者捧碗兩手五指自然，坐站腿腳完整接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "外套實際披上肩，湯碗由雙手托住、便當放隔熱墊，爐火在爐內且煙管向上。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "餐盒水壺和外套無品牌字母文字，裝飾花朵不是圖章。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區冬日老屋與現代羽絨衣餐盒，青年及長者比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6d9ef389bdd67f7d021619ba496264fd48c4baf9721c683ba6c69ec8b0c6749c.json",
+  "webp_src": "img/idioms/828-1c74333c76b5.webp",
+  "webp_sha256": "69a3b72def4b7944290364c5d83f7321ddbbfc41dd1d1acb8d135013e2de2871"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1101,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/1101.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "905fa6a8fd8e7dadc4fd5d529561ed6e5ff737de981fcc16e39259410093a249",
+  "alt": "女孩俯身揮動畫筆，寬幅紙上留下奔放連綿、粗細變化的墨線與飛白，老師和同學在旁欣賞，桌邊放著墨碟、筆架和鎮紙。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "大幅墨線有粗細、飛白、連續奔放走勢，女孩揮毫、師生欣賞，採書法筆勢飄逸義，不只幾個基本筆畫。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "斜近景放大揮筆及墨勢，臉和欣賞者清楚，完整字裁出畫外避免可讀文字。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持筆五指屈握自然、按紙手完整，教師合掌與男孩置桌雙手正常，無額外手臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "毛筆筆鋒接紙沿墨線收尾，長紙有毛氈與桌支撐、鎮紙壓角，墨碟有液面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只露局部連綿墨勢，未構成完整可讀文字或數字字母，畫具無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小書法教室、制服女孩和男孩與成人老師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ff002f2cd20237e0b8df37b7a499e246edb3ba111309bfa658c56c41f77f9ebe.json",
+  "webp_src": "img/idioms/1101-905fa6a8fd8e.webp",
+  "webp_sha256": "8ecfc80c469db23b4b885f2538c3020b5feb32bf49e840a0bfc314f5dd3c0b6b"
+}

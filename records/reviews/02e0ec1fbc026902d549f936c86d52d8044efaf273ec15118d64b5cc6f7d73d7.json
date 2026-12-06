@@ -1,0 +1,55 @@
+{
+  "no": 843,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/843.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "23072eef76a95d6f62c6179cf9b1611d94589748c4d4eb8bbc8a21984f7bb6f0",
+  "alt": "老師頒獎時，男孩舉起製作過程的照片指向同伴，把功勞公開分享，戴眼鏡的同學伸手接過禮盒，其他孩子欣喜鼓掌。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩接受獎賞時主動指製作照片中的同伴，並讓眼鏡同學接禮，公開分享功勞、不獨佔名利，胸懷坦蕩可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "照片證據、指向同伴與獎品交接組成中心，其他人鼓掌肯定。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照片兩手、教師遞盒與同學接盒各兩臂，展示掌五指，背景鼓掌正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片板由手捏邊，禮盒四手托持，模型風車和齒輪有框架軸支撐，工具落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有工作圖、無獎狀文字，禮盒、裁墊及衣服無字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小成果活動、制服孩子及教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b7bf965aac022176de471e185e004c45c250f318abfc0bfc88cfe4e8c5852e36.json",
+  "webp_src": "img/idioms/843-23072eef76a9.webp",
+  "webp_sha256": "0f7ec89f1dac0711fe290d625b4d982dea4f477d97c9645469737fb11acd8540"
+}

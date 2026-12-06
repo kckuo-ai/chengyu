@@ -1,0 +1,55 @@
+{
+  "no": 822,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/822.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "94e956e58ff9f6196b04a8d622e7841d89e70287f16236ce8f531d5e3ef8e365",
+  "alt": "畫家在家中望著作品，想像山景、海岸和花田三幅畫能掛進展廳；後來願望實現，他帶家人欣喜欣賞牆上同樣的作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "畫家先想像三幅作品上牆展出，下一格相同山海花作品實際掛在展廳，願望與結果精確對應。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下兩格想像泡泡對照實際畫牆，三幅圖順序一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握筆托腮、按桌、家人搭肩與合掌自然，末格展示掌五指，肩臂完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫架托住作品、畫框掛牆、畫筆顏料放桌，調色盤物件有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "畫作無題字署名，顏料管和工具無字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭畫室與畫廊、親子學童比例自然，窗外台北地標。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ba016aa4bd4c91f975b4a7d24516784de68bf6d0bc5aaa269f74d3efe758524c.json",
+  "webp_src": "img/idioms/822-94e956e58ff9.webp",
+  "webp_sha256": "d23f50ab7f7ab94b4c59d97288b1b24bffafa5da14e43b5192ae7f8676753e13"
+}

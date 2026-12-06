@@ -1,0 +1,55 @@
+{
+  "no": 629,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/629.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "e4922e8ebc51ed2cd82e7e726ff6934969a0f82b656c50b52f0296563d4d4c8a",
+  "alt": "男孩畫了幾朵簡單小花，卻抬頭得意地想像自己抱著精緻花畫和獎盃接受掌聲，身旁同學仍專心練習，老師在後方微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "實際只有稚拙幾朵花，卻想像自己成為持獎大畫家，旁人認真畫畫，呈現自以為不凡而非真實成就滿足。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主圖簡單作品與上方豪華得獎想像反差，泡泡連主角。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩置桌手五指、指自己一拳手自然；泡泡持獎與抱畫兩手正常，旁人握筆正確。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫紙、顏料盤與水杯放桌，想像畫框由手托，筆尖接紙。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "獎牌空白無字，畫作無簽名、筆具衣服無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術課與制服學童，成人教師比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4c975d9198bf0cdb05186be01c5f7296885278a4d3bed0cf7b864818dcb53182.json",
+  "webp_src": "img/idioms/629-e4922e8ebc51.webp",
+  "webp_sha256": "1d46e84e4a751be6ef699586a9ee4bc679e6d91ac0c11aa1446f0890bb7bd704"
+}

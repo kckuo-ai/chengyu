@@ -1,0 +1,55 @@
+{
+  "no": 646,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/646.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "660c39f315e57affd692439c36d9bd54c5324c83787ff7083bb98fc566659f44",
+  "alt": "男孩先偷看同學製作齒輪模型，夜裡挑選鑰匙，接著把零件放進袋中，白天握著圖卡，悄悄將鑰匙和齒輪藏進抽屜。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先暗中觀察他人作品，再深夜挑鑰匙、收集齒輪，最後藏零件與圖卡，跨時間蓄意算計的過程清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上排預謀小圖以箭頭串起，下排同學工作與主角暗藏對比。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持鑰匙、裝袋及藏齒輪的手各有正常指節和兩臂，桌邊動作自然，未見額外手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "木齒輪裝於框軸，工具手柄包握，抽屜從桌下打開、零件置內支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖卡只有鑰匙齒輪和模型，書面、鑰匙與工具無字樣商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技教室與住家夜間，制服學童比例一致。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6200bb24840d8a1f57e6b5d899ae1c53418e47e47802759a772250c7bcb2123c.json",
+  "webp_src": "img/idioms/646-660c39f315e5.webp",
+  "webp_sha256": "bc02c2c473729d7a42047f37a595f8d8b8792a691f0f9fc48a51b6380d6b4e58"
+}

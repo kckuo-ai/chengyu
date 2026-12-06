@@ -1,0 +1,55 @@
+{
+  "no": 583,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/583.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "81239f2b30b325b7af433c158b4ca25a7503a5addf85d12f03c3cc413285a745",
+  "alt": "花園裡，穿淡綠長裙的女子輕提裙襬、扶著木欄優雅站立，兩名遊客微笑讚賞地望著她，旁邊盛開粉色花朵。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "綠裙成人女子容貌秀麗、姿態優雅，兩位遊客明顯讚賞注視她，重點為美麗女子而非只畫牡丹。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "女子單獨居右前景，左方欣賞者視線導向她，花朵為陪襯。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "提裙、扶欄各一手，腳踝交叉姿態有落腳點，手指與肩臂自然，旁人合掌正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "裙襬由指尖捏持、扶掌接木欄，鞋跟與路面接觸，圍欄支柱完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "裙子、包袋、鞋子和公園無文字品牌，衣著合宜。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣花園活動場地、成人自然服裝與比例，無古裝或兒童成人化。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1c5fbea5f59b959e8931a3f0e7d0c6237dfce097205345523f4ad27cd4137c95.json",
+  "webp_src": "img/idioms/583-81239f2b30b3.webp",
+  "webp_sha256": "4a91b775fa985d1bba985e427b5c7f7e4d44cea9bc696406244565a2eaafc6cc"
+}

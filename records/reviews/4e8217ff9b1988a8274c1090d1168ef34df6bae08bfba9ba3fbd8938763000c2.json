@@ -1,0 +1,55 @@
+{
+  "no": 854,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/854.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "a665cc68cfe881fa71352165f72ca1e68ab41de2b370cf1a9ab292c8a94bfb0d",
+  "alt": "女孩回想自己把陶碗塑好並送進窯裡，眼前成品已燒成堅硬的碗；她拿出高腳杯圖樣想更改，老師指著完成品說明。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先做碗再入窯燒成，之後女孩才提出高腳杯圖，老師指已硬化的碗，結果既成無法再塑形明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方兩個過程泡泡接下方現況，碗與新圖樣差異清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩張掌五指、教師展示掌與按桌手正常，入窯雙手戴隔熱手套。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "陶碗有底置轉台，托板雙手支撐，窯門及層板結構正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖稿只有高腳杯線圖，無題字、爐具編號或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝課、國小制服女孩與成人老師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/60bb51fc34bdc8d7e7f2bf49c7abefa4a448658488d3d3d0388b4d145afc9855.json",
+  "webp_src": "img/idioms/854-a665cc68cfe8.webp",
+  "webp_sha256": "61f9a35bdf89b79a7b4ac67644bef3cbcda20180066affa7c01ee213b038063c"
+}

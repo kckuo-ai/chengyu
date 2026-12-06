@@ -1,0 +1,55 @@
+{
+  "no": 856,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/856.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "894a8a8aa5d708bea548df1e9ad9de62d7ffcf8e77b6fb27d084e7ced625ad54",
+  "alt": "科展桌前，老師彎身仔細察看風車模型，神情嚴肅沒有說笑；男孩認真介紹作品，後方兩位同學卻掩嘴微笑、輕鬆交談。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師仔細檢視作品、神情嚴肅閉口，旁邊兩孩談笑形成對照，嚴肅而不隨便說笑清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "教師前傾審視與旁邊笑臉對照，模型位中央不遮臉。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師按膝兩掌、孩子展示兩掌五指自然，站立腳掌完整接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "風車軸接馬達、電線連兩端電池，三角木架支撐，板面置桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展示圖只有風車馬達電池，沒有數字文字，識別證與錶面無字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科展、制服學童和成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/063e46bf948d8bc5266166f21cbbaca50d7423655c5f4594ddd630a6b50d0a94.json",
+  "webp_src": "img/idioms/856-894a8a8aa5d7.webp",
+  "webp_sha256": "c4bb1994fdc1b98b0cd3e8954abebd1b2c45389f200677c96f6ccabd82ab688d"
+}

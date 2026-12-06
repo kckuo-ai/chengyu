@@ -1,0 +1,55 @@
+{
+  "no": 831,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/831.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "a66fb56e9833b8a5e66769771d8c176b5b0c174a68c256bb8e47497bb99ce002",
+  "alt": "大雨忽然落下，兩名孩子抱著書箱慌張跑來，長者卻從容用夾子固定防水布，把桌上書堆遮好，伸手指引大家移到安全處。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "雨突然落下，孩子驚慌搬書，長者從容用防水布固定書堆並指安全處，成熟沉著與慌亂形成對照。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "鎮定長者置中，左方驚訝孩子與右方已遮好的書堆主次清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者攤掌五指及捏夾手正常，孩子雙手托箱、彎腿奔走自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "夾子壓住布緣在桌邊，書堆被透明布完整遮住，棚架支柱橫桿與桌腳接地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書背空白、箱子無標籤，雨棚和鞋子無品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小戶外書攤、便服長者與制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/020c9a6daf5bf81cd5f612468d909aa718ec7856713cf63d10e58b8cb9ae061a.json",
+  "webp_src": "img/idioms/831-a66fb56e9833.webp",
+  "webp_sha256": "c2bb9feb0624176aedb0e1452a0ee35c8c74e66ea764a1641d01da9e47ff7b58"
+}

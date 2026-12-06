@@ -1,0 +1,55 @@
+{
+  "no": 586,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/586.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "a1ff0c4278d7e65ee1902311119a84f03faa5361f300ee7e6e5713ca5735bfcf",
+  "alt": "女孩一開始便展示讓髒池恢復乾淨的目標，接著介紹撿拾工具與分類方式，最後帶同學到池邊實作，老師幫忙撐開垃圾袋。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩第一格先展示髒池變乾淨的核心目標，第二格才說工具分類方法，第三格實作，開頭先揭主旨的順序清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格從目標到方法再行動，人物與校池一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "展示手五指、持袋與夾子手包握合理，蹲姿腳底著地，教師按袋雙臂自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "夾子夾住垃圾、袋口由雙手撐開，看板畫架落地、回收桶與圖示顏色相符。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只有前後池圖、工具及分類箭頭，無文字、字母或數字，鞋面無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與校園生態池，教師學童服裝體型自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d050ba4067a419d9c9446e4b94404143cbd977a0da43c393b60b6ca81f8da257.json",
+  "webp_src": "img/idioms/586-a1ff0c4278d7.webp",
+  "webp_sha256": "5ad39f1dfb30c8d958aecda1b5919732a1f919531b97dcd44570fb4287b70c8e"
+}

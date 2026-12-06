@@ -1,0 +1,55 @@
+{
+  "no": 520,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/520.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "76a531a36852451144090399d373cd2f2244670ef4a172002a9a5d899f5cd24b",
+  "alt": "畫家站在山水作品旁，兩名收藏者各捧滿盤金幣欣喜求購，孩子和家長圍著精緻畫作驚嘆，明亮窗外可見城市景色。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "畫家作品受兩位買家各捧大盤金幣爭相求購，明確採價值極高作品義，並非只畫字面一字。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大幅細緻山水畫置中，兩側金幣和驚嘆人物導向作品。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持盤各雙手托邊，畫家握筆與圍觀合掌自然，站立和蹲姿無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "山水框由畫架托在桌上、盤下有掌支撐，金幣堆落盤，畫具置桌合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "金幣沒有刻字數字，畫中無題款，服裝與畫具無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代畫廊、窗外台北地標，成人買家與參觀學童比例分明。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9ed5c19442e4b6a76dcf6280ef321281d094ca87228cdadef58f46cd798f5b31.json",
+  "webp_src": "img/idioms/520-76a531a36852.webp",
+  "webp_sha256": "ee1252ddf58ebcc8893c2d91c8cf8b9042386efc81cab0c4763c957372eb3d2a"
+}

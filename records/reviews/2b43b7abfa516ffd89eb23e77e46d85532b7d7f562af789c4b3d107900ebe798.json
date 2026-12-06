@@ -1,0 +1,55 @@
+{
+  "no": 829,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/829.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "e70dd711f8ef90df5f06a3fb26ddcc814d5d6f1fe364c632d564749bf5052130",
+  "alt": "男孩在戰棋桌上用假人和空頭盔吸引紅隊注意，真正的藍隊沿山後小路繞去旗幟旁，他捏著棋子微笑，女孩專注觀看這個計策。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "戰棋用假人與空頭盔欺騙前線紅軍，真正藍軍繞山背後奪旗，展示使用詭計取勝而非正面硬拚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "桌面前方誘餌、後方真兵與兩孩表情清楚，山體提供隱藏空間。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩捏兵棋與握拳兩手自然，女孩雙拳及肩臂正常，坐姿腿腳完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "頭盔有木桿底座、假人有腳座，兵棋沿山路放置，山景板由桌架支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "軍旗純藍、兵棋無號碼文字或既有角色，書背鞋面無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家、台北窗景，制服國小生以一般戰棋玩具示範。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e0400da70a0567e0f0462399648de92c1f9bfe93516fbf895ff30c62035a4973.json",
+  "webp_src": "img/idioms/829-e70dd711f8ef.webp",
+  "webp_sha256": "5bcc6ae32ad9f3dc51dfc86c3f07bb7410eb398db8b4ebeb00592d1de01c61fb"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 610,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/610.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "996655cf653f05d2075fa98908e7b79b3f513892357a36f0d459b3385660cacb",
+  "alt": "一家人原先計畫晴天在戶外演出，卻遇大雨、改進室內又碰上停電，後來天氣再轉晴，孩子拿著舞台圖驚訝思考這些變化。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原定戶外舞台遇暴雨改到室內又停電，之後重回晴日舞台，同一家人計畫反覆突變，並非只畫雲形變化。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方數個事件以箭頭串起，下方持原計畫圖的驚訝人物說明現況。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持圖兩手五指、扶額與托腮手正常，小圖手電筒有握持，人物肢體完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "舞台棚架有支柱、手電光由燈頭射出，燈架三腳與折椅落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖卡無字、燈具及衣架無標誌，舞台彩旗無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園活動籌備、現代家長和制服學童，體型比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8e097f1f3fabd5e6dc74f7f956079abcccedc4349e566e1a41b4e8a6896b378b.json",
+  "webp_src": "img/idioms/610-996655cf653f.webp",
+  "webp_sha256": "11ef1dc3d676eb491386679befbc97ba6fda4fbd4ec2185280506da578d8c8dc"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 846,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/846.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "852b6fbe0c452cd40099fee71a1f091c1fbe0e3ca9a1864eb509f7c1dafa05b8",
+  "alt": "主管果斷指向正在改造的教室，工人拆除舊隔間、搬運大片木板、重新粉刷牆面，旁邊老師和孩子期待更開闊明亮的空間。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管指揮拆舊隔間、多人搬板刷牆，大範圍果斷改造空間，非字面砍斧或小修補。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "指揮者與同時施作的多組工人呈現全面改造，遠端已打通空間。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "戴手套搬板、推車與滾刷手臂數量正常，指揮者指示與持板兩手自然，工人站姿穩固。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "板材雙人抬兩端、推車四輪接地，電鑽尖接牆、油漆滾筒接面，工具支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "安全背心與帽子無文字標誌，板材與筆板空白，無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校舍修繕、成人施工者及安全區參觀國小生比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/77cfa6b351fb8fd427b83d248c0551579b818b24a91375eb5d8f5d0515aaab42.json",
+  "webp_src": "img/idioms/846-852b6fbe0c45.webp",
+  "webp_sha256": "65595fc25758e2e0fb88a799f53d43cff96912a6a0af2cbc082afac1f79e92dd"
+}

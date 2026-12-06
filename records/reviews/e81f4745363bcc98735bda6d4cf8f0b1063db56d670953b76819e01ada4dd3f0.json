@@ -1,0 +1,55 @@
+{
+  "no": 857,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/857.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "6fec2d6506d53660e543066c1b25f8cb65111f97463a31c051fb0985fcc32b64",
+  "alt": "男孩叉腰昂頭，指著女孩的風景畫大聲說話；女孩低頭緊握畫筆、神情受傷，另一名同學伸掌阻止，桌上放著水彩工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩仰頭叉腰指著女孩作品大聲說，女孩低頭難過，另一男孩伸掌制止，說話傲慢無禮清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "傲慢說者與受傷聽者分居兩側，制止手勢居中。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指物手其餘指屈握、叉腰掌五指，制止張掌五指、握筆雙手正常，腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫架三角腳、畫板托邊、筆筒及水杯落桌，紙與畫框透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "畫中風景與試色塊無文字，筆身、衣服鞋子無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術教室，制服男女學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6c38e32d4ae673e312b337559703d5365e5776092c8e4c1c72f98ca04741446d.json",
+  "webp_src": "img/idioms/857-6fec2d6506d5.webp",
+  "webp_sha256": "b9aa1da8d316c2c614a0bac665405ef3d2962f836938d5e54e35d9bc68b56604"
+}

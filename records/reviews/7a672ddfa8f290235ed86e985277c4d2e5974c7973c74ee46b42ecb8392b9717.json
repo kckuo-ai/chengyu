@@ -1,0 +1,55 @@
+{
+  "no": 149,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/149.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "2f4d3cee169dacf0c73ecb0b6612d6b95c8b956e3fe8040f4bea1eb392691ab9",
+  "alt": "女孩笑著招呼男孩坐下，等他彎膝準備落座，卻偷偷把椅子往後拉，老師趕緊伸手阻止，男孩還沒有發現身後的變化。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格女孩笑著邀男孩坐，下格仍笑卻把椅子拉走，教師制止，表面友好而暗中害人清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下同場景與人物，空坐位置及移走椅子差異易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人張掌五指、女孩抓椅背雙手及教師伸手均正常，男孩半蹲與腳底接地合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "椅子由背板被拖走、桌椅支腳與地面接觸，教師扶椅確實。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "黑板空白、桌椅無編號，衣服鞋面無字形商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服學童與成人教師比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1189348b6ef6f368cd0d617f56aa1a77dedefcd3c69d81c88781fdbe3c26fd36.json",
+  "webp_src": "img/idioms/149-2f4d3cee169d.webp",
+  "webp_sha256": "849c7acd6bc247f4a3c80a801e37e243f585c84af52df408d9d7b0f4fd94266a"
+}

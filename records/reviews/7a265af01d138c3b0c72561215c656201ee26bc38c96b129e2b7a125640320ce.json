@@ -1,0 +1,55 @@
+{
+  "no": 853,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/853.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "3e98b2479ad520588e084d361cd402c4b6d16ba2557cb2c34c947c684db46aed",
+  "alt": "主管面前，男子彎腰微笑、攤開雙手熱切說話；主管轉身離開，他立刻抱臂翻眼露出不耐，旁邊女同事吃驚地看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管在場時男子諂笑攤掌，主管離開立刻翻眼抱臂冷漠，同事吃驚，前後態度揭示矯情虛偽。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下同一會議室與角色，主管轉身是表情轉變的清楚界線。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攤掌五指、托腮、合掌及抱臂自然，各兩手與肩肘連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆電落桌、資料夾由主管夾持，椅背、杯與櫃體透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "識別證空白、筆電無標誌，資料封面與衣服沒有字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣台北現代辦公室，成人職員穿襯衫西裝，無學童成人化。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/128a9bbc58500c53f6d43bf57761684542f2c0dfa99340e480a85380d853a79a.json",
+  "webp_src": "img/idioms/853-3e98b2479ad5.webp",
+  "webp_sha256": "2e364a93210b18e299db161b14f14ef1d5324b6cb0d23abea9d15bac8ed850ef"
+}

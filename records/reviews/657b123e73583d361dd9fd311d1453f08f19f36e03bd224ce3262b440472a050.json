@@ -1,0 +1,55 @@
+{
+  "no": 826,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/826.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "3fe066efc8becf309b95f92d0a39bbf7b8d1756802fd2e48bdc29ba72259d984",
+  "alt": "青年離開原來的工作桌，帶著行李搭車到另一座城市，親友望著空位不捨；他在新教室展示機械臂，受到師生歡迎與肯定。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左邊原工作桌空位、親友低落，青年乘車到另一城市後技術受歡迎，同一機械臂證明人才移往別處被用。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "台北到南方城市地圖箭頭、轉車與新舊工作場景串連，重點在人才離開原處。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持箱和背包手自然，右格青年調模型雙手、教師攤掌五指正常，左方搭肩兩手合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型履帶、機械臂軸連接，工具放桌、皮箱由提把握住，車站月台結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "高鐵車無字號、地圖無地名，機器和行李無品牌，窗外地標無字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣台北至高雄地標與高鐵、現代青年人才及國小參觀孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b9e612e74147cbaa44d795c67d9dbd1b3449e48584725196d11a7819d332ed78.json",
+  "webp_src": "img/idioms/826-3fe066efc8be.webp",
+  "webp_sha256": "2db2927bdabdc503a0f7943598eec79b29d47ec5ca2aa598bb5828c4e3ca6c4e"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 859,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/859.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "77cd6213c4de4eff90ae27a82b91a744651da346d9fc0c874a987a51f69feaa3",
+  "alt": "自然課桌上，一隻小瓢蟲停在葉子上，兩名同學微笑安靜觀察，旁邊男孩卻張大嘴、雙手高舉，害怕得向後退了一步。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "一隻安靜瓢蟲引得男孩張掌後退驚叫，另兩孩平靜欣賞，微小事物對過度反應明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "小瓢蟲在中央亮葉上，右方大動作驚臉與左方平靜成對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "驚叫者雙掌五指，後退雙腳仍接地，坐者托腮交疊手臂自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓢蟲落葉、葉放培養皿，皿底貼桌，桌凳與水槽結構正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "培養皿與顯微鏡無標籤，制服鞋子無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室，三位學童制服及體型自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/621dc61e7b0c33c24eb9e9394f6b991a4e78c9eeac3cbef73bb6eb839a3c47d5.json",
+  "webp_src": "img/idioms/859-77cd6213c4de.webp",
+  "webp_sha256": "e13a9f73a5fd42f4892430ae3c66230fe35bc5ad5db56967dbce15d05d2afefb"
+}

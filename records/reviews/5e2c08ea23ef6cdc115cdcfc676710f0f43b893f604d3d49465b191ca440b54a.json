@@ -1,0 +1,55 @@
+{
+  "no": 841,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/841.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "446c17a43ecfd4700c8adbf87ef9309a19808090824b996addd138aa182a681b",
+  "alt": "地墊上散落不同顏色和形狀的積木，兩名孩子跪坐著逐一拾起，中央紙箱只收進少數幾塊，周圍還有許多積木尚未整理。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "不同積木零散分布地墊、尚未整齊收進箱，具體呈現零散樣子，非字面數字。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "散塊分布整個前景，中央空箱與兩人收拾動作清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩孩子各一手拿塊一手拾地，五指包握合理，跪坐雙腿與腳方向正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "每積木落墊或被手拿，紙箱有底開口、墊子拼接線自然，物件支撐完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "積木與紙箱素面、筆身書背無字母數字標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術活動教室，制服小學生體型比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/273dad8a4cf24d763c0a51a2815813112668ee53f8159936086853db8bd9ed0b.json",
+  "webp_src": "img/idioms/841-446c17a43ecf.webp",
+  "webp_sha256": "6ac5da5ee9101e9c4857ce4937fbafeba47cabbb87b2c255a719728b1c1d9fad"
+}

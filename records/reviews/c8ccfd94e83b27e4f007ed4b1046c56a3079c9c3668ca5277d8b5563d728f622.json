@@ -1,0 +1,55 @@
+{
+  "no": 835,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/835.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "a4aaad4e91f038341a101fc5c6f9f4a4204b053e97a1bcc273fbcc62b2b77162",
+  "alt": "志工抱著一大盤樹苗，帶兩名拿鏟子和澆水壺的孩子沿山路前進，眼前大片坡地才種下少數幼樹，仍有許多空洞等著栽植。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人抱大盤幼苗帶孩子走向大片未植山坡，密集待種洞與少數已種幼樹說明重大長期復育任務，非單次輕鬆賞景。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "載苗主角、向遠方延伸的大片待復育坡地形成重擔與長路。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱苗兩掌五指托盤，孩子握鏟與提壺手自然，登坡前後腳重心正確。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "苗盤底有手托、樹苗在培養袋裡，鏟壺及背包帶完整，路面支撐鞋底。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "背心、工具、帽子、苗袋及登山鞋無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區復育場景、成人志工與國小孩子，現代服裝比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b04d896d276bb51c6d52772d1a431953b1e19dbeccbe520d0a018ba37dbce7de.json",
+  "webp_src": "img/idioms/835-a4aaad4e91f0.webp",
+  "webp_sha256": "236756d468af2f7169562d0a9f926ab1db2d2dcd74b2683d12fa23cefcfb15ae"
+}

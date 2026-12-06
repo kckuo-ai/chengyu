@@ -1,0 +1,55 @@
+{
+  "no": 639,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/639.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "b348079a052ce1d1d27350b1b9f7f455aa4df76ef340f7d941dcf555d6b419a7",
+  "alt": "男子因作弊和生氣翻棋盤被大家拒絕同桌下棋，旁人還拿著兩張行為照片向新來的人說明，長者與孩子都不願再相信他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子曾作弊又翻棋盤，大家因此拒絕他並向新訪客展示壞行為照片，名聲惡劣的社會結果清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "背景泡泡交代惡行、主圖多人拒絕與旁人轉述，焦點集中同一男子。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "多位拒絕掌五指，主角垂手與懇求攤掌正常，照片持板兩手有肩臂連接。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "棋盤石子在桌、翻盤小圖棋子飛離符合動作，照片板有手握，石椅落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片與棋盤無文字號碼，衣物包袋鞋面無標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區公園石桌、成人長者與國小生，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/77d874f9bc9494188e420c18b12c0f9445ebab532ab139f1094dc21fd5351276.json",
+  "webp_src": "img/idioms/639-b348079a052c.webp",
+  "webp_sha256": "f3e0414b3bdb68e8924e387a7855d58822b90bc784bea000d17023d930ece2ad"
+}

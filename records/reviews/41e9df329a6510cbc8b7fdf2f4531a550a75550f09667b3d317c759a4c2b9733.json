@@ -1,0 +1,55 @@
+{
+  "no": 634,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/634.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "751913612ccc4f4158873b20b9336287677b60d4e53c31017c0008bda6527962",
+  "alt": "兩名男孩在球場爭得面紅耳赤，後方幾名同學靠近大聲起鬨、舉拳助勢，讓氣氛更緊張，老師趕緊伸掌勸大家停止。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩個男孩爭執，身後孩子靠近喊叫、握拳助勢，使衝突加劇；教師掌止對照，採從旁鼓動義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "爭執兩人居中、助勢者在後、教師在另一側，角色分工清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師雙掌及爭執者攤掌五指，持球手包球自然，後排舉拳和低語各兩臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球由手抱在腰前，球架有底座、人物鞋底接地，沒有懸空手。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球及制服無字號商標，鞋面純色，無暴力傷害。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小體育館、學齡制服人物與成人教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/516f5ca8800873c6059c76c4a794a720bc2827ab94fc9f0686b2cbc61c7f5e17.json",
+  "webp_src": "img/idioms/634-751913612ccc.webp",
+  "webp_sha256": "6d5706b9e22bb988a28f2a23d4f9a6dc6afd1c9ace88fa380ec22ee2597c0c8c"
+}

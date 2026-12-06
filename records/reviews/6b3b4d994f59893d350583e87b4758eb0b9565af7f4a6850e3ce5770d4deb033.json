@@ -1,0 +1,55 @@
+{
+  "no": 636,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/636.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "6f41b1e879df501511f8a27ec2aede0dd1353a656bbcbbc01b2e5778dd3c536c",
+  "alt": "球隊曾輸球低落，如今大家重新研究戰術、綁好鞋帶，替隊長戴上臂章，教練鼓勵加油，孩子們握拳走回球場準備再戰。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左上敗賽低落，主圖重新討論戰術、穿鞋、戴隊長臂章再出場，失敗後整頓再來清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "過去小圖與現在整隊動作並列，出場方向一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "綁鞋兩手接鞋帶、指戰術一手、綁臂章雙手自然，握拳與站走雙腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鞋帶穿鞋眼、臂章在上臂、戰術板靠凳且水瓶在架內，支撐完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "戰術板只有球點和球場線，水瓶鞋子和臂章沒有字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小足球場與體育服，師長學生比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/00acfc6a6bbd3d04cfb24ab1064728157abed1764e143c739a7cc503f69a9b07.json",
+  "webp_src": "img/idioms/636-6f41b1e879df.webp",
+  "webp_sha256": "3ec39560b44ba80e76e01c1deed70f5b10f471c434ce2b6f890e166fe7944060"
+}

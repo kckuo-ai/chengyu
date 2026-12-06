@@ -1,0 +1,55 @@
+{
+  "no": 836,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/836.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "64c611cb4ba97d3adf6c20d9f316e5db17eb5046186c8e98a4fc9e2db1e7af88",
+  "alt": "男孩在比賽中跌倒後一直失去信心，到了落葉的季節仍脫鞋抱膝坐在長椅上，同學伸手邀他跑步，他卻低頭不願回應。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小圖賽跑跌倒受挫，大圖已由綠葉轉成秋葉，仍抱膝拒絕同學邀跑、脫鞋不振，長期受挫低落明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "過去跌倒與現在退出運動對照，同學及背景跑者導向主角拒絕反應。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "跌倒支掌五指、同學攤掌與按膝自然，主角抱膝兩臂，裸腳每腳五趾方向正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "長椅支撐身體、鞋成對放地，田徑跑道與地面透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "體育服無號碼字母，鞋子素面，跑道線無數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場與秋季落葉、學齡體育服人物比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9a6546c98ab11a7d6686755844004aa2f5c7c3f7e8421cab3614cc0624cdba73.json",
+  "webp_src": "img/idioms/836-64c611cb4ba9.webp",
+  "webp_sha256": "882009ae8242df7f18c518539db23d8923ae8cbf3f82592b08d6d9d20f5ab8c1"
+}

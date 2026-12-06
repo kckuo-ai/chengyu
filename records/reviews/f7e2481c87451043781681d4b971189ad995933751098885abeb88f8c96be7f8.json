@@ -1,0 +1,55 @@
+{
+  "no": 598,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/598.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "21f48cdc8fd615beb212219552b29dedd38592b837fbe2ec90acc4eea2ae5acc",
+  "alt": "女孩曾從低矮平衡木跌落擦傷，貼好傷口後仍握拳再走上去，老師伸手守護；另一名孩子抱膝坐在旁邊，暫時不願嘗試。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一女孩摔落擦傷後仍踏回平衡木，旁邊另一孩子抱膝放棄，對照意志不屈服而非遇挫停步。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左小圖跌倒到主圖再踏上，傷口貼布和相同草漬維持身份。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師兩掌五指、女孩握拳雙臂、落地小圖支掌正常，平衡木上雙腳有接觸點。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "平衡木低矮支柱入地，鞋底確實踏木面，教師在旁保護距離自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鞋面素色、貼布空白、衣服草漬不是符號字樣。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場、運動服學生與教師，比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/54091afed2514c5bc7a19c4b9de908846af514f618e53b644d62fb273d347675.json",
+  "webp_src": "img/idioms/598-21f48cdc8fd6.webp",
+  "webp_sha256": "7e001d6f151e331a93af959967e3e51b23cea44e780fbcf62221b6d77121e34d"
+}

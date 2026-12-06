@@ -1,0 +1,55 @@
+{
+  "no": 827,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/827.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "68d78a35911f212a514b77941f8b80a22c10724fa31d215ca4dffe722eda6064",
+  "alt": "管理員笑著把工具間鑰匙交給陌生男子，後來看見空空的架子才抓頭懊惱，男子已背著裝有工具的袋子走遠，孩子仍在外面搬箱。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "管理員主動交鑰匙歡迎陌生人進工具間，之後工具全空、對方帶工具離去，自己引入傷害者的因果直接。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下同門和人物，滿架到空架差異強烈。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交匙捏環、接掌五指、後格抓頭及持環各兩手，孩子雙手托箱與肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "工具原靠牆置架，背袋裝出木柄、管理員手握同一鑰匙，門鉸鏈與架子完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鑰匙、工具箱和紙箱均無文字字母品牌，沒有危險暴力畫面。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園或社區工具間、制服學童及成人管理員比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/7ed058ff780e3e368d796b2e383c17bcdb974746409b97997f4afa5016032883.json",
+  "webp_src": "img/idioms/827-68d78a35911f.webp",
+  "webp_sha256": "b1e3ca67be85830ab22732cef990b7b6dd311e8e27dc53ab7831a010b4917da7"
+}

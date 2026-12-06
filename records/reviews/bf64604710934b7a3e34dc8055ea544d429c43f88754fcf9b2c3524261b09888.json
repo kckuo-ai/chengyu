@@ -1,0 +1,55 @@
+{
+  "no": 595,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/595.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "5e0b388329ad39a0ba19eecd1b44adca6abd5cbb757506dcb1a2798121a54d4e",
+  "alt": "物資原本混雜擋住走道，女孩迅速按顏色分成三車，指揮同學把箱子送往相應攤位，大家順利推車前進，老師開心稱讚。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先呈現物資混亂、多人搬運受阻，女孩立即按三色分車分攤，主圖動線順暢，果斷處理複雜問題明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "混亂小圖、分類決策泡泡與大圖改善結果形成順序。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩指向與攤掌五指，推車雙手包握車柄，師長讚拇指和合掌正常，腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱子堆疊在車平台，車輪接路面，顏色與攤位對應，路中央沒有物件阻塞。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "箱子只有顏色、圖示箭頭沒有字樣，車輛制服無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會，制服學童和圍裙師長比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8c23a8fd263471fb76982a4ab3c599b40e83a2ab912f3d9fd9cc5e83ef1f0443.json",
+  "webp_src": "img/idioms/595-5e0b388329ad.webp",
+  "webp_sha256": "c9b4af3eaaafd6fc535aa57621fb82bde521e9e84cd86c3df762c2e8974e7a88"
+}

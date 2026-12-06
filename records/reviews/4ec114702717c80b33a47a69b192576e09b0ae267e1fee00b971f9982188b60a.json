@@ -1,0 +1,55 @@
+{
+  "no": 860,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/860.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "29c9546abbab372ec3d734d271b1272b1826e91cb983e71b13efd1a50f182ec9",
+  "alt": "男孩和女孩握手約定一起顧點心攤，接著他看見漂亮的玩具禮盒，便高興把女孩的蛋糕交給來客交換，女孩急忙伸手抗議。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先握手約定共同義賣，隨後男孩因玩具私自交出同伴糕點，女孩伸手抗議，利益使他背棄約定可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下同攤位，握手承諾對照獲玩具及女孩驚訝，因果清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握手兩掌交扣、女孩張掌五指、交盤及接盒各一手，人物無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "糕點盤由兩端托住，禮盒雙手交接，桌上盤籃有底支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "糕點攤沒有價牌，玩具盒只見木鴨無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園義賣攤，制服男女孩與便服同齡來客比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5bf81c1c199cfb3a8631e1e3a8355bda1d4a5dc60985e7e6e6a6fb10d784a95f.json",
+  "webp_src": "img/idioms/860-29c9546abbab.webp",
+  "webp_sha256": "daef91644473181b9fba070b6981140a64270b95c0b1597a654631e071402deb"
+}

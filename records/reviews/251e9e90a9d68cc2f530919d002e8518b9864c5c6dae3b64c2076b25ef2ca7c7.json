@@ -1,0 +1,55 @@
+{
+  "no": 648,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/648.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "e445592d3d48905abcd04971ae7fdcc2669515450ae0b04e2ecb64f5cfcf28b4",
+  "alt": "老師用手電筒和小兔模型示範影子變化，孩子原本托腮困惑，看到影子變大變小後開心抬頭，男孩舉手向大家說明發現。",
+  "issues": [
+    "objects_contact_perspective: 第二格兔模型比第一格更靠牆、離光源更遠，影子反而顯著放大，與固定光源下靠近牆影子應縮小的幾何相反；末格位置也不足解釋影子突縮。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前兩格孩子困惑，教師示範影子後男孩展臂解說微笑，突然理解的表情因果可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格同物件與人物，影子大小變化為解說中心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師推底座兩手、末格男孩持燈及攤掌五指正常，女孩托腮合掌自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "第二格兔模型比第一格更靠牆、離光源更遠，影子反而顯著放大，與固定光源下靠近牆影子應縮小的幾何相反；末格位置也不足解釋影子突縮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖中無算式或文字，手電筒、衣服與兔模型無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然課教室、學童和成人教師比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a2e9de47dee93333338fae014cc77f23cc94737b12d3f9b2a94de422f1a0d0b6.json"
+}

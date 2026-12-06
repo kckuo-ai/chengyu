@@ -1,0 +1,55 @@
+{
+  "no": 839,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/839.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "15ef227b1b776ec348c964b6402d2aaa3e4db569d09e1921b6af1a35e1db5c32",
+  "alt": "幾名同學蹲下幫忙拾起從書包掉出的書，把它們整理裝回去，另一名男孩卻靠牆抱臂站著，冷淡斜眼觀看，沒有伸手協助。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同學一起撿散落書本，另一男孩靠牆抱臂斜眼看、不出手，漠不關心義明確。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左前合作幫忙與右後旁觀者分開，視線和表情清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "撿書手、抓包邊及持書雙手五指自然，旁觀抱臂兩手完整，蹲姿腳底方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書包拉鍊開口可放書，書本貼地或由手托，牆面與走廊透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封書背空白，包袋鞋子與制服無品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小走廊、制服學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/207c1b9247b1f89f08d336e0e43208693f87eb6feb03dbda1f95911fab83e9fc.json",
+  "webp_src": "img/idioms/839-15ef227b1b77.webp",
+  "webp_sha256": "facd8377c832e69fecd86530d359586364f1940e71824b2e1b8d669fad3ba924"
+}

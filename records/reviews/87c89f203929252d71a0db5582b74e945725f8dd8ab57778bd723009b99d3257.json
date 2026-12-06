@@ -1,0 +1,55 @@
+{
+  "no": 837,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/837.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "c20c2d9b4d5ceb417c19bbd9c97a901a7106035538f57c9fe13ada09f8b22901",
+  "alt": "車站旁的麵包店裡，在地孩子和爺爺開心吃著點心，兩名帶行李與地圖的旅客也專程來訪，店主張開雙手熱情迎接。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "在地長者學童滿意吃麵包，遠方旅客帶地圖行李來到同店，近者喜悅、遠者慕名到來符合商業義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "近景食客、中央新旅客與店主迎接同時可見，火車站提供遠來線索。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "店主攤掌五指、食客雙手持麵包、旅客持圖及拉箱正常，腿腳接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "麵包置盤架、行李握把接箱、行李輪落地，桌椅和麵包櫥櫃支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "車站與麵包店全無招牌字，列車無號碼商標，地圖無地名。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣地方車站旁麵包店、現代旅客與制服孩子、長者比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/563b846882ac04b8213282d3386db23b1803253b97f821c1795479385c476fa0.json",
+  "webp_src": "img/idioms/837-c20c2d9b4d5c.webp",
+  "webp_sha256": "e7770e3b7e2bd7659da20cefbc78bd30d4caa03421425f00c2a293226db9df19"
+}

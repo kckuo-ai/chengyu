@@ -1,0 +1,55 @@
+{
+  "no": 628,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/628.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "c6e396a9bcb1c176f97240bc7cd7bebc0fa8ad38e7ae84b5f35d77cfa9bc98f6",
+  "alt": "籃球場上，年輕球員漲紅臉握拳向前，身後隊友緊抓他的手臂，老師舉起雙掌勸他冷靜，球暫時留在場邊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "年輕球員滿臉怒紅握拳衝動前傾，隊友拉臂、教師勸止，年輕精力旺盛易衝動可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "紅臉握拳主角置中，左右拉住與制止的反應清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師雙掌五指、隊友兩手握同一手臂，主角兩拳兩腿完整，鞋底支地重心合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拉臂手確實接觸上臂、球落地，籃架和圍籬結構完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球與球衣都無號碼字母，鞋面素白，手錶無可讀刻度。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園籃球場、少年體育服與成人教師，體型能區分。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f1d8a94bea246914759673a492c5995fbebe87c1cf6062218ea04800ba9cfb8f.json",
+  "webp_src": "img/idioms/628-c6e396a9bcb1.webp",
+  "webp_sha256": "ca76ba3c979908f868c320c9807886978650a5d0e4da125dbcdd7aaf8c41359f"
+}

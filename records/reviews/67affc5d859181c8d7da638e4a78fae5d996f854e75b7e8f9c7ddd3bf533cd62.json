@@ -1,0 +1,55 @@
+{
+  "no": 618,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/618.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "b6ce19aa568967a44c763ed94090f747e43b7d32700d43775ca04cfa27fc8cc8",
+  "alt": "親友接連邀奶奶散步、逛夜市和賞花，她都在門口微笑婉拒，留在家中照顧盆栽、讀花卉圖冊或畫畫，過著安靜的日常。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三次不同外出邀約皆在門口婉拒，反覆留家澆花讀書畫畫，顯示長期很少外出而非單次休息。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三排左邀約、中外景、右在家，重複人物形成清楚日常模式。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "揮掌及邀約攤掌五指，持壺、拿書和握筆兩手自然，遠景腳步正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "澆水壺嘴朝盆，讀書由兩手托住，筆尖接紙，書桌椅與門框透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花卉書只有圖像、衣服花紋無文字，杯子鞋面無標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家、門口脫鞋、公園夜市花展外景，長者及訪客比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/32de4814eb69ae6e601054ba113d1e545ed771ad69d830f26872f700cceed70e.json",
+  "webp_src": "img/idioms/618-b6ce19aa5689.webp",
+  "webp_sha256": "961f432c8cf43829a333d7b43669d661dfe7f742e6b6f01e077911deb4590420"
+}

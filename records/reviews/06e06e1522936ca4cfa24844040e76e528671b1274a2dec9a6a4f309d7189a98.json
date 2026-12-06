@@ -1,0 +1,55 @@
+{
+  "no": 564,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/564.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "e7522f6d71b44bccda8dbd802885643e5a9dc541b7aeb23f942047d17ef535fb",
+  "alt": "舞者頭頂水碗，接連完成單腳平衡、旋轉與高抬腿，碗仍穩穩不灑水，兩名孩子驚喜觀看，桌邊另有翻倒溢水的碗。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人頂水碗完成單腳、旋轉、高抬腿仍維持水平，孩子驚嘆，技藝純熟與高難度技巧可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格動作以箭頭連續，前景翻倒碗作難度對照，縮圖清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "舞者手臂接肩、每次兩腿，掌指修長完整，支撐腳自然，孩子張掌五指。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "碗底接頭頂，動作中頭頸維持正直，少量水保持平衡；翻碗水沿桌流動，舞欄固定。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "舞衣、碗及箭頭皆無文字數字商標，手勢非不當。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代舞蹈教室，成人舞者與國小參觀孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d3b082b960468a2847d9e385c96a1e427827750e2cecfcefdf9ffce1dfd919cf.json",
+  "webp_src": "img/idioms/564-e7522f6d71b4.webp",
+  "webp_sha256": "d50f0cfa5704b6c3cfaa082854b43dd4d6d0e274822855d330276633d93c156a"
+}

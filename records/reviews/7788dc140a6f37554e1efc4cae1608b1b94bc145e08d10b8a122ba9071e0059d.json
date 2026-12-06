@@ -1,0 +1,55 @@
+{
+  "no": 624,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/624.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "694a092a464aec9046499cec0c2384b71d03018eddb77dd3c9af9e4e3f5701b3",
+  "alt": "一家人在餐桌旁愉快用餐，父親坐在一側喝水，圓鼓鼓的肚子把襯衫撐得緊緊的，母親和兩個孩子端著飯碗聊天。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "父親腹部顯著凸出、襯衫被撐緊，肚形清楚，採體態描述而無嘲弄指責。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大肚父親居左前景，家庭餐桌不遮腹部輪廓。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持杯、置膝手五指正常，母子持碗筷兩手連接自然，腳底著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水杯接嘴、碗由手托底，椅子支撐成人重量、餐盤放桌，透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "餐具僅花紋，襯衫鈕扣和鞋子無品牌文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭用餐、家常菜與窗外台北地標，學童和父母比例分明。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/54a9cef749fa615cfe057d3135a4c504cfb493fd952ed9e63d47375ace685e7b.json",
+  "webp_src": "img/idioms/624-694a092a464a.webp",
+  "webp_sha256": "4052566b864f3b51a153bd46b7e762a3bb371821f70198eb9e3a69b8d4c3fc55"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 592,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/592.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "71b20aef7222324eb3ab9f82ff49bfb6ab995f246b99ddad42b3ecf06bbd5778",
+  "alt": "男子不顧同伴阻止把花瓶投入粉碎設備，機器運轉後只剩一堆細粉，他抱頭後悔，孩子對照桌上的原瓶照片惋惜觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "不顧制止把珍貴花瓶投入粉碎機，停止時只餘粉末且照片顯示原物，無法挽救的結果清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格投入、粉碎、悔恨，以相同花瓶紋樣與照片連續。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱瓶兩手、阻止掌五指、按鈕手與抓頭雙手自然，人物肩臂連接無多手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "粉碎時透明罩閉合，碎片被罩內機器攪碎，末格粉末留槽，照片由架子支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "按鈕純色無字，花瓶紋飾不成文字，無品牌或血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝工作室、圍裙成人與參觀學童，設備操作是成人。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ba8309154c693b5637b9a47b7b837ad473b6e0ed235c6727fc46df9f9457f20f.json",
+  "webp_src": "img/idioms/592-71b20aef7222.webp",
+  "webp_sha256": "3a4fe55d0147d936b99dbb801ab1a6761b9680ef347dffdcaaabc224f6e9cc0d"
+}

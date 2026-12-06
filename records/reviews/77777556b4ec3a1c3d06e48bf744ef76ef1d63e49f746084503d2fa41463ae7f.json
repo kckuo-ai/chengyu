@@ -1,0 +1,55 @@
+{
+  "no": 824,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/824.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "93dcc02ad66c09e9ec7c376aaeb8832fa822a754e4166f3cf3b2a607cbbadb14",
+  "alt": "女孩捧著小木盒向木工師傅求助，師傅一邊修整複雜齒輪模型，一邊指向旁邊正熟練替另一只盒子鎖螺絲的男孩。",
+  "issues": [
+    "text_brand_watermark: 背景木工直角尺有疑似數字與類字記號；另裁切放大可見上角0樣、右臂2及3樣刻字，不符合全圖無數字或類字形。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩拿小盒求助，老匠師正在複雜木模型卻指向能自行鎖螺絲的孩子，表示小事毋需大才。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "小木盒與複雜齒輪作品左右對照，匠師指手導向孩子。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩捧盒兩手、孩子握起子與按盒五指、匠師持工具和指示兩手自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "起子尖接螺絲、盒子鉸鏈連接，木模型齒輪有軸框支撐，工具落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "背景木工直角尺有疑似數字與類字記號；另裁切放大可見上角0樣、右臂2及3樣刻字，不符合全圖無數字或類字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園木工教室，長者匠師與國小制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/22cbfad2fde3deb04890074910f6a985ef37e73ef762be79dcc186076c88c679.json"
+}

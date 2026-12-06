@@ -1,0 +1,55 @@
+{
+  "no": 594,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/594.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "cc9005daf593d42d86b554e1c4d51b41811057a906976a9ab7bd9d8fab2c98e0",
+  "alt": "男子大剌剌坐在辦公室，把雙腳翹到另一張椅子上，仰頭指著職員大聲說話，兩名工作人員驚訝舉掌勸阻他的行為。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子在辦公場所翹腳怒指工作人員、無視制止，態度蠻橫放縱清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "男子高仰頭及前伸腳佔前景，職員制止反應對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "放鬆垂手及職員三隻張掌均五指，交叉腿由鄰椅承托，肩臂完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "腳放椅面、座椅四腳著地，電腦與紙筆放桌，物件接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "職員證件、名牌與紙張空白，鞋面無品牌字母。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園辦公室，都是成人身形，日常與職員服裝合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1dca0d325b419d8edbe275b4806543a283244f330714e2d4d421b58cc11028a2.json",
+  "webp_src": "img/idioms/594-cc9005daf593.webp",
+  "webp_sha256": "ce3132042cb806d653ef43f4415669c9072d1aacd612f74478c323e3d5ecf0f4"
+}

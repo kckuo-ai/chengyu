@@ -1,0 +1,55 @@
+{
+  "no": 611,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/611.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "1e5b865441bf59c419ae0eb01cd919419321ca1a4619968cbaf4fb143c9cd119",
+  "alt": "男孩抱著小提琴仰頭伸掌，對老師正在示範的拉琴方法露出不屑神情，兩名坐在譜架前的同學皺眉望著他，老師擔心勸說。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩仰頭伸掌拒絕教師示範與同學指教，未有成品可自滿，呈現高傲不把別人放眼裡。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景男孩傲慢表情與老師、同學不悅反應清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指、抱琴手自然，教師持弓握琴兩手完整，同學雙腳接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "琴弓接弦、琴頸與琴身連接，譜架三腳支撐、琴盒落層架，無結構缺口。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "譜面空白、琴盒鞋面無商標或文字；琴音孔屬樂器構造而非標注。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小音樂教室，制服學童與教師身形合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a759acc667c07f9ed82d5368f0220b35862d146f141f72b800d2b426f82caa9e.json",
+  "webp_src": "img/idioms/611-1e5b865441bf.webp",
+  "webp_sha256": "47283927bcec200e0f8f0ab42135ad54208f1f3a460bb8db0d8cd78cb6d43af5"
+}

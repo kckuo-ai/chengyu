@@ -1,0 +1,55 @@
+{
+  "no": 647,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/647.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "d4db01b346b80b87260da0a8fc0a618707eca13392858c6ebe807b7ee1770fa6",
+  "alt": "桌上的火山模型冒出大量白霧，男孩瞪大眼睛張口站直，兩手僵在身旁一動不動，左右兩名同學也驚訝地掩住嘴巴。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩張口瞪眼、雙臂僵直停住，與旁邊同學掩口反應區分，呈現受到驚嚇而發愣。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "僵直男孩置前中央、煙霧源在旁，表情與姿態手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角雙手五指垂張、兩腳站穩，同學掩嘴雙手與肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型置木底板、桌上煙霧示範有明確出口，試管由架子托住，桌腳完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "試管量杯沒有數字刻度、看板僅火山圖，衣鞋無標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室、制服孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0eacc61fa3275a6e246707793394650d42c571de174ad2bb815f7edec196b0e4.json",
+  "webp_src": "img/idioms/647-d4db01b346b8.webp",
+  "webp_sha256": "03435d7d80073b8de2fcada7dba830df22c3cf113ae9a64bf10866a0943b3b44"
+}

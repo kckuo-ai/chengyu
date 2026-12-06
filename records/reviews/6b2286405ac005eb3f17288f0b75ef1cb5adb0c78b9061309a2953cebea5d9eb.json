@@ -1,0 +1,55 @@
+{
+  "no": 852,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/852.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "3ba1bfc0dfbf4bfcbeff3119bc655ac5b129c0509be7a79b1de76cf9934e4516",
+  "alt": "窗外強風吹進屋內，桌上整排紙屋模型全被吹毀，屋頂牆片四散；男孩拿著原本完整的街景照片，一家人驚訝望著殘局。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "完整模型街景照片與桌上整排房屋全部毀成碎片形成對照，採消滅殆盡義，不只畫草地。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "照片原貌對照所有托盤毀損，風雨窗簾交代破壞線索。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子持照片雙手、女孩按桌雙手、父母抓頭扶肩均自然，腳底支地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "碎紙屋頂牆面落桌，風吹窗簾、樹葉入窗，模型托盤均有底板。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有房屋無街牌文字，書背、服裝與模型皆無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家庭窗外校舍景、制服學童和父母比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a2a235bb59d41270b3534db9712885833b62c2866ee6fd8345eeb38ad04be495.json",
+  "webp_src": "img/idioms/852-3ba1bfc0dfbf.webp",
+  "webp_sha256": "56c8c4ddd7b02a1ea1c0391ed23a466086b759c20d0563aa068c6fa1b721edd0"
+}

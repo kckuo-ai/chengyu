@@ -1,0 +1,55 @@
+{
+  "no": 633,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/633.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "041d14a057de65daa077ee16911f12ed8e2cb381a946fa722dbfd268985ff811",
+  "alt": "女孩握拳想像把下巴拉過單槓，接著在老師陪伴下練習，最後能彎膝懸吊在槓上，老師在旁鼓掌，但她的下巴仍低於橫槓。",
+  "issues": [
+    "meaning: 左格志向是彎肘把下巴拉過單槓，右格實際仍直臂懸吊、下巴遠低於槓，沒有達成原目標，不能表示終必成功。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "左格志向是彎肘把下巴拉過單槓，右格實際仍直臂懸吊、下巴遠低於槓，沒有達成原目標，不能表示終必成功。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格立志、練習、懸吊順序清楚，但結尾與想像動作不同。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師攤掌五指，女孩練習時張手、末格握槓兩手自然，懸吊膝彎腳併攏合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "槓兩端接立柱、下有厚墊，末格雙手確實握槓支撐，不是假懸空。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "單槓、運動衣及球鞋無標籤字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場、國小女孩與體育教師身形比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0a00a2810152442e270e25aa6ca01df0d9e1e63bb6a54fcd7fcc418c892bc1bc.json"
+}

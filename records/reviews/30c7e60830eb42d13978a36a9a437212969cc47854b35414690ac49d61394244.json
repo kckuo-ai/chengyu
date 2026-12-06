@@ -1,0 +1,55 @@
+{
+  "no": 630,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/630.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "8da72b64e4bbdb53d7e3a279d23972c34d0d1af7732b49de0ef2ae4fd14a61bc",
+  "alt": "修理工、護理人員、廚師、農民、畫家和木工帶著各自工具圍坐石桌，兩名孩子也加入，大家微笑討論桌上的公園模型。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "修理工、護理人員、廚師、農民、畫家、木工及學生圍桌，職業道具各自不同，呈現各行業各色人物。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "各職業圍坐同一圓桌，工具與服裝辨別容易。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攤掌五指、抱菜籃、持調色盤與花盆各雙手正常，坐姿雙腿與腳底自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "菜籃和調色盤確實有手托，公園模型落桌，工具箱底貼桌，鋸尺結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "尺只見刻線無可讀數字，證件無字，醫護帽和工具無商標字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣社區公園，多種職業成人與兩名制服學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6e7268527331727f93a29ff3cc71ad65e74ffbe72e011618bb8241e44ef0d639.json",
+  "webp_src": "img/idioms/630-8da72b64e4bb.webp",
+  "webp_sha256": "4a30cdfad2d81ce4d92b18aa593564c8ff57a7194d7c4260dd75d6acc68517ad"
+}

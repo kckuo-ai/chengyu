@@ -1,0 +1,55 @@
+{
+  "no": 642,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/642.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "cdedf0f8a3b72a180c2e5db6cea8c86f38e590910feb9259ecbf83ee460ab018",
+  "alt": "男孩把緞帶繞滿椅子與紙箱，坐下後卻被自己綁住，伸手也搆不到桌上的剪刀，兩名同學趕來耐心替他鬆開纏住手腳的帶子。",
+  "issues": [
+    "hands_feet_pose: 受困格伸向剪刀的手只清楚伸出三根長指與拇指，掌心另有無法辨認的肉塊，額外放大仍無法確認正常第五指，依拿不準即退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩自己綁滿椅子與箱子，坐下後反被緞帶困住，需同學解開，自己行為使自己受困的因果清楚。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格綁帶、受困、獲救順序明確，紫帶一路一致。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "受困格伸向剪刀的手只清楚伸出三根長指與拇指，掌心另有無法辨認的肉塊，額外放大仍無法確認正常第五指，依拿不準即退回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "緞帶繞椅背、軀幹手腳形成阻擋，剪刀放在伸手之外，解開帶條落地，支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書背、剪刀與衣鞋均無字母數字商標，緞帶為紫色。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術教室、制服學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/cbc01f622f2a41939b9d789d15806185c3a35e4d7d88421d52f66e9bb22952ed.json"
+}

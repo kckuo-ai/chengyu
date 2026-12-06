@@ -1,0 +1,55 @@
+{
+  "no": 606,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/606.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "71d6b8d4f4aa2569e19144c2c4214959ddf803e3c32707c61574570cb741d661",
+  "alt": "老師帶學生觀看和平教育圖畫，圖中指揮者命令軍隊向多處進攻，坦克前進、房屋倒塌，空糧倉旁一家人疲倦憂愁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "展示畫中權勢者怒指多路出兵，坦克軍隊與空糧倉、苦難平民相連，明確採恣意發動戰爭義。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "權勢者與多路進攻箭頭置上，民眾受苦置下，因果直觀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "導覽員展示手五指、聆聽學生兩臂完整，畫內指揮手和扶額手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "軍車坦克履帶、屋架與糧箱合理；展示框靠牆、桌上紙鶴落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展畫無地名號碼，制服和證件無文字，軍事圖無血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小和平教育場景，軍事內容在展示圖內，師生體型服裝合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0458e4d5bc3e6c45c5c1074bdc2ba0b46751af8cefaedbe9aa36b1d154f86135.json",
+  "webp_src": "img/idioms/606-71d6b8d4f4aa.webp",
+  "webp_sha256": "1d1f0c15d5dda6a1d861538df264d6ee2ba6ea7f876a908a29a29d6fdeaf5927"
+}

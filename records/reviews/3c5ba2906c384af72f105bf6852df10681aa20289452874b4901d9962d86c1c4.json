@@ -1,0 +1,55 @@
+{
+  "no": 861,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/861.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "a8870138be953932b7b9db77d3c492b7f44c786aa25516b35a0931f659239942",
+  "alt": "表演前，穿戲服的女孩急得流汗，攤著雙手不知怎麼辦；男孩蹲在道具車旁，指向布料下面露出的頭冠，提醒她就在眼前。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "即將演出的女孩找不到頭冠，急得流汗攤掌不知怎辦，男孩已指向近旁頭冠，恐慌失措而非真的缺物。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景慌張表情雙手與近旁頭冠形成明確對照，舞台交代時機。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙掌各五指、手臂連肩，男孩指物及按膝手自然，蹲姿雙腳正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "頭冠在布下有桌托，置物推車輪著地，衣架橫桿和吊衣支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "道具盒、衣服與舞台無文字標誌，裙胸交叉繫帶是服裝結構。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校慶舞台後場，國小女孩穿戲服、男孩校服，年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/977564d76930c50c16f7864a9a8f6dc571a28d6adc73e5d8dd08be36b2d8024f.json",
+  "webp_src": "img/idioms/861-a8870138be95.webp",
+  "webp_sha256": "9f462c3eff49c5d672cdae7cd8aa574cd8f3ec5678a33c8a2be14c0ca18304f0"
+}

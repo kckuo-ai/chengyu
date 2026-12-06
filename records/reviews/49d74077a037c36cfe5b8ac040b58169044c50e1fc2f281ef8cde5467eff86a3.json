@@ -1,0 +1,55 @@
+{
+  "no": 614,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/614.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "2fdb87a5426e0f5c8bf315375d5e34bd4ceaf3daa28961161b9c81a15da4ed8d",
+  "alt": "男孩先用蠟筆在課桌畫小塊塗痕，老師舉掌勸阻；後來桌面與整片牆都被塗滿，他抱臂笑著，老師驚訝又擔心地看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "起初只在課桌畫一小塊，被勸阻後反而塗滿桌面和整片牆，問題程度明顯加重。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下同教室，塗痕面積與老師反應差異在手機清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持蠟筆、按桌與教師張掌五指，末格男孩抱臂兩手連接自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "蠟筆尖接桌，塗痕沿桌及牆表面，桌椅書架有地面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "蠟筆素面、塗痕只交疊線色沒有可讀字形，書背空白。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服男孩與教師比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4f49cf5be7836fc5f57b1ee7a0550023822683836f7cafb8edf5d4a984309b9d.json",
+  "webp_src": "img/idioms/614-2fdb87a5426e.webp",
+  "webp_sha256": "383a5ed68580b3ebf8617266f7e4f423e3cbde7a519734cff556684520dfa3a7"
+}

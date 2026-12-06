@@ -1,0 +1,55 @@
+{
+  "no": 596,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/596.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "163f7f4c65e88d309da7487fcd23d8429f2a4f2c92f20bd97a32063937641d3b",
+  "alt": "母親拿著安全帽坐在門口，輕搭男孩肩膀耐心勸說，他皺眉坐著，旁邊擺有護具，門外停著自行車，小圖顯示先前的提醒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "角落先前已勸告，主圖母親仍持安全帽、搭肩懇切勸不願戴的孩子，反覆真摯提醒可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "持帽母親與皺眉孩子為中心，護具及腳踏車說明勸告主題。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩按膝雙手五指，母親持帽與搭肩手連接自然，坐姿雙腳接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "帽扣帶完整、護具平放，腳踏車前後輪與踏板、支架連接合理並停穩。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "安全帽、護具、自行車與鞋子沒有品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家門廊與街巷，親子及國小生比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b363bd0188fcc623bb2504653495cde31b8d40688725fa7d9a277c1f8cbafdcd.json",
+  "webp_src": "img/idioms/596-163f7f4c65e8.webp",
+  "webp_sha256": "412d68f42402344f7049bb6d8347ff00bee38d386151a60ae03b22e073ae0998"
+}

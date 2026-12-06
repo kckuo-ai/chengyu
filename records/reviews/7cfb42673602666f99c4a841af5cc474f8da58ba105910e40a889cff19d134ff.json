@@ -1,0 +1,55 @@
+{
+  "no": 823,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/823.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "79866d7452b475e0889df536c7c36c739818a45b7d6c9bbbf3d7ed4d5ae05c82",
+  "alt": "綠衣男孩領先其他選手衝過終點帶，開心舉起雙拳，後方三名孩子仍奮力追趕，場邊老師和同學鼓掌為他的表現喝采。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "綠衣孩子明顯領先三名對手率先衝線，師生為其喝采，才能超越眾人可見。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "單一領先者佔前景，後方對手距離與衝線帶清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙拳舉起兩臂、奔跑雙腿自然，鞋底有蹬地與跨步，鼓掌者各兩手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "衝線帶繞腰被推向前、兩端向外延伸，跑道與欄柱接地，物件無懸空錯位。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球衣無號碼字母，跑道無數字，鞋子無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小運動會、學齡體育服孩子與成人教師比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/448f5a61a60db668053625847a60622d2942c20ce6986a71e765a69d582dfda8.json",
+  "webp_src": "img/idioms/823-79866d7452b4.webp",
+  "webp_sha256": "5b5b7377b7d1ed584e6bb7b2aab9101f5c64dc2e8efdbd16d8b0c0c6cbe621a9"
+}

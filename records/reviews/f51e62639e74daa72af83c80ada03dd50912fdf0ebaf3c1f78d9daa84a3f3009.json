@@ -1,0 +1,55 @@
+{
+  "no": 582,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-1/582.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "c472cc0ff8fec709d6e2ad6e7e0929714ee7e888ad9dc6e557cb0bcf64c54a3c",
+  "alt": "成人學習課堂上，男子對植物生長順序、物品分類與地形圖卡都感到困惑，一手抓頭一手攤掌，老師耐心說明，旁人示範。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人在植物順序、日用品分類及地形常識三項基礎問題都困惑，旁人能完成，顯示知識欠缺而非單項技術失敗。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三套基礎圖卡圍繞抓頭主角，左右正確示範與困惑對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抓頭與攤掌各一手，教師攤掌五指、按桌手正常，腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖卡放桌、物品在籃中有支撐，椅子與桌腳透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖卡只有植物、器皿、球書與台灣地形，無可讀文字數字，手錶無數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區成人學習教室與台灣地圖，成人比例明確，非把成人畫成學童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/cece261804709cd356a6c7b612516588070d1779e229503fb68a3ad7f6025c53.json",
+  "webp_src": "img/idioms/582-c472cc0ff8fe.webp",
+  "webp_sha256": "f3470a0c106002e812ffaaaab084cb11666aa259cd91da0c02955384bd6b576a"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 950,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-58-redraw-7/extracted-1/950.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-58-redraw-7",
+  "original_sha256": "4a873eee15e506ef25921580df7d0966e59308ec18a0922032eeab63029b5543",
+  "alt": "男孩對著一張樹木照片不停寫作，面前同一本稿冊已厚厚翻過許多頁，老師邊翻邊打哈欠，同桌女孩的桌面卻只有一張紙。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩仍在厚達大量頁數的同一冊上寫，老師翻過厚頁已哈欠，同桌只用一紙，文章篇幅過長而非複印大量份數。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "厚冊佔前景、寫作者和讀到疲累教師同框，薄紙對照清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩持筆與按紙雙手、教師翻頁與掩嘴掌、女孩托腮手自然，腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "厚冊裝訂於中央書脊，翻頁連接書脊、筆尖接紙，桌椅支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙面側角留白不畫可讀字，照片只有樹，筆身及書櫃無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服學童與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/860a4180f135dc4f474ebfa7288402370a8326abed3b73c9ddc472cd4e1b39ef.json",
+  "webp_src": "img/idioms/950-4a873eee15e5.webp",
+  "webp_sha256": "0e708a29f9bb78781f1d2f2a9638d39d101066343fc4464a4f9e188d551e9332"
+}

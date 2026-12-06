@@ -1,0 +1,55 @@
+{
+  "no": 851,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-2/851.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "d524dfabe0508375024d890502632eab198e2c32b2ba2c0e6c28a907362a9b8e",
+  "alt": "男孩手舞足蹈地說話，圖泡中的書包一下在冰箱、一下掛在月亮，又出現在魚缸，父親抓頭、母親攤掌，兩人十分困惑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩把同一書包說成在冰箱、月亮及魚缸，父母抓頭攤掌困惑，前後不連貫的話使人聽不懂。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三個互相矛盾的說話圖泡在上方，聽者困惑與說者手勢集中。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩張掌五指、父母抓頭攤掌自然，各兩臂與著地雙腳完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "魚缸水面、冰箱層架、沙發和桌腳結構正常，泡泡內不可能位置是話語想像。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡全是物象無字形，書包拉鍊與衣服無商標數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家、制服國小男孩與父母比例分明。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9229a16c344e1b595db1584e6ad3c35988341151a2a3faecb91b8609529d4f14.json",
+  "webp_src": "img/idioms/851-d524dfabe050.webp",
+  "webp_sha256": "c135d12adf20e95b81e039d06d343b579384cd5bfec49095da250ca7db2bcb62"
+}

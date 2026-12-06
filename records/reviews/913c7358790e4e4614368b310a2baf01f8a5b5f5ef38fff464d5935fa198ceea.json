@@ -1,0 +1,55 @@
+{
+  "no": 724,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-57-redraw-30/extracted-1/724.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-57-redraw-30",
+  "original_sha256": "8b7c8343cd8a52470840f1e7fe919de6aa81dd293a8f78db7b4b3e203154e937",
+  "alt": "男孩拿著飛機模型向兩名同學說明，連續幾幕皺眉張口、閉眼努力，最後才展開笑容抬手說話，兩名聽眾耐心坐著等待。",
+  "issues": [
+    "meaning: 前三格只有相似張口與閉眼表情，最後才開心說話；沒有可辨別的音節重複或阻塞線索，仍可能只是緊張、想詞後開始報告，無法確定口吃。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "前三格只有相似張口與閉眼表情，最後才開心說話；沒有可辨別的音節重複或阻塞線索，仍可能只是緊張、想詞後開始報告，無法確定口吃。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四個窄直格重複同景，大量上下留白使人物偏小，但持飛機男孩仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "四格持模型與胸前手勢各兩手，指節自然，旁人托腮正常，腿部在桌下不入鏡。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型飛機由手托住，翼身與尾翼完整、紙箱及筆筒放桌，物件支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "飛機僅舷窗無航空品牌、機號，書包和材料無文字字母。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小手作教室、三名制服同齡學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/73cfb269a2c768ea969a4e0325aa9dc9df3e38bb7aa904358262d664a30a609f.json"
+}

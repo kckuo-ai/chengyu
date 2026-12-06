@@ -1,0 +1,55 @@
+{
+  "no": 621,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-56-redraw-30/extracted-2/621.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-56-redraw-30",
+  "original_sha256": "5cb0d59f507f1434e489cf8615232714075cd3e37c9eae33a309a114237a0e7e",
+  "alt": "女孩的畫被撕碎散在地上，她跪著哭泣，兩名同學一起站到前方伸手阻止握拳逼近的男孩，老師也趕來勸阻保護大家。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩名同學共同站到哭泣女孩前，阻止對面握拳霸凌者，地上撕畫說明共同反對的傷害，非互相爭鬥。 已實際比較212張既有插圖及本批67張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "護住女孩的兩人與單一霸凌者形成對向，教師從後趕來。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攤掌五指、握拳和搭肩各手接肩正常，哭女孩雙手擦眼、跪姿腿腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "碎畫在地、鞋底著地，扶肩接觸有手掌，花台與路面透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "碎畫只有風景無字，鞋面及制服無標誌，無武器血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細輪廓、柔和水彩與色鉛筆疊色可見，暖米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園，學童制服與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已檢查每位人物頸部，普通衣領或舞衣領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 212,
+    "comparison_record": "batches-56-57-58/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ac25a7aa921e6cecec4162f5929594100ab2e2a0f4ea9a23a5f05a30d628a977.json",
+  "webp_src": "img/idioms/621-5cb0d59f507f.webp",
+  "webp_sha256": "89e4bab02bd75ed59e72c09d38fe76194bc898506a537adc123c7d22bed7b9fe"
+}
