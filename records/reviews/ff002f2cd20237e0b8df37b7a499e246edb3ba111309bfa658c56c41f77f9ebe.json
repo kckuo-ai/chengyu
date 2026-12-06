@@ -1,0 +1,129 @@
+{
+  "no": 1101,
+  "kind": "existing",
+  "word": "龍飛鳳舞",
+  "path": "/workspace/chengyu/img/idioms/1101.webp",
+  "original_sha256": "193a8649d4c55d7a72b7579257e2225d0d02b3a459e84fb913ee262639dd7a92",
+  "original_available": false,
+  "review_source_sha256": "f747c2266baa2a84d868d07320c76058a3556db614860c6bb63d6e9140cedc54",
+  "webp_src": "img/idioms/1101.webp",
+  "webp_sha256": "f747c2266baa2a84d868d07320c76058a3556db614860c6bb63d6e9140cedc54",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "女孩在長桌前揮動大毛筆畫出奔放黑紅曲線，老師與同學欣賞她的筆勢，桌上放著墨碗、筆筒與鎮紙。",
+  "issues": [
+    "meaning: 畫面是自由抽象曲線，缺少書法字跡可辨，不能只用飄逸線條替代教育部書法筆勢或潦草字跡兩義。",
+    "text_brand_watermark: 長幅中央黑色筆畫形成明顯S形，紅色也有近似2的回勾；依無字母或數字狀符號要求退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "畫面是自由抽象曲線，缺少書法字跡可辨，不能只用飄逸線條替代教育部書法筆勢或潦草字跡兩義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩在長桌前揮動大毛筆畫出奔放黑紅曲線為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握大筆、扶桌、托腮與合掌五指或自然遮擋清楚，肩臂及站姿正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "毛筆筆毛接紙、紙鋪桌上、墨碗鎮紙有支撐，手掌未穿透桌面。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "長幅中央黑色筆畫形成明顯S形，紅色也有近似2的回勾；依無字母或數字狀符號要求退回。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小現代書畫教室與制服，孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容書法筆勢飄逸多姿。褒義。＆形容字跡潦草零亂。貶義。",
+    "syn": "筆走龍蛇、鸞翔鳳翥",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-55-redraw-5",
+    "original_sha256": "57b23fc36944bcc1b9fbda811a0220f42d9d8d8846b27cea84cd8dcebaafaadb",
+    "original_archive_path": "originals/57b23fc36944bcc1b9fbda811a0220f42d9d8d8846b27cea84cd8dcebaafaadb.png",
+    "review_archive_path": "records/reviews/a8d9a2030681d606677ab1ce3972048f764a5a66caf9aeda3fedb449ceb63e62.json",
+    "passed": false
+  }
+}
