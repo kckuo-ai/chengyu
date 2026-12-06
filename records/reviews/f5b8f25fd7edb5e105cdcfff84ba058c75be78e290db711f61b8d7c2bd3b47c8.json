@@ -1,0 +1,55 @@
+{
+  "no": 1030,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1030.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "7e2ea843bc7ce0bee27d31976ead15e34b31a02ee33b3ec4d4d404df0edd356d",
+  "alt": "客廳地板散落破花盆與泥土，媽媽伸手追問，男孩縮起肩膀把沾泥和陶片的手藏在身後，另一隻手卻指向別處說話。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩縮肩冒汗、把沾泥和陶片的手藏在身後，另一手指別處回話，母親追問地上破盆，隱諱畏縮態度明確。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "母親指向破盆，男孩手往另一方向指，兩人與碎片形成清楚三角焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親指向及扶腰手、男孩背後掌與指向手皆連臂自然，雙足平踏地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "碎盆弧形陶片與土落在地面，背後泥手陶片接觸合理，花架有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "牆畫、書脊衣物無可讀字母數字及商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "米白牆、柔紫圍裙與陶土色鉛筆紋理符合柔和水彩。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳、國小男孩制服與媽媽穿著自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "母親與孩子都無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b0b6dd25a41c37c30401dffb3cc8c07173d13d2bb366c4791c314f00b2a3d247.json",
+  "webp_src": "img/idioms/1030-7e2ea843bc7c.webp",
+  "webp_sha256": "78bb31f8b964abc433780db9e4627f5a3d292a3d033a4f4231231c390c3d767a"
+}

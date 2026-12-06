@@ -1,0 +1,55 @@
+{
+  "no": 1151,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1151.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "08e66ff65b18f75bea957fa817378e4fb428249567b38a0adbeaa0e171e9fe4f",
+  "alt": "圖書室窗口前，男孩把書交給管理員，一名女孩和一位成人各抱著書走在後方，門外步道彎向草地，旁邊停著腳踏車。",
+  "issues": [
+    "meaning: 不通過：只有三位間隔排隊的借書者，隊尾和入口外皆空，沒有延伸來客或時間序列證明持續不斷，反而更接近反義三三兩兩，不能只把短隊列當連續不絕。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：只有三位間隔排隊的借書者，隊尾和入口外皆空，沒有延伸來客或時間序列證明持續不斷，反而更接近反義三三兩兩，不能只把短隊列當連續不絕。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "借書窗口與三人行進方向清楚，但畫面空間未補足持續性。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手交書、抱書及接物手自然，行走腳掌與肩肘方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書被雙方托住，櫃台與門鉸接合理，地面人物透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封、名牌空白，衣物鞋與背景無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖木窗口、柔綠校景與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代圖書窗口、國小學生及成人讀者比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅色領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/349283e1bb9be3eaea795940eb704455945ffda7fae68611ff61230c41dbe8f5.json"
+}

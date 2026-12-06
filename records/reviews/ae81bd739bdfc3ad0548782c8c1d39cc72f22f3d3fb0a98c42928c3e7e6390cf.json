@@ -1,0 +1,55 @@
+{
+  "no": 1059,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1059.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "ccf38cf56c6c0ea14b4cc765b9bdf1de7998450643afd2755b83dda0c2eeb43f",
+  "alt": "同學拿著誇張的眼鏡男孩肖像大笑，男孩卻微笑擺手，繼續畫桌上的風景，老師站在旁邊伸手制止同學的取笑行為。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同學拿誇張醜化肖像取笑，眼鏡男孩微笑擺手仍畫自己作品，老師反而制止笑鬧者，具體呈現不把嘲笑當回事。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "右方淡定男孩與左方大笑群體對比，手機可辨擺手微笑。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "被笑男孩張掌五指、握筆與各人持紙遮嘴扶肩手自然，坐姿有椅支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫筆尖接觸紙面，肖像紙被握住，調色盤杯筆在桌上有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "肖像僅人像，衣服書脊及畫作無可讀文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和水彩畫、淡褐圍裙與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、學生制服與教師成人比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師和所有學生均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6fc12e9b769c875d60899523a5e42cc70a98024308499568b8f4b5b8de652320.json",
+  "webp_src": "img/idioms/1059-ccf38cf56c6c.webp",
+  "webp_sha256": "e82e252af5fcfb3fd7c9e7ee94f0f1e2a92a5117eca723d5f935dca051a80b7a"
+}

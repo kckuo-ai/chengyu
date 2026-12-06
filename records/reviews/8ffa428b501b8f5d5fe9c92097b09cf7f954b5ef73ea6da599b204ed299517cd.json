@@ -1,0 +1,55 @@
+{
+  "no": 1028,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1028.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "2a994429f6c1a5a8a39a4746c26b76f6423956cbb3cca7a4a148f9cd1d3cef57",
+  "alt": "菜園裡，老師指著竹架上逐漸變紅的番茄，四名孩子帶著籃子、托盤與剪刀圍在旁邊，抬頭微笑聆聽採收的說明。",
+  "issues": [
+    "meaning: 不通過：多數番茄已紅熟，孩子帶剪刀、托盤與籃子圍著植株，主要讀成現在採收；上方三個太陽僅泛示天數，未清楚交代尚未實現、很快就會達成的期望。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：多數番茄已紅熟，孩子帶剪刀、托盤與籃子圍著植株，主要讀成現在採收；上方三個太陽僅泛示天數，未清楚交代尚未實現、很快就會達成的期望。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "成熟果實與圍看的孩子是清楚焦點，但預期的時間狀態不明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師指向與扶膝手正常，孩子握籃、托盤和剪刀手指無多生，蹲站雙足合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "番茄果柄接藤、竹架綁結明確，剪刀兩刃與托盤支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "太陽與箭頭不形成文字數字，衣鞋及器物無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和水彩竹架與植葉、鉛筆果實及米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小菜園、運動服與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物頸部皆無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c579c6e407de1eddc66cf2e57ebd367bc581c8cda5ce2d030cb7ca59c21ea06e.json"
+}

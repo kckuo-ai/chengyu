@@ -1,0 +1,55 @@
+{
+  "no": 1129,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1129.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "0fb6d3a1eca94404ae6e1cb17f566ec19f7be78c1b7e70df82afb29246276ba8",
+  "alt": "三名孩子唱完後垂手閉眼站著，老師也把手離開鋼琴放回膝上，聽眾仍陶醉微笑，淡色聲帶彷彿在教室木樑間流動。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三名演唱者嘴已閉合、雙手垂下，教師雙手離琴，所有人仍閉眼陶醉，上方聲帶飄在樑間，呈現音樂結束仍回味。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "已停演的站姿與屋樑聲帶相配，和本批1016單人張口正在歌唱、聽眾鼓掌的動作不同。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "三童垂手五指與聽眾扶胸、教師交手合理，腳底平踏地與椅凳支撐正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鋼琴鍵與琴凳連貫，聲帶為抽象餘韻，無實物懸浮問題。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "琴譜空白、書脊與衣物無字母數字，聲帶是平滑曲線非文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔淡彩聲帶、水彩木樑及鉛筆米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小音樂教室、制服學童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人均無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5540188791c89997d1a02cc20fac69ab4ac4d92a3c28ee38711100fc03b550cc.json",
+  "webp_src": "img/idioms/1129-0fb6d3a1eca9.webp",
+  "webp_sha256": "fc87ca9118c674c677c409816d0966dc3aec76e88786b47cdc7c7d90b001ccdd"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1130,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1130.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "cdee2a65b47417b6cbe844b320270ab38d76caebce7aebcaf5a12cfec2bb24b1",
+  "alt": "男孩指著桌上裂開的花盆，笑著張開另一隻手向老師說明，女孩也伸手指向破口，旁邊同學托腮查看，桌上散著陶片。",
+  "issues": [
+    "meaning: 不通過：男孩自己指著破裂花盆大方說話，旁人也指同一裂口，畫面沒有避開重點或把嚴重經過簡短帶過的內容，只能讀成解釋或介紹事故；與1063指破盆說明的核心道具動作相近。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：男孩自己指著破裂花盆大方說話，旁人也指同一裂口，畫面沒有避開重點或把嚴重經過簡短帶過的內容，只能讀成解釋或介紹事故；與1063指破盆說明的核心道具動作相近。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "男孩張臂笑臉與破盆清楚，但言語內容缺少圖像對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指盆、張掌及老師托腮持板手自然，肩臂接合與雙足站姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "破陶片與泥在桌上、植株仍立於盆土，水壺與毛巾桌面承托自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "黑板空白、書封衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和粉花水彩、鉛筆陶盆紋與米白紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與制服孩童教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物皆無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/697f44b75e6e3dcb348b865c8cc96e2d5080dd29bb33a3fc2f84de19774c768e.json"
+}

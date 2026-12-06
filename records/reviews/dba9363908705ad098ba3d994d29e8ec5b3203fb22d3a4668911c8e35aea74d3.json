@@ -1,0 +1,55 @@
+{
+  "no": 1114,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1114.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "409c0f741210e46b349ccd5d4a61e8de6d747c43fecf722f18aec13ef62fa3d2",
+  "alt": "校園攤位裡，男孩正把展示用風車模型交給客人，身旁女孩急忙伸手攔下，老師指著後方展示架提醒，他抬頭露出驚訝神情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "攤位男孩把架上展示模型直接交給客人，教師指回展示架、同伴急忙攔下，他驚訝回頭，呈現年少不懂處事規矩需提醒。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "交模型與阻止手勢在中景集中，展示架的同款作品交代誤拿來源。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托模型、客人接物雙掌、教師指架攤掌及同伴五指自然，肩肘連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型底座受雙手承托、架上作品有層板，桌面袋盒接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "所有商品、衣物與模型無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡彩模型與柔和木架、鉛筆衣摺及米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會攤位、制服學生與教師及孩童顧客比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/73f063a1143d4c649a413a05cd89ff1d51ec38aa9371f8fab93298405727e96c.json",
+  "webp_src": "img/idioms/1114-409c0f741210.webp",
+  "webp_sha256": "d991b7685e4b18d744028501a81f5e503606dd7223100d6c29e70f7e439de9b1"
+}

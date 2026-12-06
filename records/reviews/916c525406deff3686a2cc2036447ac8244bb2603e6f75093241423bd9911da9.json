@@ -1,0 +1,55 @@
+{
+  "no": 1032,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1032.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "128ac92f20fcdc0fad7be0a50a7ba801b173d8131282edf1a68edae9b24e424f",
+  "alt": "春日湖畔，女孩蹲在粉色花叢旁聞花香，男孩坐在石頭上觀察垂下的柳葉並畫進本子，父母背著包沿著步道欣賞風景。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "一家人到湖畔欣賞盛開杜鵑和新綠垂柳，孩子聞花、觀察柳葉畫畫，採教育部春日出遊賞景義而非不適合兒童的另一義。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景賞花與畫柳葉的孩子突出，後方父母及湖景交代出遊。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩握筆與輕觸枝葉手、女孩托花手自然，蹲坐雙足及成人步態合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫本由膝承托，花朵仍接枝，柳枝垂下與湖畔欄杆透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "畫本只有柳葉圖，建物衣袋無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡粉花、柔綠柳葉及鉛筆石路疊色保有米白紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣湖濱公園涼亭與現代家庭，國小孩子年齡比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "四人皆沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c8060fe029f82b863a04427db0b0d7ee6156462f7f36eed240ffb9f3dd5374ad.json",
+  "webp_src": "img/idioms/1032-128ac92f20fc.webp",
+  "webp_sha256": "f6eb15bdd8af5e501424b8baef782ac26e1cc6cc9ca627500e3cff55c2e1dc13"
+}

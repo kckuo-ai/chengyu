@@ -1,0 +1,55 @@
+{
+  "no": 1118,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1118.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "73fa1b90b4476f9735cb72f5c2338307b25a873af481d70912ee6b9b877376b6",
+  "alt": "女孩原本背著書包抱胸要走，同學攤手邀她幫忙；後來她改為笑著和男孩一起搬起裝書的籃子，大家合力整理閱讀角。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左景女孩背包抱胸準備離開、拒絕幫忙，聽同伴勸說後右景留下共同搬書，態度和行動由拒絕轉接受清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右兩景相同人物與書堆，箭頭串連改變，手機易讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱胸、攤掌、扶書和共同提籃手正常，蹲站腿腳與肩肘自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書籃有雙方托住，書本從地面整理到書架，桌架支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封書脊無字母數字文字，背包衣物無商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和木櫃、淡彩書本與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小閱讀角、制服孩子與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體兩景都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d994d6abab9d1990023a73ecc8ef468d5517d0d14584f8bde6ad48d1dde5daf3.json",
+  "webp_src": "img/idioms/1118-73fa1b90b447.webp",
+  "webp_sha256": "1b87e419ef8c0485650ef4ba9f00cc099d12f25c6dc6077cdadffda8a5a43dfb"
+}

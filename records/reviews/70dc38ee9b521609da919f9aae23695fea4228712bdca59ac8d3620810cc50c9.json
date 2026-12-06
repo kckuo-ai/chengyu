@@ -1,0 +1,55 @@
+{
+  "no": 1139,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1139.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "0a766fdb435141c9c00111956d71223bc7a0bab6772b78c194163866b2ddf8ff",
+  "alt": "男孩在公園服務站把錢包交給志工，媽媽微笑陪在旁邊；後方另一位家長指著長椅上遺留的手機，請志工協助處理。",
+  "issues": [
+    "text_brand_watermark: 不通過：左後方男子的深色鞋側有白色F／H狀折線標記，放大後可讀為類字母或品牌鞋飾，違反無類字母符號的要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩把撿到的錢包交服務站，後方成人指長椅上失手機通知志工，兩起不據有失物行為交代社會風氣良好。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景交還與後方通知兩組清楚，錢包與手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交錢包雙手、志工接掌及父親指手機和媽媽合掌自然，手臂連肩合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢包雙手托、手機放椅面，櫃台和座椅有支撐，接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：左後方男子的深色鞋側有白色F／H狀折線標記，放大後可讀為類字母或品牌鞋飾，違反無類字母符號的要求。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和綠樹、米褐櫃台和鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣湖濱服務站與志工、國小制服孩童及家長比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ea52dfbad4b7b11784a09c187c22ed2640f753327be75f730747437c237e2441.json"
+}

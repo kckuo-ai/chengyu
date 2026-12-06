@@ -1,0 +1,55 @@
+{
+  "no": 1063,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1063.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "401f4fc609345f1cf3384c588d87af04ad9ebe106b0c4d4053ffb37beb7100bf",
+  "alt": "女孩指著盆栽底部正在滴水的裂縫說話，老師與三名同學驚訝地低頭查看，水落入托盤形成漣漪，葉片已有些枯黃。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩指著盆底裂口開口說明，其他人突然睜眼看向漏水處，點出植株問題真正原因的瞬間清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "裂口水滴位中央，女孩指尖與眾人視線集中，手機焦點明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指向、扶桌與推眼鏡手正常，男孩雙掌各五指、肩臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水由盆底裂縫滴入托盤、盤面有漣漪，盆底仍接盤支撐，物理自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花盆衣物與書脊沒有文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "葉片淡綠水彩、陶盆鉛筆紋與米白紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服孩子及教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師和四名學童都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a14c92ff36afdd7ba8e453e80900cd36ccf90faa5abde5e7d17b74758f94c503.json",
+  "webp_src": "img/idioms/1063-401f4fc60934.webp",
+  "webp_sha256": "3caa4ea9c08a890f519b37d21e2988f2020aac33c2b1309383fc0be7e9cf36f4"
+}

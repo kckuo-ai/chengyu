@@ -1,0 +1,55 @@
+{
+  "no": 1024,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1024.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "523e2a8e857222746a1f99d5b5ecfb480d7452cf0a6c9e1bc78c516489a6b5e2",
+  "alt": "男孩抱著裝滿紙管和木棒的箱子站在教室中央，左邊同學招手要他留下，右邊女孩指向門外，他左右張望露出困惑表情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左右兩名同學同時指向相反方向要求搬材料，中間男孩抱箱站住、左右張望而困惑，不知該聽誰的具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三人橫向分布、兩個相反手勢及中心困惑臉清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "左右張掌五指正常，中間雙手抱箱連肩自然，三人雙足穩定落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱子被雙手與腹部承托，材料伸出箱口，背景橋模型及桌椅有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封紙管箱面無可讀文字與類字母數字，無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖黃木櫃與淡藍制服具水彩暈染、鉛筆輪廓及米白紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、藍白制服及學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人領口均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ec87b7971dbc8fde5f63820ab13d061117ec75097179b5a0600425f7c9625aff.json",
+  "webp_src": "img/idioms/1024-523e2a8e8572.webp",
+  "webp_sha256": "878d3fd7059e62ab070561cf92e2ed70ad656e8390d003efad6013fb28b44f4c"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1061,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1061.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "5ffa4c61776fc0fcde1fa2596d2c7185ff2c5f479e273d2d6ba26ba4550897e4",
+  "alt": "孩子們拆開舊電器取出馬達和輪子，製作出裝有太陽能板與滴水管的小車，女孩向水瓶加水，老師看著車上菜苗微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前景拆開舊電器、拆出馬達輪子，中央利用這些部件組成太陽能澆水小車，排除舊用途創造新物件具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左側舊電器與中央運作新品並列，物件轉化易辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持馬達、輪子、倒水及教師扶桌手指自然，托腮姿勢連接正常，下肢桌擋合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "輪軸、底盤及馬達連接，滴管連水瓶，輪子立於桌面，倒水進瓶口的接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "太陽能板只有格線、電器與瓶身無文字數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰白電器、藍面板與綠苗用鉛筆水彩和米白紙紋描繪。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技教室、制服學童與教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物都沒有紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d706b2f2325ed6cc8a234241d21393c4564a507ea992935c51c79c7283547447.json",
+  "webp_src": "img/idioms/1061-5ffa4c61776f.webp",
+  "webp_sha256": "d764dcea0b7133590adad8435595ec4773a9fed902d05d56004515cfd04dd0c5"
+}

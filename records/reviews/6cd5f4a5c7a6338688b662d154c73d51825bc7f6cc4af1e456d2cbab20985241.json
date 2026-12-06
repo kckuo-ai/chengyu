@@ -1,0 +1,55 @@
+{
+  "no": 1088,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1088.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "81b2060bbdc9aa1bf261eacfb2f8adf8d404ea248cea26ce40fe17e4411e6f4a",
+  "alt": "男孩拿著舊式幻燈片介紹投影風景，老師卻指向視訊螢幕與拍攝實驗桌的攝影機，遠端同學正在畫面裡等著觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩用舊幻燈投影展示風景，教師指向視訊同學與拍攝實驗的鏡頭，顯示當下需要遠端即時觀察而舊作法不合需求。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左舊投影與右視訊設備對照明確，教師兩側指引輔助辨義。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩攤掌持片、教師指屏與張掌、聽眾托腮手自然，腳底與椅子有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "投影機置推車、鏡頭有三腳架及接線，水壺盤杯與桌接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "視訊介面只有人物無文字按鈕，幻燈片黑板衣物器材無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和灰藍設備與米黃教室水彩、鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小混合遠端上課情境、學生制服與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師及在場與螢幕人物均沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/34b72ac528d4f8c642c6c73f80646b51c7c4e4a792d96c7277eba143b8154ef7.json",
+  "webp_src": "img/idioms/1088-81b2060bbdc9.webp",
+  "webp_sha256": "486ddbe16db5ab06d8cd3231664bf44efb27e70f425c5af4a25b85020acf082f"
+}

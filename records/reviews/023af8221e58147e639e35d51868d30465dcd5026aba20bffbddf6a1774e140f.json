@@ -1,0 +1,55 @@
+{
+  "no": 1070,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1070.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "5d7291efa3399e3b7006db7c18f636662184de5c0ac0b13ee0a8324c6894abd8",
+  "alt": "一家人愁眉坐在餐桌旁，父親把錢袋裡最後幾枚硬幣倒出，畫著住家、水電、食物和醫院的盒子中，仍有兩盒空著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "父親倒空收入袋，住家及水電盒已有錢而食物醫療盒仍空，全家發愁，基本支出項目無錢分配，收入不足支付具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四盒費用圖像在前景並列，空袋與愁容集中上方，手機可理解。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "倒袋、攤掌扶額與兩童托腮手正常，手臂連肩，坐姿有椅承托。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢袋口朝下、硬幣落桌，各盒有底置桌，物件受力合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "硬幣素面，盒上只有房屋食物水電和醫院圖，醫療十字是場景符號而非字母，無文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡色收支盒、木桌水彩及鉛筆紙紋柔和一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭、國小制服兄妹與家長比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全家人均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/296f53dcff57253dc2a05458faae3a883ba9427694ccd90d689143066d97dcea.json",
+  "webp_src": "img/idioms/1070-5d7291efa339.webp",
+  "webp_sha256": "cfe10530053cf6ae69fed96ee3e577d66f082a12a375112bc6a92b7f9bee5b98"
+}

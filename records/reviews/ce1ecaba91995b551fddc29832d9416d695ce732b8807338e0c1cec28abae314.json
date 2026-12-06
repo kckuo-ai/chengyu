@@ -1,0 +1,55 @@
+{
+  "no": 1010,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1010.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "d3b61ffe064c1e01044364022978bc1e30b260163d8ad6fb1338cfac38ab2acb",
+  "alt": "自然教室裡，男孩對照桌上的滑輪圖畫，指向另一組較複雜的裝置，老師與同學圍在旁邊，桌面還放著繩索和石塊。",
+  "issues": [
+    "objects_contact_perspective: 不通過：右側滑輪的左繩端垂落於空中，未有人拉住也未固定，卻讓下方滑輪和石塊懸在半空，受力不成立。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "筆記上簡單滑輪與左側實物對應，男孩指向右側增加滑輪的裝置，可讀為由舊課例思考新組合。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右裝置及指向手勢集中，筆記作前景輔助。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指向、托腮、握繩與扶桌手均接於手臂，教師張開手指自然，下肢為桌遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "不通過：右側滑輪的左繩端垂落於空中，未有人拉住也未固定，卻讓下方滑輪和石塊懸在半空，受力不成立。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "筆記僅器材圖，地球儀無地名，未見文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "木架與衣服以鉛筆線、低彩度水彩和紙紋描繪。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "自然教室器材、國小制服及教師比例符合現代台灣校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物均無紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/6abfe4bb1bdf9092c2a96376eea9f861624be2a8de4f222072f7afb26067479b.json"
+}

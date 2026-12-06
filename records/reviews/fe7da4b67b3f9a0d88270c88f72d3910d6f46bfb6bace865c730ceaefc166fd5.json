@@ -1,0 +1,55 @@
+{
+  "no": 1102,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1102.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "c6c1e699d878e0dc360cbff46c4b10d6e36762d23bb854f1a8a1b87ed988f9cf",
+  "alt": "男孩戴著紙冠痛苦扶住耳邊，另一位同學直接指著帽緣說話，周圍孩子遮嘴或猶豫張望，老師在旁看著，桌上攤著紙材。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "其他孩子遮嘴猶豫，右方男孩直接開口指著戴得太緊的紙冠，戴冠者正痛苦扶耳，直率說出問題而不隱諱的對照清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "指冠手勢、難受者與旁人猶豫表情集中，手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指向與攤掌、扶耳及扶桌手自然，教師扶膝與各童肩肘連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙冠套頭有接觸，桌上紙材膠水剪刀有支撐，椅子承托坐者。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙冠色塊與紙材全無文字字母數字，無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍黃紙冠、鉛筆紙摺與米白紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園手作活動、制服學童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人均無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f964afe6548ba15d4ed21bcc13290cc5e8375926ce32264a038ca5ec701c9386.json",
+  "webp_src": "img/idioms/1102-c6c1e699d878.webp",
+  "webp_sha256": "c7e21db00d2c2c390fc7fcc5a4653d364950690e85011f998255e3d86af48222"
+}

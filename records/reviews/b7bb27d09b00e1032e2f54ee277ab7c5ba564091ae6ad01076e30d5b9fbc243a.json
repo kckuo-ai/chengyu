@@ -1,0 +1,55 @@
+{
+  "no": 1160,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1160.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "326371627e177a593542f2ea7409661312b499046ffb78f3704cf141fd19b90c",
+  "alt": "三名孩子握著接力棒奮力奔向終點帶，前方男孩邊跑邊回頭，後面女孩和男孩緊追不放，老師舉旗在跑道旁注視比賽。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三名選手向終點帶競相衝刺，前者回頭怕被超越、後兩人咬牙急追，每人都想先到且怕落後，非僅一人跑快。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三人前後距離與終點帶清楚，表情競爭手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握棒握拳雙手正常，跑步手臂接肩、腿腳前後方向與騰空步態自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "棒握在手中、終點帶繫兩側柱，跑道與影子一致，旗有手握。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "棒鞋衣服場地均無文字數字字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍紫綠運動服、赭紅跑道與鉛筆米白紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小運動會、制服選手和教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5d955774341258f134f440ba433a69aa1d7b2ef9ac2665e2d022ceb6ab86f116.json",
+  "webp_src": "img/idioms/1160-326371627e17.webp",
+  "webp_sha256": "f31017510eed78f22acfbf8774576f143bc688f00e7c0851b888e465ad48d232"
+}

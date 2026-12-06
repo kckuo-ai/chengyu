@@ -1,0 +1,55 @@
+{
+  "no": 1021,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1021.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "e07b307f8d15f6178c95064ec50e5c8bb0eca6ef1f763dc85539e5db48caabc2",
+  "alt": "美勞課上，男孩把紫色顏料噴到同學的風景畫，又抓住女孩手中的剪紙，兩名同學生氣阻止，老師也伸出雙手制止他。",
+  "issues": [
+    "text_brand_watermark: 不通過：中央男孩深色鞋側有明顯白色N／W狀折線，足以被看成字母或運動品牌符號，違反連類字母標記也不得有的要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩明知老師張手制止，仍惡笑噴壞同學的畫並扯住女孩作品，任意破壞不顧勸阻的行為清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "噴漆者居中，受害同學與教師的制止手勢圍繞主動作。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "噴瓶、抓紙與張掌五指及手臂連接正常，雙足立地，受拉女孩跨步自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "噴流自瓶嘴射向畫紙，紙被兩人抓住而皺，桌上瓶罐有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：中央男孩深色鞋側有明顯白色N／W狀折線，足以被看成字母或運動品牌符號，違反連類字母標記也不得有的要求。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "紙剪作品、木桌與水彩顏料以鉛筆線及米白紙紋呈現。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小美勞教室、制服與教師圍裙符合台灣現代校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師及三名學生均沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/cb4344691a9a58245cef6d95f3f6372b8f0d773aaeba22c3619f4e34a15ff51d.json"
+}

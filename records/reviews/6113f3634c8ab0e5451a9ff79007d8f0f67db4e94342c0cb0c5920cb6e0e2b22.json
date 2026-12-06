@@ -1,0 +1,55 @@
+{
+  "no": 1131,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1131.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "08975742a6ca23be4be5ece6d6c49f7f2d796554454aedb6e371a3370dd2bc0a",
+  "alt": "四名孩子擠在矮小工具間，必須抱膝、低頭或蹲著才能容身，身旁放著掃帚、水桶和鏟子，門外卻是一大片寬闊草地。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "四名孩子必須屈身抱膝擠進矮小工具間，與外面寬廣草地對照，強調地方狹小，沒有只畫彈丸字面。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "狹小門框包住四人，外景留白形成空間大小對比，手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "撐地五指、扶門、抱膝及扶頭手正常，四人各自手腳數量與蹲姿有合理遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "層板高度迫使人低頭，工具掛靠牆、水桶置地，膝足與地板接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙箱書包衣物和器材無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "暖木水彩、柔綠外景與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園工具間及制服孩童、年齡比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "四人都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4a7798d78a5a5baf829c6b06cb9243a837f22d7f903f4c911f936782f9a2fe3a.json",
+  "webp_src": "img/idioms/1131-08975742a6ca.webp",
+  "webp_sha256": "ca2c0ecb9cf1ddd2b344f8b2b633507531fdfa35e92d3a05be47823b4df90142"
+}

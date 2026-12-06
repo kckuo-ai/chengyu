@@ -1,0 +1,55 @@
+{
+  "no": 1034,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1034.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "b74d531de0810eeb3c3b85b4b709255acf0149be758d336ddf37707120ffe6c5",
+  "alt": "男孩原先對只有白飯青菜的便當皺眉擺手，走上山後卻坐在石頭上開心夾菜大口吃，身旁女孩和戴帽媽媽微笑看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左上男孩拒絕白飯青菜便當，登山流汗後卻大口吃同樣青菜，前後喜好轉變與爬山線索表現餓了不再挑食。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "拒食回憶與前景吃菜、山徑汗水構成容易理解的順序。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒食雙掌五指、夾筷和托盒手自然，三人坐姿腿腳正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "兩根筷子夾青菜接近嘴，飯盒有腿手承托，水瓶握取與石塊坐位合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶身、衣服、遠景建物均無文字字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和青菜綠與衣服淡紫水彩，石塊鉛筆紋及米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣郊山步道和城市遠景、穿國小制服孩子與親子登山裝合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有場景人物均無紅色領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/72832d7488ccaf5709627f399c982829b6d377d6a9cd4ec6afa47bc8ba00a99c.json",
+  "webp_src": "img/idioms/1034-b74d531de081.webp",
+  "webp_sha256": "57d8aadbba185b3aca692269920aad16c17f9e752f4d322b5b32236533c9584a"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1093,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1093.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "2e3ce2ef8f427f93d4bec83c78a140af3027dcd1b6018d3d8bdf7e9ce1860535",
+  "alt": "氣球爆開後，女孩緊握雙拳縮起肩膀，眼角含淚仍在發抖，老師扶肩安撫，兩名同學驚訝觀看，碎片散落在桌上托盤。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "爆破後氣球碎片落盤，女孩縮肩握拳流淚、身旁抖動線和教師安撫交代受驚後仍恐懼不安的狀態。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "女孩居中、破球器材在前景，表情與縮肩姿勢手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握拳、教師扶肩及同伴張掌五指自然，肩肘相接，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "爆裂膠片落托盤、剩下氣球接環架，鐵架底座及水盆杯有桌面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "抖動線為短曲線非字母，器材衣物無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔粉膠片、灰金器材與低彩度水彩、鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然實驗課、運動服孩子與教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅粉膠片是實驗碎氣球，無人佩戴紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/231323cb90663dbebe54fe6cc5985587d2d4a3fc43dba7723a3ef1501aaf46ad.json",
+  "webp_src": "img/idioms/1093-2e3ce2ef8f42.webp",
+  "webp_sha256": "9cc168a710503cb22f72a0beb63dbfe041201bbb17eb498429d2891a2ab8c1ca"
+}

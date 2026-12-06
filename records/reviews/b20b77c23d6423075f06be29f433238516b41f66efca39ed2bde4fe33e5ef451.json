@@ -1,0 +1,55 @@
+{
+  "no": 1069,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1069.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "db4199104a64681308e4cf291e2091b6ec4954b41e9e1706974a6c792ccf1220",
+  "alt": "市集攤位前，男孩懷裡抱著多盞不同造型的花燈，笑著把一整袋硬幣交給攤主，身旁同學拉開空袋、驚訝地看著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩一次抱買多盞工藝燈並笑著把滿袋錢交給攤主，旁人拿空袋驚訝，花費豪爽不惜錢財可見。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "滿懷燈飾與整袋硬幣在前景，買者大方表情是焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交錢袋與抱燈手指自然，攤主張掌及同伴拉袋手連接正常，下肢畫框裁切合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "燈飾彼此由手臂和身體支撐，提袋被握緊，攤架與燈吊繩結構自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "硬幣只有素面圓片，燈上花葉星形不構成字母數字，無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和花燈色彩、水彩植景與鉛筆米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣工藝市集、制服國小學童與攤主比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人均無紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9938a09e0c08522be667c5ed95f00607a05ec99e3a72d8c037a0ced20bd678a7.json",
+  "webp_src": "img/idioms/1069-db4199104a64.webp",
+  "webp_sha256": "14396ccd3921cee8cf573536d6f79a894f167cac0e110be07019fbcb11934af4"
+}

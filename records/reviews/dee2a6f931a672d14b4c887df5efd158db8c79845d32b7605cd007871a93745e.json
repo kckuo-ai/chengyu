@@ -1,0 +1,55 @@
+{
+  "no": 1119,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1119.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "c111db16c6bdf659ffa5c76c534d9699d17f3e60f1abc4bbb7bf52b6a62cf2ee",
+  "alt": "舞台準備時，女孩戴耳機獨自坐在控制台前調整燈光，螢幕顯示光束，其他同學搬椅子、掛布飾，老師在旁查看進度。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "舞台活動中其他人搬椅布置，女孩一人熟練操作整組燈光音控設備，教師在遠處讓她負責，表現獨力擔任一方面重任。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "控制台與操作者占前景，背景其他分工明確，手機焦點清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "扶耳機與調推桿雙手自然，背景持椅、綁布手與梯上腳姿合理，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "推桿在槽內、設備有接線與桌面支撐，燈具懸架固定，梯腳落舞台。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "控制台、螢幕和音響無數字文字按鍵，只有燈色圖像，衣物無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低彩度彩光、灰黑器材與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小活動舞台、制服孩童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "舞台紅幕是背景，無人戴紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0b0d337ecbac63c16de4d0bfb33389bf199595792cc60b752bf7b2b80f114c37.json",
+  "webp_src": "img/idioms/1119-c111db16c6bd.webp",
+  "webp_sha256": "a59e50dabed3db61ce9cd05f885c5628006aa7bf74d915f0e76a8bf770eee6fb"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1022,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1022.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "18f2c7b6f6e1e046b0e58de01bb783d706e73a08af1fea251c02ffb1e4734ab4",
+  "alt": "社區活動室門口，兩名拿著裝有折疊椅與水瓶的提袋男子被警察攔住，另一名拿相同物資的人趁空檔往門內逃離並回望。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩名搬走同款物資的人已被警察攔住，另一同伙拿相同袋物從門邊回頭逃走，形成有人被抓而仍有一人逃脫的對照。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景被攔者與右後方逃走者分離，女警指向把視線導向逃者。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "警察扶臂、嫌疑者握袋及指向手的結構自然，逃者跨步腳方向合理，無多生肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "折疊椅與瓶裝水放在桌上及大袋中，袋帶握於手中，門框與站姿有地面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶罐與制服只有無字色塊，不見字母數字、警徽文字、品牌或水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰藍衣、淡黃反光背心用鉛筆水彩和紙紋呈現。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區活動場所、現代警用服裝與成年人比例適合此執法場景。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "五名成人皆無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/37aa795bfca5cc57221991802796ced70a3db7e33aa74616c172c445b9d0422a.json",
+  "webp_src": "img/idioms/1022-18f2c7b6f6e1.webp",
+  "webp_sha256": "ae50d75b23ef8a21dffd8d790f69dba761c06d3ba378c872cf3f1a223e17c5c6"
+}

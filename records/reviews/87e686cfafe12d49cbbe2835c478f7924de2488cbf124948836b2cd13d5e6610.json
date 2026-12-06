@@ -1,0 +1,55 @@
+{
+  "no": 1089,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1089.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "5a34e47f7427923bed2fd29740a2868bc7ad673f57d0fd8b399394b313d05172",
+  "alt": "烏雲逼近校園，男孩滿頭汗水仍抱著大盤幼苗快步走進棚內，老師伸手接應，同學在後方搬苗或擦汗，桌上已排滿苗盤。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "烏雲將至，男孩即使流汗衣濕仍奮力搬大盤菜苗進棚，後方同伴已停下擦汗，持續投入全力保護幼苗的態度清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央搬苗者跨大步與緊張表情突出，棚內接應與後方疲累者交代任務。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握盤雙手指正常，教師張掌五指，前景大跨步雙腿方向自然，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "苗盤由雙手托在腹前，棚架與桌面承托各盤，推車有輪架支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣物、苗盤工具與棚架無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠幼苗、灰藍烏雲及鉛筆紙紋水彩符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園苗棚、制服孩子及成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "白毛巾搭在肩上，沒有任何紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9c6379b4955016235a18f5a4c17de43a0c0a1b99897b542fecd392e684f8b5e6.json",
+  "webp_src": "img/idioms/1089-5a34e47f7427.webp",
+  "webp_sha256": "838657fc6629a3b7799b52ac3b1e1646da0c079684c8c8b05b9c4e88344630bc"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1027,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1027.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "aba2a21c69272f1c5e450e816c7befcc5e008d21e2df291c3f723160e2dd0e9c",
+  "alt": "陽台外烏雲密布，媽媽指著天空催促收拾，男孩卻躺在椅上悠閒吃餅乾，桌上泥塑和裂開的花盆仍未用地上的布保護。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "烏雲將至、未保護泥塑與裂盆在陽台，母親指向暴雨方向並伸手催促，男孩仍躺椅吃餅乾享受，眼前安逸不顧將來清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "躺椅男孩與指向烏雲的母親對照，地上未用遮布和繩具補充待辦。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親攤掌五指、男孩握餅乾和枕頭手自然，交疊腿與椅子支撐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "泥塑放木板桌上，防水布及繩具在地，盆裂但尚未碎，物件受力合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "都市建物、制服和工具均無文字字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰藍烏雲、淡紫衣與水彩植葉、鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣都市陽台與山景、制服男童及媽媽居家穿著合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/52f966c1c8c38252006f134533b81e05eeb5515bb1af45761af524e1aa370828.json",
+  "webp_src": "img/idioms/1027-aba2a21c6927.webp",
+  "webp_sha256": "d4926ab995ec0a6a7c8dc963a87b0802963741a06cf1df31a19c099da5a8eeae"
+}

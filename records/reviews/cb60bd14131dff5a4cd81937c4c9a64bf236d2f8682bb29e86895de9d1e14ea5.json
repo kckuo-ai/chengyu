@@ -1,0 +1,55 @@
+{
+  "no": 1158,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1158.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "14e516dabac535e29a9346a970a9f919a7261adc4eb2bca8d3c4f1014848a2c5",
+  "alt": "兩名孩子各自在家製作葉片造型的小燈，後來帶到校園相遇，發現彼此的燈形狀、葉脈與柔黃光芒幾乎相同，都驚訝睜眼。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩童各自在不同家中獨立製作少見葉形燈，到校相遇發現作品幾乎相同而驚訝，巧合湊對而非普通兩片葉子清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方分開製作、下方相遇比較兩盞燈的順序明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "黏葉燈、托燈雙手自然，肩肘相接，無多生手指手臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "燈有立體葉脈外罩、底部發光，製作在桌上受托，主景由雙手捧著。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "燈與衣物、書脊器材全無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡黃透光葉燈、水彩家景與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家中與國小校園、制服學童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩童每景皆無紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/786bdb401ff34982a8f5823d3da848850797566ba3ad34d224e058a977c604e1.json",
+  "webp_src": "img/idioms/1158-14e516dabac5.webp",
+  "webp_sha256": "f5518df088ac050caa78ca0c8dbb193776dd49c9096e0b16c4ec06e089c9110c"
+}

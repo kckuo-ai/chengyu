@@ -1,0 +1,55 @@
+{
+  "no": 1090,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1090.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "8f1ac532095e3cce551cb0c9abd8648617c31d6e4d8fb02c740d02f6748db65f",
+  "alt": "老師拿著水壺，女孩指向塞滿枯葉的水管，男孩彎身伸手清理，旁邊另有同學拿著兩片葉子張望，桌上三盆植物垂著葉。",
+  "issues": [
+    "meaning: 不通過：中央主動作是大家已找到並清除堵住水管的枯葉，較像掌握原因解決問題；右側拿葉片男孩偏離焦點且未見徒勞嘗試。又與本批1051的枯苗、水管枯葉堵塞、清管核心近乎相同。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：中央主動作是大家已找到並清除堵住水管的枯葉，較像掌握原因解決問題；右側拿葉片男孩偏離焦點且未見徒勞嘗試。又與本批1051的枯苗、水管枯葉堵塞、清管核心近乎相同。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "花盆與清管人物占主景，真正應該表現抓不到重點的人在邊側，辨義焦點不明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持水壺、指管、抓葉及男孩握葉手自然，蹲坐肩肘腿腳無多生。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "枯葉由管口抽出，花盆置托盤，水壺液面水平，桌面與管線透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣物盆器及水管無文字數字字母品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和褐盆、灰管與鉛筆葉紋、水彩紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園與制服學童教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物均無紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ed9c7676bb45a1633455947d8fa1e18a687a3b643996aa8b57306e2241a8fb50.json"
+}

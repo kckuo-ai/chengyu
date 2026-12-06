@@ -1,0 +1,55 @@
+{
+  "no": 1287,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1287.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "4246a5f00a1e8ab2ab4c7af36fca9765d196758e5331c555d945c94ba2e0fcd7",
+  "alt": "工坊師傅原先給學徒工作與報酬，後來抬手拒絕並鎖起工具櫃，學徒低頭收拾，最後抱著被褥背著行囊離開工坊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "工坊師傅先給工作與錢、後來拒絕並鎖工具，學徒只能帶寢具離開，工作收入與住處等切身生活都掌於對方的前後變化清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格給予、拒絕和離開的順序與生活物件對照，手機仍可讀權力關係。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持板、攤掌、雙手合起求助、抱被和抱臂手自然，肩肘相接無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鎖接櫃門扣環、工具固定架上，被褥由手臂托住、錢袋與生活用品置桌合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "錢幣素面、紙板衣物器具無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔灰褐工坊、水彩木材與鉛筆米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣傳統工藝現代木工坊、成年師徒工作服與日用品合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "師徒各景都沒有紅圍巾或領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d440810224b84c58691842b11ec6ee6846f20c89a437cf82142b3ae479a51460.json",
+  "webp_src": "img/idioms/1287-4246a5f00a1e.webp",
+  "webp_sha256": "d4f259ea37fdf6e0a6e7c25ea2da1a79dbad3532fbdfdebf6b0ea620f58735d9"
+}

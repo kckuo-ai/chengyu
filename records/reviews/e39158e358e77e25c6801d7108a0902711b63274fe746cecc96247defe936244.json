@@ -1,0 +1,55 @@
+{
+  "no": 1128,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1128.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "45574eb64fd3b5abb563ec457b6fdb735b04eb375aee9416a0f7589c2e7a125a",
+  "alt": "老師伸手邀男孩坐上花朵緞帶裝飾的座椅，同學還端來精緻點心餐盒，男孩卻抬頭閉眼、伸掌拒絕，旁邊同學露出困惑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師指向花飾貴賓椅、同學端精緻餐盒禮遇，男孩卻仰頭閉眼張掌拒絕，對優待傲慢不領情的態度清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左方鄭重邀請與右方拒絕反應對照突出，手機可辨禮遇。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師攤掌五指、抱餐盒和拒絕張掌五指自然，叉腰與雙腿落地姿態合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花飾緞布繫椅、托盒雙手受力，桌椅腿支撐完整。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "椅飾與紙盒、制服無文字字母數字商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔粉布飾和花水彩、鉛筆木椅米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園禮遇活動、制服孩童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "裝飾是淡粉色綁椅，人物全無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b28421a8d8a0ae612e908f44bc5f1565037795016e911bcc436a7f16c30833b0.json",
+  "webp_src": "img/idioms/1128-45574eb64fd3.webp",
+  "webp_sha256": "7aa90ee11ae5e35c2cd2d5661dce750f67eb21af6bceffd0b3cb085f9b4db775"
+}

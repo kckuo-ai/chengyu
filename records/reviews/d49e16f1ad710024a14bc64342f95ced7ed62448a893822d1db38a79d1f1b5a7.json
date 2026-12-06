@@ -1,0 +1,56 @@
+{
+  "no": 1048,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1048.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "46bb74b4a11db6dace0c72038c5ad5584e735623e51b4c06b2175c4336cd8b44",
+  "alt": "四名學生拿著山景、海岸、都市與田野照片站在黑板前，輪流使用麥克風分享，上方對話框畫著波形，老師與同學聆聽。",
+  "issues": [
+    "meaning: 不通過：四人拿各地風景照輪流分享，四個聲波輪廓又幾乎相同，照片只能證明介紹不同地方，無法單憑畫面理解語音腔調差異。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。",
+    "text_brand_watermark: 不通過：四個對話框內都有連續尖折W／M狀線，足以被讀為類字母塗寫，與不得出現類字母符號的要求不符。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：四人拿各地風景照輪流分享，四個聲波輪廓又幾乎相同，照片只能證明介紹不同地方，無法單憑畫面理解語音腔調差異。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四名分享者與照片、聽眾清楚，但聲音差異缺少可辨視覺依據。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照、握麥及張掌手指自然，各人腳底落地，肩肘比例合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片受手扶、麥克風有電線與握點，桌椅支撐連貫。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "不通過：四個對話框內都有連續尖折W／M狀線，足以被讀為類字母塗寫，與不得出現類字母符號的要求不符。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "照片、淡色聲波與制服以鉛筆水彩、米白紙紋描繪。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣地景照片、國小制服與教室、教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體教師學生均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/62c6f23e0eba0a20242ef903efab254ee804661bab161b65b37dc4d33bb3be74.json"
+}

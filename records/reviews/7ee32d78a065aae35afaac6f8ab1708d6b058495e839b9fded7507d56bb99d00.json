@@ -1,0 +1,55 @@
+{
+  "no": 1256,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1256.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "3e29409f808467bf55156ae1c97ffc4d815449aabd0cf6ef2ff882d18adc0cc6",
+  "alt": "孩子們曾鬆土澆水救活枯樹，如今和老師一起把樹木前後的照片仔細貼進大相冊，桌上備著膠帶、剪刀與其他照片。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上方孩子救活枯樹的事蹟對照，下方師生把前後成果鄭重裝入大型紀念冊，呈現特別記錄值得肯定事蹟而非僅寫字大小。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前後樹狀態與大冊左右照片對應，紀錄行動是主景焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "黏照片紙角、扶冊及上方澆水持鏟手自然，肩肘相接無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "相片被手壓紙角固定、冊脊連貫，剪膠帶與盒置桌，澆水落根有接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "相冊只有圖片無字母數字，工具和衣物無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠樹景、淡褐相冊與鉛筆水彩米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園、制服孩子與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b13023d54d3ee6bfe5eea4f3c1d2c9ef32a00a3489eba0eeb68437572fec3149.json",
+  "webp_src": "img/idioms/1256-3e29409f8084.webp",
+  "webp_sha256": "35611a7fe0652951369096b9ccc2d531863630295bcf4db880df0835966490d5"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1037,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1037.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "2fe22167dff8f4fff859ad2c76f23b915682ebf7ee179c6c816feb18cb342f63",
+  "alt": "場館外，工作人員把琴、書本和鼓放進推車，另一人戴手套卸下牆上描繪長者與學生的圖畫，老師和兩名孩子站旁觀看。",
+  "issues": [
+    "meaning: 不通過：戴工作手套的人正搬樂器、書與卸下的圖畫，背景有整齊紙箱推車，既可能是搬遷或修繕，也未見文人失德；無法確定表現禮樂教化毀廢。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：戴工作手套的人正搬樂器、書與卸下的圖畫，背景有整齊紙箱推車，既可能是搬遷或修繕，也未見文人失德；無法確定表現禮樂教化毀廢。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "人物和樂器推車焦點清楚，但作業情境容易誤讀為整理搬家。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "戴手套握樂器與扶畫板、旁觀者手臂及站姿連接合理，沒有可見多生肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樂器置於推車內，畫板由雙手扶持卸下，車輪與腳底著地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書頁只有不成字的平行筆觸，圖畫為人物場景，無可讀文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰綠車身、淡褐樂器與水彩紙紋鉛筆線一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代文化場館外觀、國小制服旁觀者與工作人員比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/20b394efeb31a0b4edbd2cff9b0614a4d46453b9c45c26ecdd7fc3276579a623.json"
+}

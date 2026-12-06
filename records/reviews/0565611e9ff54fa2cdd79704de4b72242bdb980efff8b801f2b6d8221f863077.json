@@ -1,0 +1,55 @@
+{
+  "no": 1014,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1014.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "9e9e9fc6b3080808fb8fa23bf574caad24d1f22c52da5ced9bd2a519ecaa4e7f",
+  "alt": "三個男孩先蹲著商量，再把水桶綁上門把；老師開門時水灑滿地，同伴驚慌指向靠牆得意站著、最先提出主意的男孩。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三格同一蓬髮男孩先提議，再帶頭綁水桶惡作劇，出事後另外兩人指認他而他仍得意，策劃主犯身分明確。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "先商量再布置再水灑出的次序，主要責任者靠左突出易辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指認手與教師雙張掌五指，綁繩男孩雙臂自然，站蹲和跨步無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "桶由小木塊支撐，繩連門把，開門後桶傾水灑地，接觸與因果有連續交代。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書脊與門窗無文字、字母數字、品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和藍水桶、木色桌椅及紙紋鉛筆線符合畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與白藍制服，老師及學生年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物衣領皆無紅色巾飾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9a1f8257e29434ae751cdab1aa50e54d678d37ee39ac77d1e8307916daa42ef0.json",
+  "webp_src": "img/idioms/1014-9e9e9fc6b308.webp",
+  "webp_sha256": "3d882b79ec24c8d34aa5fbdc4b761c4446eb6a9c73170cbb4688ee4e1dce1f9a"
+}

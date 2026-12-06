@@ -1,0 +1,55 @@
+{
+  "no": 1108,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1108.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "cc1dd596190dcf88ae468cdf4211b8958486f6dbc1a8c8dc281cda3501cd6148",
+  "alt": "女孩先把空瓶放進畫著瓶子圖案的回收桶，後方同學看著她，分別準備回收鐵罐與紙板，老師站旁邊合掌微笑肯定。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前方女孩自己把空瓶投入對應回收桶示範，後方孩子看著並照做分罐與紙板，教師肯定，先做榜樣再跟隨的主次清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景示範與後方跟做沿三桶排列，圖像分類手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持瓶扶桶、放罐抱紙及教師合掌手自然，肩臂連接正常，腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓶罐與桶口接近，紙板由雙手扶持，桶底立地，結構接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "分類標籤只有瓶罐紙板圖案，沒有字母數字、回收文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠藍黃桶水彩、鉛筆衣摺和米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小回收活動、學生制服圍裙與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/55122724309fefc8355824528ee86ea1dfec0e6eef452cea2d0fd34af8611bba.json",
+  "webp_src": "img/idioms/1108-cc1dd596190d.webp",
+  "webp_sha256": "138f97962086036ea8a1f65fc06b6e5f4545910d832576d842aa107cc1596389"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1125,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1125.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "5c8887440443df711e731694e958bf44caa9d7e2e4da7ce408cd7bb2eb24b374",
+  "alt": "女孩曾把水和雨衣交給登山者，後來自己在濕滑石階失足，兩位山友及時拉住她的手臂、扶著背包，幫她站穩腳步。",
+  "issues": [
+    "hands_feet_pose: 不通過：左上小格藍衣男子有一手伸向水瓶，另外兩隻手卻同時扶在兩側膝蓋，合計三隻手，並非遮擋造成。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小格女孩先給登山者水和雨衣，主景她滑倒時得到登山者與山友幫助，善行與獲救因果可辨，但偏向人助而非可明證天助。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景拉起女孩與上方善行回憶清楚，山徑危險與解困有對照。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "不通過：左上小格藍衣男子有一手伸向水瓶，另外兩隻手卻同時扶在兩側膝蓋，合計三隻手，並非遮擋造成。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "主景拉住女孩前臂及扶背包接觸合理、石階有腳支撐，小格多手仍需重畫。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水瓶背包與衣物無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍山景、柔和雨衣與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣郊山步道、國小女孩制服與成年登山者比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體兩景皆沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f6c111ac300aedbc0720248564598f90c032e3888b2c9d63e4f24defbd1999bc.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1109,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1109.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "fdce21f38ba64ec0c2dd075fd76819527e0141a030b334b8f4c0fb70debf0f44",
+  "alt": "師生圍著校園水池觀看太陽能小船繞圈航行，岸旁立牌排著三張同學放船下水的照片，大家握拳歡呼、驚喜注視。",
+  "issues": [
+    "meaning: 不通過：左側三張舊照皆是同款太陽能船被手放進水池，主景船自行繞圈，僅能看出展示運作；舊照沒有失敗或未曾達成的結果，無法確認歷來首次。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：左側三張舊照皆是同款太陽能船被手放進水池，主景船自行繞圈，僅能看出展示運作；舊照沒有失敗或未曾達成的結果，無法確認歷來首次。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "成功船與觀眾歡呼清楚，但歷史上無先例的視覺證據不足。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "照片伸手與主景扶池沿、握拳合掌各手正常，肩肘及蹲姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "船體與馬達接水有尾流，太陽能板在船頂固定，池沿桌架有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片板與衣物器材無文字字母數字商標，水面箭頭僅示路線。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍池水、柔綠校園與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技展示與制服孩童教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景照片全體無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5a7919f570dcd3aa180da773f0468cfb1a307cbc2884ea06c3ac430a6b4f9605.json"
+}

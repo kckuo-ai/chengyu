@@ -1,0 +1,55 @@
+{
+  "no": 1135,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1135.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "0358bbab3ba7528ca9534bad3da91cfc21d69c82ee67b9e10ccc41b78710f098",
+  "alt": "山崖落石時，繫著安全繩的男子緊抓好友手腕把他拉上岩面；角落回憶中，好友也曾在湍急溪水旁伸手救他脫離危險。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩名成年好友在落石山崖互相拉救，上方回憶則換另一人從急流救他，雙方冒生命危險互助表現可同生共死的交情。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主景拉手與繫繩、回憶急流相救明確，無使用血腥典故。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握繩、互握手腕及撐岩掌五指自然，兩人膝足有岩面支撐，沒有多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩繞巨石接扣環與安全帶、登山鞋踩岩，落石路徑和河流救援接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "背包登山服及繩具沒有字母數字商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和山藍、水彩岩褐與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣高山登山場景與現代成年友人服裝安全帶比例合宜，未讓學童冒險攀崖。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩景友人均無紅色領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a897d5e50df0f07d38d02e28999f95ab0cde6ce5c53b403bf32a33f7e063284c.json",
+  "webp_src": "img/idioms/1135-0358bbab3ba7.webp",
+  "webp_sha256": "9eb1128758310fe396e1d702fc8978c714f5f4846767902fbb62f231d23b27f5"
+}

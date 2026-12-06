@@ -1,0 +1,55 @@
+{
+  "no": 1095,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1095.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "83b19ac3b8fa4dc7de38d413a3001a8c6413dd55bf3866b925b025fa692af3a6",
+  "alt": "校園裡，男孩打開空空的錢包，窘迫地低頭望著裡面，老師扶肩安慰，另一位背書包的同學笑著遞來裝有麵包的紙袋。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩把空錢包攤開，內部一枚錢都沒有，神情窘迫，同學拿麵包分享、教師安慰，表現身無分文的實際處境。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "空錢包置中央朝外敞開，悲喜表情和食物需求清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攤財布、扶肩張掌與持麵包袋雙手自然，各人肩肘相接無增肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢包兩側由雙手拉開、內隔層連貫，麵包袋由手托握、托盤置桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "錢包及紙袋麵包、衣物與校舍無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和米黃麵包紙袋、水彩制服與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園分享食物情境、教師學童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人皆沒有紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c8ab990939b79e3ab6c48e04f4a03d684bda75e38e4689a400bdfc6933865784.json",
+  "webp_src": "img/idioms/1095-83b19ac3b8fa.webp",
+  "webp_sha256": "138e02b1a0b122b816b54737fc90b18d3b7e96d4c8ea4cbfaf2d2597c633d9f2"
+}

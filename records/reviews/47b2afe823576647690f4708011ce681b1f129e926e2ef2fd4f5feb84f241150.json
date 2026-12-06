@@ -1,0 +1,55 @@
+{
+  "no": 1062,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1062.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "72ec0ea6c084a55f39eebb32421da1b4bc5546f3820d57793f8425fd96464906",
+  "alt": "師生圍著大圖討論菜園，圖上安排四季作物，也畫出乾旱儲水、暴雨排水與蟲害防護的準備，窗外可見待種植的園地。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "師生規劃四季作物並預先準備缺水儲水、暴雨高畦、蟲害防護等方案，跨季與多種風險交代計畫周密慮事深遠。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四季上排與三種應對下排分區清楚，主圖大小足夠辨出長期規劃。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師指圖、學生扶桌記畫托腮及張掌五指正常，手臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖上水塔、灌溉、高畦及溫室結構有連接，桌面圖紙和菜籃有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖紙只有季節及作物圖像箭頭、書脊無字母數字，無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠菜苗與低彩度四季水彩、鉛筆細線和米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小菜園規劃、現代教室與制服學童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師與四名學生均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8e0ed57d85d9565c89b54dc477dece5012f2350a97b18f163c6c986762decc86.json",
+  "webp_src": "img/idioms/1062-72ec0ea6c084.webp",
+  "webp_sha256": "c3656b7c002f563bd5c407a28688b9e9232ba3de65c34bbc1c4f8bd97d79b77b"
+}

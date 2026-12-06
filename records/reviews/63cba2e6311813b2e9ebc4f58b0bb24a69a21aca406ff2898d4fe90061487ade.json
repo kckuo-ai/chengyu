@@ -1,0 +1,55 @@
+{
+  "no": 1251,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1251.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "524415985f7c2d9f4a93a76a7efa8ab83a5862c032261b973d6a8e4a29a64b23",
+  "alt": "男孩指責同學弄倒積木，老師拿平板展示窗簾被風吹動、碰倒積木的影像，查清原因後陪兩人重新搭好，讓他們和解。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "老師拿出影像證明窗簾被風吹動撞倒積木、制止冤枉同學，最後讓兩人和解共建，查明真相不偏袒的因果清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下指責、證據、和解順序明確，平板三格無字證據可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師舉掌與持板、下格扶兩肩手各自合理，孩子張掌五指及搭積木手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "影像窗簾碰倒塔、現場積木散桌，重建塔由積木支撐，平板由手持自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "黑板書脊空白、平板只有圖像箭頭，衣物器材無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔淡彩積木、水彩紫外套與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服孩童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物兩景都無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/3b08ccdc006c4aad327f5754c2c99022459a81cee76c5e1adb42a793f9ac2347.json",
+  "webp_src": "img/idioms/1251-524415985f7c.webp",
+  "webp_sha256": "f5413f012af731f042d9f90975917282052884823a623e8e6aecf368ebab8105"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1018,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1018.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "adf82ffa0312422aa0d982382804caf3d64d27c141e17a9d37b4c84a598c50da",
+  "alt": "樹蔭下，老人向圍坐的居民與孩子溫和說話，大家專心傾聽；上方小畫面呈現他餵病人吃飯、把物資交給有需要的人。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上方餵食病人、援助婦人的小景交代長者善行，下方老少圍坐專心聽他說話，德行與受到敬重有因果。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "長者居中，兩段善行回憶在上方，周圍視線集中於他。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者兩張掌五指、握匙托碗及周圍扶膝手自然；坐者臀腿有石椅支撐，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "湯匙接近病人口、碗袋由手托住，石椅和建物透視連貫。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "包袋、公告欄與衣物無字母數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "樹蔭低彩度綠黃、水彩褐衣與色鉛筆紙紋符合畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區街屋石椅、國小學生與長者成人比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景與回憶裡所有人均無紅色巾飾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/21924d931d988c13e6d991e2f283469662987b5dab5a89e3e380187196230b74.json",
+  "webp_src": "img/idioms/1018-adf82ffa0312.webp",
+  "webp_sha256": "3f33898a590a3e3ea4fb38443edcf49fcbb93bc6827760c5fdad51a935129dec"
+}

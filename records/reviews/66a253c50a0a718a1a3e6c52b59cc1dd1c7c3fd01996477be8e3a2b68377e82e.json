@@ -1,0 +1,55 @@
+{
+  "no": 1071,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1071.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "9d234b5507c28fe370df90bfd55fc927052fc3eb978413936b439249926fca09",
+  "alt": "男孩搬盆栽放到桌左邊時被女孩阻止，移到右邊又遭同學指責，最後他低頭扶著桌沿，眾人仍圍著他不停表示意見。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩把盆栽放左被女孩阻止，移右又遭另一人責難，最後不動仍被眾人圍說，重複處境表明做什麼都容易被責怪。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格相同人物及盆栽位置變化清楚，男孩表情逐格沮喪。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "搬盆、指責、攤掌和扶桌各手五指結構自然，肩肘與四肢數量合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "盆栽被雙手握、各格置桌有底接觸，桌巾與桌面透視連貫。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書脊公告欄僅空白色塊和花形，無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠格巾、柔彩校景與鉛筆米白紙紋符合畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室及制服孩子與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格所有人物均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/263cf981bc8b1fd0f02648a87bcf60db4345ed2d6aaed925b8e28c7aee0d548a.json",
+  "webp_src": "img/idioms/1071-9d234b5507c2.webp",
+  "webp_sha256": "3af5de5c64bd03068a39126a34be41e33bfc814528a91c553f236835339b448f"
+}

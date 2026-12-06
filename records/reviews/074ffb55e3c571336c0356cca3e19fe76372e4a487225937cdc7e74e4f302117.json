@@ -1,0 +1,55 @@
+{
+  "no": 1149,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1149.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "d65b604a4ebbb54a6075ab48f77ffcbbdf5b0ff8b5096f17e374f4685271c52c",
+  "alt": "女孩把橋模型託給男孩保管，他拒絕同學邀玩遙控車，仔細把作品放進櫃子，等女孩回來後再雙手捧著完整模型交還。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩託付模型，男孩答應後拒絕同伴玩遙控車邀約，仔細收妥再完整交還，始終守護受託物和承諾的忠誠具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四格從託付、拒絕分心到保管交還，人物與模型一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "答應握拳、拒絕張掌、捧模型和放櫃雙手自然，蹲姿膝腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型底座始終有手或桌櫃承托，櫃門軌道和玩具握取連接合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "模型書脊與衣物、遙控車全無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和橋木色與綠植水彩、鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服學童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各格學生均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/eb46710579ef90039520dd569fa7f4e51ef379b97ea29f08e95ccc1f8fb935b8.json",
+  "webp_src": "img/idioms/1149-d65b604a4ebb.webp",
+  "webp_sha256": "b4742213054e1b1b40fa7cb56ad000872388a255e7fa0bbd94aa891f6fce8de1"
+}

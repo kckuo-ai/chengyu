@@ -1,0 +1,55 @@
+{
+  "no": 1276,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1276.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "d0198f7891afa1e6b79aa78262c8c75357267fbfd2e6721297cce8e98f78cbe8",
+  "alt": "老師把鑰匙交給戴書本臂章的男孩，請他管理圖書；後來他卻靠著坐墊玩紙飛機，書車空著，其他同學吃力搬運成疊書本。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上景教師授鑰匙與書本臂章交代圖書管理職務，下景他戴著臂章卻躺著玩紙機，別人辛苦搬書，職名與實際職責落空清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下授職與不任事的強烈對照，臂章及空書車延續線索清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "接鑰匙、抱書攤掌、玩紙機及搬書手自然，坐地枕頭腿腳與步態合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書車輪子著地、書被雙臂抱住，紙機握於手、靠墊支撐背，無懸空物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "臂章只有書本圖，書脊鑰匙衣服無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔藍書車、淡彩圖書和鉛筆米白紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小圖書室、制服孩子及教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體人物兩景均無紅色領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d791e578cfb499b56e78d653899167fd8a369d704761c2d465cb9d77de4a79e8.json",
+  "webp_src": "img/idioms/1276-d0198f7891af.webp",
+  "webp_sha256": "d5b703afe06ca6bd43b9958d942e95db50e2f16883ca8fc22684fb7546b5680d"
+}

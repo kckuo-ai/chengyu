@@ -1,0 +1,55 @@
+{
+  "no": 1013,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1013.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "cf60ad7b1bc41262810ce417a4a68abc3879e12e44cc1e54b8a84bb620dc8107",
+  "alt": "女孩向抱胸的兩位大人展示日照與遮蔭下的盆栽，接著三人一起把帶著土球的小樹放入洞裡，旁邊擺著鏟子與泥土。",
+  "issues": [
+    "objects_contact_perspective: 不通過：右景樹苗土球下方伸出一根筆直粗木幹直入洞底，像樹幹穿過土球而非根系包於土球，樹苗結構不合理。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左側原抱胸拒絕的成人聽女孩比較日照盆栽，右側轉而合作栽樹，有解釋後改變態度的前後關係。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右表情與動作轉變清楚，箭頭導向共同栽樹的結果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "扶土球各手可辨，手臂連肩與蹲站姿自然，腳底貼地無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "不通過：右景樹苗土球下方伸出一根筆直粗木幹直入洞底，像樹幹穿過土球而非根系包於土球，樹苗結構不合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "溫度計顯示面空白，沒有數字字母，衣物與背景也無可讀文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "樹葉柔和綠黃水彩與鉛筆土壤紋理，保有紙質顆粒。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區校園樹蔭、女童制服與成人日常穿著合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人兩景均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/acd8e9b2ddc4d9daed16426678b10077d4facc8c27b1b8b90145f22531bc0d39.json"
+}

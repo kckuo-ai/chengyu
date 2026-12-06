@@ -1,0 +1,55 @@
+{
+  "no": 1101,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1101.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "3f57cbafa4c439757283716101a15913fb7eebf7dec9e55098fb98db3435ae7f",
+  "alt": "女孩在長紙上握毛筆練習，紙面留著一段彎曲墨痕與幾個墨點，老師和兩名同學微笑圍觀，旁邊放著硯台、水碗與鎮紙。",
+  "issues": [
+    "meaning: 不通過：紙上僅一小段彎墨線和兩團墨點，未呈現飄逸有力的連續書法或潦草零亂字勢，最多是毛筆練習；旁人笑看不能補足書法特徵。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：紙上僅一小段彎墨線和兩團墨點，未呈現飄逸有力的連續書法或潦草零亂字勢，最多是毛筆練習；旁人笑看不能補足書法特徵。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "握筆動作大而清楚，但紙面缺少能辨義的筆勢成果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握筆與扶紙五指、教師扶桌及同學托腮合掌手自然，肩肘相接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆尖接紙形成墨痕，硯台水碗與鎮紙置桌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙上筆痕不成字、背景公告空白，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和米褐與灰墨暈染、鉛筆輪廓和紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小書法教室與制服學童、教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全部人物無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b3b1c05380ea98e7a609649fe50b6dbb3bbd0c2323740fe455c6297a2ab0e5a4.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1143,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1143.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "8ce505a935fcc773cadffda7c188ac88bb99b1d10ab09b81bdc1c5811688d1d9",
+  "alt": "男孩先把棋子藏進胸前口袋，後來低頭攤開手掌交出藏子，最後和對手握手重新開始，老師與旁邊女孩微笑鼓勵他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩先偷藏棋子作弊，接著低頭把藏子全交出、最後握手重新開始，明確表現改錯返回正途，與1115偷書後歸還的具體行為不同。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格由不正當動作到承認再和好，棋子顏色與人物連貫。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "藏子、攤掌交還與握手各指自然，教師扶桌及女孩合掌無增指，坐姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "棋盤棋子置桌、棋碗有底支撐，交還棋子接掌，握手接觸自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "棋盤只有格線、棋子素面，書衣無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍黃棋子、水彩木桌與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室遊戲、制服孩童及教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格所有人物無紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9d79f5cdfdb1c59bcc5770e1170ee57a2cf6a65ee9410413de6aeca017b10d4d.json",
+  "webp_src": "img/idioms/1143-8ce505a935fc.webp",
+  "webp_sha256": "054334a60964e3f0590354bfc1d2016826ca8a20a826ff902365d18b94ea7e07"
+}

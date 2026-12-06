@@ -1,0 +1,55 @@
+{
+  "no": 1115,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1115.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "b3572a8bd22598933fd4c9fcf5ff18ac4ef5d208b2a917c45252bfb61753a057",
+  "alt": "男孩先把同學的綠書藏進書包，看見對方著急尋找後低頭後悔，接著親手還書，最後一起把散亂的課本和紙張整理好。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩先偷偷藏走他人書、見失主著急後低頭懊悔，接著還書並幫忙整理，清楚呈現犯錯後願意悔改向善。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四格從偷藏、後悔、歸還到幫忙，因果與相同綠書連貫。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持書拉包、攤掌、交還書與整理紙張手自然，無多生手指手臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "綠書置包後又被雙方托著交還，桌椅和書紙有承托，接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封及紙頁空白無字母數字，衣物無商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠書封、暖木桌與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與制服男童、年齡比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩童每格都沒有紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/db82d687d3f0afc99b20dccf28f1c33a806d069eb411e5b37b4bb663b9573526.json",
+  "webp_src": "img/idioms/1115-b3572a8bd225.webp",
+  "webp_sha256": "b4a2ca4551234df22807ef35949c2b5f598d7bd00553b95432d7b34f81ecd1f9"
+}

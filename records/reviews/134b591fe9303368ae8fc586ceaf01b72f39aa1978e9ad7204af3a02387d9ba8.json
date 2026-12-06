@@ -1,0 +1,55 @@
+{
+  "no": 1241,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1241.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "0417eed7ab322de4f7bcac5cb28d88d847ff01367b3c4f9f0b798e20e67aac91",
+  "alt": "女孩帶著足球一路跑近空著的球門，前方草地沒有阻擋，兩名對手遠遠落在後方伸手追趕，校舍與球場中線位於遠處。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "球員已從遠處中線一路帶球到無人守住的球門，兩名對手全落在後方追趕，前方長段路無人阻擋，符合一路挺進。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景帶球者與球門、遠方追者形成明確縱深，手機仍可辨空曠進路。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "跑者握拳與追者張掌五指自然，手臂接肩、帶球腳與騰空腿方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "足球貼近腳邊、球網綁點和框架連貫，影子與草地接觸自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球衣鞋和場線沒有號碼、字母及品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠球場、灰白球門與鉛筆水彩紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小足球場、運動服女孩及校舍比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三名孩子皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a5a2a028d958b58513507393168facbe919d0d6c9a8210b808766f5a5e49cf02.json",
+  "webp_src": "img/idioms/1241-0417eed7ab32.webp",
+  "webp_sha256": "adec1fbccef645232800664a3107ca257e4f8566699a1c87f3e8984dabec0f47"
+}

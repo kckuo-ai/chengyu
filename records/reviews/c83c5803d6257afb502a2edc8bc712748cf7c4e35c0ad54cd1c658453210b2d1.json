@@ -1,0 +1,55 @@
+{
+  "no": 1008,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1008.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "307f2848e3c91d81f85c79412b8d81bf0c5db850b151942486fadffba2a4c689",
+  "alt": "女孩先苦惱地拿著縫壞的格子布，接著低頭拆線練習，最後開心抱起完成的束口袋，老師在旁微笑豎起拇指鼓勵。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三格由縫壞布片、拆線重新練習到完成束口袋，桌上多段拆線交代反覆努力，最後成功與教師肯定形成因果。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格箭頭引導先失敗再練習後成功，完成袋置於最醒目下格。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持布、握拆線工具與抱袋手指及肩肘連接自然，教師拇指肯定手無多指，坐姿有椅承托。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拆線器尖端接觸縫線，成品袋口抽繩與容納物結構合理，工具均由桌面支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "布格紋、書脊及黑板無文字字母數字，無品牌浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡紫格布色鉛筆紋、米白紙與柔和水彩木色一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小生活課教室、制服女童與成人教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "女孩及教師領口皆無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/30d960e6607175f009aa735a3822f0068d5d3f941aaebad46ec81d6826e9febd.json",
+  "webp_src": "img/idioms/1008-307f2848e3c9.webp",
+  "webp_sha256": "7c5f8d8686911ab1fa8d20fd09bce239527d450cdb6d26db6093c7f325363594"
+}

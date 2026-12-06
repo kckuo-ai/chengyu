@@ -1,0 +1,55 @@
+{
+  "no": 1174,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1174.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "864db93a3ec9478476a801fea7997d398f492ae897b8b87450a7570b12f05694",
+  "alt": "女志工推完物資正想坐下，看到男孩的書掉落又伸手幫忙，接著長者走進門，她立即站起迎接，身後椅子一直空著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女志工推物資後才要坐下，遇書掉落又起身、緊接著接應長者，三格同椅始終未得坐穩休息，忙碌無暇休息具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格反覆椅子與連續新任務清楚，手機可讀未坐即起。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握推車、扶椅張掌及迎接雙手自然，腳底與屈膝站姿合理，長者拄杖落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "推車承箱、椅腳著地、落書與地面一本相連，老人受旁人扶臂支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "箱書衣物名牌無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔黃背心、水彩教室與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區校園志工活動、國小學生和老人成人比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "每格全部人都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9bee3279393a99b783e4bb7127be1dcd817e46a12186aa2d7c6b3152bdc5c385.json",
+  "webp_src": "img/idioms/1174-864db93a3ec9.webp",
+  "webp_sha256": "dd6c11c89e57cf4c54a1a16fe1135ddb2c51880d20e4fbeb573d99501d875b7f"
+}

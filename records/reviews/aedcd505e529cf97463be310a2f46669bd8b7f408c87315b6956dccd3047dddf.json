@@ -1,0 +1,55 @@
+{
+  "no": 1042,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1042.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "b300cdadb392aed8f15ee9083dde2257c0dc3c4cbd82afdb6393b57b8d1b0764",
+  "alt": "男孩吃力抱著用繩子綁好的高高箱疊走進教室，女孩指著桌上僅裝一個杯子的小紙盒，老師與另一名同學驚訝地看著。",
+  "issues": [
+    "meaning: 不通過：男孩抱的是多個分別堆疊綁起來的箱子，沒有剖面或連續畫面證明它們只是同一物件多餘包裝；桌上另一杯子無對應來源，容易讀成搬運過量物品。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：男孩抱的是多個分別堆疊綁起來的箱子，沒有剖面或連續畫面證明它們只是同一物件多餘包裝；桌上另一杯子無對應來源，容易讀成搬運過量物品。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大疊箱與較小杯盒形成大小對照，但不能辨出重複工作的關係。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手抱箱五指自然，男孩跨開雙腳平衡重物，教師托腮與孩子指物姿態正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱疊由底箱與雙手承托，繩索完整包住外側，杯子置盒填紙上接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "箱面、杯器、門與衣服沒有文字字母數字商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和棕箱、淡紫包材與鉛筆紙紋水彩符合畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、學生制服與教師圍裙情境適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師與三名孩子均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1b48f4bca2939f1ebbcef9d8470d13168cfae3d6097cffd0c0bc7b912b4e41fc.json"
+}

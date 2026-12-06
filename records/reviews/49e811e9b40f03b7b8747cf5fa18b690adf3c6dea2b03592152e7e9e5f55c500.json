@@ -1,0 +1,55 @@
+{
+  "no": 1123,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1123.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "c3325aa8c4cafc9cb4b17f48bf7c6ff9ced11e35687c55e211d2ea9c629c5f67",
+  "alt": "教室裡的大書架幾乎空著，只有兩本書零星靠在架上，兩名孩子彎身仔細尋找，老師端著放有少量書本的托盤站在旁邊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "整排大書架幾乎空空，只剩兩本零星書和教師拿來的三本，孩子還在架間搜尋，明確呈現數量稀少而非字面晨星。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大片空架與少量書的留白對比突出，手機仍能看出稀少。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "扶架、托盤雙手正常，女孩蹲姿男孩站姿肩肘膝腳方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書靠架立放、托盤由雙手持，棚板與椅桌有結構支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書封書脊全空白無字母數字、制服無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和木架大面水彩、淡彩書和鉛筆米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小閱讀區與制服學童教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人皆無紅色領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/349517bfedea9216a5ef559389b06e9a658887e454b4ed514b86f00f5b30596b.json",
+  "webp_src": "img/idioms/1123-c3325aa8c4ca.webp",
+  "webp_sha256": "4089f43b0899d685af766f53e090fd1727c5aa933a7c50d9001680d0af56cb06"
+}

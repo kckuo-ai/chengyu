@@ -1,0 +1,55 @@
+{
+  "no": 1105,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1105.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "bdf26d8fd61c1a53744e09284cc639a3e30b90c998557620a875c69f29035d03",
+  "alt": "女孩先用橡皮筋把感測器綁在小車立柱上，老師與同學俯身查看，另一名男孩正拿著正式金屬支架跑來，桌上放著工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩先用橡皮筋固定機器車感測器，右後方同伴正送來正式金屬支架，臨時固定與稍後正式替換的關係具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景綁帶、散落零件與後景送支架形成明確主次，手機可辨臨時措施。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拉皮筋雙手自然，持支架及旁觀者托腮手合理，跑者雙腿方向與腳掌接地自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "橡皮筋繞感測器與立柱，車輪落桌，正式支架由雙手托握，無懸空器件。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "機構孔洞是規律加工孔非字母數字，名牌空白，無品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰金機構、柔藍衣及鉛筆紙紋水彩符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技活動、制服孩子與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅色巾飾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8604e0acac4138c7fa24520e2b68ba8cb2d0f4f07995635ab30ef755af5f168b.json",
+  "webp_src": "img/idioms/1105-bdf26d8fd61c.webp",
+  "webp_sha256": "42ec9772d37d9faa4aa84d25ce9a2628277c583e4b4282ffe2d7380b7f5f01c8"
+}

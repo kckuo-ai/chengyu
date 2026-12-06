@@ -1,0 +1,55 @@
+{
+  "no": 1058,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1058.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "4999edde4f472e2dfc8c4c817a8e274cd68138efcc7de1f8b15de34dbc856ac8",
+  "alt": "女孩向家人介紹桌上的水耕植物裝置，旁邊圖板畫著菜苗成長，上方圖示連著陽光、水滴與溫度，家人圍著聆聽提問。",
+  "issues": [
+    "meaning: 不通過：女孩微笑張手順利介紹水耕設備，沒有欲簡述卻說不完的困難；與本批1006同為植栽實物、成長圖板、圍觀聽講核心，容易仍解讀為有內容的研究報告。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：女孩微笑張手順利介紹水耕設備，沒有欲簡述卻說不完的困難；與本批1006同為植栽實物、成長圖板、圍觀聽講核心，容易仍解讀為有內容的研究報告。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "圖板、設備與人物可辨，但上方多個圖示和箭頭增加手機閱讀負擔。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙張掌五指、家人托腮和男童指向手連接自然，下肢遮擋合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水管由水槽泵接上層、透明槽與管架有支撐，散件置桌面自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "示意泡泡只有物件圖和箭頭、溫度計無數字，沒有品牌水印文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "青綠菜苗與灰白管件用柔和水彩鉛筆線和紙紋呈現。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣家庭室內、制服學童及家人比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全體皆無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ba2700bfb16c616d55d587a87f834680e343c7b5bf1a9d7e7b4e5727edb059c5.json"
+}

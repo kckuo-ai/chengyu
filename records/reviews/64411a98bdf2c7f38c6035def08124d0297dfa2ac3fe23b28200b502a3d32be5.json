@@ -1,0 +1,55 @@
+{
+  "no": 1106,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1106.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "ae4f70270eea83edbe2183b55481da91be114bf4cac65957540d944d15698271",
+  "alt": "運動會後，男孩高舉獎盃張開另一隻手臂，仰頭大笑炫耀，旁邊同樣戴獎牌的同伴皺眉看他，老師抬掌勸他收斂。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩高舉獎盃張臂仰頭大笑，同獲獎同伴反感皺眉、教師伸手勸止，交代得意張揚的貶義而非單純歡慶勝利。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "張臂者占中央、左右不滿反應明確，手機焦點清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握盃與張掌五指、教師兩手及同伴扶腰抱臂手合理，肢體數量正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "獎盃握在杯柱、獎牌掛帶接頸、場地人物比例透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "獎盃獎牌僅葉紋無字母數字，手錶無刻度，衣物無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔金獎盃、灰藍運動服與鉛筆紙紋淡水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小運動會、教師掛哨及制服孩童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "藍白獎牌帶不是紅巾，所有人無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/69103eefbfcc0adc83392c5fee1c5a5f6f94c550f135142d297b2f7cff912d2f.json",
+  "webp_src": "img/idioms/1106-ae4f70270eea.webp",
+  "webp_sha256": "9e5f408c33b1f2043839ba2e40687cd409badead140d0767c5abea23007b7b03"
+}

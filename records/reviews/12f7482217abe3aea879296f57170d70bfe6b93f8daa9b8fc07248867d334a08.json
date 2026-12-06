@@ -1,0 +1,55 @@
+{
+  "no": 1001,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1001.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "ce849cbaff9db6609058792864a580c9875820368b659721d9ed3eba2ef45e65",
+  "alt": "校園跑道上，持黃色接力棒的男孩原已奔跑，接著前傾加大步幅，拉開與後方同學的距離，前方夥伴伸手等待。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上下兩格同一持棒男孩由直身跑轉為前傾大跨步，追趕者落後更多，呈現原已快跑再加速，並非單純不休息。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "跑者、接棒者與上下加速對照清楚，手機仍可辨動作差異。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "跑者雙臂接肩，接棒者張掌五指，教師扶膝手無增指；跑步騰空與落腳方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "接力棒確實握於手中，跑道與人物影子一致，尚未交棒不構成懸空接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "校舍、衣物及跑道無文字號碼、品牌或水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "操場柔和赭紅水彩，衣物有鉛筆線與紙紋疊色。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小操場、藍白運動服及成人教師比例符合台灣校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人領口清楚，均無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a47f32b71483494ad69a4baaac778cf6f8e1e74d344b19d2f5a016a8fefd2ada.json",
+  "webp_src": "img/idioms/1001-ce849cbaff9d.webp",
+  "webp_sha256": "5dc3a5a1cfd37090be9d4a1440c6255f70f03224b9fde712a5b420eb4692a5cd"
+}

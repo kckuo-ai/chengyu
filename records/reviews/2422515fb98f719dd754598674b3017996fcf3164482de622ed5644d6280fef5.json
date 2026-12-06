@@ -1,0 +1,55 @@
+{
+  "no": 1092,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1092.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "e41f73743d52b28d4600d22d88e3d791d235e35060cb6b936fd29b0d874f1cf0",
+  "alt": "下雨的教室裡，兩名同學各自轉身不說話，男孩托腮望向別處，手卻悄悄把收好的傘推向女孩，女孩回頭看著那把傘。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "兩童背向生悶氣，男孩卻仍偷偷把雨傘推往女孩一側，窗外下雨與關心動作表現雖疏遠仍有聯繫，非只畫斷藕。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右轉身與中間雨傘形成清楚關係，伸手動作突出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩遠伸手及托腮、女孩交疊手自然，兩童腳底接地、椅面承托正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "收傘置桌由手輕推，袋與外套掛椅，桌腳窗框透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "雨傘衣物背包和桌面無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "灰藍雨窗、淡紫傘與鉛筆木桌、水彩紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服孩子及下雨校景比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩童都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1fb7882aaa770713b129d8b1e6f3f266c1a7bbf95ea00da2b1b3dc7b89bac9f6.json",
+  "webp_src": "img/idioms/1092-e41f73743d52.webp",
+  "webp_sha256": "99367de89ebfc463b1438cc3e25e22ee3b10ce62cc0ec7d7d06439912a219b62"
+}

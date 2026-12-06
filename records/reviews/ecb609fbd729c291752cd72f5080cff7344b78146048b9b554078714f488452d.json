@@ -1,0 +1,56 @@
+{
+  "no": 1085,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1085.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "3fcc9ffcfa067ec29926c53bd65b43c9ebf4db3bda512d18d430569e526dba1a",
+  "alt": "同一男孩先對普通同學擺手拒絕，接著彎腰替拿著器材鑰匙的同學搧扇示好，兩人間擺著點心，旁邊同學抱胸皺眉。",
+  "issues": [
+    "hands_feet_pose: 不通過：討好者已有一手指上方、一手持扇；拿鑰匙者也一手托腮、一手握鑰匙，兩人之間點心盤底下卻另有一隻沒有連接手臂的手在托盤，多出第三隻來源不明的手。",
+    "objects_contact_perspective: 點心盤本應由人持住卻只有孤立手掌，支撐隨肢體錯誤而不成立；器材架本身有輪架。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左側對普通同學傲慢拒絕，右側同一男孩卻彎腰對掌管器材鑰匙者搧扇討好，依附有權者的貶意清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右態度對照及鑰匙權力線索集中，手機仍可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "不通過：討好者已有一手指上方、一手持扇；拿鑰匙者也一手托腮、一手握鑰匙，兩人之間點心盤底下卻另有一隻沒有連接手臂的手在托盤，多出第三隻來源不明的手。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "點心盤本應由人持住卻只有孤立手掌，支撐隨肢體錯誤而不成立；器材架本身有輪架。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鑰匙和衣物及器材無文字數字字母品牌，扇面只有放射線。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和校景水彩、灰藍制服及鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會與體育器材場景、學童比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有學生均沒有紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c5d066860898d0108c11136341dfa4ee20938a2ad6e7f998069169f8f0c80080.json"
+}

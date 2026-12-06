@@ -1,0 +1,55 @@
+{
+  "no": 1043,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1043.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "0636750d8a6805d5611dda01cff4df678f6e0191ef4727a79405bcec8d209952",
+  "alt": "夕陽照著湖面，一對青年男女站在樹下牽手相望，男子送出小花束，女子微笑接過，旁邊長椅上放著裝有格巾的提籃。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "現代成年男女牽手相望並送花，在浪漫夕陽湖畔約會，採男女歡愛情事義，無靠風花雪月字面堆景。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩人牽手與花束居中，夕照湖畔為氣氛背景，手機焦點明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "牽手、交花的手指無多生，兩人雙臂接肩，雙足自然站於步道。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花束由兩人扶握，肩袋與野餐籃有承托，湖水倒影及欄繩透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣物袋鞋與建物無字母數字品牌，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "夕陽柔和粉黃水彩、鉛筆葉紋與色鉛筆紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣都市湖畔與現代成年情侶，沒有以學童呈現成人戀愛。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩位成人都沒有紅圍巾或紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e2b05c24ca906e13accc12462df4dfd366a0f145f72baf0574a57b4ce187a903.json",
+  "webp_src": "img/idioms/1043-0636750d8a68.webp",
+  "webp_sha256": "fa9a20b16ae8b4d750fe75496797f5e4ed3b76f3c4a4703f6e97e60d49dad69b"
+}

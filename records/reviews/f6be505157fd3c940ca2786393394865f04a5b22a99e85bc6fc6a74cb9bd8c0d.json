@@ -1,0 +1,55 @@
+{
+  "no": 1057,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1057.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "cf0dffca2cd6d650757c1953f9bee6ce203fd288ca7ad38afe767ae4b1740abe",
+  "alt": "父親打開有花紋和緞帶的漂亮盒子，裡面的隔板卻腐朽剝落，男孩輕輕提起一片破碎內板，兩人都露出驚訝的表情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "花紋緞帶外盒仍漂亮，打開卻見腐朽剝落內板，男孩提起爛片、父親驚訝，外美內敗反差直接。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "盒體近景占中央，開蓋內部和漂亮外側同時可見。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父親扶蓋與扶盒、男孩提爛片與扶桌手指連接自然，無多手臂，坐姿有椅支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "盒蓋鉸接於盒後、隔板破損，碎屑落盒底及桌上，接觸支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花紋只有花葉、書畫及衣物無字母數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和花紙水彩與腐板鉛筆紋、米白紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭客廳、國小男童與父親比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "父子兩人均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0417c5585edd2fcfca13a1b80353ead2ea6d2b67a35dbb8e59cae7849fc12f99.json",
+  "webp_src": "img/idioms/1057-cf0dffca2cd6.webp",
+  "webp_sha256": "1be8eb1145ef87ab977e7a9470b23b95a56f24f6ad507d928bdc4b193b2c0872"
+}

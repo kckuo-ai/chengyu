@@ -1,0 +1,55 @@
+{
+  "no": 1246,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1246.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "3430a6b9873eeef0e23e84712309633d0c1301ac1362cf14fb74d5221e494545",
+  "alt": "災後屋裡滿是泥水與倒塌家具，婦人跪在門口緊抱全家照片，仰頭痛哭、淚流滿面，身旁男子蹲下扶著她肩膀安慰。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "災後婦人跪在泥屋抱著全家照、仰面張口痛哭、淚流不止，男子扶肩仍難安慰，極度哀痛明確且無血腥字面。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景痛哭者與相片居中，災損背景交代重創原因，手機表情鮮明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握相片雙拳、男子扶肩和扶膝手自然，跪姿與蹲姿膝腳接地合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "破家具靠牆或倒地、泥水沿階流，照片在雙手中，受力合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有人物，書本和衣物無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "泥褐低彩度水彩、鉛筆家具紋及米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣海濱災後住家、現代成年人物與雨鞋比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩人沒有紅色領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/da263c2c5c9bf1fdbfcece52a35c4ebf4885ed729382cc2132120154522cf982.json",
+  "webp_src": "img/idioms/1246-3430a6b9873e.webp",
+  "webp_sha256": "16d91b7ba9de075354506470b019ec05b006a21d13e33f9bf293f57534422a53"
+}

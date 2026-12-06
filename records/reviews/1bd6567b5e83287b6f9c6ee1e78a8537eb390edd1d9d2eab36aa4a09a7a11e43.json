@@ -1,0 +1,55 @@
+{
+  "no": 1072,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1072.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "3eae14bf2130969517e03bfd1be226111c46b1b66072da6531c6db37d8f6ef12",
+  "alt": "兩個孩子在幼苗旁勾指約定，後來無論下雨、長大或年老都一起照料它，如今白髮的兩人站在長成大樹的樹幹旁微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "孩童勾指約定照顧幼苗，經風雨、成年修剪與老年澆水一直未變，最後兩位老人依然守在大樹旁，長久堅守承諾具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大樹與老年主景突出，左方各年齡回憶依序呈現歲月。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "勾指、握壺、綁支架和扶樹手指自然，蹲跪站姿肩肘膝腳連貫。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "幼樹由支架繩支撐、剪刀接枝、水壺倒向根部，樹和步道透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣物、燈塔、工具及背景無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "不同季節淡彩水彩、樹皮鉛筆紋與紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣海濱步道燈塔及現代服裝，從國小到長者年齡比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有年齡場景人物皆沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9e65da8ba6f084f9db58b428f9e6f427629f223ea3d8dcfc7bc168b073206098.json",
+  "webp_src": "img/idioms/1072-3eae14bf2130.webp",
+  "webp_sha256": "36d819552121f7fadb64f3d294cbcc65bba2ad651342accca1f752ebc974e277"
+}

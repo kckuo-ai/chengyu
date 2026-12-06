@@ -1,0 +1,55 @@
+{
+  "no": 1068,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-1/1068.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "e6cc85becd90220ecce527e41516f36400ffa45865999f0aa264842eb0aa0e77",
+  "alt": "女孩用放大鏡查看葉背的小蟲卵，想到菜葉日後可能被幼蟲啃出許多洞，老師在旁觀察，另外兩名同學正替菜畦罩上網。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩從葉背少量蟲卵預想整畦菜被幼蟲啃食，再加防蟲網，微小徵兆推知後續趨勢有明確因果，非字面秋葉。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "葉背放大框與想像蟲害框清楚區隔，右方架網顯示推知後行動。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持葉握鏡、教師托腮及拉網手自然，蹲站各人肩肘腿腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "葉柄被握、蟲卵附葉背，拱架插土與磚壓網邊接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡僅蟲卵及菜園圖，衣物器材沒有字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "菜葉淡綠、米白網布與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小菜園及制服學童教師，比例與服裝合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0173a667a37099e1456731b75b8b826b00c730153ff5d0584be6921484f930dc.json",
+  "webp_src": "img/idioms/1068-e6cc85becd90.webp",
+  "webp_sha256": "f62b35bf92c2a8035c701bd2dcff0798b52d38606354739dae9e84424b91d2b5"
+}

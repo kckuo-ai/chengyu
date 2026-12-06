@@ -1,0 +1,55 @@
+{
+  "no": 1117,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1117.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "8d87f243266fd9c56f481df94484c946f272da6f528d1c41df113cfbe663d922",
+  "alt": "男孩穿著打補丁的衣服與破鞋，抱膝獨坐在老屋門口，旁邊放著破書包和空碗，遠處其他孩子正牽著家人的手走過。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩破衣破鞋和補丁書包、空碗呈貧困，獨自抱膝在破屋門口，遠處別人有家人牽手對照，孤單無依助清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "男孩在前景左側突出，空碗及家庭遠景各自補充意義，手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱膝雙臂自然接肩，雙手部分重疊遮擋無額外指，腳底坐階下支撐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書包靠牆、碗置地、臀部階梯支撐，遠近建物透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "補丁針腳不成文字，書包衣物及背景無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡褐破屋、低彩度夕陽水彩與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣都市邊緣巷道、現代貧困兒童與遠景親子年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "近景遠景所有人均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/006e16524527c51dec973f1cf67315acb923319b124635a11624a4778f7f0ad5.json",
+  "webp_src": "img/idioms/1117-8d87f243266f.webp",
+  "webp_sha256": "338f89883ebde63d3e467b94142a55bb2987ca39ea5d51e2e4d4210f34f164ce"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1086,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1086.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "d9fc9d75898a41eb8c8ba67a3d255277e65bf31e5f2fe47e6e2f6f68926b8982",
+  "alt": "男孩先要同學裁藍布，接著改成紅布，最後又指著藍色棚子表示意見，桌面留下兩色碎布，同學抱著材料困惑又無奈。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三格帶頭男孩先選藍布，再改紅布，又改回藍色，同學反覆裁切終於不滿、材料浪費，表現反覆無常而非床笫含義。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "布色與棚色逐格變化、下格苦惱同伴和碎布結果清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指向、張掌五指、裁切持布及抱碎布手正常，肩臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "剪刀刃接布、布料落桌，棚架立柱支撐，裁片方向自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "剪刀衣物棚布無字母數字品牌，箭頭只有導向。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡紅藍布水彩帶鉛筆纖維紋與米白紙質。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會準備、制服學童與校景比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有孩童各景皆無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/39ec0829e21d31595a1e3458e844df39fc069f6c33fb941ea72833e3c0c356f5.json",
+  "webp_src": "img/idioms/1086-d9fc9d75898a.webp",
+  "webp_sha256": "d63f99fc3203f57bce34bee13478cb49285abd84aa8dc97ba5b385186f77c082"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1007,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1007.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "88139916f7dc55d00ed296da5bb400539265baf635b0cf7f72d291c55c8dfb27",
+  "alt": "操場邊老師正替排隊同學發球，一名男孩趁她轉身時彎腰伸手拿籃裡的籃球，還回頭張望，後方同學露出不滿神情。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "大家排隊等老師發球，一名男孩趁教師面向另一學生時側身偷拿籃中球並回頭偷看，呈現利用空檔圖方便獲益。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "偷拿者位在前景中心，排隊者不滿與教師分心交代動機。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師張掌五指，前景男孩按球手與張掌五指可辨，雙腳穩定屈膝，各人四肢無多生。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "籃球確實壓在手下且仍由籃緣支撐，鐵籃與桌腳透視連貫。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球面只有接縫，籃板衣物無文字數字與品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡赭橘球體、鉛筆網籃線與水彩樹葉紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小校園球場、白藍制服與掛哨教師符合台灣現代情境。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人物都沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/7947e791c52e13fce370d5b9cbac317317a71f4a3d18f4832090649637973190.json",
+  "webp_src": "img/idioms/1007-88139916f7dc.webp",
+  "webp_sha256": "0ccfe86aa6dac49cb59fc4b761e0e8c34dee1ddec04d294a2cbeef09ded5f6d3"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1006,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1006.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "01a0e7d159eca7aa53d9c068f626f5d9f9fd9c639553e9ce7951fb835dbbbec8",
+  "alt": "女孩站在教室前，指著三排植物成長照片，桌上擺著不同長勢的盆栽和水杯，老師與同學專心聆聽她的觀察說明。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩以三組植株成長照片及對應水量和實物向同學說明，展示發言有觀察證據和內容，而非空泛口說。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "展示板三列與桌上三盆對應，主講者及聽眾視線引導清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主講者扶板手五指，伸掌自然，聽眾托腮與扶桌手連接正常；下肢遮擋合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "三個透明杯水面水平，盆器有托盤支撐，照片植物狀態與桌上植株對應。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖板只有照片與箭頭，沒有字母數字，書本與衣服無文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡綠水彩植物、木桌色鉛筆疊色及紙紋符合唯一畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園窗景、國小制服與教師在旁的比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主講者、聽眾及教師皆無紅色領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c17abf993903ebad3f7d9d9d489f5cb062d0a3e232cce7e1df1f77782d37142b.json",
+  "webp_src": "img/idioms/1006-01a0e7d159ec.webp",
+  "webp_sha256": "74f818e06df53fe0e7443535003d1dbbac8d3db5ec7037fbc462530270ed0c35"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1127,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1127.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "47cce9526957af51a537eca7e1ef538918a5ee084d4974f41162337d0b8ddd35",
+  "alt": "住家旁的小店裡，麵包師笑著端出熱麵包，院前爸爸修腳踏車、媽媽修剪花枝，祖父坐藤椅休息，孩子在旁輕踢足球。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "麵包師笑著工作、父親修車、母親照花，祖父安坐與孩子踢球，住家安穩和各人樂於日常工作生活同時呈現。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "家庭與小店分區但同處一院巷，工作與安適表情手機可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托盤手套、修車扶架持扳手、剪花與踢球手腳自然，無多生肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "烤盤由雙手托、車輪支架著地、剪刀接近花枝，椅子花盆都有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "麵包店無招牌、工具服裝與器具沒有字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔金麵包、低彩度植花與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區住家麵包小店、現代三代家庭與國小孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/06f3b73909c8766eafb792025f5e58699080215448801fcd1c0cf7b278fb295f.json",
+  "webp_src": "img/idioms/1127-47cce9526957.webp",
+  "webp_sha256": "36ef88591107d8f7d0bf42cd61e77f141310021cd4028bd36f5a9f03605e2d2a"
+}

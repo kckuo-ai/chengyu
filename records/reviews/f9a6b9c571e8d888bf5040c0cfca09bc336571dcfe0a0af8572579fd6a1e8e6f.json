@@ -1,0 +1,55 @@
+{
+  "no": 1140,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1140.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "0ead80f0b99cbce5a4abb3d97ff6380af3812f0e74ee065f3a9ef5861f6c6874",
+  "alt": "四名學生各抓住大地圖不同角落，互相張望卻無人統整，地圖被拉得皺成一團，牆上兩個掛勾仍空著，大家不知如何掛好。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "四個同伴各抓大地圖一角亂拉，全部互望求助，沒有人統整指揮，牆上空掛勾暗示掛圖任務未能完成，群體欠領導可辨。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四人與皺成一團的地圖占中央，空掛勾作任務目標，手機焦點明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "四人各兩手抓紙、雙臂接肩，跨步站姿有支撐，無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "柔性大圖受各手拉扯形成皺摺，各邊與手有接觸，牆勾與家具透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地圖只有無標地形色塊、地球儀無地名，無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍地圖、暖木教室與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室與制服學童，身高年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "四名孩童均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/809e499d277b8cb6ae265311f473300cb4abb4c80280d03caac0ac45e83e0e12.json",
+  "webp_src": "img/idioms/1140-0ead80f0b99c.webp",
+  "webp_sha256": "70c97380dd4d17532d34fffadc6a25d273dc59ee97c32900d0ac7ad0e6dd71ca"
+}

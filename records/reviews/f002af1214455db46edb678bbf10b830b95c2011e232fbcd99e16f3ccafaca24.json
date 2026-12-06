@@ -1,0 +1,55 @@
+{
+  "no": 1098,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1098.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "9638cba7e3140361fff9fd9fd39bd5c78caacf8a84349db1f9ae4f6bec5b1776",
+  "alt": "野餐桌邊，男孩懷裡已抱滿飲料與點心盒，仍伸手想拿盤中的餅乾，其他同學端著空盤驚訝等待，老師抬手制止他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩懷中已有兩瓶飲料與多盒點心，其他同學仍拿空盤，他還伸手抓更多餅乾而教師制止，取求無度的貶意具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中央過量食物與左方空盤對照鮮明，伸手動作突出。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "伸掌五指、抱食物及教師張掌五指自然，手臂連接正常，雙足有支撐。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "食盒與瓶靠手臂身體承托，桌上盤盒受桌支撐，未見懸浮物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶身與食盒素面、衣物無字母數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和水果點心色彩、鉛筆格巾和米白紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園野餐、制服學童及教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人都沒有紅色領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/de4e94789e87046397a6b1fb732bf08f8dd3f9e046d62d0828b558f99ef14cb4.json",
+  "webp_src": "img/idioms/1098-9638cba7e314.webp",
+  "webp_sha256": "b398264a3ac6d92616d5efbee5e272e3a4bc7a43a3890f7df15afc5a2ad81b03"
+}

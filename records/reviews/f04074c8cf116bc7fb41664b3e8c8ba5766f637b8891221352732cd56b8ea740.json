@@ -1,0 +1,55 @@
+{
+  "no": 1003,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1003.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "23e88949f9ccc3e651877e23f94ed2e164c580ee736203b0458b07703086e7b3",
+  "alt": "美勞教室裡，女孩低頭捧著凹凸不平的陶杯，身旁男孩斜眼攤手說話，另一位同學皺眉看著，桌上擺著陶土工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左男孩斜眼帶笑、攤掌說話，後方男孩皺眉，女孩捧著不整齊陶杯難過，譏諷他人作品的冷淡態度清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三人表情與陶杯集中前景，女孩受傷反應形成清楚焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攤掌及垂手各五指，女孩雙手貼杯，肩肘連接合理；坐姿下半身由桌遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "陶杯杯耳與杯口結構連貫，桌上陶土、轉盤與工具有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "公告紙空白，陶器與制服無字母數字、商標水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "陶土褐色、水彩淡綠背景與鉛筆輪廓保留紙張顆粒。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、白上衣與藍裙褲，人物年齡比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人皆普通襯衫領口，沒有紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/523bee99159359e5526121fa6796dd87c8bee4c1710ca7269dc8ecf24e2fd1fe.json",
+  "webp_src": "img/idioms/1003-23e88949f9cc.webp",
+  "webp_sha256": "17bd8f4243183f5d30cbb814b4809a457cb7c25197f31eb599a2849876a852d0"
+}

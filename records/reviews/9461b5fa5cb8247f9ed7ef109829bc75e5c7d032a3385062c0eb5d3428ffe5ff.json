@@ -1,0 +1,55 @@
+{
+  "no": 1257,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1257.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "51b4475a84cb822b70ef7b7c36116ab0f24d7867e19ab0ba63a96d445d27af10",
+  "alt": "男子抱著錢箱踩上窗檯準備翻出，窗外暴雨與急水翻湧，警察在門邊抬手制止，店主也伸手驚呼，他仍咬牙往外逃。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子抱著搶來的錢箱、不顧外面暴雨急水仍翻窗，店主與警察伸手警告，犯罪且冒生命危險逃跑的雙重線索清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "翻窗者與窗外洪水突出，伸掌制止和店主追討補足犯罪原因。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱箱手與撐窗手五指自然，踩窗與落地腳方向合理，店主警察雙手連肩正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "腳掌手掌確實壓窗檯、箱靠手臂身體，玻璃窗敞開與戶外洪水接觸空間合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "錢箱、警服、店物與鞋衣無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低彩度灰藍雨景、水彩褐箱與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代小店雨夜、成人店主與執法人員比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人皆無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/809800745b0839a076d376c146d3cfbff860e0f09942e0962ec46f5e7affc5bb.json",
+  "webp_src": "img/idioms/1257-51b4475a84cb.webp",
+  "webp_sha256": "64788904a4a05e6eadbdfd348c92693fcdfa578a979ead61fc954bb5d7696c0d"
+}

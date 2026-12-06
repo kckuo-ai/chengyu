@@ -1,0 +1,55 @@
+{
+  "no": 1077,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1077.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "652d2fccc0d88e1dc2c034f3bcb4917ccf21b7aa29f7c7dd38d7e151b8b09285",
+  "alt": "女孩先觀察草地灑水器的轉動方向，指出一條避開水花的彎路；同學照著路線拿紙走過，紙張保持乾燥，老師在旁鼓掌。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩先推算三個旋轉灑水器的噴向與彎路，上格提出避開噴水的路線，下景同學拿乾紙成功通過，計畫與應驗相符。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "計畫泡泡與成功行走大景對照，紙未濕和水區分離清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指路、握拳及持紙雙手正常，跑步腿腳方向自然，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "灑水器有三腳支架和接管，水噴向草地，路錐旗桿著地，紙被兩手扶住。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙面空白，路標錐和衣服無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "低彩度青草水彩、淡藍水流與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小草坪與制服學生、教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各景人物皆沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a1c1d368dfc5bda266996e7bd28ff87aa0f551bc76d4ed87810782838571026a.json",
+  "webp_src": "img/idioms/1077-652d2fccc0d8.webp",
+  "webp_sha256": "bb1c92adb41899083af59acabc74ea3bf3743f48155bba4d3006e4fd4292d9f2"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1033,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1033.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "ce364fac579ae91612fc196914d44be23131d326f1773a915628364c7eb63c2e",
+  "alt": "女孩多次研究夾取水果的裝置，從夾傷桃子到改用柔軟墊片，終於搖動把手把完整桃子提起，老師和同學在旁驚喜觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上方三次由硬爪壓傷桃子到思考、更換軟墊的研製過程，下方新型夾具成功捧起完整桃子，費心鑽研達新境地具體。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上方三步與下方大型成功裝置有清楚順序，改善關鍵軟墊可辨。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩轉搖柄和扶頂手自然，聽眾握拳托腮手無增指，四肢連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "齒輪相嚙、皮帶繞輪，軟爪接觸水果，底座放桌上，拆件與圖稿對應。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖紙只有機構圖及箭頭，工具與衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和灰金機構、淡粉水果與色鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小科技教室、制服孩童與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各格女孩與聽眾教師均無紅領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/07846ea7ba98df8dac605f5ea27b61e16b473554fe80c4c32d7944c186d10590.json",
+  "webp_src": "img/idioms/1033-ce364fac579a.webp",
+  "webp_sha256": "24c1d61e81f70705fe20453ad06b55eb384c077ff02cfe1271496b9ca3ca12de"
+}

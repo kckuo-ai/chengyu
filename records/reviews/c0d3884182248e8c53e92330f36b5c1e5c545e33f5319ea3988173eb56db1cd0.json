@@ -1,0 +1,55 @@
+{
+  "no": 1073,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1073.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "829616f967dce021c64a285ae8f50f1d3b663baec08f181ea748efb1eb32be35",
+  "alt": "木工教室裡，男孩展示平整木盒，同學分別查看盒蓋、收納盤和盒角是否合適，老師在旁豎起拇指，桌上放著木工工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "學生分別檢查盒蓋密合、內部收納及直角，教師豎拇指、成品光滑端正，從多面向呈現完整沒有缺陷的作品。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "中心完成盒與兩側各項檢查清楚，教師肯定輔助判讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "開蓋、托箱、持角尺及教師豎拇指手自然，手臂接肩，站蹲腳姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "木盒鉸鏈連蓋、角尺貼盒角，收納盤由雙手托起，工具置桌有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "角尺與捲尺無刻度數字，木盒工具衣服無文字字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "溫潤木盒水彩、鉛筆木紋與米白紙紋符合。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木工教室、制服孩童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人均無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e9bbb01267d199f64f06b69e3dfdfb19e2b4d66eb37d5e4d061c8c2ec15ded74.json",
+  "webp_src": "img/idioms/1073-829616f967dc.webp",
+  "webp_sha256": "930ca491f47176eee57e6fa538638de2029180b6efd8a5002ea75cfec2e7c9cb"
+}

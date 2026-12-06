@@ -1,0 +1,55 @@
+{
+  "no": 1112,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1112.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "0d3e714595c5a5ba3b85c9fc4fe1810fef7b6643c5b1a864de4983480cb58b39",
+  "alt": "男孩穿著平整襯衫、繫好皮帶，搭配整潔短褲、白襪和皮鞋，站在畫架旁向同學介紹風景畫，老師微笑在旁觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩襯衫平整塞進褲腰、皮帶襪子皮鞋整齊，站直介紹畫作，外觀儀容是明確優點，符合男子衣著整齊出眾之義。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "全身站姿位右中，與坐著同學形成主角區別，手機可見整齊服裝。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩攤掌五指及垂手自然，雙臂接肩、兩足平踏地，教師交手與學生姿勢正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫架三腳承托畫板，桌椅足支撐人物，衣褲皮帶接合合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "黑板空白、畫板只有山水圖，制服衣鞋無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔紫教師衣與水彩風景、鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服學生與教師年齡身高比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師及全體學童無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f2ac7f59026fc91836559ff87c2726b2ce375d3e913c7c72e335d7404814f896.json",
+  "webp_src": "img/idioms/1112-0d3e714595c5.webp",
+  "webp_sha256": "99c8f6b83f994151cad980bf9f54cb238b62453d5a2c4714d1a054eb70c113f7"
+}

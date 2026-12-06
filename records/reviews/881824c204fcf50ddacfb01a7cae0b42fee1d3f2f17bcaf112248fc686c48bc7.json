@@ -1,0 +1,55 @@
+{
+  "no": 1084,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1084.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "d0daa00192894c7ec6e2e7b27407897f3fe875c4d9c88d7771e35369f68db3c0",
+  "alt": "老師拿著紙張在教室閱讀，四名孩子圍坐桌旁，閉眼微笑或托腮聆聽，上方想像畫面浮現開花的樹、山間溪流與飛鳥。",
+  "issues": [
+    "meaning: 不通過：教師拿紙朗讀，孩子聽得陶醉並想像山林花鳥，但看不到誰寫作及創作過程；只能確定朗讀或故事好聽，無法明確傳達文筆美、寫作能力高。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：教師拿紙朗讀，孩子聽得陶醉並想像山林花鳥，但看不到誰寫作及創作過程；只能確定朗讀或故事好聽，無法明確傳達文筆美、寫作能力高。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "朗讀者、陶醉學生與上方想像景清楚，然而寫作主體未交代。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師持紙、學生托腮合掌及抱臂手自然，坐姿與肩肘連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙張由雙手持住，桌面紙筆和盆栽有支撐，泡泡是想像而非實景。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙頁書脊空白，想像景無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔粉花景、淡紫教師衣與鉛筆米白紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小閱讀角與制服學童、教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "教師與四名學生都沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/75a6bd26dbe8461bd1652f728254e7f3816f309e636311c596b07fa8c86732f9.json"
+}

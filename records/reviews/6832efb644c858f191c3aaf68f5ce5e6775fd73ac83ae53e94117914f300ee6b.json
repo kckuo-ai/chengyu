@@ -1,0 +1,55 @@
+{
+  "no": 1074,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-50-final-group-11-redraw-30/extracted-2/1074.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-50-final-group-11-redraw-30",
+  "original_sha256": "407166de57298502a4731b395714f7feb12f8b7972e91cd828bce19d4cec24d2",
+  "alt": "校園園遊會的舞台前擠滿人潮，攤位沿著操場排開，前方一家人拿著飲料、小吃和棉花糖交談，後方還有許多人聚集。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "舞台前與攤位間擠滿密集人潮一路到遠方，前景家庭與背景眾多頭肩呈現非常多人聚集，沒有依賴文字。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "人群占畫面大部且深度延伸，前景親子提供比例，手機仍見密集。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景握杯、持食物、指向及張掌五指正常，背景肢體多被相鄰人遮住無明顯多生。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "食物串、棉花糖和杯被握住，舞台架與攤棚有支柱，人群縮小透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "攤位、衣服、紙袋與舞台無可讀文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和水彩棚布、人群鉛筆輪廓與米白紙質一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小園遊會與校舍球場、制服孩子及家長比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "前景及可見背景人物都沒有紅色領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/bf65be48f1c11043ef14083b439b0341e37d8d1aeef79c144426794cabd2df77.json",
+  "webp_src": "img/idioms/1074-407166de5729.webp",
+  "webp_sha256": "22834d8f04fc863b455430dc7770d395cd62608afefad64837139abe2f7a3385"
+}

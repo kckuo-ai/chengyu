@@ -1,0 +1,55 @@
+{
+  "no": 1141,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1141.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "eab32f2e4437df6f4d42d1fdb84349a952460a31cc0e05e6b09f80ef4581a930",
+  "alt": "月台上，戴帽男子手拿錢包被工作人員抓住肩膀攔下，旁邊父親驚訝地查看空口袋，母親和背書包的孩子也轉頭望著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子手中持別人錢包被站務警衛攔下，失主同時查看空外套口袋、全家驚訝，扒手身分由失物與攔捕對照清楚。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "錢包、空口袋和攔捕手勢集中，手機可辨犯罪被發現。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握包、摸口袋、警衛張掌五指與握肩手自然，肩肘相接無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢包被握、口袋被拉開、肩部被扣住，火車月台透視連貫。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "制服帽與臂帶純色無字，列車錢包及衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔灰藍車站、水彩褐外套與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代鐵路月台、站務安全人員及親子比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人均沒有紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f7e74c393b95e4d9f2a97e5e952cf08e80ba35a9359c9933a0c35e1e49395f39.json",
+  "webp_src": "img/idioms/1141-eab32f2e4437.webp",
+  "webp_sha256": "3069c1486465b9fed169de9cba64bc124eb5e95e1f1bc412047462fa81c154cb"
+}

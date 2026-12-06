@@ -1,0 +1,55 @@
+{
+  "no": 1121,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-1/1121.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "cce65b532b179dad2ab250b82bf39726a7581293a0a43060a33c805ca23bf538",
+  "alt": "球場上，男孩滿頭汗水伸手追著彈開的籃球，老師蹲在旁邊指導，幾名同學期待或困惑地觀看，左側桌上擺著獎盃。",
+  "issues": [
+    "meaning: 不通過：桌上獎盃與期待的同學沒有證明男孩曾以球技好而享有名聲，畫面只見緊張初學者不會控球；名聲和實際能力不符的關係不足，不能只憑旁置獎盃推定。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "不通過：桌上獎盃與期待的同學沒有證明男孩曾以球技好而享有名聲，畫面只見緊張初學者不會控球；名聲和實際能力不符的關係不足，不能只憑旁置獎盃推定。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "運球失誤與旁觀反應清楚，但辨義必需的名聲來源不明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩張掌五指、教師攤掌及各人扶腰托腮握拳手正常，蹲站腳姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球落地有彈跳線，獎盃在桌面、籃框球網支撐結構合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "獎盃球鞋與衣服無字母數字商標，抖動線為短弧非文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔金獎盃、赭紅球場與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小籃球場與制服學童教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "所有人皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/85591f49a0d5b77970c7494935945c4aeec42f421655e12f353e006044b2634d.json"
+}

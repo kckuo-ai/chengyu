@@ -1,0 +1,55 @@
+{
+  "no": 1146,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1146.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "ea9cd8d415c317875386629f94c3b4100f84b11657dd4bd9cd9df2572c16f636",
+  "alt": "男孩湊近同學耳邊說話，泡泡畫著倒下的大樹；老師伸掌指向窗外仍完好直立的樹，聽話的孩子轉頭查看露出疑惑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左男孩耳語聲稱校園樹倒，泡泡顯示倒樹；實際窗外同位置大樹仍直立，教師指真實景象澄清，未查證傳話的對比直接。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "耳語泡泡與窗外完好大樹並置，真假視覺證據清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "耳語遮嘴、指樹、教師張掌五指及扶桌手正常，肩肘相接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "窗框隔室內外、樹根地面支撐，桌椅接觸自然，泡泡倒樹為說法示意。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只有倒樹圖，書衣黑板無字母數字文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔綠校景、水彩淡紫衣與鉛筆米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、制服男童與教師比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人皆無紅領巾圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1ece3019fd99d370301bb3fdcd6a59d71eab390b6ba2df42ab1c61bc86d0843e.json",
+  "webp_src": "img/idioms/1146-ea9cd8d415c3.webp",
+  "webp_sha256": "72c4225201e4b01078378099b177a90b7443352bcf9519d7436e83ff06f747de"
+}

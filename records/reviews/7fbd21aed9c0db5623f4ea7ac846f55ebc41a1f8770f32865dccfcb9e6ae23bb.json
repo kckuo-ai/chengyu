@@ -1,0 +1,55 @@
+{
+  "no": 1145,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-51-final-group-12-redraw-30/extracted-2/1145.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-51-final-group-12-redraw-30",
+  "original_sha256": "85eedfb9ae73e024a696fd225ddac2528ce839ce339e247962d6f31598fe1ffb",
+  "alt": "桌上放著花瓣與黑色舊物的氣味罐，一名男孩先皺眉退開，後來笑著拿起花瓣罐，另一名男孩卻一直陶醉地聞黑色舊物。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "別人聞黑色舊物退縮、轉而欣賞花香，右方男孩卻始終陶醉靠近那罐黑色舊物，與一般喜好相反的怪癖由前後對比表現。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "同樣兩童上下兩格，一人改聞花另一人不改，反差明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持罐、張掌五指與托罐雙手自然，肩臂連接合理，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "玻璃罐口可見開口與扣環、罐身被雙手握，托盤花瓶均置桌面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "罐身衣物與背景沒有文字字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡粉花、低彩度玻璃與鉛筆紙紋水彩一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園嗅覺展示、制服孩童年齡比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩童兩格均無紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9fcfd56c3efb6af90be5102b63a95b8686766c7c5dc2885784b3f23573b1c8bf.json",
+  "webp_src": "img/idioms/1145-85eedfb9ae73.webp",
+  "webp_sha256": "6b40dfedc87d3d5a906b5c0f8fcd5373c66f80afdb1972c95aeef3cded512c63"
+}

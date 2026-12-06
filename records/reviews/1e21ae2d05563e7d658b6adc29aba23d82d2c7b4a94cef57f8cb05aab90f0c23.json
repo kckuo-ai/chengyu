@@ -1,0 +1,55 @@
+{
+  "no": 1031,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-2/1031.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "1b970f6ce9657532da893c9c74ae6df4e51267cb6385d631ae5d57ed07c76d65",
+  "alt": "青年帶著行李箱與裝有寢具、家人照片的紙箱，在鄉間車站向父母告別；另一邊他已來到城市房間，把照片放上書架。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "青年在鄉間月台帶寢具盥洗用品向家人告別，右側城市租屋安放家庭照片，明確是離家外地生活而非短暫旅遊。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左告別、右安頓新住處兩景與相同物品連接清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "揮手五指、拉行李與抱箱手合理，青年跪地放相框姿勢與膝腳連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "輪箱著地、箱中寢具相框受托，右景層架床與行李位置有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "火車、書脊與相框都無文字字母數字及品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡藍火車、米黃月台和木色層架保留鉛筆線及水彩紙紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣鄉間車站、都市租屋與現代青年父母穿著符合離家生活情境。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩景人物都沒有紅圍巾或領巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/423c46ea04bf79ac925aed7e632a169eb7b0036371ae2cb3d3d7edd6863a1130.json",
+  "webp_src": "img/idioms/1031-1b970f6ce965.webp",
+  "webp_sha256": "7872859d582fa9eb623782b1dae814288976664aecc94ee7cb6caef9d9c5deb7"
+}

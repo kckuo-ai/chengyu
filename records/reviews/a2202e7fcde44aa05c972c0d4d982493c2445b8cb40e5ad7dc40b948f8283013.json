@@ -1,0 +1,55 @@
+{
+  "no": 1011,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1011.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "19d847a5f7ff40b74d961a4e1aff3c43aa8776cbaa9b4508ff55fc32a8dc00e2",
+  "alt": "雨中，曾接受他人借傘的男子如今站在屋簷下，伸手把那位男子與拄杖老人擋在外面，旁邊兩名學生驚訝地出聲制止。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "回憶小格男子曾獲同伴贈傘，主景卻把恩人及拄杖老人推回大雨，冷笑與孩童制止凸顯忘恩又狠心。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前後贈傘與拒絕避雨形成清楚對照，前景推人手勢鮮明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "推掌、被推者兩張手與男童張掌五指，腳立於雨地及廊台接觸合理，無額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "傘柄握住、傘骨連貫，老人拄杖落地，被推者跨台階有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "雨傘、包袋與建物無文字字母數字標誌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "雨景灰藍水彩、鉛筆細線與米白紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣校門廊道與學生制服，成人長者比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "學生與所有成人皆沒有紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/fe3e7728a1090e7ab24556db53778678ff5eda5db18cfc7c601e1bdf032d3a97.json",
+  "webp_src": "img/idioms/1011-19d847a5f7ff.webp",
+  "webp_sha256": "3d2b87d25d86d5c06249409b4efe5baf20417641f1b4b0a9cdc26555f3d6dc42"
+}

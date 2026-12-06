@@ -1,0 +1,55 @@
+{
+  "no": 1019,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-49-final-group-10-redraw-30/extracted-1/1019.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-49-final-group-10-redraw-30",
+  "original_sha256": "5dccceafb4b702f2a7aa9ba81c3e984492e6a08e2c79f568e65bc47a165f0188",
+  "alt": "操場上藍衣隊員緊握粗繩向後拉，對面的橘衣同學原本努力抵抗，接著紛紛失衡跪倒，旁邊老師看著比賽結果歡呼。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上下兩格藍隊由奮力拉繩到把橘隊拉得失衡倒地，氣勢壓倒對方，表現對手擋不住的力量。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩隊左右對抗與下格倒地結果鮮明，前後順序清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握繩手無多指、肩臂連貫，橘隊跌倒時張掌及撐地手五指，膝腳方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩索穿過各人握手處，跌倒者掌膝接草地，校舍跑道透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "中線白線無號碼，制服與球場器材無品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "柔和橘藍制服與鉛筆草地紋、淡水彩樹景保持紙質。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場拔河、運動服及教師身高比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅布只綁在繩中央，未穿戴於任何人頸部。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/73bc1dc794f8326ad78dcad5870d6b8a5d11c7bdc0dfbcf4a89f0a890d653354.json",
+  "webp_src": "img/idioms/1019-5dccceafb4b7.webp",
+  "webp_sha256": "2ca75dbf1b8f18b6bc38fba54c07e9247f758ea42bb05b311f1cb5304117ae60"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1155,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-52-final-group-13-redraw-15/extracted-1/1155.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-52-final-group-13-redraw-15",
+  "original_sha256": "b6faca280599273fac00df95e98a9629877d7f41bf3a47c8380dc8192eb65b3a",
+  "alt": "球場角落只剩一名藍背心男孩，他抱著球張手抵抗，三名黃背心同學從不同方向逼近，藍隊同伴在場線外替他加油。",
+  "issues": [
+    "hands_feet_pose: 不通過：前景背面黃背心男孩同時有左手持球、右上方張掌，以及右下方按膝的另一隻手，共三隻手與多出手臂。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "藍隊只剩一名球員退到場角，仍抱球張手迎戰三名黃隊，出界同伴在外加油，呈現被圍困仍反抗。 已實際比較287張既有插圖及本批105張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "藍隊主角在後角、三名對手形成包圍，四周場線交代困境。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "不通過：前景背面黃背心男孩同時有左手持球、右上方張掌，以及右下方按膝的另一隻手，共三隻手與多出手臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球被手握、其他人物腳底貼場地，惟前景多手造成持球與姿態整體不合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "背心球面與場線均無文字號碼字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "淡黃藍背心、水彩球場與鉛筆紙紋一致。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小躲避球場景、制服與學童年齡比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全部孩童皆沒有紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 287,
+    "comparison_record": "batches-49-50-51-52/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/11673043276121e48b147412e714817817edfc4d64821db398704aa806edce39.json"
+}
