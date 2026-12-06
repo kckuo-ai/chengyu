@@ -10357,122 +10357,58 @@
     },
     "907": {
       "no": 907,
-      "kind": "existing",
-      "word": "蚍蜉撼樹",
-      "path": "/workspace/chengyu-preservation/originals/5d440f8f23888bf7611c23789e9cb9f5866838c1be8b3ee668fd6db4fbcb3d26.png",
-      "original_sha256": "5d440f8f23888bf7611c23789e9cb9f5866838c1be8b3ee668fd6db4fbcb3d26",
-      "original_available": true,
-      "review_source_sha256": "5d440f8f23888bf7611c23789e9cb9f5866838c1be8b3ee668fd6db4fbcb3d26",
-      "webp_src": "img/idioms/907.webp",
-      "webp_sha256": "6fac1d8276e1a9290a8c0fdf6a6f0505194da993fefe279cb4569a4b9af4ec2b",
-      "passed": false,
-      "reviewer": "independent-visual-review-2026-12-01",
-      "review_batch": "full-audit-20261123/group-16",
-      "alt": "科展場裡，小男孩期待用迷你升降車搬起巨大原木，老師指著大小對照圖，同伴圍在旁邊觀看嘗試。",
-      "issues": [
-        "hands_feet_pose: 前景男孩雙拳及同學指圖、老師攤掌正常；後排參觀者的手僅小色塊，無法確認五指。",
-        "objects_contact_perspective: 升降機頂板碰到木頭端面而非托在底部，沒有形成向上承托接觸，原木仍由木墩穩定支撐。",
-        "text_brand_watermark: 後方數塊展板有成行微小文字及類字，超出單純無字工程圖。"
-      ],
-      "regenerate": true,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/907.png",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-06",
+      "review_batch": "batch-55-redraw-5",
+      "original_sha256": "8fd72610a5c90b7db1f6ece466af50f13729b646950e573c5713a49520c99329",
+      "alt": "男孩在體育館自信揮手拒絕同學幫忙，接著雙手抵住堆滿厚墊的大推車，前傾身體用力推得滿頭汗，車子仍停在原處。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "小車成功搬小木塊的示例與眼前巨大原木對照，主角仍期待同一小車抬起，清楚呈現高估自身能力。"
+          "evidence": "上格男孩自信拒絕兩名同學協助，下格獨推巨大滿載墊車使盡力氣仍停原位，能力與企圖的落差明確。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "以科展場裡為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+          "evidence": "兩格同一人物及車體位置，拒絕到吃力的轉變在縮圖清楚。"
         },
         "hands_feet_pose": {
-          "passed": false,
-          "evidence": "前景男孩雙拳及同學指圖、老師攤掌正常；後排參觀者的手僅小色塊，無法確認五指。"
+          "passed": true,
+          "evidence": "拒絕掌五指，第二格雙手緊抵推柄、兩臂接肩，前弓後撐腳底接地合理。"
         },
         "objects_contact_perspective": {
-          "passed": false,
-          "evidence": "升降機頂板碰到木頭端面而非托在底部，沒有形成向上承托接觸，原木仍由木墩穩定支撐。"
+          "passed": true,
+          "evidence": "墊子由兩條帶子綁在四輪車上，推柄接車框，人物施力接觸真實、車體無變形。"
         },
         "text_brand_watermark": {
-          "passed": false,
-          "evidence": "後方數塊展板有成行微小文字及類字，超出單純無字工程圖。"
-        },
-        "taiwan_context": {
           "passed": true,
-          "evidence": "現代科展與便服可在臺灣成立，多元膚色不是背景不合的依據。"
-        },
-        "no_red_neckerchief": {
-          "passed": true,
-          "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+          "evidence": "制服、球鞋、車框、綁帶、跳箱及球架均無字母數字或商標。"
         },
         "style": {
           "passed": true,
-          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+          "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小體育館、跳箱及墊車，白色制服學童年齡比例自然。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "三名孩子穿一般白領上衣，頸部沒有任何紅色布料。"
         }
       },
-      "inspection": {
+      "visual_inspection": {
         "full_image": true,
-        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
-        "native_detail_crops": true,
-        "native_size": [
-          1536,
-          1024
-        ],
-        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
-        "comparison": {
-          "candidate_count": 203,
-          "sheets": [
-            "view/compare-1.jpg",
-            "view/compare-2.jpg",
-            "view/compare-3.jpg",
-            "view/compare-4.jpg",
-            "view/compare-5.jpg",
-            "view/compare-6.jpg",
-            "view/compare-7.jpg",
-            "view/compare-8.jpg",
-            "view/compare-9.jpg"
-          ],
-          "all_sheets_actually_viewed": true,
-          "extra_comparison_ids": [
-            1102,
-            1067,
-            1076,
-            465,
-            5387,
-            611,
-            170,
-            687
-          ],
-          "extra_sheets_actually_viewed": [
-            "view/extra-1.jpg",
-            "view/extra-2.jpg"
-          ],
-          "native_extra_detail_ids": [
-            859,
-            861,
-            874,
-            876,
-            880
-          ],
-          "near_duplicates": {
-            "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
-          },
-          "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
-          "batch_internal_comparisons": true
-        },
-        "source_limit": "Original PNG available"
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 16,
+        "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
       },
-      "meaning_reference": {
-        "meaning": "比喻不自量力。",
-        "syn": "不自量力、以卵擊石、夸父逐日、螳臂當車",
-        "ant": "泰山壓卵"
-      },
-      "latest_rejected_candidate": {
-        "batch": "batch-53-redraw-22",
-        "original_sha256": "49a4cfc41c5c77217e89f45f189c0a4df1789324b38f57409c8183e63dbc3609",
-        "original_archive_path": "originals/49a4cfc41c5c77217e89f45f189c0a4df1789324b38f57409c8183e63dbc3609.png",
-        "review_archive_path": "records/reviews/00ff9db6021fbb24b12958930671a72a78f2010b8eafdb89422003539cf43c9e.json",
-        "passed": false
-      }
+      "previous_review_archive_path": "records/reviews/f1233353bf6b18cca9c2fe3e195832f6499db80b12cf6c2c89847a5b3152e61c.json",
+      "webp_src": "img/idioms/907-8fd72610a5c9.webp",
+      "webp_sha256": "a205aa014a40199fbc51a4f39ae909b52ea3f4771acef0d76f51ee8b05cf984b"
     },
     "908": {
       "no": 908,
@@ -10945,116 +10881,58 @@
     },
     "922": {
       "no": 922,
-      "kind": "existing",
-      "word": "應對如流",
-      "path": "/workspace/chengyu-preservation/originals/150d131072863ee2cb8828439f02bd3b22a93e4b36a52b2567fb89f950a59f65.png",
-      "original_sha256": "150d131072863ee2cb8828439f02bd3b22a93e4b36a52b2567fb89f950a59f65",
-      "original_available": true,
-      "review_source_sha256": "150d131072863ee2cb8828439f02bd3b22a93e4b36a52b2567fb89f950a59f65",
-      "webp_src": "img/idioms/922.webp",
-      "webp_sha256": "f04702ddafdffc199ba6240d23343b1db11a8a1e6de0c9dcbdcd1758eed97855",
-      "passed": false,
-      "reviewer": "independent-visual-review-2026-12-01",
-      "review_batch": "full-audit-20261123/group-17",
-      "alt": "男孩在科展桌旁流暢說明濾水裝置，評審提問濁水如何變清，旁邊圖像泡泡呈現砂石與過濾後的水滴。",
-      "issues": [
-        "hands_feet_pose: 主景攤掌、托腮與握筆手五指合理；後方參觀者手部小而模糊，不能逐一確認指數。",
-        "text_brand_watermark: 前景評審夾板紙面有淡淡成行細字樣筆畫，並非全空白紙。"
-      ],
-      "regenerate": true,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/922.png",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-06",
+      "review_batch": "batch-55-redraw-5",
+      "original_sha256": "a7f1f2303c6951714e92e558f5a0bf1e4fbb4e87ba5f225d96ac5df3d71cb623",
+      "alt": "同學拿萎蔫盆栽和遮光布輪流發問，紫衣女孩立刻用澆水與陽光圖示回答，老師指向根球時，她又迅速展示根部吸水圖。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "評審濁水提問泡泡與男孩連續砂石、清水圖解相接，面容自信、評審點頭，敏捷回應而非單純演講有線索。"
+          "evidence": "三格由萎葉、遮光、根部三種不同問題連續提問，同一女孩立即指土、解釋陽光及出示吸水根圖，流利對答的線索具體。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "以男孩在科展桌旁流暢說明濾水裝置為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+          "evidence": "每格左側提問右側回答，紫衣女孩固定，泡泡圖示手機可讀。"
         },
         "hands_feet_pose": {
-          "passed": false,
-          "evidence": "主景攤掌、托腮與握筆手五指合理；後方參觀者手部小而模糊，不能逐一確認指數。"
+          "passed": true,
+          "evidence": "持盆手五指、持壺包握把手，女孩攤掌及教師指示均只有兩臂，肩肘連接合理。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "砂石濾材裝在透明漏斗內，下端滴水落入瓶中，木架固定、桌面支撐與泡泡示意合理。"
+          "evidence": "根球放托盤、壺底接桌，圖卡兩邊由手握持，遮光布由同學抓兩角，接觸合理。"
         },
         "text_brand_watermark": {
-          "passed": false,
-          "evidence": "前景評審夾板紙面有淡淡成行細字樣筆畫，並非全空白紙。"
-        },
-        "taiwan_context": {
           "passed": true,
-          "evidence": "臺灣國小科展與評審識別證、背心制服情境合理。"
-        },
-        "no_red_neckerchief": {
-          "passed": true,
-          "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+          "evidence": "泡泡僅植物、水壺、陽光、根與箭頭圖示，沒有假字、字母、數字或品牌。"
         },
         "style": {
           "passed": true,
-          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+          "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小自然教室與制服學童，紫衣女孩體型同齡、教師為成人。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "三格所有人物皆為普通領口，沒有紅領巾或紅圍巾。"
         }
       },
-      "inspection": {
+      "visual_inspection": {
         "full_image": true,
-        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
-        "native_detail_crops": true,
-        "native_size": [
-          1536,
-          1024
-        ],
-        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
-        "comparison": {
-          "candidate_count": 182,
-          "sheets": [
-            "view/compare-1.jpg",
-            "view/compare-2.jpg",
-            "view/compare-3.jpg",
-            "view/compare-4.jpg",
-            "view/compare-5.jpg",
-            "view/compare-6.jpg",
-            "view/compare-7.jpg",
-            "view/compare-8.jpg"
-          ],
-          "all_sheets_actually_viewed": true,
-          "extra_comparison_ids": [
-            708,
-            294,
-            394,
-            545,
-            913,
-            119,
-            228
-          ],
-          "extra_current_full_image_ids": [
-            965
-          ],
-          "extra_sheets_actually_viewed": [
-            "view/extra-1.jpg",
-            "view/extra-2.jpg"
-          ],
-          "native_extra_detail_ids": [],
-          "near_duplicates": {
-            "937": "另實看現行708華而不實大圖：同為科展桌上左側華麗空殼、右側樸素卻能運作的機器，老師居中托腮、孩子對比欣賞；只換火箭為寶箱，核心構圖可互換，需改用另一種外表與實力反差。"
-          },
-          "scope_limit": "182 current candidates plus7 enlarged existing comparisons and current965 full image actually viewed;not a new review of all1466.",
-          "batch_internal_comparisons": true
-        },
-        "source_limit": "Original PNG available"
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 16,
+        "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
       },
-      "meaning_reference": {
-        "meaning": "形容才思敏捷，對答流利。褒義。",
-        "syn": "",
-        "ant": "啞口無言、張口結舌"
-      },
-      "latest_rejected_candidate": {
-        "batch": "batch-53-redraw-22",
-        "original_sha256": "d18b4fd442075c10854c789c33d541c444b6ea6de84840d7722b1a2407e5ebe5",
-        "original_archive_path": "originals/d18b4fd442075c10854c789c33d541c444b6ea6de84840d7722b1a2407e5ebe5.png",
-        "review_archive_path": "records/reviews/ff34ea8117e93237a9a2cf8580a0d69bcae7b535370ddc32c54692b1b0a30dfc.json",
-        "passed": false
-      }
+      "previous_review_archive_path": "records/reviews/93b97f74c72881bb820809b336da8a6f151ace412b6bb0921c621fd6ef46055a.json",
+      "webp_src": "img/idioms/922-a7f1f2303c69.webp",
+      "webp_sha256": "42c396576568a810c71e552d41964cc3b942e949ff241ebf003a441932b8523c"
     },
     "923": {
       "no": 923,
@@ -12385,10 +12263,10 @@
         "ant": "三言兩語、片言隻字、言簡意賅"
       },
       "latest_rejected_candidate": {
-        "batch": "batch-53-redraw-22",
-        "original_sha256": "9d09fba5cd6b3e235bfc55616624aaa8a2e521ff6dddd2dae7e0685e0e6d4aad",
-        "original_archive_path": "originals/9d09fba5cd6b3e235bfc55616624aaa8a2e521ff6dddd2dae7e0685e0e6d4aad.png",
-        "review_archive_path": "records/reviews/9ecba5481a12bb39d09fc44500b579a71f7840bf01f228ef630b7139c468e7be.json",
+        "batch": "batch-55-redraw-5",
+        "original_sha256": "f1d36d90d196b71c9a47ee22aaeb499d225d02e2c0dab2972dcd7c5c0b1ee04d",
+        "original_archive_path": "originals/f1d36d90d196b71c9a47ee22aaeb499d225d02e2c0dab2972dcd7c5c0b1ee04d.png",
+        "review_archive_path": "records/reviews/ae7d536772dac2274e483124aa71134f81c84eb689c024a98f8f7b4407d006f2.json",
         "passed": false
       }
     },
@@ -18499,10 +18377,10 @@
         "ant": ""
       },
       "latest_rejected_candidate": {
-        "batch": "batch-54-redraw-21",
-        "original_sha256": "e4856943de055b416cb3c62a3dc032fd1ee6e9b3d25d43bf0cbd4a89be9bb5bf",
-        "original_archive_path": "originals/e4856943de055b416cb3c62a3dc032fd1ee6e9b3d25d43bf0cbd4a89be9bb5bf.png",
-        "review_archive_path": "records/reviews/4c374f37728301347480bbf73cc829511445f31864730c0265a860fafd3f17c7.json",
+        "batch": "batch-55-redraw-5",
+        "original_sha256": "57b23fc36944bcc1b9fbda811a0220f42d9d8d8846b27cea84cd8dcebaafaadb",
+        "original_archive_path": "originals/57b23fc36944bcc1b9fbda811a0220f42d9d8d8846b27cea84cd8dcebaafaadb.png",
+        "review_archive_path": "records/reviews/a8d9a2030681d606677ab1ce3972048f764a5a66caf9aeda3fedb449ceb63e62.json",
         "passed": false
       }
     },
@@ -18779,131 +18657,58 @@
     },
     "1109": {
       "no": 1109,
-      "kind": "existing",
-      "word": "史無前例",
-      "path": "/workspace/chengyu/img/idioms/1109.webp",
-      "original_sha256": "6519f55fc145a1bec648233ec961265270ad48d621822728a0747133d69cdf66",
-      "original_available": false,
-      "review_source_sha256": "da7cd6494bce450841ad603b2b3db04b79c3054d478910d620a9829115fbdbf7",
-      "webp_src": "img/idioms/1109.webp",
-      "webp_sha256": "da7cd6494bce450841ad603b2b3db04b79c3054d478910d620a9829115fbdbf7",
-      "passed": false,
-      "reviewer": "independent-visual-review-2026-12-01",
-      "review_batch": "full-audit-20261123/group-20",
-      "alt": "孩子們圍著浮在水槽中的太陽能菜園模型歡呼，老師鼓掌，展桌上方掛著獎章裝飾，台下同學也拍手欣賞成果。",
-      "issues": [
-        "meaning: 新穎模型與得獎歡呼不能證明以往從未發生，缺少歷史比較或突破舊有紀錄的可見證據，容易只是科展成功。"
-      ],
-      "regenerate": true,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/1109.png",
+      "passed": true,
+      "reviewer": "independent-visual-review-2026-12-06",
+      "review_batch": "batch-55-redraw-5",
+      "original_sha256": "74d1ae820c82c3fb3c5db48c8e1747e90284842e29eb016136b51bf3b917dac5",
+      "alt": "爺爺翻開三個年代在校園池邊試船的照片，祖孫三代驚喜鼓掌，看著新做的太陽能小船獨自繞池航行，水面留下環形尾流。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
-          "passed": false,
-          "evidence": "新穎模型與得獎歡呼不能證明以往從未發生，缺少歷史比較或突破舊有紀錄的可見證據，容易只是科展成功。"
+          "passed": true,
+          "evidence": "相簿以黑白、褐色、彩色三代同池試船記錄對照，主圖首次出現完整環形自航尾流，祖孫共同驚喜，呈現該校跨代紀錄的新突破。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "以孩子們圍著浮在水槽中的太陽能菜園模型歡呼為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+          "evidence": "相簿與實際池面並列，三代人物表情匯向獨航船，重點在前例與首次結果。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "舉拳、伸掌、托臉與多名近景拍手五指或自然遮擋清楚，站跪姿合理。"
+          "evidence": "相簿上手五指、下手托書，家人鼓掌各兩手，照片中小人物手腳無多肢。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "浮台由浮筒承托，水槽有完整底緣，管口流回槽內，太陽能棚柱支撐連貫。"
+          "evidence": "太陽能板由四柱支撐，側輪接水濺出水花，尾流連續成圈；相簿靠桌、船浮在水面。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
-        },
-        "taiwan_context": {
-          "passed": true,
-          "evidence": "台灣國小成果展、現代師生衣著和國小比例合理。"
-        },
-        "no_red_neckerchief": {
-          "passed": true,
-          "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+          "evidence": "相簿照片沒有年份或文字，獎盃無刻字，船與衣服無品牌字母數字。"
         },
         "style": {
           "passed": true,
-          "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+          "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+        },
+        "taiwan_context": {
+          "passed": true,
+          "evidence": "台灣國小校園池塘與校史展示空間，祖父母、家長及制服學童比例分明。"
+        },
+        "no_red_neckerchief": {
+          "passed": true,
+          "evidence": "全家普通襯衫、毛衣與學生制服，沒有紅領巾或紅圍巾。"
         }
       },
-      "inspection": {
+      "visual_inspection": {
         "full_image": true,
-        "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
-        "native_detail_crops": true,
-        "native_size": [
-          1536,
-          1024
-        ],
-        "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
-        "comparison": {
-          "candidate_count": 201,
-          "sheets": [
-            "view/compare-1.jpg",
-            "view/compare-2.jpg",
-            "view/compare-3.jpg",
-            "view/compare-4.jpg",
-            "view/compare-5.jpg",
-            "view/compare-6.jpg",
-            "view/compare-7.jpg",
-            "view/compare-8.jpg",
-            "view/compare-9.jpg"
-          ],
-          "all_sheets_actually_viewed": true,
-          "extra_comparison_ids": [
-            708,
-            937,
-            637,
-            799,
-            1067,
-            633,
-            648,
-            58,
-            1279,
-            947
-          ],
-          "extra_current_full_image_ids": [
-            1107,
-            1097,
-            1108
-          ],
-          "extra_sheets_actually_viewed": [
-            "view/extra-1.jpg",
-            "view/extra-2.jpg",
-            "view/extra-3.jpg"
-          ],
-          "native_extra_detail_ids": [
-            1093,
-            1098,
-            1106,
-            1125
-          ],
-          "native_extra_sheets": [
-            "view/check-extra.png",
-            "view/check-extra-2.png"
-          ],
-          "near_duplicates": {
-            "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
-          },
-          "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
-          "batch_internal_comparisons": true
-        },
-        "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 16,
+        "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
       },
-      "meaning_reference": {
-        "meaning": "指以往從未發生過。",
-        "syn": "亙古未有、前所未有、絕無僅有",
-        "ant": "史不絕書"
-      },
-      "latest_rejected_candidate": {
-        "batch": "batch-54-redraw-21",
-        "original_sha256": "4aa8412b46d9174e1819c808b1c18ca73c0346b580c063e82bb55fe72362f790",
-        "original_archive_path": "originals/4aa8412b46d9174e1819c808b1c18ca73c0346b580c063e82bb55fe72362f790.png",
-        "review_archive_path": "records/reviews/b40bd7e33293d2995b24db96581fdf02fb36c552fc2f22e6ab97661f79c6b614.json",
-        "passed": false
-      }
+      "previous_review_archive_path": "records/reviews/a8a76f27a9c43b3323856fee1838e29a1e62d097cb2cb988b54507d54c7d4074.json",
+      "webp_src": "img/idioms/1109-74d1ae820c82.webp",
+      "webp_sha256": "e295adc2963bbdecd90b5af65967306dc5ad530665a19ad1a2826483ca6cf545"
     },
     "1111": {
       "no": 1111,

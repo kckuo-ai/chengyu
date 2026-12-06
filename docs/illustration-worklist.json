@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "7c6c0a53b815b63ac6161d59841d424acce9f061",
+      "commit": "5e25874a5a230f3770139519038b36244af3f811",
       "index_path": "index.json"
     }
   },
@@ -24,23 +24,23 @@
     "coverage_percent": 100.0,
     "P1_published": 21,
     "P1_total": 21,
-    "originals_found": 1395,
-    "originals_missing": 71,
+    "originals_found": 1396,
+    "originals_missing": 70,
     "review_records": 1237,
     "review_missing": 229,
-    "review_legacy": 267,
-    "review_eight_checks": 970,
-    "unique_task_idioms": 497,
+    "review_legacy": 264,
+    "review_eight_checks": 973,
+    "unique_task_idioms": 494,
     "action_counts": {
-      "original_archive_missing": 71,
-      "review_legacy_checklist": 267,
+      "original_archive_missing": 70,
+      "review_legacy_checklist": 264,
       "P3_optional_review": 11,
       "review_record_missing": 229,
       "alt_contains_idiom_bigram": 9,
-      "review_unresolved": 10,
+      "review_unresolved": 7,
       "prompt_record_missing": 2,
       "legacy_format_review": 72,
-      "P2_style_review": 19
+      "P2_style_review": 18
     }
   },
   "priority": [
@@ -4654,19 +4654,6 @@
       "original_archive_path": "originals/c0b158ca1b458e7bf566f2c3257c6dcb5e19edcbcb5ef63d5d11a2c760b846ea.png"
     },
     {
-      "no": 907,
-      "word": "蚍蜉撼樹",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved",
-        "P2_style_review"
-      ],
-      "src": "img/idioms/907.webp",
-      "original_sha256": "5d440f8f23888bf7611c23789e9cb9f5866838c1be8b3ee668fd6db4fbcb3d26",
-      "original_available": true,
-      "original_archive_path": "originals/5d440f8f23888bf7611c23789e9cb9f5866838c1be8b3ee668fd6db4fbcb3d26.png"
-    },
-    {
       "no": 908,
       "word": "深惡痛絕",
       "actions": [
@@ -4711,18 +4698,6 @@
       "original_sha256": "0b526fd15bef7baf3c66b432bcacb17e1d4639828abae6330a9ff39900783cac",
       "original_available": true,
       "original_archive_path": "originals/0b526fd15bef7baf3c66b432bcacb17e1d4639828abae6330a9ff39900783cac.png"
-    },
-    {
-      "no": 922,
-      "word": "應對如流",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/922.webp",
-      "original_sha256": "150d131072863ee2cb8828439f02bd3b22a93e4b36a52b2567fb89f950a59f65",
-      "original_available": true,
-      "original_archive_path": "originals/150d131072863ee2cb8828439f02bd3b22a93e4b36a52b2567fb89f950a59f65.png"
     },
     {
       "no": 925,
@@ -5250,18 +5225,6 @@
       ],
       "src": "img/idioms/1107.webp",
       "original_sha256": "f73e30037d31e90811f2bd45ef9e787ce56604d671898eec921cf055297cb208",
-      "original_available": false
-    },
-    {
-      "no": 1109,
-      "word": "史無前例",
-      "actions": [
-        "original_archive_missing",
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/1109.webp",
-      "original_sha256": "6519f55fc145a1bec648233ec961265270ad48d621822728a0747133d69cdf66",
       "original_available": false
     },
     {
