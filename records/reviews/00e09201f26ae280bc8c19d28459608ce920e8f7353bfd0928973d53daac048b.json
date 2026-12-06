@@ -1,0 +1,55 @@
+{
+  "no": 907,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/907.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-55-redraw-5",
+  "original_sha256": "8fd72610a5c90b7db1f6ece466af50f13729b646950e573c5713a49520c99329",
+  "alt": "男孩在體育館自信揮手拒絕同學幫忙，接著雙手抵住堆滿厚墊的大推車，前傾身體用力推得滿頭汗，車子仍停在原處。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格男孩自信拒絕兩名同學協助，下格獨推巨大滿載墊車使盡力氣仍停原位，能力與企圖的落差明確。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格同一人物及車體位置，拒絕到吃力的轉變在縮圖清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指，第二格雙手緊抵推柄、兩臂接肩，前弓後撐腳底接地合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "墊子由兩條帶子綁在四輪車上，推柄接車框，人物施力接觸真實、車體無變形。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "制服、球鞋、車框、綁帶、跳箱及球架均無字母數字或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小體育館、跳箱及墊車，白色制服學童年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三名孩子穿一般白領上衣，頸部沒有任何紅色布料。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 16,
+    "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f1233353bf6b18cca9c2fe3e195832f6499db80b12cf6c2c89847a5b3152e61c.json",
+  "webp_src": "img/idioms/907-8fd72610a5c9.webp",
+  "webp_sha256": "a205aa014a40199fbc51a4f39ae909b52ea3f4771acef0d76f51ee8b05cf984b"
+}

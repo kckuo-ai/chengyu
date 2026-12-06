@@ -1,0 +1,55 @@
+{
+  "no": 1101,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/1101.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-55-redraw-5",
+  "original_sha256": "57b23fc36944bcc1b9fbda811a0220f42d9d8d8846b27cea84cd8dcebaafaadb",
+  "alt": "女孩在宣紙上練習幾道粗細不同的毛筆筆畫，另一手壓著紙，老師伸指欣賞其中一筆，男孩雙手托腮在旁專心觀看。",
+  "issues": [
+    "meaning: 宣紙只有數個分離的基本撇捺與鉤筆練習，未呈現整體書法筆勢飄逸多姿；仍容易讀成一般初學習字而非此義。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "宣紙只有數個分離的基本撇捺與鉤筆練習，未呈現整體書法筆勢飄逸多姿；仍容易讀成一般初學習字而非此義。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "女孩執筆置中，教師指向筆勢、男孩托腮觀看，主次清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩握筆手指包柄、壓紙手五指；教師指示及按桌兩手自然，男孩托腮雙臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆鋒確實接紙、墨碗放桌，筆架托住另支毛筆，紙張平鋪支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只有獨立墨筆練習痕，未成可讀漢字、字母、數字，器具服裝無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣國小書法桌、教師與國小年齡學童，服裝體型自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人皆一般上衣，頸部無紅領巾或圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 16,
+    "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/fa940880a1829bda5c56b7d8f15fead540021ca665bd4aa89291f0378edcb73a.json"
+}

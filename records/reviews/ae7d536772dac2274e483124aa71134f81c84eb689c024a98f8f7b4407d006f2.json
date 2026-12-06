@@ -1,0 +1,55 @@
+{
+  "no": 950,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/950.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-55-redraw-5",
+  "original_sha256": "f1d36d90d196b71c9a47ee22aaeb499d225d02e2c0dab2972dcd7c5c0b1ee04d",
+  "alt": "男孩在桌前遞上一張紙，老師扶額看著手中紙張，桌上和推車堆滿綁繩紙疊，女孩在旁拿著一張印有小樹圖案的紙。",
+  "issues": [
+    "meaning: 紙張多捆各印相同樹圖、紙面全空白，像大量相同印件或待處理紙張，無法區分單篇文章過長，教師扶額也可能只是工作量大。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "紙張多捆各印相同樹圖、紙面全空白，像大量相同印件或待處理紙張，無法區分單篇文章過長，教師扶額也可能只是工作量大。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "男孩遞紙、教師疲倦與厚紙堆形成焦點，女孩單頁為對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩按桌手五指、遞紙手捏上緣，教師持紙與扶額各一手，女孩雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙堆以繩捆妥且放桌與三層推車，鋼筆平放，輪腳支撐與透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "可見紙背僅小樹圖，鋼筆、筆袋、書背及衣物均無文字、數字或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室、藍滾邊制服學生與成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三人普通襯衫與毛衣領口，未見紅巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 16,
+    "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2fda4db8096fc26c2adaa49128cfe327a8bfef4b555e4f2f5edc3201ee57d8e5.json"
+}

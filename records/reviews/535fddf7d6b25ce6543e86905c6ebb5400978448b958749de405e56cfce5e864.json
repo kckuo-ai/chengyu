@@ -1,0 +1,55 @@
+{
+  "no": 922,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/922.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-55-redraw-5",
+  "original_sha256": "a7f1f2303c6951714e92e558f5a0bf1e4fbb4e87ba5f225d96ac5df3d71cb623",
+  "alt": "同學拿萎蔫盆栽和遮光布輪流發問，紫衣女孩立刻用澆水與陽光圖示回答，老師指向根球時，她又迅速展示根部吸水圖。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "三格由萎葉、遮光、根部三種不同問題連續提問，同一女孩立即指土、解釋陽光及出示吸水根圖，流利對答的線索具體。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "每格左側提問右側回答，紫衣女孩固定，泡泡圖示手機可讀。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持盆手五指、持壺包握把手，女孩攤掌及教師指示均只有兩臂，肩肘連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "根球放托盤、壺底接桌，圖卡兩邊由手握持，遮光布由同學抓兩角，接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡僅植物、水壺、陽光、根與箭頭圖示，沒有假字、字母、數字或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室與制服學童，紫衣女孩體型同齡、教師為成人。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "三格所有人物皆為普通領口，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 16,
+    "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/93b97f74c72881bb820809b336da8a6f151ace412b6bb0921c621fd6ef46055a.json",
+  "webp_src": "img/idioms/922-a7f1f2303c69.webp",
+  "webp_sha256": "42c396576568a810c71e552d41964cc3b942e949ff241ebf003a441932b8523c"
+}

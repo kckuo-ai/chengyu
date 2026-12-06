@@ -1,0 +1,55 @@
+{
+  "no": 1109,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-55-redraw-5/extracted-1/1109.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-55-redraw-5",
+  "original_sha256": "74d1ae820c82c3fb3c5db48c8e1747e90284842e29eb016136b51bf3b917dac5",
+  "alt": "爺爺翻開三個年代在校園池邊試船的照片，祖孫三代驚喜鼓掌，看著新做的太陽能小船獨自繞池航行，水面留下環形尾流。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "相簿以黑白、褐色、彩色三代同池試船記錄對照，主圖首次出現完整環形自航尾流，祖孫共同驚喜，呈現該校跨代紀錄的新突破。 已實際比較16張既有插圖及本批5張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "相簿與實際池面並列，三代人物表情匯向獨航船，重點在前例與首次結果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "相簿上手五指、下手托書，家人鼓掌各兩手，照片中小人物手腳無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "太陽能板由四柱支撐，側輪接水濺出水花，尾流連續成圈；相簿靠桌、船浮在水面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "相簿照片沒有年份或文字，獎盃無刻字，船與衣服無品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖有鉛筆細線、柔和藍綠暖棕水彩與色鉛筆陰影，米白紙紋清楚。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園池塘與校史展示空間，祖父母、家長及制服學童比例分明。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "全家普通襯衫、毛衣與學生制服，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 16,
+    "comparison_record": "batch-55-redraw-5/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a8a76f27a9c43b3323856fee1838e29a1e62d097cb2cb988b54507d54c7d4074.json",
+  "webp_src": "img/idioms/1109-74d1ae820c82.webp",
+  "webp_sha256": "e295adc2963bbdecd90b5af65967306dc5ad530665a19ad1a2826483ca6cf545"
+}
