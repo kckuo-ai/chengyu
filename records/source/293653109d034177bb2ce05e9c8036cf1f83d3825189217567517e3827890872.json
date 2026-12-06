@@ -1,0 +1,39 @@
+{
+  "batches": [
+    59
+  ],
+  "source": "full-audit-20261123/remaining-redraw-for-gpt.txt",
+  "active_redraws": 1,
+  "resolved": [
+    633,
+    642,
+    648,
+    724,
+    824,
+    834
+  ],
+  "rejected": [
+    1019
+  ],
+  "reopened_existing": [
+    1019
+  ],
+  "updated_files": {
+    "redraw-01.txt": "最終重畫第01組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-02.txt": "最終重畫第02組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-03.txt": "最終重畫第03組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-04.txt": "最終重畫第04組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-05.txt": "最終重畫第05組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-06.txt": "最終重畫第06組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-07.txt": "最終重畫第07組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-08.txt": "最終重畫第08組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-09.txt": "最終重畫第09組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-10.txt": "最終重畫第10組：剩1筆。\n請從產圖端progress.json的done移除1019，下一批優先重畫。\n\n1019 銳不可當\n問題：meaning: 上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。；objects_contact_perspective: 下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。\n成語：採『氣勢威猛，所向無敵』義。【重點】紅布明顯向勝方移動，勝方確實把整條繩拉過去。台灣國小操場，固定相同鏡位上下兩格：上格藍隊在左、橘隊在右，各三人握繩，紅布正對地面白色中線；下格藍隊整齊向左後跨步、屈膝後傾，手肘收向腰，紅布已越過中線一大段到左側。橘隊仍握繩，被拉得向左滑步、身體前傾，腳下留短滑痕，不能只是自行放手跌倒。繩線在雙方手間受力拉直、尾端自然下垂；五指肩臂正常，無文字數字品牌紅領巾，沿用唯一鉛筆水彩紙紋。\n",
+    "redraw-11.txt": "最終重畫第11組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-12.txt": "最終重畫第12組目前無待重畫項目；不要重複產圖。\n",
+    "redraw-13.txt": "最終重畫第13組目前無待重畫項目；不要重複產圖。\n",
+    "index.txt": "唯一完整產圖清單：../remaining-redraw-for-gpt.txt；batch59複驗後只剩1019銳不可當，共1筆。\n該檔含問題、完整場景及移除done指令。原組別檔只供追蹤，不要重複產圖。\n",
+    "index.json": "{\n  \"date\": \"2026-12-02\",\n  \"audit_total\": 1042,\n  \"historical_passed\": 426,\n  \"historical_failed\": 616,\n  \"resolved_historical_failures\": 615,\n  \"active_redraws\": 1,\n  \"pack_size\": 30,\n  \"pack_count\": 13,\n  \"packs\": [\n    {\n      \"pack\": 1,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-01.txt\",\n      \"sha256\": \"8acf6d10955e418a07bc3709066573bf268a3938d57c5942f892cdf416a0ceb1\"\n    },\n    {\n      \"pack\": 2,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-02.txt\",\n      \"sha256\": \"b94ed5d3ef10e64d2aaaa9845e02d319899244755744e1456fd6f36102a8d779\"\n    },\n    {\n      \"pack\": 3,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-03.txt\",\n      \"sha256\": \"d104f4d29f84955535c7675b71dbc6e430010b728256406a07ef66ba83a42f96\"\n    },\n    {\n      \"pack\": 4,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-04.txt\",\n      \"sha256\": \"e30b67ee1c7a76f29af09ebd2a4f50377aa4aa61d8c5f01e976094d14c08a810\"\n    },\n    {\n      \"pack\": 5,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-05.txt\",\n      \"sha256\": \"4e1fcde187f4b63b3d74fdbe398ec6b9bdd15709f057f3bc870e6391c46fd836\"\n    },\n    {\n      \"pack\": 6,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-06.txt\",\n      \"sha256\": \"bcd7f20e4e97ad999d3ba20dc038fa45e16e6ea78fd7049e494e421814c7c66c\"\n    },\n    {\n      \"pack\": 7,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-07.txt\",\n      \"sha256\": \"6a9562ccdf4ef926047b014d69572c42c70555252af83ac677574da3808b90d5\"\n    },\n    {\n      \"pack\": 8,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-08.txt\",\n      \"sha256\": \"22b1d4108e5881e58d1ef9430412925f55786094052c6f047cddd7ead76f351a\"\n    },\n    {\n      \"pack\": 9,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-09.txt\",\n      \"sha256\": \"332423027b7846c54fdb000ac06a1955b030a4515d56c795b55bfcdd02aeb1d7\"\n    },\n    {\n      \"pack\": 10,\n      \"count\": 1,\n      \"ids\": [\n        1019\n      ],\n      \"file\": \"redraw-10.txt\",\n      \"sha256\": \"35f6145066bff7d90d746f4e78940c0cc88c0e4984079eb4a7f24537245ac369\"\n    },\n    {\n      \"pack\": 11,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-11.txt\",\n      \"sha256\": \"36f93261b4da483a9398e671c30d84738f629f33a7a9b344aed06938a00d4c3a\"\n    },\n    {\n      \"pack\": 12,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-12.txt\",\n      \"sha256\": \"c57dfef2c1451e7c7ce9d70b5e5661ec5259adfa5d91d47471f75ec77813355a\"\n    },\n    {\n      \"pack\": 13,\n      \"count\": 0,\n      \"ids\": [],\n      \"file\": \"redraw-13.txt\",\n      \"sha256\": \"a19b62fd1bd56a10635bc719edbc845c5d18175da5e5ebff394324da8d06982f\"\n    }\n  ],\n  \"canonical_entry_store\": \"../../batch-59-redraw-6/remaining-redraw-index.json\",\n  \"style_source\": \"kckuo-ai/chengyu main docs/illustration-prompts.json root style_prompt\",\n  \"style_prompt_sha256\": \"08edc24101d8db3747ef1e10ef0bafa0eb3ec8bc8fbb18003067bda623e6f7e4\",\n  \"website\": {\n    \"count\": 1466,\n    \"version\": \"v144\"\n  },\n  \"latest_batch\": 59,\n  \"pack_membership\": \"stable original final groups;completed IDs removed without shifting other packs\",\n  \"latest_publication\": \"392a1782d2df735efd1f9ccbb2d74c55f12e408e\"\n}\n"
+  },
+  "canonical_full_text": "完整剩餘重畫清單：共1筆，1019 銳不可當。請從產圖端progress.json的done移除1019，下一批優先重畫。batch59的633、642、648、724、824、834已通過，不要重畫。沿用根層唯一style_prompt及八項檢查。\n\n1019 銳不可當\n問題：meaning: 上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。；objects_contact_perspective: 下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。\n成語：採『氣勢威猛，所向無敵』義。【重點】紅布明顯向勝方移動，勝方確實把整條繩拉過去。台灣國小操場，固定相同鏡位上下兩格：上格藍隊在左、橘隊在右，各三人握繩，紅布正對地面白色中線；下格藍隊整齊向左後跨步、屈膝後傾，手肘收向腰，紅布已越過中線一大段到左側。橘隊仍握繩，被拉得向左滑步、身體前傾，腳下留短滑痕，不能只是自行放手跌倒。繩線在雙方手間受力拉直、尾端自然下垂；五指肩臂正常，無文字數字品牌紅領巾，沿用唯一鉛筆水彩紙紋。\n"
+}

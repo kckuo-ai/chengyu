@@ -1,0 +1,17 @@
+{
+  "content_verification": "PASS 6reviewed replacements;1019 rereview failed,retained,1466entries;full/mobile/LQIP valid;original/review/prompt/archive hashes agree;18superseded encodings removed;v144\nPASS 1019actual rereview bound to unchanged installed WebP;prior passed review and corrected failed review preserved.",
+  "browser_integration_exit_code": 0,
+  "browser_integration_checks": 7,
+  "browser_test_log_sha256": "7f50701fd84d93705f6eb0c7d8ca0d909688a7811348ab3c55d4c9043fe84c00",
+  "website_count": 1466,
+  "version": "v144",
+  "reviewed_candidates": 6,
+  "accepted": 6,
+  "rejected_candidates": 0,
+  "existing_reinspection_failed_retained": [
+    1019
+  ],
+  "unprocessable": 0,
+  "git_diff_check": "passed",
+  "no_unrelated_or_reinspected_artwork_changed": true
+}
