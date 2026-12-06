@@ -64,7 +64,7 @@ def audit():
     counts = collections.Counter()
     srcs, originals, webps = (collections.defaultdict(list) for _ in range(3))
     errors = []
-    unrecorded = legacy = strict = 0
+    unrecorded = legacy = strict = complete_failed = 0
     for entry in index:
         n = str(entry['no'])
         art = catalog.get(n)
@@ -105,6 +105,15 @@ def audit():
                      for k in CHECKS) and review.get('passed') is True and not review.get('issues') \
                     and not review.get('regenerate') and review_matches_asset:
                 strict += 1
+            elif (review.get('passed') is False and review_matches_asset
+                  and review.get('webp_sha256') and review.get('issues')
+                  and review.get('regenerate') is True
+                  and all(isinstance(review.get('checks', {}).get(k), dict)
+                          and isinstance(review['checks'][k].get('passed'), bool)
+                          and str(review['checks'][k].get('evidence', '')).strip()
+                          for k in CHECKS)
+                  and any(review['checks'][k]['passed'] is False for k in CHECKS)):
+                complete_failed += 1
             else:
                 legacy += 1
                 actions.append('review_legacy_checklist')
@@ -115,7 +124,8 @@ def audit():
             if any(art['word'][i:i+2] in art['alt']
                    for i in range(len(art['word']) - 1)):
                 actions.append('alt_contains_idiom_bigram')
-            if art['width'] * 2 != art['height'] * 3:
+            if (art['width'] * 2 != art['height'] * 3
+                    and (n, 'legacy_format_review') not in resolved):
                 actions.append('legacy_format_review')
             if n in style and (n, 'P2_style_review') not in resolved:
                 actions.append('P2_style_review')
@@ -166,6 +176,7 @@ def audit():
             'originals_missing': original_missing if archived is not None else None,
             'review_records': len(reviews), 'review_missing': unrecorded,
             'review_legacy': legacy, 'review_eight_checks': strict,
+            'review_complete_failed': complete_failed,
             'unique_task_idioms': len(tasks), 'action_counts': dict(counts),
         },
         'priority': [

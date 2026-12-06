@@ -118,6 +118,34 @@ class AuditTest(unittest.TestCase):
                 module.ROOT = original_root
             self.assertNotIn('P3_optional_review', fresh_report['tasks'][0]['actions'])
             self.assertIn('red_neckerchief_review', fresh_report['tasks'][0]['actions'])
+            # A completed negative review is pending redraw, not missing evidence.
+            failed = dict(fresh, passed=False, issues=['ambiguous meaning'],
+                          regenerate=True,
+                          checks={**fresh['checks'], 'meaning': {
+                              'passed': False, 'evidence': 'ambiguous meaning'}})
+            write('docs/illustration-reviews.json', {'entries': {'1': failed, '2': strict}})
+            try:
+                module.ROOT = root
+                failed_report = module.audit()
+            finally:
+                module.ROOT = original_root
+            self.assertEqual(failed_report['summary']['review_complete_failed'], 1)
+            self.assertNotIn('review_legacy_checklist', failed_report['tasks'][0]['actions'])
+            self.assertIn('review_unresolved', failed_report['tasks'][0]['actions'])
+            # A format decision applies only to the reviewed image bytes.
+            wide = dict(art, width=1600, height=900)
+            write('data/illustrations.json', {'entries': {'1': wide, '2': second}})
+            format_review = dict(fresh, resolved_findings=['legacy_format_review'])
+            write('docs/illustration-reviews.json', {'entries': {'1': format_review, '2': strict}})
+            try:
+                module.ROOT = root
+                format_report = module.audit()
+                image.write_bytes(b'changed-image')
+                stale_format_report = module.audit()
+            finally:
+                module.ROOT = original_root
+            self.assertNotIn('legacy_format_review', format_report['tasks'][0]['actions'])
+            self.assertIn('legacy_format_review', stale_format_report['tasks'][0]['actions'])
 
 
 
