@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "75064900a0122a5d08e9c64d134adaf3910c1575",
+      "commit": "865128f07f711398d05b32f1bc51a05cabe80ab3",
       "index_path": "index.json"
     }
   },
@@ -28,16 +28,15 @@
     "originals_missing": 65,
     "review_records": 1243,
     "review_missing": 223,
-    "review_legacy": 205,
-    "review_eight_checks": 1038,
-    "unique_task_idioms": 429,
+    "review_legacy": 203,
+    "review_eight_checks": 1040,
+    "unique_task_idioms": 427,
     "action_counts": {
       "original_archive_missing": 65,
-      "review_legacy_checklist": 205,
+      "review_legacy_checklist": 203,
       "P3_optional_review": 6,
       "review_record_missing": 223,
       "alt_contains_idiom_bigram": 8,
-      "review_unresolved": 2,
       "prompt_record_missing": 1,
       "legacy_format_review": 42,
       "P2_style_review": 17
@@ -2850,18 +2849,6 @@
       "original_archive_path": "originals/f3c0c8c53217b01fb4858448bb5e62fc56f3c466e46ee147618f051c4a115c2e.png"
     },
     {
-      "no": 642,
-      "word": "作繭自縛",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/642-0adb0db359e0.webp",
-      "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
-      "original_available": true,
-      "original_archive_path": "originals/0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56.png"
-    },
-    {
       "no": 644,
       "word": "探囊取物",
       "actions": [
@@ -4144,18 +4131,6 @@
       "src": "img/idioms/1005.webp",
       "original_sha256": "b9928fcf36f13aa1c2a573a0e59a765a557ffef0464bc2867ff10319119460c3",
       "original_available": false
-    },
-    {
-      "no": 1019,
-      "word": "銳不可當",
-      "actions": [
-        "review_legacy_checklist",
-        "review_unresolved"
-      ],
-      "src": "img/idioms/1019-5dccceafb4b7.webp",
-      "original_sha256": "5dccceafb4b702f2a7aa9ba81c3e984492e6a08e2c79f568e65bc47a165f0188",
-      "original_available": true,
-      "original_archive_path": "originals/5dccceafb4b702f2a7aa9ba81c3e984492e6a08e2c79f568e65bc47a165f0188.png"
     },
     {
       "no": 1023,

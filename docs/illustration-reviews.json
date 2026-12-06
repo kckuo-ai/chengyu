@@ -1632,69 +1632,58 @@
     },
     "642": {
       "no": 642,
-      "kind": "existing",
-      "path": "/workspace/chengyu/img/idioms/642-0adb0db359e0.webp",
-      "passed": false,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-63-redraw-2/extracted-1/642.png",
+      "passed": true,
       "reviewer": "independent-visual-review-2026-12-06",
-      "review_batch": "batch-59-followup-642",
-      "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
-      "alt": "男孩起初在腿前綁布帶，想起身時布帶擋在大腿前，最後坐回椅上卻只見布帶留在腿後和箱子之間，同學指著箱旁繩結。",
-      "issues": [
-        "meaning: 首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。",
-        "objects_contact_perspective: 箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
-      ],
-      "regenerate": true,
+      "review_batch": "batch-63-redraw-2",
+      "original_sha256": "6c31e3d405a313621ee536da0c41e3d57a762793b7e272597dd9e6f9e4e7bd98",
+      "alt": "男孩把布帶連著椅子和材料箱，想伸手拿桌上剪刀卻被腿前布帶擋住，最後垂眼坐著；同學指著仍然繫緊的布帶提醒他。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
-          "passed": false,
-          "evidence": "首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。"
+          "passed": true,
+          "evidence": "首格親手綁結，次格腿前布帶限制起身、指尖距剪刀仍遠，末格繩結和腿前帶仍在、男孩垂眼失望，自致困境明確。 已實際比較9張既有插圖及本批2張，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "三格綁帶、站不起、後悔，箱子椅子和衣色連續。"
+          "evidence": "三格相同男孩椅箱由綁帶、受阻到後悔，藍帶突出且道具連續，縮圖焦點清楚。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "握布雙手指節自然，中末格膝上雙掌各五指明確；同學指物、按桌及教師肩臂正常，鞋底著地。"
+          "evidence": "中格張掌面向讀者，拇指與四根長指各有獨立完整輪廓，共五指；首格綁結、末格膝上雙手、女孩指帶與按膝手自然，肩肘相接、雙腳著地。"
         },
         "objects_contact_perspective": {
-          "passed": false,
-          "evidence": "箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
+          "passed": true,
+          "evidence": "三格布帶從椅側橫跨雙腿前方，右側同一繩結連至寬箱金屬固定片；末格手腕在帶上方、隔著短褲，沒有穿帶。中格箱體寬度、紙捲及支地延續；完整剪刀平放遠桌，指尖搆不到。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "材料本封面空白，剪刀與衣服沒有品牌文字數字。"
+          "evidence": "瓶罐、紙捲、筆身、衣服箱子均素面，固定片圓鉚釘屬結構，無文字字母數字品牌浮水印。"
         },
         "style": {
           "passed": true,
-          "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+          "evidence": "細鉛筆線、柔和水彩與色鉛筆紋理，暖米白紙紋清楚，非鮮豔扁平或3D。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "台灣國小美勞教室、制服同學和便服男孩與圍裙教師比例自然。"
+          "evidence": "台灣國小美勞教室與現代木桌椅，男孩與制服女孩均國小年齡比例。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+          "evidence": "兩位孩子皆普通領口，藍色帶子在腿前，沒有紅領巾或紅圍巾。"
         }
       },
       "visual_inspection": {
         "full_image": true,
-        "native_pixels": "1536x1024original and1536x512lower strip re-viewed;allthreepanel rope paths inspected",
-        "existing_comparisons": 21,
-        "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 9,
+        "comparison_record": "batch-63-redraw-2/comparison-confirmation.json"
       },
-      "previous_review_archive_path": "records/reviews/cc3a3dd95cf09b1cfc65413b377a3a5f65a638e0c0b6274608506a78f5b7f440.json",
-      "webp_src": "img/idioms/642-0adb0db359e0.webp",
-      "webp_sha256": "b5c9d373e8c8b15ddb0bfff658fdfc53ef58717515ef4bbae049ed4601b86589",
-      "rereview_reason": "User flagged final panel apparently unbound;full original and native lower1024x512area rechecked across all three panels.",
-      "latest_rejected_candidate": {
-        "batch": "batch-62-redraw-1",
-        "original_sha256": "c7dc95c050bb1e557ebe5cb3a3f82aa9cacdc7b3d7bcd313481c0f3a1098d6e8",
-        "original_archive_path": "originals/c7dc95c050bb1e557ebe5cb3a3f82aa9cacdc7b3d7bcd313481c0f3a1098d6e8.png",
-        "review_archive_path": "records/reviews/452e08d32607e66e5f1d94f99f9a885b1ab6e5c02066b293436c52883f78d32e.json",
-        "passed": false
-      }
+      "previous_review_archive_path": "records/reviews/284a7fdc5dd74ae1c14b1c41d54192f6a7abcbc368510a0dff595e702b729f4d.json",
+      "webp_src": "img/idioms/642-6c31e3d405a3.webp",
+      "webp_sha256": "dd7c96f13fc0947b7bf55ae412f288021ee34f00d517a4296100b7a17f6dace9"
     },
     "646": {
       "no": 646,
@@ -16958,62 +16947,58 @@
     },
     "1019": {
       "no": 1019,
-      "kind": "existing",
-      "path": "/workspace/chengyu/img/idioms/1019-5dccceafb4b7.webp",
-      "passed": false,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-63-redraw-2/extracted-1/1019.png",
+      "passed": true,
       "reviewer": "independent-visual-review-2026-12-06",
-      "review_batch": "batch-59-redraw-6-existing-rereview",
-      "original_sha256": "5dccceafb4b702f2a7aa9ba81c3e984492e6a08e2c79f568e65bc47a165f0188",
-      "alt": "操場上兩隊學童握繩對拉，紅布停在地面中線附近；下一格橘衣隊員鬆手跌倒，藍衣隊員仍維持原來的拉繩姿勢，老師在旁。",
+      "review_batch": "batch-63-redraw-2",
+      "original_sha256": "1c0104de1506bc0dc011cfb78a6d2c0748c57afbc06803a0e59b63859c08d38f",
+      "alt": "拔河時兩隊原本勢均，接著藍衣孩子屈膝向後跨步，把紅布拉過中線；橘衣孩子仍抓緊繩子，身體前傾、雙腳滑向前方。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
-          "passed": false,
-          "evidence": "上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。"
+          "passed": true,
+          "evidence": "上格紅布對齊白中線，下格紅布移到左側約三分之一處、遠離固定中線與白錐；藍隊同時向左後跨、屈膝收肘，橘隊仍握繩前傾滑步，壓倒對手的氣勢有實際位移證據。 已實際比較9張既有插圖及本批2張，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "上下兩格兩隊與中線清楚，紅布可見；問題是前後位移因果不足，已列meaning失敗。"
+          "evidence": "上下固定校舍、白錐與中線構圖，藍橘兩隊各三人，紅布位置差距在縮圖明確，非只換表情。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "藍隊三人各雙手握繩，肩肘連接完整；橘隊跌倒雙掌五指、膝掌接地自然，教師雙手正常。"
+          "evidence": "十二個人物呈現兩隊各三人跨格重現，每人兩臂接肩、雙手包握繩索，指節屈曲與拇指覆握自然；支撐腳方向和屈膝後傾、前傾滑步合理，無多肢。"
         },
         "objects_contact_perspective": {
-          "passed": false,
-          "evidence": "下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。"
+          "passed": true,
+          "evidence": "所有人始終握同一繩，雙方手間繩索直而受拉力，兩端自然下垂落地；紅結與繩一起移動，白中線、白錐固定，橘隊腳旁短滑痕對應被拖向左，受力與接觸合理。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "地面中線與跑道為場地線，服裝校舍無字母、數字、品牌或浮水印。"
+          "evidence": "校舍球場無標語編號，衣服無字母數字商標，場地白線、圓角白錐及紅結不是字形，無浮水印。"
         },
         "style": {
           "passed": true,
-          "evidence": "鉛筆輪廓、柔和藍橘水彩、草地色鉛筆與米白紙紋符合固定畫風。"
+          "evidence": "鉛筆細線與淡藍橘水彩、地面及樹葉色鉛筆疊色、米白紙紋符合固定畫風。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "台灣國小校舍操場、兩隊運動服學童及成人教師比例自然。"
+          "evidence": "台灣國小操場、現代校舍與運動服，六名學童體型年齡自然。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "紅布只綁在繩索，所有人均普通衣領，無紅領巾或紅圍巾。"
+          "evidence": "紅布僅繫在繩中央，所有領口普通素面，沒有人穿戴紅領巾或紅圍巾。"
         }
       },
-      "issues": [
-        "meaning: 上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。",
-        "objects_contact_perspective: 下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。"
-      ],
-      "regenerate": true,
-      "webp_src": "img/idioms/1019-5dccceafb4b7.webp",
-      "webp_sha256": "2ca75dbf1b8f18b6bc38fba54c07e9247f758ea42bb05b311f1cb5304117ae60",
-      "previous_review_archive_path": "records/reviews/6e582763af36dae01414e5011f6c744180d0a16f8757bc997d5f7138f2d07e24.json",
       "visual_inspection": {
         "full_image": true,
-        "native_pixels": "both1536x512 strips of archived PNG;installed full WebP also viewed",
-        "existing_comparisons": 1,
-        "comparison_record": "batch-59-redraw-6/1019-comparison.json"
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 9,
+        "comparison_record": "batch-63-redraw-2/comparison-confirmation.json"
       },
-      "rereview_reason": "User reports stationary rope marker and no winning-side pull; actual native-size reinspection confirms insufficient causality."
+      "previous_review_archive_path": "records/reviews/c4669d5ff15379ba128cebeaba6f7eaa7ab3cb052879a0a6ebde956363ae1d4c.json",
+      "webp_src": "img/idioms/1019-1c0104de1506.webp",
+      "webp_sha256": "cd0b7fbad9c41291a407ad30d6157dedcd55f17366503624680ed03f169c5289"
     },
     "1021": {
       "no": 1021,
