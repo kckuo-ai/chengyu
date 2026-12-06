@@ -107440,6 +107440,18 @@
       "path": "records/source/09139c2488b58b483a393705f52cef8e955f68b3b7cacf2a3e83dbbd79d4c6fa.json",
       "bytes": 6935,
       "provenance": "records/provenance/09.json#09139c2488b58b483a393705f52cef8e955f68b3b7cacf2a3e83dbbd79d4c6fa"
+    },
+    "60d8a39774952f7dd180b44445375051f368e5d7b5bcd5ccfb20c4f06ca3c936": {
+      "sha256": "60d8a39774952f7dd180b44445375051f368e5d7b5bcd5ccfb20c4f06ca3c936",
+      "path": "redraw/remaining-67-after-batch-55.txt",
+      "bytes": 57652,
+      "provenance": "records/provenance/60.json#60d8a39774952f7dd180b44445375051f368e5d7b5bcd5ccfb20c4f06ca3c936"
+    },
+    "60b350675c32c5c21fa89cde350447f167c927059342c5beffb219c352bc3541": {
+      "sha256": "60b350675c32c5c21fa89cde350447f167c927059342c5beffb219c352bc3541",
+      "path": "records/source/60b350675c32c5c21fa89cde350447f167c927059342c5beffb219c352bc3541.json",
+      "bytes": 1105,
+      "provenance": "records/provenance/60.json#60b350675c32c5c21fa89cde350447f167c927059342c5beffb219c352bc3541"
     }
   },
   "website_entries": {
@@ -122205,5 +122217,14 @@
   "current_root_policies": {
     "reviews": "records/reviews-policy/3eec8dbeeb8d555b70f30d5ef564580bc0ccb2e0a46f50d4c7270a0c4b839378.json",
     "prompts": "records/prompts-policy/96249d52a9bbb5c7578dc049ab22ac4b4cf060385651201ac3e2bab3be442555.json"
+  },
+  "current_redraw_delivery": {
+    "count": 67,
+    "text_record_path": "redraw/remaining-67-after-batch-55.txt",
+    "index_record_path": "records/source/f7c016a7f914627c8127fd191a0e2c45278f7bec2d46a70028ab8e7ce14a8815.json",
+    "verification_record_path": "records/source/60b350675c32c5c21fa89cde350447f167c927059342c5beffb219c352bc3541.json",
+    "website_main_commit": "96ad1a90a7ee46e1933521bf7de9c65695abb089",
+    "website_version": "v142",
+    "updated": "2026-12-06"
   }
 }
