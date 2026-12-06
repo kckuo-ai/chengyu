@@ -1,0 +1,117 @@
+{
+  "no": 642,
+  "kind": "existing",
+  "word": "作繭自縛",
+  "path": "/workspace/chengyu-preservation/originals/53e2fb10a3af2df8507d7d1aef0b72e366de2e958b88cfb3771f078f26d16ad5.png",
+  "original_sha256": "53e2fb10a3af2df8507d7d1aef0b72e366de2e958b88cfb3771f078f26d16ad5",
+  "original_available": true,
+  "review_source_sha256": "53e2fb10a3af2df8507d7d1aef0b72e366de2e958b88cfb3771f078f26d16ad5",
+  "webp_src": "img/idioms/642.webp",
+  "webp_sha256": "d36778e699b531f160d1435a1f8a6114eef2752473ff9665ff248b2b0d607566",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-11-29",
+  "review_batch": "full-audit-20261123/group-12",
+  "alt": "男孩坐在椅子上，被多條彩帶纏住身體與雙腿，驚慌抓著扶手，旁邊包裹和桌腳也綁滿緞帶，同學張嘴看著他無法起身。",
+  "issues": [
+    "meaning: 男孩坐椅被彩帶纏住、旁邊包裹也綁很多帶，無先前自己纏繞的動作證據，可能是遭同學捉弄；自己做事反而害自己的因果不明。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "男孩坐椅被彩帶纏住、旁邊包裹也綁很多帶，無先前自己纏繞的動作證據，可能是遭同學捉弄；自己做事反而害自己的因果不明。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩坐在椅子上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角雙手抓扶手各五指或扶手遮，女孩雙掌五指張開、男孩托腮交臂正常，腳落地、肩臂相接。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "彩帶繞椅腿桌腿與身體，有接觸固定點、剪刀落桌，椅腳地面支撐自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小美勞教室、便服背心圍裙孩子，國小比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "all_sheets_actually_viewed": true,
+      "sheets": [
+        "compare-1.jpg",
+        "compare-2.jpg",
+        "compare-3.jpg",
+        "compare-4.jpg",
+        "compare-5.jpg",
+        "compare-6.jpg",
+        "compare-7.jpg",
+        "compare-8.jpg",
+        "compare-9.jpg"
+      ],
+      "sheet_count": 9,
+      "candidate_count": 213,
+      "extra_comparison_ids": [
+        633,
+        584,
+        648,
+        791,
+        682,
+        564,
+        696,
+        669,
+        626,
+        674,
+        601,
+        926
+      ],
+      "extra_sheets": [
+        "target-compare-1.jpg",
+        "target-compare-2.jpg",
+        "target-compare-3.jpg"
+      ],
+      "near_duplicates": {
+        "633": "另實際比對現行584無與倫比與597躊躇滿志：都以中央成功木橋、前方兩座先前小橋、孩子驚喜為核心，石頭換砝碼仍是同一敘事模板，依禁止重複橋模型要求退回。",
+        "648": "另實際比對現行791秀外慧中與633有志竟成：同為自然教室木橋斜撐被指出、孩子突然開心，核心木橋解題道具與理解表情可互換，不同成語的故事辨別不足，依構圖重複要求退回。",
+        "682": "另實際比對現行564出神入化：同為中央細緻木雕鳥、教師與驚嘆孩子圍桌、窗邊筆桶工藝室，雖改展翼鳥仍近似可互換的木雕鳥讚嘆模板；亦與696鬼斧神工的木雕工藝敘事高度相似，退回另選題材。"
+      },
+      "notes": "50張全圖以13張概覽實際看過，50張完整原尺寸分格均逐張獨立看過；213張現行候選九張表及12項額外大圖對照三張表全部實際看過。669與626雖皆長者臥床家人陪伴，但前者三代閉眼握手安詳離世、後者活著交盒託付配沙漏，動作關鍵有區別；674教師蹲近耳側指導與601坐旁示範幼苗、三人敘事不同，未只因題材相同判重複。689主景先關源再換接頭、926仍拖水未止漏，動作序列與場地不同。缺670及677原始PNG，實際檢視現行WebP，明記限制，未偽造原圖。"
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻人做某事，反而使自己陷入困境。",
+    "syn": "自作自受、自食其果、作法自斃、玩火自焚、咎由自取",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-57-redraw-30",
+    "original_sha256": "cdedf0f8a3b72a180c2e5db6cea8c86f38e590910feb9259ecbf83ee460ab018",
+    "original_archive_path": "originals/cdedf0f8a3b72a180c2e5db6cea8c86f38e590910feb9259ecbf83ee460ab018.png",
+    "review_archive_path": "records/reviews/6a9348c0ded96a4a573be914948823fc8fd9e3cfbaf877aab65c29abcd0fda30.json",
+    "passed": false
+  }
+}
