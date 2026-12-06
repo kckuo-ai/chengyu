@@ -1,0 +1,40 @@
+{
+  "batch": 62,
+  "part": 1,
+  "total_parts": 1,
+  "batch_scope": [
+    642
+  ],
+  "status": "awaiting independent review",
+  "style_prompt": "Create ONE original children's picture-book illustration for a Traditional Chinese idiom learning website for elementary students in Taiwan. Landscape 3:2. Characters: Taiwanese (East Asian) children and adults drawn in a gentle Japanese anime picture-book style, natural expressions, age-appropriate child proportions (elementary-school kids look 7-12 years old). Setting: present-day Taiwan (Taiwanese schools, streets, homes, parks). Taiwanese school uniform = plain polo shirt or white shirt with shorts/skirt, or sports PE uniform; NO red neckerchief, NO red scarf. Hand-drawn delicate graphite pencil contours, soft translucent watercolor washes layered with colored-pencil grain on warm ivory textured paper, paper texture visible. Restrained natural grass green, pale sky blue, warm earthy brown, generous ivory breathing room; no bright flat digital colors, no glossy 3D, no imitation of a named artist. Every person has five fingers per hand, arms clearly attached to shoulders, feet grounded and pointing naturally. NO readable text, letters, numerals, captions, logos, brands or watermarks; no identifiable existing characters. Scene: ",
+  "required_review_checks": [
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "review_checks": [
+    "meaning",
+    "composition",
+    "hands_feet_pose",
+    "objects_contact_perspective",
+    "text_brand_watermark",
+    "style",
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "entries": [
+    {
+      "no": 642,
+      "word": "作繭自縛",
+      "meaning": "自己做事反使自己受困",
+      "current_src": "img/idioms/642.webp",
+      "scene_prompt": "台灣國小美勞教室三格。男孩先把藍布帶繞過椅側、橫跨兩腿正前方、打結連到材料箱；中格一手扶椅、一手朝閉合圓頭剪刀伸出，剪刀連同刀刃及握環完整平放桌上，和手指間仍有空隙，橫跨大腿的布帶限制他起身；末格男孩坐回原位，雙手與手腕完全在布帶上方，未穿過也未壓住布帶。同學指向依舊橫跨雙腿的布帶，繫結和材料箱固定處延續。素面無標記，紙紋與鉛筆水彩照根層設定。 此次補修中格桌下材料箱，依首尾格畫成相同寬度和高度的棕色寬木箱，保留箱口深度、淡色紙捲與箱側金屬布帶固定點，箱底在地板上。中格剪刀完整、末格雙手與布帶有間隔。 把中格剪刀移到桌面右後方，男孩手臂伸直時，指尖離剪刀仍有明顯一段距離。末格耷下肩膀，垂眼望向布帶，眉心微皺、嘴角下垂。",
+      "redraw_reason": "objects_contact_perspective：上一版中格桌下的寬材料箱變成明顯較窄的小箱，前後格道具比例不連續。 中格指尖與剪刀太近，看來搆得到，末格表情缺乏失望。",
+      "priority_position": 1,
+      "png": "642.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c7dc95c050bb1e557ebe5cb3a3f82aa9cacdc7b3d7bcd313481c0f3a1098d6e8",
+      "producer_review_notes": "採第二版，逐格放大初檢。中格桌下為與前後格同款的寬口淺木色材料箱，箱底著地、淡色紙捲立在箱內，箱側金屬固定片連著同一條藍布帶。中格使用略不同的桌面視角，剪刀完整平放在桌面右後方，男孩伸直手臂後仍留清楚距離。末格男孩垂眼、皺眉、嘴角下垂，雙手及手腕與布帶間可見一段短褲。三格布帶都在雙腿前方。畫面沿用根層風格，素面用品、衣物與場景未見文字、品牌、紅色頸巾。"
+    }
+  ]
+}

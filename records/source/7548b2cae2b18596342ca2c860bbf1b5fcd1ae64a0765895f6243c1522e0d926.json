@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-02",
+  "audit_total": 1042,
+  "historical_passed": 426,
+  "historical_failed": 616,
+  "resolved_historical_failures": 614,
+  "active_redraws": 2,
+  "pack_size": 30,
+  "pack_count": 13,
+  "packs": [
+    {
+      "pack": 1,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-01.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 2,
+      "count": 1,
+      "ids": [
+        642
+      ],
+      "file": "redraw-02.txt",
+      "sha256": "dc3b2e6ebf924aca0713cf5df57b427fd910242c7d57559e680f25740486ba05"
+    },
+    {
+      "pack": 3,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-03.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 4,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-04.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 5,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-05.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 6,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-06.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 7,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-07.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 8,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-08.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 9,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-09.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 10,
+      "count": 1,
+      "ids": [
+        1019
+      ],
+      "file": "redraw-10.txt",
+      "sha256": "ed205d6a90e3e78891afedd0b5ea0bb9b1fb089b79eb2af6cce7b007e96b0758"
+    },
+    {
+      "pack": 11,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-11.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 12,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-12.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    },
+    {
+      "pack": 13,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-13.txt",
+      "sha256": "a06ecc271abe8883875d4423c7f673674a848bd6c55f8082083274099868808a"
+    }
+  ],
+  "canonical_entry_store": "../../batch-62-redraw-1/remaining-redraw-index.json",
+  "style_source": "kckuo-ai/chengyu main docs/illustration-prompts.json root style_prompt",
+  "style_prompt_sha256": "08edc24101d8db3747ef1e10ef0bafa0eb3ec8bc8fbb18003067bda623e6f7e4",
+  "website": {
+    "count": 1466,
+    "version": "v146"
+  },
+  "latest_batch": 62,
+  "pack_membership": "stable original final groups;completed IDs removed without shifting other packs",
+  "latest_publication": "44a7d49bba69026eaf6f4dd39d8f9245e8dde321"
+}

@@ -1,0 +1,54 @@
+{
+  "no": 642,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-62-redraw-1/extracted-1/642.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-62-redraw-1",
+  "original_sha256": "c7dc95c050bb1e557ebe5cb3a3f82aa9cacdc7b3d7bcd313481c0f3a1098d6e8",
+  "alt": "男孩把布帶綁在椅子和材料箱之間，起身伸手想拿桌上剪刀，卻被腿前布帶擋住；最後他垂眼坐著，同學指向仍繫著的布帶。",
+  "issues": [
+    "hands_feet_pose: 中格伸向剪刀的攤手放大後，只能辨認三根長指與下方拇指，沒有清楚可追蹤的第五指；可能重疊但無法確證，按拿不準即不通過。其他格綁結、按膝、指帶手及雙腳未見明顯多肢。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "首格親手綁帶，次格布帶跨大腿阻起身、伸手與剪刀仍有明顯距離；末格布帶仍在大腿前方，失落垂眼，同伴指出束縛，自致困境的因果可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格相同主角、椅子、箱子和布帶，綁帶、受阻、後悔連續，核心道具在手機縮圖可見。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "中格伸向剪刀的攤手放大後，只能辨認三根長指與下方拇指，沒有清楚可追蹤的第五指；可能重疊但無法確證，按拿不準即不通過。其他格綁結、按膝、指帶手及雙腳未見明顯多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "三格藍布帶均橫跨雙腿正前方，右側同款繩結連到寬材料箱金屬固定片；末格手腕在布帶上方有短褲間隔，未穿帶。椅側後段被遮蔽但可沿兩側接向椅背，未見斷裂；箱底著地，次格仍為寬箱，剪刀完整平放遠端桌面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶罐、紙捲、筆具、制服與箱體均無文字數字字母，金屬固定片只有圓鉚釘，無商標浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡黃藍水彩與色鉛筆紋理、米白紙紋可見，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、學齡男孩及制服女孩比例自然，素面用品與現代木椅桌。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩位學童均普通領口，布帶為藍色、繞在腿前，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "full1536x1024 and both1536x512strips;reach hand additionally enlarged",
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json",
+    "comparison_scope": "Same idiom prior failed installation and prior21candidate comparison;new three-panel narrative retains distinct self-binding mechanics."
+  }
+}
