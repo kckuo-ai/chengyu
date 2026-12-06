@@ -1,0 +1,123 @@
+{
+  "no": 1058,
+  "kind": "existing",
+  "word": "一言難盡",
+  "path": "/workspace/chengyu/img/idioms/1058.webp",
+  "original_sha256": "da2624259cfb325ed37dc75be03aa42572f7a0966fc85661625fbf3369b2f554",
+  "original_available": false,
+  "review_source_sha256": "187e004a8324ab5839e1308fe3c5ebc0f24e866b82e0f5c4c7693ee360bf03b6",
+  "webp_src": "img/idioms/1058.webp",
+  "webp_sha256": "187e004a8324ab5839e1308fe3c5ebc0f24e866b82e0f5c4c7693ee360bf03b6",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "女孩向家人解釋複雜的植物與能源實驗，桌上排滿各階段照片、設計圖、零件和模型，家人托腮皺眉努力理解。",
+  "issues": [
+    "text_brand_watermark: 多張設計紙、計畫表與筆記有密集字母狀假字，金屬尺有清楚數字刻度。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "多階段相依的水耕能源裝置、過程照片與女孩大幅解說，家人難以立刻掌握，支持事情複雜不能簡短說清。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩向家人解釋複雜的植物與能源實驗為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩兩掌五指清楚，父母與奶奶托臉握拳自然，坐姿與肩臂連接合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型管線接水槽、燈架有腳座、工具置桌面，照片與圖紙有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "多張設計紙、計畫表與筆記有密集字母狀假字，金屬尺有清楚數字刻度。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭分享國小科學專題，兒童比例與便服合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "事情非常複雜，無法用簡單的話把它說得清楚。",
+    "syn": "",
+    "ant": "一言以蔽之、三言兩語"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-50-final-group-11-redraw-30",
+    "original_sha256": "4999edde4f472e2dfc8c4c817a8e274cd68138efcc7de1f8b15de34dbc856ac8",
+    "original_archive_path": "originals/4999edde4f472e2dfc8c4c817a8e274cd68138efcc7de1f8b15de34dbc856ac8.png",
+    "review_archive_path": "records/reviews/c1d0aad4c02a6686be0d11346037cb080cb49e15eab614310976bf44ac2f91c6.json",
+    "passed": false
+  }
+}

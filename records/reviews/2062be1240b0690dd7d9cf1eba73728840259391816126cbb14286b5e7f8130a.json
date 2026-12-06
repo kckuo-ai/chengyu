@@ -1,0 +1,110 @@
+{
+  "no": 1155,
+  "kind": "existing",
+  "word": "困獸猶鬥",
+  "path": "/workspace/chengyu/img/idioms/1155.webp",
+  "original_sha256": "25ad8436c809e9c1dbe9fb811d061a32b6b81154fd178c34c21a53e480c286c0",
+  "original_available": false,
+  "review_source_sha256": "fe5998b0f64319d3fae181b3954ef901a3c04665f54e87881876d13c3199f492",
+  "webp_src": "img/idioms/1155.webp",
+  "webp_sha256": "fe5998b0f64319d3fae181b3954ef901a3c04665f54e87881876d13c3199f492",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "三名救援員蹲在木籬旁，一人拿食物靠近，一人張開格紋毛毯，角落的狐狸齜牙伏低，旁邊放著打開的提籠。",
+  "issues": [
+    "meaning: 只畫狐狸受困齜牙抵抗，是字面動物畫面；沒有人的絕境與仍奮力抵抗的比喻關係，無法獨立傳達教育部比喻義。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只畫狐狸受困齜牙抵抗，是字面動物畫面；沒有人的絕境與仍奮力抵抗的比喻關係，無法獨立傳達教育部比喻義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以三名救援員蹲在木籬旁為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持毯手套指節與抓邊合理，伸碗手接袖口，成人蹲跪姿勢穩定；後方手自然遮擋，未見多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "狐狸前爪頂住毯邊、尾巴落地，食碗、打開的提籠與籬笆各有支撐；沒有血腥或傷害結果。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "成人救援員穿現代反光背心與工作服，社區動物救援情境可成立於台灣，不強行要求此景加入兒童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "橘色反光背心在軀幹上，毛毯由手持未繞頸；三名成人均無紅色頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "比喻處於絕境，仍然奮力抵抗。",
+    "syn": "垂死掙扎、負嵎頑抗",
+    "ant": "束手就擒、坐以待斃"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-52-final-group-13-redraw-15",
+    "original_sha256": "b6faca280599273fac00df95e98a9629877d7f41bf3a47c8380dc8192eb65b3a",
+    "original_archive_path": "originals/b6faca280599273fac00df95e98a9629877d7f41bf3a47c8380dc8192eb65b3a.png",
+    "review_archive_path": "records/reviews/8f55123f219f2a70103fe00eb139bbda785015896dc466c95cf23ef0221ac7aa.json",
+    "passed": false
+  }
+}

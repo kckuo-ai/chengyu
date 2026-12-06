@@ -1,0 +1,124 @@
+{
+  "no": 1037,
+  "kind": "existing",
+  "word": "斯文掃地",
+  "path": "/workspace/chengyu/img/idioms/1037.webp",
+  "original_sha256": "825069bc5c4d3bcb9e3ce209ca4da526ed8bc38edd76d97be1758b26bd058f75",
+  "original_available": false,
+  "review_source_sha256": "cb24423523567097867fb8524c821f158183229e63ddd5a3c6bc8cfa306b5ce0",
+  "webp_src": "img/idioms/1037.webp",
+  "webp_sha256": "cb24423523567097867fb8524c821f158183229e63ddd5a3c6bc8cfa306b5ce0",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "孩子與老師在老屋藏書室清掃灰塵，扶起散落的舊書並整理書架，旁邊蒙塵的古琴、編鐘與禮儀畫仍保留著。",
+  "issues": [
+    "meaning: 畫面是眾人珍惜古書、清掃保存文化器物，並非典章被毀棄或文人自甘墮落；容易形成維護斯文的相反意思。",
+    "text_brand_watermark: 右下書盒標籤與書脊有細字狀筆畫，左側大鐘表面另有成列文字形刻紋。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "畫面是眾人珍惜古書、清掃保存文化器物，並非典章被毀棄或文人自甘墮落；容易形成維護斯文的相反意思。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以孩子與老師在老屋藏書室清掃灰塵為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "戴手套捧書及持掃具手五指形清楚，老師伸手整理書架，肩臂與蹲姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本與手掌承重合理，書架、琴桌及鐘架有支撐，掃把接觸地面合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "右下書盒標籤與書脊有細字狀筆畫，左側大鐘表面另有成列文字形刻紋。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代孩子與志工整理傳統老屋的活動合理，不把畫中古人視為現代主角。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "志工穿紅背心，非紅圍巾，領口素淨。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "指禮樂教化的典章制度被毀壞廢棄。＆指文人不顧操守，自甘墮落。",
+    "syn": "五經掃地",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-49-final-group-10-redraw-30",
+    "original_sha256": "2fe22167dff8f4fff859ad2c76f23b915682ebf7ee179c6c816feb18cb342f63",
+    "original_archive_path": "originals/2fe22167dff8f4fff859ad2c76f23b915682ebf7ee179c6c816feb18cb342f63.png",
+    "review_archive_path": "records/reviews/4d120aba34b778be8a727875bfe3c227cc653d8526123821a0d4baf3e4c22cbc.json",
+    "passed": false
+  }
+}

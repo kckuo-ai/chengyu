@@ -1,0 +1,110 @@
+{
+  "no": 1151,
+  "kind": "existing",
+  "word": "絡繹不絕",
+  "path": "/workspace/chengyu/img/idioms/1151.webp",
+  "original_sha256": "2b4929056b70be909f78d72881c8e61df7eceff92d67152ba83dbd6c2f927e97",
+  "original_available": false,
+  "review_source_sha256": "e7fa3d4f91348d482de979080fe1ff1edbbf64beb4c93066434900ef62dc3e79",
+  "webp_src": "img/idioms/1151.webp",
+  "webp_sha256": "e7fa3d4f91348d482de979080fe1ff1edbbf64beb4c93066434900ef62dc3e79",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-02",
+  "review_batch": "full-audit-20261123/group-21",
+  "alt": "圖書館入口外排著長長的人龍，大人與孩子抱著書本等候，隊伍沿樹蔭延伸到遠處，門旁停著幾輛自行車。",
+  "issues": [
+    "hands_feet_pose: 近景抱書與投書手姿尚自然，但隊伍後段和室內數名人物手部原尺寸仍僅色塊，無法確認逐手五指，嚴格標準不通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "長隊由入口持續延伸到遠處，人物接連到來，符合連續不斷而非稀少零落。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以圖書館入口外排著長長的人龍為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "近景抱書與投書手姿尚自然，但隊伍後段和室內數名人物手部原尺寸仍僅色塊，無法確認逐手五指，嚴格標準不通過。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "投書口、書架與桌面支撐合理，近景腳踏車車輪車架可辨，人物書本貼身抱持無懸空。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "孩童、家長、長者共同借書與腳踏車停放可置於台灣社區圖書館；不以拱窗建築直接判為外國。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 159,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        5156,
+        1181,
+        314,
+        1617,
+        753,
+        1076,
+        1376,
+        1555
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg",
+        "view/extra-4.jpg"
+      ],
+      "near_duplicates": {
+        "1246": "另實看現行5156較大圖：同為居家中央失去愛犬的人痛哭、親人近身安慰，旁邊空狗床、項圈與愛犬相框形成同一套表意布局，替換主角年齡仍幾乎可互換，依規則meaning不通過。"
+      },
+      "scope_limit": "159 existing candidate illustrations in seven sheets and eight enlarged existing comparisons in four sheets actually viewed; not a fresh review of all1466. Shared bridge models alone did not prove nearly identical layouts. Native details of all42 inputs covered every source pixel.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容連續不斷的樣子。",
+    "syn": "川流不息、車水馬龍、紛至沓來、接二連三、接踵而至、熙來攘往",
+    "ant": "三三兩兩、稀稀落落"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-52-final-group-13-redraw-15",
+    "original_sha256": "08e66ff65b18f75bea957fa817378e4fb428249567b38a0adbeaa0e171e9fe4f",
+    "original_archive_path": "originals/08e66ff65b18f75bea957fa817378e4fb428249567b38a0adbeaa0e171e9fe4f.png",
+    "review_archive_path": "records/reviews/c12da6eb715a867044b51fb75a1df78abfb2ed29b089d1af71d1c4ebf6e88125.json",
+    "passed": false
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "no": 1048,
+  "kind": "existing",
+  "word": "南腔北調",
+  "path": "/workspace/chengyu/img/idioms/1048.webp",
+  "original_sha256": "a6a8fd6eeb742023f97d8a360748a4370d566dd90483918d5758c5a4bc255ee7",
+  "original_available": false,
+  "review_source_sha256": "9ebac2de8aab7b9f4ae27f0b6d942548f96077d6003c4becb11330fde987f234",
+  "webp_src": "img/idioms/1048.webp",
+  "webp_sha256": "9ebac2de8aab7b9f4ae27f0b6d942548f96077d6003c4becb11330fde987f234",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-19",
+  "alt": "孩子們在教室分享不同地方的語音，拿著風景與聲波圖卡，一名女孩持麥克風發言，老師和同學微笑聆聽。",
+  "issues": [
+    "no_red_neckerchief: 中央拿麥克風女孩領口紅布繞頸打結，兩個紅巾尾向下垂，是紅領巾。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "採各地方不同腔調第二義，多名發聲者、地區風景與聲波對應，支持語音多樣而非單純觀光。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以孩子們在教室分享不同地方的語音為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握麥克風、持圖卡、托臉與合掌五指或自然遮擋清楚，肩臂及坐姿正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "麥克風連線、圖卡托持、桌面與座椅透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代教室以中國各地方音作分享；少數民族服飾屬課堂介紹扮演，其他孩子及老師為現代便服，場景可成立。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "中央拿麥克風女孩領口紅布繞頸打結，兩個紅巾尾向下垂，是紅領巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 188,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        106,
+        148,
+        941,
+        662,
+        16,
+        342,
+        716,
+        633,
+        25,
+        610
+      ],
+      "extra_current_full_image_ids": [
+        1035,
+        1068
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1038,
+        1061,
+        1073,
+        1078
+      ],
+      "native_extra_sheets": [
+        "view/labels-extra.png"
+      ],
+      "near_duplicates": {},
+      "scope_limit": "188 existing candidates in8sheets plus10 enlarged existing comparisons and2 enlarged current-group images in3extra sheets actually viewed;not a new review of all1466. Compared1067 with106/148 and1076 with716/633,1081 with662/16;common bridge or garden props alone did not establish near-identical layouts. No additional composition-based meaning failures confirmed. All within-group images also compared.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容人說話語音不純，夾雜著南北方音。＆指南北各種腔調。",
+    "syn": "",
+    "ant": ""
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-50-final-group-11-redraw-30",
+    "original_sha256": "46bb74b4a11db6dace0c72038c5ad5584e735623e51b4c06b2175c4336cd8b44",
+    "original_archive_path": "originals/46bb74b4a11db6dace0c72038c5ad5584e735623e51b4c06b2175c4336cd8b44.png",
+    "review_archive_path": "records/reviews/d49e16f1ad710024a14bc64342f95ced7ed62448a893822d1db38a79d1f1b5a7.json",
+    "passed": false
+  }
+}

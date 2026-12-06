@@ -1,0 +1,130 @@
+{
+  "no": 1125,
+  "kind": "existing",
+  "word": "吉人天相",
+  "path": "/workspace/chengyu/img/idioms/1125.webp",
+  "original_sha256": "2d9b7eb768d989fea22f602d1ee943b2347df4268226482d40ea7fb5954a8008",
+  "original_available": false,
+  "review_source_sha256": "31df68ca0b07787a7c7d45f503340ff0c73ff377a44049bde74f82bb279ebf5d",
+  "webp_src": "img/idioms/1125.webp",
+  "webp_sha256": "31df68ca0b07787a7c7d45f503340ff0c73ff377a44049bde74f82bb279ebf5d",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-20",
+  "alt": "女孩在山道跌坐，另一名同學伸手扶她，巡山人員也靠近協助，後方伙伴站在步道上，陽光從雲間照下來。",
+  "issues": [
+    "meaning: 有人遇難獲助，但沒有被救者先前吉善行為或福助的關聯，只是普通互相幫忙；日光不能單獨證明上天相助。",
+    "text_brand_watermark: 跌坐女孩粉紅鞋側有白色N形或斜接字母樣貼片，屬字母狀品牌圖樣。",
+    "no_red_neckerchief: 扶人女孩領口有紅橘色繞頸布與下垂巾尾，不能確認排除紅領巾，依拿不準退回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "有人遇難獲助，但沒有被救者先前吉善行為或福助的關聯，只是普通互相幫忙；日光不能單獨證明上天相助。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以女孩在山道跌坐為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拉手、撐地及成人伸掌五指清楚，跌坐腿腳與扶起姿勢正常，肩臂接續合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手握手腕的受力方向合理，繩欄與石階落地，未見穿透或懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "跌坐女孩粉紅鞋側有白色N形或斜接字母樣貼片，屬字母狀品牌圖樣。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山區步道、現代國小登山服與巡山人員合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": false,
+      "evidence": "扶人女孩領口有紅橘色繞頸布與下垂巾尾，不能確認排除紅領巾，依拿不準退回。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1536,
+      1024
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 201,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        708,
+        937,
+        637,
+        799,
+        1067,
+        633,
+        648,
+        58,
+        1279,
+        947
+      ],
+      "extra_current_full_image_ids": [
+        1107,
+        1097,
+        1108
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        1093,
+        1098,
+        1106,
+        1125
+      ],
+      "native_extra_sheets": [
+        "view/check-extra.png",
+        "view/check-extra-2.png"
+      ],
+      "near_duplicates": {
+        "1121": "另實看現行708虛有其表較大圖：同為科展桌上華麗火箭外殼、打開門展示空弱內裡、男孩攤掌與老師同學檢視，核心構圖可互換；只換小機構不足以區分成語。"
+      },
+      "scope_limit": "201 current candidates in9sheets plus10 enlarged existing comparisons and2 current-group images in3extra sheets actually viewed;1108 additionally re-viewed full to trace extra hand. Four IDs additionally checked in native crops. Not a new review of all1466. Shared bridge or garden props alone did not prove near-identical layouts.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original unavailable; actually reviewed installed WebP at its native resolution; not a recovered original"
+  },
+  "meaning_reference": {
+    "meaning": "形容吉善的人自有上天的幫助。",
+    "syn": "吉星高照、逢凶化吉、福星高照",
+    "ant": "禍從天降"
+  },
+  "latest_rejected_candidate": {
+    "batch": "batch-51-final-group-12-redraw-30",
+    "original_sha256": "5c8887440443df711e731694e958bf44caa9d7e2e4da7ce408cd7bb2eb24b374",
+    "original_archive_path": "originals/5c8887440443df711e731694e958bf44caa9d7e2e4da7ce408cd7bb2eb24b374.png",
+    "review_archive_path": "records/reviews/49b54873746613e0c2f8318833625b09ae862230c5046c4024b45179403f8bab.json",
+    "passed": false
+  }
+}
