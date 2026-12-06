@@ -1,0 +1,159 @@
+{
+  "publication": {
+    "main": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+    "backup": "backup/completion-sweep-20261207-072101",
+    "archive": "344a77cf0f442987518da8fb8a88a94ef5a9572f",
+    "count": 1466,
+    "version": "v148",
+    "remote_files_match_local": true
+  },
+  "pages": {
+    "main": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+    "url": "https://kckuo-ai.github.io/chengyu/",
+    "version": "v148",
+    "count": 1466,
+    "catalog_matches_local": true,
+    "status": 200
+  },
+  "public_mobile": {
+    "passed": true,
+    "viewport": [
+      390,
+      844
+    ],
+    "cases": [
+      {
+        "no": 119,
+        "full": "img/idioms/119.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/119.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 414,
+        "full": "img/idioms/414.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/414.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 547,
+        "full": "img/idioms/547.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/547.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 968,
+        "full": "img/idioms/968.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/968.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 1039,
+        "full": "img/idioms/1039.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1039.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 1047,
+        "full": "img/idioms/1047.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1047.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 1142,
+        "full": "img/idioms/1142.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1142.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 1161,
+        "full": "img/idioms/1161.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1161.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 735,
+        "full": "img/idioms/735.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/735.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 739,
+        "full": "img/idioms/739.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/739.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 78,
+        "full": "img/idioms/78.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/78.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 901,
+        "full": "img/idioms/901.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/901.avif",
+        "width": 800,
+        "scrollWidth": 390
+      }
+    ]
+  },
+  "local_checks": {
+    "catalog": 1466,
+    "image_bytes_unchanged": 1466,
+    "eight_check_records": 1466,
+    "passed": 1447,
+    "failed": [
+      78,
+      101,
+      144,
+      150,
+      168,
+      194,
+      205,
+      275,
+      339,
+      680,
+      730,
+      901,
+      908,
+      913,
+      936,
+      949,
+      951,
+      1132,
+      1152
+    ],
+    "alt_fixed": [
+      119,
+      414,
+      547,
+      968,
+      1039,
+      1047,
+      1142,
+      1161
+    ],
+    "unique_remaining": 79,
+    "format_checked": 42,
+    "archive_backfills": 359,
+    "sw": "v148"
+  },
+  "pages_actions_run": {
+    "id": 47715709116,
+    "head": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "local_browser_tests": "PASS every ready entry displays its own image on mobile\nPASS pending entries retain readable dictionary content\nPASS picture quiz: distinct images, four choices, correct scoring and saved results\nPASS one-picture scoring, wrong-answer tracking and empty pools\nPASS unavailable artwork catalog keeps text usable and picture quiz disabled\nPASS failed download can retry; downloaded dictionary, illustrations and picture quiz work offline\nPASS no JavaScript runtime errors; screenshot /tmp/chengyu-picture-quiz.png\n"
+}
