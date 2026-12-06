@@ -1,0 +1,59 @@
+{
+  "no": 642,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/642-0adb0db359e0.webp",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-followup-642",
+  "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
+  "alt": "男孩起初在腿前綁布帶，想起身時布帶擋在大腿前，最後坐回椅上卻只見布帶留在腿後和箱子之間，同學指著箱旁繩結。",
+  "issues": [
+    "meaning: 首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。",
+    "objects_contact_perspective: 箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格綁帶、站不起、後悔，箱子椅子和衣色連續。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握布雙手指節自然，中末格膝上雙掌各五指明確；同學指物、按桌及教師肩臂正常，鞋底著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "材料本封面空白，剪刀與衣服沒有品牌文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、制服同學和便服男孩與圍裙教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "1536x1024original and1536x512lower strip re-viewed;allthreepanel rope paths inspected",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/cc3a3dd95cf09b1cfc65413b377a3a5f65a638e0c0b6274608506a78f5b7f440.json",
+  "webp_src": "img/idioms/642-0adb0db359e0.webp",
+  "webp_sha256": "b5c9d373e8c8b15ddb0bfff658fdfc53ef58717515ef4bbae049ed4601b86589",
+  "rereview_reason": "User flagged final panel apparently unbound;full original and native lower1024x512area rechecked across all three panels."
+}
