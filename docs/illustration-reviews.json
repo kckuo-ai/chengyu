@@ -1632,19 +1632,22 @@
     },
     "642": {
       "no": 642,
-      "kind": "replacement",
-      "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/642.png",
-      "passed": true,
+      "kind": "existing",
+      "path": "/workspace/chengyu/img/idioms/642-0adb0db359e0.webp",
+      "passed": false,
       "reviewer": "independent-visual-review-2026-12-06",
-      "review_batch": "batch-59-redraw-6",
+      "review_batch": "batch-59-followup-642",
       "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
-      "alt": "男孩把自己、椅子和材料箱綁在一起，想起身拿剪刀時卻被布帶限制，只能坐回椅上；同學指著繩結提醒，他低頭後悔。",
-      "issues": [],
-      "regenerate": false,
+      "alt": "男孩起初在腿前綁布帶，想起身時布帶擋在大腿前，最後坐回椅上卻只見布帶留在腿後和箱子之間，同學指著箱旁繩結。",
+      "issues": [
+        "meaning: 首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。",
+        "objects_contact_perspective: 箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
+      ],
+      "regenerate": true,
       "checks": {
         "meaning": {
-          "passed": true,
-          "evidence": "男孩為獨佔材料綁箱子椅子與自己，想起身拿剪刀卻受布帶限制，最後無奈，同伴指出原因，自己造成困境清楚。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+          "passed": false,
+          "evidence": "首格男孩在腿前綁結，次格布帶跨大腿前方，末格卻退到腿後方和椅面旁，膝上及身體前方全無束縛；雖表情失落，不能證明仍因自己的綁帶受困。原通過判斷錯把連椅箱當成連住人，依使用者指出改判失敗。"
         },
         "composition": {
           "passed": true,
@@ -1655,8 +1658,8 @@
           "evidence": "握布雙手指節自然，中末格膝上雙掌各五指明確；同學指物、按桌及教師肩臂正常，鞋底著地。"
         },
         "objects_contact_perspective": {
-          "passed": true,
-          "evidence": "布帶跨過大腿連到椅及材料箱，把起身限制在座位；箱有底、剪刀置桌，支撐透視合理。"
+          "passed": false,
+          "evidence": "箱側繩結仍在，不能代表男孩也被綁；三格繩路由腿前變腿後，未顯示解綁或改綁，未能追蹤同一條布帶連續穿過固定點並跨過身體，末格看來可以直接起身。"
         },
         "text_brand_watermark": {
           "passed": true,
@@ -1677,13 +1680,14 @@
       },
       "visual_inspection": {
         "full_image": true,
-        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "native_pixels": "1536x1024original and1536x512lower strip re-viewed;allthreepanel rope paths inspected",
         "existing_comparisons": 21,
         "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
       },
-      "previous_review_archive_path": "records/reviews/ca6eaaee94b6b99fd6780cc374b0f70410682668f2fc91b20a2727f14029dea2.json",
+      "previous_review_archive_path": "records/reviews/cc3a3dd95cf09b1cfc65413b377a3a5f65a638e0c0b6274608506a78f5b7f440.json",
       "webp_src": "img/idioms/642-0adb0db359e0.webp",
-      "webp_sha256": "b5c9d373e8c8b15ddb0bfff658fdfc53ef58717515ef4bbae049ed4601b86589"
+      "webp_sha256": "b5c9d373e8c8b15ddb0bfff658fdfc53ef58717515ef4bbae049ed4601b86589",
+      "rereview_reason": "User flagged final panel apparently unbound;full original and native lower1024x512area rechecked across all three panels."
     },
     "646": {
       "no": 646,

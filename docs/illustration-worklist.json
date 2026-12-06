@@ -28,19 +28,19 @@
     "originals_missing": 65,
     "review_records": 1243,
     "review_missing": 223,
-    "review_legacy": 204,
-    "review_eight_checks": 1039,
-    "unique_task_idioms": 428,
+    "review_legacy": 205,
+    "review_eight_checks": 1038,
+    "unique_task_idioms": 429,
     "action_counts": {
       "original_archive_missing": 65,
-      "review_legacy_checklist": 204,
+      "review_legacy_checklist": 205,
       "P3_optional_review": 6,
       "review_record_missing": 223,
       "alt_contains_idiom_bigram": 8,
+      "review_unresolved": 2,
       "prompt_record_missing": 1,
       "legacy_format_review": 42,
-      "P2_style_review": 17,
-      "review_unresolved": 1
+      "P2_style_review": 17
     }
   },
   "priority": [
@@ -2848,6 +2848,18 @@
       "original_sha256": "f3c0c8c53217b01fb4858448bb5e62fc56f3c466e46ee147618f051c4a115c2e",
       "original_available": true,
       "original_archive_path": "originals/f3c0c8c53217b01fb4858448bb5e62fc56f3c466e46ee147618f051c4a115c2e.png"
+    },
+    {
+      "no": 642,
+      "word": "作繭自縛",
+      "actions": [
+        "review_legacy_checklist",
+        "review_unresolved"
+      ],
+      "src": "img/idioms/642-0adb0db359e0.webp",
+      "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
+      "original_available": true,
+      "original_archive_path": "originals/0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56.png"
     },
     {
       "no": 644,
