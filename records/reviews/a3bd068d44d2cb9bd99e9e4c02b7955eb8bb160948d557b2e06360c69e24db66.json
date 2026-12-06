@@ -1,0 +1,55 @@
+{
+  "no": 164,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/164.webp",
+  "webp_src": "img/idioms/164.webp",
+  "webp_sha256": "6124d922129d46e0d8d3614552ad43ab725f4103f489586c7efcdfdbf9c3cac5",
+  "original_sha256": "6eeb9cf1f9528475a514f7efaf70d856a53599087136dd603fd3c8e14dcd70dc",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子想起曾被茶壺蒸氣嚇到的情景，如今看見天上白雲也慌張舉手後退；女子指著天空微笑，提醒他眼前只是雲朵。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "回憶被滾水蒸氣驚嚇，現在只看到相似白雲便過度後退害怕，過去受害導致錯誤類比的因果清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男子兩掌五指或自然屈指、女子指天及垂手自然，後退抬腳與支撐腳合理，回憶手臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "茶壺有底置爐、蒸氣出壺嘴，雲在遠天，欄杆長椅支地，無物理錯接。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "壺與服裝無品牌標字，驚嚇短線不構成字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代河濱公園與家用廚房，成年男女及城市景自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

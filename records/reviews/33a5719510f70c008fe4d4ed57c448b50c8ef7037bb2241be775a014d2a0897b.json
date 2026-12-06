@@ -1,0 +1,55 @@
+{
+  "no": 117,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/117.webp",
+  "webp_src": "img/idioms/117.webp",
+  "webp_sha256": "3ae65237368738e5b0ce0639a7413e222cccf00d677ee51a8a2e935f92bb4adc",
+  "original_sha256": "30de1ea616ba0ba3296e8b07171d9b8f08716ac3a12bb6343e87497237a8e7a5",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子神情從容，一手伸進陶碗、一手扶著外壁，在轉盤上把碗修整成形；旁邊放著器形草圖，架上排著許多完成的作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子從容以雙手把碗拉成規整形狀，旁有相符設計稿及大量成熟作品，技藝熟練、運用自如可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手內外扶碗，手指與手腕自然接前臂，坐姿下腿由工作台遮蔽，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "一手入碗內一手托外壁、碗接旋轉盤，水盆紙本工具與層架皆有支撐，貓自然趴桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "稿紙只有器形結構圖，器皿花紋無文字題款，工具無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝工作室、成年女性圍裙便服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

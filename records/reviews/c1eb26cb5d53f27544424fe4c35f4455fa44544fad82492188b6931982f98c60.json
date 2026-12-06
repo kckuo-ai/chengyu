@@ -1,0 +1,55 @@
+{
+  "no": 237,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/237.webp",
+  "webp_src": "img/idioms/237.webp",
+  "webp_sha256": "a4a7db5a39f99999cadbdadcb30e4f21430aca9c9a7ae056a03e14adcb467865",
+  "original_sha256": "eb20667c38b124df4572dcde10a777541f653acebfddb914b1bc8fe4067fcfa3",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子想把收納箱全部整理上架，卻抱著一箱就累得坐下，額頭冒汗、神情沮喪，女子伸出雙手準備幫忙，地上還堆著箱子。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "心中希望整齊收納，實際抱一箱已流汗疲憊坐下，同伴伸手援助，想做卻體力不足清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手托箱底，女子雙展掌五指，坐姿兩腳著地，雙臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱子由大腿和雙掌支撐，架箱有支承，無穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "收納盒只有握孔，無標籤文字字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代工作室，成年男女便服圍裙。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "no": 118,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/118.webp",
+  "webp_src": "img/idioms/118.webp",
+  "webp_sha256": "ed92934a09ae72c1da5e32f5a06d74558dc71eddc96cf4e30129fe899b10cd6a",
+  "original_sha256": "3c638d927ed999caddf6ec2b1ddaa9432c19ea634fef8a3ae1a162b86a2ed3ad",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "帆船張著白帆迎向海浪，船員穿著救生衣，握住繩索和欄杆，望向前方明亮海面；船首劈開浪花，兩側遠處可見青山。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "帆船順風迎浪前進，船員望向前方且持繩穩船，採順風破浪的第一義，亦有勇往直前氣氛。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "船員握繩扶欄各兩臂、指節自然，前方男子屈膝踏船面、其他人坐穩，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "船體接波浪、桅杆帆索連接、繩索經絞盤，欄杆固定船面，沒有漂浮道具。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "船帆、救生衣和船身無船名號碼商標，救生衣橘紅為背心非頸巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣海岸現代帆船活動、成人或青少年船員與島岸山景自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

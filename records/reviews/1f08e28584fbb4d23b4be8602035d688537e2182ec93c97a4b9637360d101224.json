@@ -1,0 +1,56 @@
+{
+  "no": 205,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/205.webp",
+  "webp_src": "img/idioms/205.webp",
+  "webp_sha256": "2a48ee903add93eb9216f0b0ea01fe9e356c52f0da8d7483e1453f32803abb5b",
+  "original_sha256": "24ab93b14bc7b4cd070fff86624ff16a47a1d86e429bb0199b4213ece013b2e5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子坐在陶作工作室，托著臉望向空蕩蕩的木架，桌上擺著尚未完成的碗盤與花瓶，工具散放一旁，她顯得憂心又無奈。",
+  "issues": [
+    "只有空架、泥坯和等待神情，看不出舊貨已售完而新貨尚不能接續的原因，可能只是初開店或整理庫存。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只有空架、泥坯和等待神情，看不出舊貨已售完而新貨尚不能接續的原因，可能只是初開店或整理庫存。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托腮五指及另一前臂放桌自然，肩臂連接正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "泥坯置木板與轉盤，架有立柱，工具瓶罐支桌，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工作室陶罐與工具無可讀字母數字標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣陶作工作室，成年女子穿便服圍裙。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

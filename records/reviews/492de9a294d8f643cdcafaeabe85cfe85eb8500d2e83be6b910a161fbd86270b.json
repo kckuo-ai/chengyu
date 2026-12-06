@@ -1,0 +1,55 @@
+{
+  "no": 171,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/171.webp",
+  "webp_src": "img/idioms/171.webp",
+  "webp_sha256": "46a17000df2e607264c7ad376e3b97701939f8bc4c92d14d8435dfcd64bb817c",
+  "original_sha256": "25b62c81687564c6e2f57b6fbfd2ed51694c576255211105f88f647d4a007213",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "手作展上，女子高舉雙手、抬起一腳歡喜跳躍，圍著她的夥伴笑著鼓掌，旁邊展台擺著完成的木雕、陶器與編織作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子為完成作品開心高舉雙手、抬腳跳起，同伴歡笑鼓掌，歡喜到揮手舉足直接可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角兩掌各五指，雙臂接肩、一腳支地一腳抬後，周圍鼓掌握拳各雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雕塑有台座、陶器及織物由展示台承托，人物重心與裙襬動態合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展品無牌名題款、器皿與圍裙無文字商標數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代手作成果展，成人與長者比例自然，衣著日常。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

@@ -1,0 +1,57 @@
+{
+  "no": 1142,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1142.webp",
+  "webp_src": "img/idioms/1142.webp",
+  "webp_sha256": "7fac5ef7f0aad495bddeb3d890f6e1c1b1a7ea4da81a04753df107078ce2da0c",
+  "original_sha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男孩皺眉挑出模型紙邊、膠痕和窗框等細小瑕疵，製作的女孩沮喪托腮，老師指著整體成果耐心說明，其他同學專心聆聽。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "整體功能完整，男孩卻只挑紙邊膠痕窗格等小瑕疵使製作者沮喪，要求完美無缺清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指模型與女孩托腮雙掌、老師展掌及豎指正常，無多臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙模型有底板、風機柱與太陽板支架，放大泡泡對應瑕疵。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只有圖像勾選符號及箭頭，無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小手作教室，孩子便服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": [
+    "P2_style_review"
+  ]
+}

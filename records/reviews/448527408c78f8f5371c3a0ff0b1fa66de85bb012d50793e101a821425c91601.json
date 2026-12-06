@@ -1,0 +1,56 @@
+{
+  "no": 168,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/168.webp",
+  "webp_src": "img/idioms/168.webp",
+  "webp_sha256": "664553786ef4d6f7aa1c75f5cc17960dccef043984f0023989707824d10bb4b0",
+  "original_sha256": "4dd011fffa0a2f9ab773c72faa1749b3ad1295840a427e9991e4ae19c7169fa8",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "兩人托腮皺眉看著破損的木橋模型，橋面和欄杆斷成許多木片，桌旁還放著木料、膠水與工具，兩岸仍留著部分完整橋墩。",
+  "issues": [
+    "只有損壞木橋模型和兩人發愁，旁邊仍有木料膠水，沒有證明修復已不可能；一般需要修理不能直接表達無法挽救。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只有損壞木橋模型和兩人發愁，旁邊仍有木料膠水，沒有證明修復已不可能；一般需要修理不能直接表達無法挽救。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩人各一手托腮另一手交臂或置桌，五指屈握自然、肩臂數量正常，下肢被桌遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "破木板斷裂落模型河面，橋墩還有完整支點，底盤工具落桌，無漂浮或錯接。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "膠瓶、工具和衣服全素面，模型沒有牌號字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代木工模型工作室，成人男女圍裙比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

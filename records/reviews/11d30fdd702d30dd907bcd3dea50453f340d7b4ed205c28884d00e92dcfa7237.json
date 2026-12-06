@@ -1,0 +1,56 @@
+{
+  "no": 144,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/144.webp",
+  "webp_src": "img/idioms/144.webp",
+  "webp_sha256": "de5df4798fd5873c659754a9e3f25a16128e446dd03db2c84b10418b94ab43a5",
+  "original_sha256": "55b32f7a8142a85dd392f03fef0ed4995cf118b8c35841761513315f23c26cd5",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "主管站起來拍桌斥責，圍桌同事都縮肩閉嘴，有人雙手掩住嘴巴，有人抱緊設計稿；桌面散著圖紙、筆電和畫筆。",
+  "issues": [
+    "前景右下設計紙圖例旁可見近似TLD的字母標記；筆電背面另有標誌狀圖形，違反無可讀字與品牌標記要求。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管怒拍桌，眾人縮肩掩口、低頭閉嘴，不敢發言的氣氛明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主管雙掌按桌五指、與會者握稿托腮或交手掩口自然，肩臂正常，下肢在桌後遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "按桌手接面，杯壺筆電與畫稿有支撐，模型設計圖正常。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "前景右下設計紙圖例旁可見近似TLD的字母標記；筆電背面另有標誌狀圖形，違反無可讀字與品牌標記要求。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代設計會議室，成年職員便服與比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

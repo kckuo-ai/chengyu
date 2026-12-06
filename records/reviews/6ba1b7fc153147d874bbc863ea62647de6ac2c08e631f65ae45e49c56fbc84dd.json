@@ -1,0 +1,55 @@
+{
+  "no": 109,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/109.webp",
+  "webp_src": "img/idioms/109.webp",
+  "webp_sha256": "c64baa7643b9f7770ad21fbf4e366d192f9e738a407deb8fdb615974772e21be",
+  "original_sha256": "50bffc1f1fac252be172effba24fb52e175a8abea0850efdb72484796e786aec",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "屋頂不停漏水，父親仰頭補天花板，母親忙著修理風扇，孩子熱得流汗搧扇；幾個水盆擺滿地面，一家人生活十分辛苦。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "住家持續漏水、炎熱流汗、風扇故障，家人疲於修補又艱困用餐，困苦生活引申義清楚，不是字面火災。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父親雙手托補板、母親握工具與扶扇，孩子握扇雙臂正常，腿腳部分在梯桌後遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "補板接天花、漏水落盆，風扇基座置桌、拆卸網罩置桌，工具和餐具受支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工具杯碗及電扇無品牌文字數字，沒有不適或血腥內容。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代老公寓、成人父母與國小男孩、台式家常菜和竹扇自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

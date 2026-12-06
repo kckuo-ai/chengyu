@@ -1,0 +1,55 @@
+{
+  "no": 252,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/252.webp",
+  "webp_src": "img/idioms/252.webp",
+  "webp_sha256": "9c288ab0d17326e9c5a6afcf73c1da0695cded4dd464d9e65de5ca370bddddee",
+  "original_sha256": "fa2c7a4891d87a48356a28a558f6192f5f48e6f4d1d04b2708017ada36b5447d",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "同伴拿著地圖指向左邊步道，焦急地伸手勸阻，男子卻昂頭揮手拒絕，獨自朝前方關著木門的岔路走去，不理會大家的提醒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同伴依地圖指安全路並阻止，男子卻背對揮手拒絕繼續走向關閉步道，固執不聽勸清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕張掌五指、另一手屈指，同伴握圖指路張掌正常，步行腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "地圖由手握，步道門有柱鉸，鞋子落地與背包帶支承合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "路標空白，地圖僅地形無文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣郊山步道，成年健行者帽子背包便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

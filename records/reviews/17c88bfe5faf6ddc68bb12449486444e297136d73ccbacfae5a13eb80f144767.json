@@ -1,0 +1,55 @@
+{
+  "no": 189,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/189.webp",
+  "webp_src": "img/idioms/189.webp",
+  "webp_sha256": "c4d6941be9b47316a7e2d0a8b5b7b07dd4d0b50976d7a290121bada4b41f90f2",
+  "original_sha256": "c769decbece797bd7c75c2c815d9b915b78b3be93e59590bc8a0ec54803ab59a",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "社區居民穿著雨衣蹲在門前，並肩扶穩一排擋水板，合力阻住外面的積水，大家互相打氣，努力保護身後明亮的公共空間。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "七位鄰居同時合力架設擋水板阻止淹水，互相配合保護社區，團結禦災清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "七人雙手均有對應手臂，戴手套抓板，蹲站姿與最右雨靴落地自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "擋水板有鉸接與立柱固定，雙掌接板緣，水位在外側，無懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "雨衣手套和擋板無文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區積水防災，成人長者穿雨衣雨靴。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

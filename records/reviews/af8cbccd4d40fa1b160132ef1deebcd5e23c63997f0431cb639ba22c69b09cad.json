@@ -1,0 +1,55 @@
+{
+  "no": 95,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/95.webp",
+  "webp_src": "img/idioms/95.webp",
+  "webp_sha256": "a84c53694a201a0ca6a9bb206905ed6aaadc20d60e77403bb3200a5de625444f",
+  "original_sha256": "052578cea458c6fa44b4eff85df2ddbd3203ea52504de4489993148d1f664d68",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "白髮奶奶背著登山包，拄杖踏上山坡，精神飽滿地回頭招呼後方年輕隊員，大家仰頭微笑跟隨，遠處可見湖光山色。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "白髮長者走在登山隊最前面，精神飽滿回頭鼓勵較年輕隊員，身體強健與志氣清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "長者攤掌五指、另一手握杖自然，後方握杖手肩臂正常，抬腳踏石與支撐腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "登山杖尖接山路，背帶與腰帶連續、鞋底踩岩石，坡度透視正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "裝備衣服與鞋子無標誌數字，圍巾是淡色花紋而非紅巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山湖登山步道、長者與年輕成人比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "長者圍巾為淺色花紋，所有人均無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

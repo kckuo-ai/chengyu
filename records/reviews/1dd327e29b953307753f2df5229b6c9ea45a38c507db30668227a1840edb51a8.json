@@ -1,0 +1,56 @@
+{
+  "no": 1132,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1132.webp",
+  "webp_src": "img/idioms/1132.webp",
+  "webp_sha256": "6480f7b09421170b6cb05ceb8ea6c515c2560f38ea60b891f02b73039bc3eddd",
+  "original_sha256": "535b4a0a2d85b4b522e23cb755195a008806af00ce2812293a06281b694b7b4b",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男孩舉著漂亮獎狀圖案向老師得意介紹成果，身後卻藏著髒亂容器和枯萎盆栽，兩位同學擔心地望著他，知道實驗並未成功。",
+  "issues": [
+    "展示板燒瓶旁及下方有多行模擬文字的細碎橫筆，原尺寸像字母行，不符合禁止類文字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩背後藏失敗實驗，正面拿假優秀獎圖自滿宣稱成功，自己得意並蒙蔽老師的雙重欺騙可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持板手五指、展掌及同伴托腮手正常，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "板靠桌緣，窗反射對應姿勢，器皿與枯植有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "展示板燒瓶旁及下方有多行模擬文字的細碎橫筆，原尺寸像字母行，不符合禁止類文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代學校科展，制服兒童比例自然，領帶非紅領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "制服頸部是窄領帶或小蝴蝶結，沒有三角紅領巾或紅圍巾；前後景皆已查看。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

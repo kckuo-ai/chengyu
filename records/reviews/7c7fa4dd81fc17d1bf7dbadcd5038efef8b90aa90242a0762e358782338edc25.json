@@ -1,0 +1,55 @@
+{
+  "no": 222,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/222.webp",
+  "webp_src": "img/idioms/222.webp",
+  "webp_sha256": "ac4d290c1da66c7e7c1e7b3ef1863d0fcfe87879c76254d63dd2d950b91fb89b",
+  "original_sha256": "95322394c704e34ec22248ddc227374d66faf179214202a5fc5e885eed213a3f",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子照著圖搭建木塊拱橋，眼看作品即將完成，右半邊卻突然崩落，積木接連掉向桌面，他驚訝地伸著雙手，來不及挽救。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "對照完整橋設計，模型大部已成卻在補最後部分時倒塌，臨近完成失敗可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "捏積木與驚張另一手指正常，兩肩雙臂無增生。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "正在倒落的積木有連續散落軌跡，殘橋立柱與桌面支撐自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "設計圖僅橋形，無標示字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家中手作桌，成年男子便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

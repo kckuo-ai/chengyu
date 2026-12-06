@@ -1,0 +1,55 @@
+{
+  "no": 270,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/270.webp",
+  "webp_src": "img/idioms/270.webp",
+  "webp_sha256": "32df4bc3d5a43c62b763af11bb70f2ed308c4660b63acd161b502b9a4b2f4400",
+  "original_sha256": "fe283eacdb965128d0a20f45a5def1fbdf73527ad943f42a7a622ba87671e065",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "明亮展館裡，男子看到城堡布景上的巨大怪影，嚇得抱緊雙臂、縮肩發抖，身旁女子卻笑著指向展示，窗外仍是晴朗白天。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子見怪影抱肩發抖，白日室內與旁人輕鬆對照顯示不是天冷，極度恐懼清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交叉兩臂抱肩雙掌正常，女子指影及屈手自然，膝微彎後退。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "展示場假城堡、燈架與圍欄均有支撐，怪影是展示效果非真怪物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "無字母數字標牌，衣袋無品牌，內容無血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代展覽館，成年男女便服背包自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

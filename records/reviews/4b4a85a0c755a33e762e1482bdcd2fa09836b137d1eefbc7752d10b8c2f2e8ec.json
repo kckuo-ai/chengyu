@@ -1,0 +1,128 @@
+{
+  "no": 872,
+  "kind": "existing",
+  "word": "恬不知恥",
+  "path": "/workspace/chengyu-preservation/originals/312ffab2b73d6c2145310ce9778d822849295c42ccb06615c2ada6fdd8a40c89.png",
+  "original_sha256": "312ffab2b73d6c2145310ce9778d822849295c42ccb06615c2ada6fdd8a40c89",
+  "original_available": true,
+  "review_source_sha256": "312ffab2b73d6c2145310ce9778d822849295c42ccb06615c2ada6fdd8a40c89",
+  "webp_src": "img/idioms/872.webp",
+  "webp_sha256": "2309aa957b870562aee04c5052fd3fbefee06080aad18ea8cc2d57ee93fd97a3",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "男孩袖口沾著藍顏料，卻閉眼聳肩、攤開雙掌微笑，倒下的顏料罐已污損整幅畫；女孩抱頭難過，教師在旁掩嘴驚訝望著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "袖沾同色顏料揭出過錯，別人作品被毀仍閉眼得意聳肩不羞，犯錯卻安然不以為恥清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩袖口沾著藍顏料為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩攤掌五指、女孩雙手五指抱頭、教師掩口及扶桌掌自然，肩肘相連、站鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "顏料由側倒罐流到畫紙與桌緣、筆杯有底、畫紙落桌，無漂浮錯接。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小美術教室、素色圍裙國小師生比例自然，普通衣領無紅巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "有過錯卻安然不以為恥辱。貶義。",
+    "syn": "厚顏無恥、寡廉鮮恥",
+    "ant": "行己有恥"
+  },
+  "resolved_findings": [
+    "legacy_format_review"
+  ],
+  "format_review": {
+    "reviewer": "independent-visual-review-2026-12-07",
+    "viewport": [
+      390,
+      844
+    ],
+    "image_size": [
+      1254,
+      1254
+    ],
+    "display_size": [
+      358,
+      358
+    ],
+    "webp_sha256": "2309aa957b870562aee04c5052fd3fbefee06080aad18ea8cc2d57ee93fd97a3",
+    "evidence": "已實際查看手機頁面截圖，完整保留原構圖、主要人物物件可辨；按原比例顯示，無裁切變形、無橫向溢出。保留歷史圖片比例。"
+  }
+}

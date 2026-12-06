@@ -1,0 +1,55 @@
+{
+  "no": 192,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/192.webp",
+  "webp_src": "img/idioms/192.webp",
+  "webp_sha256": "b41ed9a2b9e829aab07a8e3c1b193975dc52734bdbb515305eba74b1bc5d7557",
+  "original_sha256": "5a7809d58f09a7c630ea4c0e5a97d2812b9c8ab6efae8dd2c3c75128d9d63510",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "訪客先聽同伴盛讚精緻樹屋，帶著期待來到工作室，眼前模型果然細膩漂亮，大家驚喜地欣賞，工匠仍專心修整屋頂。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先聞同伴稱讚精緻樹屋，期待同款作品，現場見到同樣精美模型而驚喜，名聲與實際相符。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "工匠捏持工具手指正常，參觀者比讚合掌，手臂無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹屋由樹幹底座支撐，梯欄連接，工具接屋頂，模型無懸浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只有圖像與驚喜線，無文字字母商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣木工工作室，成人青年便服背包圍裙自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

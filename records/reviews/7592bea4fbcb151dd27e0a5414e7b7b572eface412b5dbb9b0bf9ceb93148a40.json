@@ -1,0 +1,55 @@
+{
+  "no": 86,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/86.webp",
+  "webp_src": "img/idioms/86.webp",
+  "webp_sha256": "789f10f8d4e3886e409ea397519e4d52767b4f0eacd7514ee2d6d4be0751fff6",
+  "original_sha256": "60c1b52fb4206c0d764382d2dea04f31725175f5fe5faf35dd634e0f49427d4b",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子站在池邊，把撈網舉向樹梢，抓著頭找不到目標；女子彎身指向旁邊池水，幾尾魚正清楚游在水裡。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子拿網朝樹上尋找，女子指向水裡可見的魚，找魚卻用錯方向方法，字面道具明確連結徒勞寓意。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握網、抓頭各一手，女子指魚及按膝手五指自然，雙肩相連、站立腳底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "網框接柄、網袋有底，水下魚與水面漣漪及岸石層次正常，無漂浮道具。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣服工具與公園無字牌、數字或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代公園池塘、成人便服及自然山景，年齡比例正常。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

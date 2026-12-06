@@ -1,0 +1,55 @@
+{
+  "no": 221,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/221.webp",
+  "webp_src": "img/idioms/221.webp",
+  "webp_sha256": "2dae2a6c096f2dca05d79141ddf1c498387f6356223acad7adcee5594050bee3",
+  "original_sha256": "6b718b01d7c85f23885d199ded85ec61143662b7a3571fe8e442fabdbb774a40",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "左側樹林替菜園擋風，菜苗直立茂盛；右側樹木被砍後，強風吹進園裡，把菜葉吹得彎倒，園丁驚慌地指著受損的菜畦。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "防風樹林存在時菜苗安好，被砍後菜苗遭風吹倒，屏障消失使另一方受害清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "唯一人物指物手及扶膝手五指正常，雙腿微蹲雨靴著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹樁連根落地，菜苗被風同向壓彎，風向與失去屏障因果合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖中無標牌文字數字或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣近郊菜園與現代住宅，成年園丁便服雨靴。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

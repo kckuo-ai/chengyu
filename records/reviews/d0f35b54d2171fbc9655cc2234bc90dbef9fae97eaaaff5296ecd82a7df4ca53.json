@@ -1,0 +1,55 @@
+{
+  "no": 119,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/119.webp",
+  "webp_src": "img/idioms/119.webp",
+  "webp_sha256": "1ebc4f627af450729de1d6e28e39387587479625a591cedda1ca02c61210fc9e",
+  "original_sha256": "31cb5d7b06c6e6695b8ac861eaeafad8a5a9830606c49f5eb7fd1e65a59b8d8d",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子蹲在大片乾裂花圃旁，把小杯裡的一點清水倒向幼苗，只有腳邊一小塊土變濕，周圍許多花草仍枯垂，她托腮發愁。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小量水只能濕潤一小塊，大片乾裂土地與枯苗仍在，力量太小、無助整片旱地明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "一手托腮一手傾杯，手指包握與肩臂正常，蹲姿雙腳落石沿，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "杯口向下水流落小苗旁，土面只有小濕區，水壺底與鞋底在路面有承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "杯與水壺無文字標誌，住宅窗戶及路燈不含字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區花圃與成人便服，枯萎植物及乾土情境自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

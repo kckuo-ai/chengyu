@@ -1,0 +1,55 @@
+{
+  "no": 202,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/202.webp",
+  "webp_src": "img/idioms/202.webp",
+  "webp_sha256": "a193cecaa872a9a6e6542d657012507f11593bee5a794ed800f5b645e78ab7ec",
+  "original_sha256": "f01af7c379f06e0e8e301bc455c4f4fbc1f1d35f335598bd35263bca190ae5d4",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子當著眾人的面抱走裝滿手作材料的大箱子，昂著頭得意離開，孩子與居民驚訝看著，女子伸手阻攔，桌上材料已少了一大批。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子當眾搬走整箱共用材料，眾人伸手阻止仍昂首得意，不加掩飾的侵占可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱箱雙手對應兩臂，眾人張掌五指與握紙花雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱子壓在前臂與腹部，材料放箱內，桌椅支地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "膠帶僅彩色圖案，材料瓶身無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區戶外手作活動，成人長者與國小兒童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

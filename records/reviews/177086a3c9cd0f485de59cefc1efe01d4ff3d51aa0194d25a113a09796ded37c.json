@@ -1,0 +1,55 @@
+{
+  "no": 225,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/225.webp",
+  "webp_src": "img/idioms/225.webp",
+  "webp_sha256": "6470ae5b1e1df590371551ac447c049a262a09d16af2469097d4f44e3acfcb76",
+  "original_sha256": "2ec6c590adb4f468444c22be0ab0510e7d8e5cf5edeb265f30b73bb13a396aec",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "老工匠雙手托起花紋細緻的鏤空陶瓶，周圍學員紛紛俯身合掌、睜大眼睛驚嘆，專注欣賞作品，桌上擺著轉盤和製陶工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "老工匠展示極精細鏤空陶瓶，眾人合掌俯身、睜眼驚嘆，採非常欽佩義，無須字面跪拜。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "工匠雙掌托底扶側，參觀者合掌雙臂正常，手指無額外枝節。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "陶瓶有連續鏤空骨架，底部托掌，工具與轉盤支桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鏤空是花草紋樣非字母，無數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶作工作室，長者工匠與成年參觀者便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

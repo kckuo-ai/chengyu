@@ -1,0 +1,55 @@
+{
+  "no": 547,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/547.webp",
+  "webp_src": "img/idioms/547.webp",
+  "webp_sha256": "22e1bbce3839c5091ff6a2c9be86f07e3e91c6f7627247dc45b36fd32cefdccc",
+  "original_sha256": "673df73188fc08548fb058afaf387e6f28907283ecb54647af2a570f2b463224",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "主管把故障設備的照片藏進抽屜，伸手擋住前來反映的員工，桌上卻只展示設備完好的照片，讓對面的訪客看不到真正情況。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管遮掩漏水設備照片拒員工陳情，對外只展示完好照片，隱瞞實情蒙蔽訪客可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主管拒掌四直指加拇指、握鎖及員工持照手正常，訪客托腮連肩。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "開抽屜藏照片，鎖仍握在手中，桌相框與椅有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有設備，筆冊與衣物無字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代辦公室與工廠員工便服工作服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

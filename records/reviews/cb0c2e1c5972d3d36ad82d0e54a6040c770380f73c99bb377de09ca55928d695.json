@@ -1,0 +1,55 @@
+{
+  "no": 185,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/185.webp",
+  "webp_src": "img/idioms/185.webp",
+  "webp_sha256": "466c53ef5c97d35b03a40a6beaa03f1af8cd49de09b6e02b6fa8d74a8e7a7031",
+  "original_sha256": "ffaafd93f05287ef9fca64940d0716a623383cf7aaed597b87ba0b5cf0752964",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "鄰居為走廊盆栽爭吵，女子提出重新排列的方法，兩人一起搬開花盆、清出通道，最後笑著握手和好，女子站在中間欣慰觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "走廊盆栽引發鄰居爭吵，第三人協調後共同搬盆、握手和好，排除障礙及解決紛爭均可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指物、搬盆與握手都有正常肩臂連接，站姿腳部方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花盆雙手托底，走廊清空後可通行，握手接觸自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "走廊、衣服與盆器無可讀文字或標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣公寓走廊，成年鄰居與長者比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

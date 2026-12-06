@@ -1,0 +1,55 @@
+{
+  "no": 138,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/138.webp",
+  "webp_src": "img/idioms/138.webp",
+  "webp_sha256": "ad967eb6a6f624d157131b603e5d46a01f7221aea3440779b06a3bb337428d06",
+  "original_sha256": "320554e33b3bcc2e8ce5e00bd3594c44c9beda84f157f95da58f40264ce00396",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "居民圍著庭園設計圖交換意見，有人指圖補充、有人攤掌說明，後方夥伴分工推土、栽花、澆水和修圍欄，一起完成花園。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "多人圍圖商討並分工推土、種花、修圍欄與澆水，同時呈現眾人智慧和勞力。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景指圖及攤掌手自然、後景戴手套持工具雙臂完整，蹲跪站立重心正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "推車雙把有手、輪支地，水壺傾水流接花圃、圍欄支柱入土，設計稿與工具落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "設計圖無標註文字、工具手套衣物無品牌字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區共同花園，成人長者與青年服裝比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

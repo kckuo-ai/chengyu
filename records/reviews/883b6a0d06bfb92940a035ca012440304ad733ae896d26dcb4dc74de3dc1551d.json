@@ -1,0 +1,55 @@
+{
+  "no": 113,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/113.webp",
+  "webp_src": "img/idioms/113.webp",
+  "webp_sha256": "c8fae9f9f52ce364a5c4fdd8658f39b8cea2ad8265afee01e4c65a7ae5541338",
+  "original_sha256": "1f0e1ae88a33ebcd735d870c1c5679588aa4e9f00f8db2df9ee66a150579df8a",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子舉起粗糙歪斜的小杯，昂頭指著別人得意炫耀；同桌女子皺眉看他，其他人仍專心製作形狀整齊、花紋精緻的陶器。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主角粗糙小杯卻昂頭指人、自滿炫耀，周圍同學作品更精緻且有人不悅，狂妄自大而非合理自信明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托杯一掌、另一手指人，周圍各雙手扶作品或拉坯，指節自然、肩臂完整，腿由桌遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "杯底由掌托、他人陶器置轉台有底，工具和書架支撐正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "陶器為葉紋花紋、無可讀字或假字，器具衣服無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝活動室、青年成人比例與服裝自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "no": 155,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/155.webp",
+  "webp_src": "img/idioms/155.webp",
+  "webp_sha256": "21021d0898412fd8e4f264f766bbe900707de65ceb1b9b77575e8f3aaa240e75",
+  "original_sha256": "19044db829f2d7e6062a21c9a57acd560f1845052a912d7875faf950853d7338",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子青年時專心練習做小碗，中年持續雕飾大花瓶，直到滿頭白髮，終於在展覽中展示精緻作品，觀眾圍著他欣賞讚許。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同人從青年做小碗、中年雕瓶到白髮時才公開展示受讚，年老終有卓越成就的時序可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "不同年齡持工具及扶陶器雙手自然，老人展示掌五指，觀眾合掌與肩臂無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "各階段器物置轉台或台座、筆尖接瓶，前景陶碗桌台和架子支撐正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "作品無落款文字、展台無名牌，工作圖只器形線，無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝工作室與展覽，成人年齡漸變及參觀國小生比例正常。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

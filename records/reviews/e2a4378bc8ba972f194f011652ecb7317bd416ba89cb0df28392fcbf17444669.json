@@ -1,0 +1,56 @@
+{
+  "no": 730,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/730.webp",
+  "webp_src": "img/idioms/730.webp",
+  "webp_sha256": "30b3a77f5f100ec96e83a6ed66296dab188f92ceafc763b97320fc22adafc5dd",
+  "original_sha256": "be3108c7df6a81c71dba6c2c034be049088ad53f1da0bae5f3521809689106a4",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男孩哭著望向高高卡在樹枝上的風箏，同學搭著他的肩膀安慰，老師蹲在旁邊伸手指向樹上，遠處其他孩子走過操場。",
+  "issues": [
+    "教師微笑指著樹上風箏，沒有嘗試幫忙而受能力限制的證據，可能只是安慰或說明，舊疑慮未解。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "教師微笑指著樹上風箏，沒有嘗試幫忙而受能力限制的證據，可能只是安慰或說明，舊疑慮未解。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師一掌朝上五指、一掌扶膝，女孩搭肩雙手與男孩合掌自然，蹲姿腳正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "風箏卡樹枝，石椅支地，書包帶連肩，無不合理接觸。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "胸牌空白，衣服與風箏無可讀字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小操場，教師與國小生藍白運動服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

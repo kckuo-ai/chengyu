@@ -1,0 +1,57 @@
+{
+  "no": 949,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/949.webp",
+  "webp_src": "img/idioms/949.webp",
+  "webp_sha256": "dce3470312415d751805a9d78cb7c0f932e8ab2478c531c2fcd8b298482e8daf",
+  "original_sha256": "53f994f2f2fe7932f740cdc1bdb8f4bb7731ff0a93a49c77b7710b41d42b3d0e",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男孩用力把形狀不合的拼圖硬湊在一起，又拿繩子連住地球儀、足球與其他物品，老師指著桌面提醒，同學們看得疑惑不解。",
+  "issues": [
+    "臉部骨骼、肌膚與手部採細密寫實光影，雖有紙紋水彩，人物仍不符根層指定的柔和日系動畫繪本造型。",
+    "現代教室但歐美寫實師生占多數，未符台灣東亞動畫設定。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "硬把不合拼圖和無關物品拉繩湊合，可對應勉強湊合，但偏字面操作；重畫需讓無關資訊被硬解釋有關更明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "推拼圖與拉繩雙拳正常，老師指物按桌手自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩繞物有結點，拼圖邊不合未穿透，物品落底板。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地球儀無地名字，背景只有行星與燒瓶畫，無商標。"
+    },
+    "style": {
+      "passed": false,
+      "evidence": "臉部骨骼、肌膚與手部採細密寫實光影，雖有紙紋水彩，人物仍不符根層指定的柔和日系動畫繪本造型。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "現代教室但歐美寫實師生占多數，未符台灣東亞動畫設定。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

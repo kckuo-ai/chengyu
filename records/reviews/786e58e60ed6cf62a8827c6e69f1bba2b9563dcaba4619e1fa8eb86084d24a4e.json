@@ -1,0 +1,55 @@
+{
+  "no": 142,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/142.webp",
+  "webp_src": "img/idioms/142.webp",
+  "webp_sha256": "c8d99f28b95f6bd5bde8fffcc23842673c35ffbe8796d416bcbbc9f81201ccf6",
+  "original_sha256": "3e774065fc0a7c259a0e30427a94cdf7760df98a3df1950123bfffdcb72504ea",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "接待員起初抱臂昂頭，不理穿著樸素的訪客；主管陪訪客入座介紹後，他立刻彎身微笑端茶，態度變得十分恭敬。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一藍西裝者先抱臂傲慢不理訪客，後來主管陪同介紹便躬身奉茶，地位改變帶來態度轉變清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱臂雙手及訪客攤掌自然，主管展示掌五指、奉茶手托盤邊和另一手扶椅正常，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "茶盤由掌托右邊、杯底落盤，椅面承托訪客，模型盤落桌，家具透視一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "模型樓宇及牆面無招牌，杯盤西裝無文字字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代辦公接待處，成人職員主管與訪客比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

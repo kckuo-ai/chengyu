@@ -1,0 +1,56 @@
+{
+  "no": 1152,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1152.webp",
+  "webp_src": "img/idioms/1152.webp",
+  "webp_sha256": "9bc493f758b5658afe5b2f07eb8012f65a155510b08dc2b392cdba5e7e44ffcc",
+  "original_sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女孩夾著電話，一手澆花、一手餵倉鼠，手臂上堆的書接連滑落，旁邊花盆仍枯萎，同伴拿著分工圖，準備幫她分擔事情。",
+  "issues": [
+    "打開書頁出現仿文字密集細筆與書脊類字母橫直符號，需去除所有類文字。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩同時澆花搬書餵鼠接電話，顧餵食便把水倒錯盆、書掉地，不能全面兼顧清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "一手握壺一手持匙，電話夾肩非第三手，其他人握板比讚抱盆正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書有下落動勢，壺水落旁盆、鼠籠食碗接糧，無漂浮固定物。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "打開書頁出現仿文字密集細筆與書脊類字母橫直符號，需去除所有類文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室，國小童便服與照顧植物小動物情境自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

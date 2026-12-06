@@ -1,0 +1,55 @@
+{
+  "no": 140,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/140.webp",
+  "webp_src": "img/idioms/140.webp",
+  "webp_sha256": "9ee985822a6fe37b6bffd4ede35f27e71ad6d359c02e4981c1096fefc5c935d9",
+  "original_sha256": "b3b78286760af6a6a245dc08a4c7ede53fc95ea30fa577c692737b61cad9e762",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "一家人早先把手電筒、飲水和毛毯收進備用箱；停電後，他們安穩坐在沙發上，父親拿出亮著的手電筒，孩子安心抱著小狗。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先全家備妥手電筒飲水毯子，停電時同一家人安穩用上備品，事先準備免後患的前後因果清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持手電筒、抱毯抱狗與握水瓶雙手自然，肩臂相連，坐姿由沙發托住。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手電筒由手握有光束，箱底落桌、瓶罐毛毯入箱，回憶泡泡與暗室分明。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水瓶與箱子無文字標籤，手電筒及衣物無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代家庭停電備災、父母與國小兄妹比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

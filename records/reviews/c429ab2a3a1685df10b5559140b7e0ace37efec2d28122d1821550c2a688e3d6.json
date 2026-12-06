@@ -1,0 +1,55 @@
+{
+  "no": 177,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/177.webp",
+  "webp_src": "img/idioms/177.webp",
+  "webp_sha256": "39cfa344476a5daeec7494fe084f327743ebca3d93e71f8613ccc5c37ec70cbc",
+  "original_sha256": "bc3586ba1da8daa3bd79dca49010fcf8f9a78ff1f5fc5ecb329e82bbbdb34ff1",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "推嬰兒車的女子指著通道提出建議，園丁笑著比讚，同伴合力把路旁大花盆搬開，讓步道更方便通行，車裡孩子開心看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "推嬰兒車者指路提出方便通行需求，園丁微笑比讚、同伴搬開花盆，樂意接受有益建議並實行可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "園丁戴手套比讚、按膝與搬盆雙掌正常，推車指物手連肩，嬰兒雙手扶欄雙腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花盆由雙手托、推車四輪接路、嬰兒安全帶與踏板完整，路面及花圃有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "手套、推車與衣服無字母數字品牌，花園無文字牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區花園、成人長者與嬰兒年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

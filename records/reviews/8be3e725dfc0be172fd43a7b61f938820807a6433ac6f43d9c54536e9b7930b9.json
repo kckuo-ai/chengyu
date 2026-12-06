@@ -1,0 +1,55 @@
+{
+  "no": 196,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/196.webp",
+  "webp_src": "img/idioms/196.webp",
+  "webp_sha256": "aa476c0ffad6807e9c3d9de05af5f7ac02a140226f6bade2e75a684a36a6684f",
+  "original_sha256": "c9ad244b648e875f603b04d116476db009c4cbbc9ddb95ab734eae52ba2b88df",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子俯身仔細察看石橋模型，伸指指出欄柱旁極細的裂縫，放大畫面顯示破損位置，身旁同伴這才驚訝地發現問題。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子發現橋模型欄柱極細裂縫，放大框指明微小部位，其他人原未注意而驚訝，洞察細節清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指裂縫食指與屈指正常，其他人掩口雙手肩臂連接自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "模型拱橋完整支撐，放大框裂縫對應指向欄柱，桌底座正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "放大框僅裂縫，畫面無文字品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代模型工作室，成年男女便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

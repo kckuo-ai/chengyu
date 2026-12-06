@@ -1,0 +1,55 @@
+{
+  "no": 224,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/224.webp",
+  "webp_src": "img/idioms/224.webp",
+  "webp_sha256": "e04d4f332cf7d88184381db5fc09df94dfbdfa7db42cc1336737296da5346945",
+  "original_sha256": "7bd25a31ba002408902248cd52bf36837c4382b3b03a3852b3202336e8db9ef2",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "一對青年坐在大樹下微笑看著童年合照，回憶裡的小男孩和小女孩也在同一棵樹旁搭積木、分享點心，兩人從小便熟識。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "幼年一起玩積木吃點心，成年同坐原樹下拿兒時合照回憶，從小相識清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照片雙手五指，女子托腮雙掌，幼童搭塊持點心手正常，坐姿雙腿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片雙手夾住，積木和點心盒支地，樹根草地支坐者。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片僅人物無題字，衣鞋背包無品牌數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣巷弄大樹下，幼年國小與成年人物前後一致。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

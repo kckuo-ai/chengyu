@@ -1,0 +1,55 @@
+{
+  "no": 124,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/124.webp",
+  "webp_src": "img/idioms/124.webp",
+  "webp_sha256": "95b17cf958dcad9e11f6164afa304284d32b5893d942c8fbaf16fa44cc134b47",
+  "original_sha256": "7228006fcabc9147e424f641a9eb2bc312e31d568ff89eec9c6b3bfbb8823138",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子雙手捧著自己做的歪斜陶杯，低頭微笑珍惜地欣賞；桌上草圖畫著同款杯子，旁邊還擺著幾件形狀更整齊的陶器。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子滿懷喜愛捧著粗糙杯，桌上畫稿對應同杯，旁邊有更精緻器物仍偏愛自己作品，珍視己物義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙手五指包捧杯側、手腕接前臂，坐姿下腿被桌遮蔽，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "杯底手掌承托、設計稿落桌，杯碗木盤與陶土水盆均有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "設計稿只有杯碗輪廓，陶器花紋無文字數字，工具衣服無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝工作室、成年男子圍裙與自然服裝比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

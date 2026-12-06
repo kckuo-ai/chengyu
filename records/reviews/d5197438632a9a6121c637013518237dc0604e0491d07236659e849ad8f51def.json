@@ -1,0 +1,55 @@
+{
+  "no": 76,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/76.webp",
+  "webp_src": "img/idioms/76.webp",
+  "webp_sha256": "77a030679b81f39662cbddd72e195372b89dba1f0befdb667e2dea2932ac6da5",
+  "original_sha256": "8c6ea2fda3a1ed9f0c2a7423bc6c645f4dcdf47de4c2c06e6fa8148b72726613",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "年輕職員彎身微笑，捧著禮盒並替主管提公事包，跟著昂首前行的主管走向樓梯，其他同事仍坐在桌前忙著工作。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "年輕職員彎身諂笑送禮、替昂首主管提箱，身後同事工作，主管往高處辦公室行進，巴結權貴求晉升清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "送禮與提箱各一手、手指包握合理，主管兩手插袋，走路雙腿自然，背景打字手臂無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "禮盒有掌支撐、提把接手提箱，梯級扶手透視一致，桌椅和筆電落地承托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙張和筆電無可讀內容，服裝窗外樓宇無商標數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣城市現代辦公室、成人職員與主管比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

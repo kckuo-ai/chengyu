@@ -1,0 +1,55 @@
+{
+  "no": 199,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/199.webp",
+  "webp_src": "img/idioms/199.webp",
+  "webp_sha256": "97bdd4b4b813452cacdcd844f6bed37b0de58cc7721825180059db22669121f2",
+  "original_sha256": "4e0e9d0944fe43e7afec273510837ea9b6b19834872eb930cc02fc8322746717",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女孩開心抱著漂亮花鳥盒子，卻把裡面的精緻木雕遞還店家，店家驚訝地伸手接住，桌上還擺著同款包裝和其他雕刻作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "買者抱走漂亮包裝卻退回主商品木雕，店家驚訝，捨主取次的失當取捨可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱盒與遞木雕雙手清楚，店家托底及伸掌正常，無多指多臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "雕像托在雙方掌上，盒蓋斜倚盒緣，木雕與盒子均有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "盒面僅花鳥圖案，無可讀文字或標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代手作木雕店，青年女子與成年店家便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

@@ -1,0 +1,55 @@
+{
+  "no": 250,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/250.webp",
+  "webp_src": "img/idioms/250.webp",
+  "webp_sha256": "89a3120fda6a76b0804b059bf7ca22d68286b70e2541e7b53423148c5e6d7adc",
+  "original_sha256": "feef902055bfb7d9204f59fd2f34c33efea3f2cdc166035cf085f38e1d91de95",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子把原本分類整齊的零件隨手丟進大箱子，後來製作小屋需要材料時，卻怎樣也找不到，只能皺眉抓頭，讓作品停在半途。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先把分類好的材料隨意混裝，後來自己找不到零件而無法完工，錯誤與自身後果相連。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "丟物捏持、托掌與找物手及扶頭手正常，無多臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "線軸有落下動態線，混雜箱置桌，未完成小屋支底板。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "情緒線為亂團，工具材料無可讀文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代手作教室，成年男子便服圍裙。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

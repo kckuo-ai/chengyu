@@ -1,0 +1,55 @@
+{
+  "no": 166,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/166.webp",
+  "webp_src": "img/idioms/166.webp",
+  "webp_sha256": "df0851932ee1e7cd69a87c889e04372b0824729fc26ebedb41a9a4e157f0e061",
+  "original_sha256": "e548b09f902d2f5be79f5bc3e33e115ea9821230496855024e8d9cbe57173a39",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "主人笑著接過旅客行李，門邊備好拖鞋，女主人端來熱茶點心；沙發上的客人自在交談，孩子也開心捧著小盤食物。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主人幫旅客提箱、備拖鞋、奉茶點，屋內客人輕鬆自在，親切周到接待使賓客滿意清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主人雙手提箱與扶側、女主人雙手托盤、客人持杯，女孩持盤手臂自然，肩臂腿腳比例正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "箱提把由手抓、側面另掌支撐所以輪可離地；托盤有雙掌、沙發托坐者、茶桌花瓶落面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "行李杯盤拖鞋及家居無文字數字品牌，花草裝飾非字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代民宿或住家接待，成年旅客主人與國小女孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

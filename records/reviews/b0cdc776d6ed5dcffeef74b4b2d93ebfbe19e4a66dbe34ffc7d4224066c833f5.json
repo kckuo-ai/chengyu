@@ -1,0 +1,55 @@
+{
+  "no": 147,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/147.webp",
+  "webp_src": "img/idioms/147.webp",
+  "webp_sha256": "9a112669c06cda0a21b89b379bb992c874317f4d2dd94c5a6d3ea2e7e59bda80",
+  "original_sha256": "b5e98e071e6837dd2928d8073d03025b6be0ccd7e22ca2e520381eba8a22602c",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子在門口收下朋友送來的水果籃，接著把同一籃水果轉送給屋內長輩，雙方笑著交接，籃上的格紋布與水果保持相同。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先收下朋友水果籃，接著把同一水果籃轉送長者，借他人東西作人情的常用義可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩格接籃各雙手，手指包握自然；長者托籃、婦人合掌與成年女子肩臂完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "兩格同款布紋籃與水果位置一致，提把連籃、籃底雙掌托住，杯子有桌托。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水果籃包布與杯盤無商標文字，服裝與門口沒有編號。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家門口與客廳，成人及長者比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

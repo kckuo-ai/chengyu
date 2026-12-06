@@ -1,0 +1,57 @@
+{
+  "no": 1147,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1147.webp",
+  "webp_src": "img/idioms/1147.webp",
+  "webp_sha256": "8ff34e213145455615c2ff7d455f1133c396d0e78603046ed5b807a3b19b21bf",
+  "original_sha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "淋濕的小貓縮在藍色毛巾裡，垂著眼睛望向眾人，女孩輕輕抱住牠，男孩拿來厚毯準備保暖，大人在旁溫柔看著，窗外仍下著雨。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "濕淋淋小貓縮在毛巾中垂眼示弱，孩子憐惜抱護準備毛毯，處境不佳令人憐憫清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙手包貓，男孩握毯兩手五指自然，肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "小貓前掌搭毛巾、身體被雙手及桌面托住，籠與貓架支地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圍裙僅掌印圖案，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代動物照護空間，國小兒童及成人便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": [
+    "P2_style_review"
+  ]
+}

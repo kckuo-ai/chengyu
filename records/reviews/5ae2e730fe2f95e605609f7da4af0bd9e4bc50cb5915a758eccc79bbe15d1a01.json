@@ -1,0 +1,57 @@
+{
+  "no": 1156,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1156.webp",
+  "webp_src": "img/idioms/1156.webp",
+  "webp_sha256": "c27232d664287bf297c29fb2a51ce83667667f21aee013a51b5c350dac18f116",
+  "original_sha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女孩一邊拿筆編寫故事，一邊輕鬆伸手取下城堡圖卡，桌上還有森林、寶箱與帆船圖卡，同學們湊近欣賞她組成的新情節。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩隨手取書架圖卡，順暢組成新故事，採隨手引用材料而自如義可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "取卡手夾邊五指與握筆手自然，同伴托腮合掌正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖卡有架座或平放，書頁置桌、筆接紙、花盆筆筒支桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書頁為連續波浪線非可辨字母字形，圖卡封面只圖畫，無商標數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小閱讀角，國小童便服與現代桌書架自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": [
+    "P2_style_review"
+  ]
+}

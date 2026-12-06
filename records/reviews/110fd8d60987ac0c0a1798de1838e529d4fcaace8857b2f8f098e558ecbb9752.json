@@ -1,0 +1,56 @@
+{
+  "no": 78,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/78.webp",
+  "webp_src": "img/idioms/78.webp",
+  "webp_sha256": "023fe43c99b55d81bfcc44c13d32c6164f829a601a924a1acce1c683710aa42c",
+  "original_sha256": "178064856dc88f89a781c0277bc6ca4b04f6fe4ef6b43a37b94f333b9f5ed2a4",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "父親輕輕提起一個仍帶繩結的繩圈，女孩雙手托腮驚訝觀看，桌邊另放著一團纏繞的粗繩，旁邊擺著畫筆與盆栽。",
+  "issues": [
+    "只見父親輕提仍有結的繩圈、女孩驚嘆，旁邊另有大繩團，沒有清楚完成一件容易的事；可能只是教打結，難和技藝熟練區分。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只見父親輕提仍有結的繩圈、女孩驚嘆，旁邊另有大繩團，沒有清楚完成一件容易的事；可能只是教打結，難和技藝熟練區分。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "父親捏繩及置桌手、女孩托腮雙掌自然，肩臂相連，下肢在桌後遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩圈、繩結、兩端連續，手捏住上方，右側大繩團與桌面接觸正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣服、繩與家具無文字數字品牌，短驚嘆線不是文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家手作桌、父女成人和學童比例正常。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

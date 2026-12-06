@@ -1,0 +1,55 @@
+{
+  "no": 176,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/176.webp",
+  "webp_src": "img/idioms/176.webp",
+  "webp_sha256": "fd43e6d7f1db137c1c60cfb0abf7910d97eec244d61e07cabf3e045e4f5ce027",
+  "original_sha256": "d10b968d221348f4d301579fb8e0e1b11a42239d07b2c227108c860c43022519",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子拿著寬敞陽台的照片照樣布置，卻把大盆栽和長椅擠進狹窄空間，門口通道受阻，她回頭發愁，同伴指著擁擠處提醒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子照搬寬陽台照片的巨盆和長椅到狹窄陽台，結果擠住通道開門困難，盲目模仿反而不佳清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照兩手、扶門雙掌和旁人指物手自然，肩臂相連，腿部被盆椅遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片擺設與現場同款但空間不同，門把有手、盆和長椅占道支地，沒有漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片只有庭園，現場無品牌數字字母標牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代公寓陽台，成年女子便服與現代鋁門自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

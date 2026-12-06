@@ -1,0 +1,55 @@
+{
+  "no": 104,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/104.webp",
+  "webp_src": "img/idioms/104.webp",
+  "webp_sha256": "b9c0fb3000637d5fe2d5f0ab1b7381ed40022dc5a9b766486d9defafed81c2d7",
+  "original_sha256": "8ecb4795e85cc87cdc1d5d7b5c4adf62a2d7c4108712ac5581a3fdd9b4ae2b4e",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子遭對方指著斥責，仍微笑舉掌示意，主動向後退開，地上留下一串腳印；旁邊的人驚訝看著，活動桌椅擺在身後。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "遇到對方怒指爭執，男子微笑攤掌退開，地面腳印交代主動退讓，不與人爭義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "退者雙掌五指、另一人指物與攤掌自然，後退抬一腳、重心在另一腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "腳印連到退者腳前，桌椅盆栽與棚架支撐正常，無懸空道具。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "彩旗素面，現場無標語號碼，衣服鞋子無字母商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代校園或社區活動場地、成人與學齡旁觀者比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

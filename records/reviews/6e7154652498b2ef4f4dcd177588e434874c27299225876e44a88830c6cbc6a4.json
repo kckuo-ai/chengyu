@@ -1,0 +1,55 @@
+{
+  "no": 226,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/226.webp",
+  "webp_src": "img/idioms/226.webp",
+  "webp_sha256": "3e12c20d274dd00a9ed09c29ca02f3a6213ecfa0d2e3c72ae9419b418d3d91d8",
+  "original_sha256": "c4b641946d420b5d96a9e7a3b8f974d9de6a0e786a7474dcaa5268af4542dbb4",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子把花草圖案的紙貼在模型外側，笑著展示漂亮外觀，女子卻俯身察看旁邊露出的斷裂木柱，桌上還散著紙片和工具。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子以華麗花紙遮住模型斷裂柱，仍得意展示而女子發現問題，掩飾過失清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "扶屋頂手與展掌五指自然，女子托腮及前臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "斷柱缺口、貼紙遮面與外露骨架對照，底座承模型，工具支桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花紙僅花草，膠瓶與工具無文字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代手作工作室，成年男女便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

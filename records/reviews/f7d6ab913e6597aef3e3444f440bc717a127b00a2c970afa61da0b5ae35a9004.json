@@ -1,0 +1,128 @@
+{
+  "no": 882,
+  "kind": "existing",
+  "word": "花枝招展",
+  "path": "/workspace/chengyu-preservation/originals/e28fed408782c9f1bf0623447e411fca600236000386618f89c30babd47db5e8.png",
+  "original_sha256": "e28fed408782c9f1bf0623447e411fca600236000386618f89c30babd47db5e8",
+  "original_available": true,
+  "review_source_sha256": "e28fed408782c9f1bf0623447e411fca600236000386618f89c30babd47db5e8",
+  "webp_src": "img/idioms/882.webp",
+  "webp_sha256": "dfc4e5901b52a78b2a1bff51149fe9582fcd47ce10d81846040285bec16c3aef",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-16",
+  "alt": "兩個孩子走在花園石徑上，抬頭欣賞滿樹粉紅花朵，枝葉隨微風搖動，花瓣飄過空中與水面，旁邊黃色紫色花叢沿小溪一路延伸。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "採MOE第二義，風線、傾斜花枝、飄葉花瓣與大片花木相應，枝葉隨風搖擺景致美好清楚，不強求女子打扮第一義。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以兩個孩子走在花園石徑上為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩雙手抓背包五指或帶遮、女孩背後交握五指或手遮，肩肘連接，四鞋接石徑。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花葉連枝、風中花瓣為動態、溪水接石岸、溫室骨架支玻璃，無漂浮支撐錯誤。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代植物公園、便服國小男女孩比例自然，無紅頸巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1254,
+      1254
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 203,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        1102,
+        1067,
+        1076,
+        465,
+        5387,
+        611,
+        170,
+        687
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg"
+      ],
+      "native_extra_detail_ids": [
+        859,
+        861,
+        874,
+        876,
+        880
+      ],
+      "near_duplicates": {
+        "909": "另實看現行1102心直口快大圖：同為背心學生在木工桌前張掌講話、同伴聆聽，中央是長三角桁架橋，背景是工程橋圖與教室書架；兩圖只換說話表情與人數，畫面容易互換，需捨棄橋模型討論模板。"
+      },
+      "scope_limit": "203 current candidates and8 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "比喻女子打扮美麗、婀娜多姿的樣子。＆形容花木的枝葉隨風搖擺，景致美好。",
+    "syn": "珠圍翠繞、濃妝豔抹、花紅柳綠",
+    "ant": "衣衫襤褸、荊釵布裙"
+  },
+  "resolved_findings": [
+    "legacy_format_review"
+  ],
+  "format_review": {
+    "reviewer": "independent-visual-review-2026-12-07",
+    "viewport": [
+      390,
+      844
+    ],
+    "image_size": [
+      1254,
+      1254
+    ],
+    "display_size": [
+      358,
+      358
+    ],
+    "webp_sha256": "dfc4e5901b52a78b2a1bff51149fe9582fcd47ce10d81846040285bec16c3aef",
+    "evidence": "已實際查看手機頁面截圖，完整保留原構圖、主要人物物件可辨；按原比例顯示，無裁切變形、無橫向溢出。保留歷史圖片比例。"
+  }
+}

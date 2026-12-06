@@ -1,0 +1,55 @@
+{
+  "no": 1039,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1039.webp",
+  "webp_src": "img/idioms/1039.webp",
+  "webp_sha256": "02c13696aa6686c73dbce7a46a9a5867e931863938c688758359f46c693752f6",
+  "original_sha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "雨後田園掛著彩虹，水圳流過結滿稻穗的田旁，一家人在菜畦裡採收番茄、蘿蔔與青菜，籃子裝得滿滿，人人笑得開心。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "雨後彩虹、適量水圳、作物豐收與全家安樂對照，豐年安樂義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "孩子持番茄拔蘿蔔、成人托籃與握鋤雙手自然，蹲姿鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "蔬菜根葉自然，菜籃托臂，水圳低處流下，支架合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣帽菜籃無字母數字標誌，無文字牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣農村水田菜畦、長者父母及國小生便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

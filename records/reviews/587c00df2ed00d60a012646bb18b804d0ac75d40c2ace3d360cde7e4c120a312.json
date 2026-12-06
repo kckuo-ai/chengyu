@@ -1,0 +1,55 @@
+{
+  "no": 158,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/158.webp",
+  "webp_src": "img/idioms/158.webp",
+  "webp_sha256": "e4b93d3d78981e374b1d721ab0055a8a700fcd4fb34da4794de3c60342e9e319",
+  "original_sha256": "c150467fbcd46db90c650a68fc1647e2f65019a7183c57b4f78854ff2851c20c",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "兩名健行者拿著景觀圖尋路，男子比對圖上的木橋、大樹和屋舍，伸手指出前方方向，女子跟著看向溪流對岸的小屋。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "手中景觀圖的橋、大樹與屋舍逐一對應眼前景物，男子按圖指認方向，採按照線索辦事義清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持圖與指方向各一手、女子握背帶手自然，肩臂連接正常，腰以下部分取景遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "地圖由掌捏住邊，圖與實景相符，木橋跨溪兩端支岸、欄杆連續，物理正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "手圖沒有地名或數字，服裝背包屋舍無字母商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣山區步道與渡假屋景、成年健行者自然服裝比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

@@ -1,0 +1,57 @@
+{
+  "no": 58,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/58-b1714dbb38.webp",
+  "webp_src": "img/idioms/58-b1714dbb38.webp",
+  "webp_sha256": "9e8531d87cde3aaefdd1e5519ce5e0acead7a2713e542106d7ecf5a4c6a8f78b",
+  "original_sha256": "b1714dbb38202659c47472b477c765af76f3df92ec072f0094b2e6783e964491",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女孩指著校園地圖上垃圾與腳印最集中的路口，向老師和同學說明觀察，窗外有人走過步道，旁邊同學正拿掃把與畚箕打掃。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩用垃圾與人流地圖指出髒亂集中路口，後景實際掃除呼應分析，採評論深刻中肯義；資訊多但主指尖與路口清晰。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指圖單手五指正常，托腮合掌與清掃握柄雙手連肩，童鞋落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "地圖平放桌面，掃把刷地畚箕接地，無漂浮與穿透。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地圖只有腳印及垃圾圖像，衣領領帶藍色，無文字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小校舍，國小兒童比例與藍白制服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": [
+    "P3_optional_review"
+  ]
+}

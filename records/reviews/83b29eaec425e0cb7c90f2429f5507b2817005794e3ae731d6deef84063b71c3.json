@@ -1,0 +1,57 @@
+{
+  "no": 901,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/901.webp",
+  "webp_src": "img/idioms/901.webp",
+  "webp_sha256": "4839a10aef38e24ccad57eedf05a29d835cb6df46cd96eb630ac1136565280f6",
+  "original_sha256": "c0b158ca1b458e7bf566f2c3257c6dcb5e19edcbcb5ef63d5d11a2c760b846ea",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "工匠捧著已刻出細緻羽毛的木鳥，仍用砂紙仔細磨平翅膀，桌上排著不同完成程度的小鳥，男孩托著臉專心觀看製作過程。",
+  "issues": [
+    "人物面部、皮膚與手部採寫實光影和精密體積描繪，雖有紙紋與水彩色感，仍不符根層指定的柔和日系動畫繪本人物。",
+    "現代木工室合理，但人物寫實混血歐美面貌與要求的台灣東亞動畫人物不符。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "桌上從簡單到精細的小鳥雕件，工匠仍仔細打磨已精美作品，持續提升品質可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "砂紙捏握及托鳥雙手五指正常，孩子雙手托腮自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "砂紙接觸鳥翼、木鳥托掌，雕刻刀與刷子支桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工具與衣物無文字數字商標。"
+    },
+    "style": {
+      "passed": false,
+      "evidence": "人物面部、皮膚與手部採寫實光影和精密體積描繪，雖有紙紋與水彩色感，仍不符根層指定的柔和日系動畫繪本人物。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "現代木工室合理，但人物寫實混血歐美面貌與要求的台灣東亞動畫人物不符。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

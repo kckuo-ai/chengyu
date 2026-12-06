@@ -1,0 +1,55 @@
+{
+  "no": 217,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/217.webp",
+  "webp_src": "img/idioms/217.webp",
+  "webp_sha256": "a30dad419e1cffb83aa5ab15f5297928d45459ece464d5553d9ceb9b7064cb08",
+  "original_sha256": "80291ab44d329e7ca84f87d1208adb08f42a2063abe226dfff51f2db75885113",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "青年展示有陽台與樓梯的精緻木屋，周圍桌上多是簡單的小屋，長者、同伴與孩子紛紛湊近欣賞，笑著看向細膩的作品。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "中央精緻多層木屋與四周簡單小屋並列，製作者獲眾人欣賞，才能作品突出明確；仍須比較同站模型構圖。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "中央展掌與按桌、旁人托腮合掌雙臂正常，人物站坐合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "各屋都落在獨立底板，柱樑樓梯接合，桌與工具有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "木屋及衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣木工教室，成人長者與國小男孩比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

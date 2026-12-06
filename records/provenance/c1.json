@@ -15063,6 +15063,16 @@
       "kind": "current_main_record",
       "batch": "batch-23-group-1-redraw-35",
       "source": "docs/illustration-reviews.json#entries/90"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:90"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/90"
     }
   ],
   "c1b7e1858ce9410449a5c9b3c421304a227b46cf7b10f56b7edd9adcf479d767": [
@@ -15072,6 +15082,11 @@
       "source_file": "371.review.json",
       "reviewer": "independent-visual-review-2026-11-24",
       "reviewed_main": "68537ff07fa283f34fe7ff78580fa1da0f508b38"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/371"
     }
   ],
   "c120f0e17374d98f77a1955a192974abbc7e4e43fcc4071c4af863437e0fb261": [
@@ -15129,6 +15144,11 @@
       "kind": "current_main_record",
       "batch": "batches-41-42-43",
       "source": "docs/illustration-prompts.json#entries/785"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/785"
     }
   ],
   "c19af2a4836beb2bce8cb8c087e064402402d2e9c19215a639197715a1aae866": [
@@ -15176,6 +15196,11 @@
       "kind": "current_main_record",
       "batch": "batches-56-57-58",
       "source": "docs/illustration-prompts.json#entries/822"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/822"
     }
   ],
   "c12cc4c02cf502f9b5deb0cead9fa35e4b8f32850c3b2e676c3a2392d632c943": [
@@ -15183,6 +15208,18 @@
       "kind": "current_main_record",
       "batch": "batch-63-redraw-2",
       "source": "docs/illustration-prompts.json#entries/1019"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/1019"
+    }
+  ],
+  "c1eb26cb5d53f27544424fe4c35f4455fa44544fad82492188b6931982f98c60": [
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/237"
     }
   ]
 }

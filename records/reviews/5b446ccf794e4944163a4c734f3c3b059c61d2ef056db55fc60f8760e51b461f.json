@@ -1,0 +1,57 @@
+{
+  "no": 1120,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1120.webp",
+  "webp_src": "img/idioms/1120.webp",
+  "webp_sha256": "9e7d522bbea1cde9812f369f0f08fa7e64e976a0a1f5ea28f7b4face3602fbfd",
+  "original_sha256": "f378baf65d3fcd6ebf2e9f70da9bc5ed3b643664711b935225cd598ae9039feb",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "學生拿著破損球拍的照片，皺眉指向損壞處，和同伴一起當面追問對面的男孩，老師坐在旁邊聆聽，男孩低頭握緊雙手。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "學生帶著破損球拍照片當面指責肇事者，眉皺張口、同伴嚴肅，已能看出宣布過錯並追究，不只平靜討論。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指照片與扶資料夾、持筆握本及合掌雙手自然，老師展掌正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "破拍照片對應櫃內破拍，夾冊立桌由手扶，椅桌支地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "文件僅空白橫線，照片無文字，胸牌空白無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代學校，學生背心制服可行；紅色窄領帶及蝴蝶結非三角紅領巾。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "制服頸部是窄領帶或小蝴蝶結，沒有三角紅領巾或紅圍巾；前後景皆已查看。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": [
+    "P3_optional_review"
+  ]
+}

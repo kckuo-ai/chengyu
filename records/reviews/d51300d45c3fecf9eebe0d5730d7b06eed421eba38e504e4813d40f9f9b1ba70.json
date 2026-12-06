@@ -1,0 +1,55 @@
+{
+  "no": 163,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/163.webp",
+  "webp_src": "img/idioms/163.webp",
+  "webp_sha256": "88b1c690f55f8d7016686d1945a33ff814e411892ddd9a1ba28f07c0e94befa2",
+  "original_sha256": "c2eb26be55c04628cb8e409d044a2118b7230242756367ed433ce187e61243dd",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子原先為枯萎盆栽發愁，接著拼命倒水，水已漫過盆緣流滿桌面；旁邊剖面顯示根部泡在積水裡，葉片依然低垂。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "原先缺水的花盆被矯正成大量灌水，水已漫盆、根部積水，修正過頭反而傷害可見。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托腮與按桌、提壺把與扶壺嘴各兩手自然，指節及肩臂正常，腿被桌遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水從壺口流入盆後溢到托盤桌面，剖面只示意根底積水，花盆有壁及底，物件有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "壺盆素面無品牌字母，剖面圖無標註文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代居家園藝桌、成年女性圍裙服裝比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

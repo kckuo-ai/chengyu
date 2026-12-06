@@ -3,12 +3,32 @@
     {
       "kind": "local_record",
       "path": "/workspace/idiom-review/batch-3-25a2ef6/1379.review.json"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1379"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1379"
     }
   ],
   "7f167ce76e6404919085d65c8e169bb8b0b4aa179755d25fa184dd8698e420ef": [
     {
       "kind": "local_record",
       "path": "/workspace/idiom-review/batch-10-48cd224/1617.review.json"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1617"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1617"
     }
   ],
   "7f02927cc827867a446ff5b467b2f8a67b3d369fc74b27e345537085a6da98bb": [
@@ -881,6 +901,11 @@
       "path": "docs/illustration-prompts.json",
       "commit": "bdd14993a500b93a6f2ff1179e370910bc711f76",
       "no": "1231"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/1231"
     }
   ],
   "7f457c8498094b9250d470e665c37bb605b8c2706a60036d75d03241fbb57d92": [
@@ -939,6 +964,11 @@
       "path": "docs/illustration-prompts.json",
       "commit": "47e1d82bfd1b1bc8555acbc63c5aad497847c32e",
       "no": "1565"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/1565"
     }
   ],
   "7fbb2a5d10bc9ea60498c2702b798fede47063c87108cee2150cc7107d1c9eb5": [
@@ -962,6 +992,11 @@
       "path": "docs/illustration-prompts.json",
       "commit": "9466d2b335fbf47bbb52000247e0bbc697781d55",
       "no": "5116"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/5116"
     }
   ],
   "7f54190a18bf8ea32b93f2883cba4daacab5fa317ead6607a67f532ecd97eca6": [
@@ -3835,12 +3870,22 @@
       "source_file": "357.review.json",
       "reviewer": "independent-visual-review-2026-11-24",
       "reviewed_main": "68537ff07fa283f34fe7ff78580fa1da0f508b38"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/357"
     }
   ],
   "7fb7b2f2142d983fd59a19d37562649d53f436ce04b3afdc8cbbdd9adae73983": [
     {
       "kind": "current_main_record",
       "batch": "batches-32-33",
+      "source": "docs/illustration-prompts.json#entries/333"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
       "source": "docs/illustration-prompts.json#entries/333"
     }
   ],
@@ -3892,6 +3937,11 @@
       "source_file": "1054.review.json",
       "reviewer": "independent-visual-review-2026-12-01",
       "reviewed_main": "9d2a6ee2a0c2da3126ade348614ee0c310a5eb8f"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1054"
     }
   ],
   "7f390812ca5bddf1f8ad2cc6e86d2aa3c8f3c02fc4a2301c0cac8301fb017209": [
@@ -3913,6 +3963,16 @@
       "kind": "current_main_record",
       "batch": "batches-49-50-51-52",
       "source": "docs/illustration-reviews.json#entries/1145"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1145"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1145"
     }
   ],
   "7f76f052a6baf3cd8fc73f72e45abbce9c14d4a5b93caa698bdf9d0b1072a6d5": [
@@ -3933,6 +3993,16 @@
     {
       "kind": "current_main_record",
       "batch": "batches-56-57-58",
+      "source": "docs/illustration-reviews.json#entries/520"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:520"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
       "source": "docs/illustration-reviews.json#entries/520"
     }
   ],

@@ -1,0 +1,55 @@
+{
+  "no": 115,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/115.webp",
+  "webp_src": "img/idioms/115.webp",
+  "webp_sha256": "3468e804049e0170b950f1c618fb79d990b71724ac7d53bbcdee994269867588",
+  "original_sha256": "59437b380e64a5bcc52f93353d6370c225f3884a6d6e72f58a5c0ee09acfde3c",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "藍衣男子先提出收集雨水澆花的點子，另一男子隨後照搬同樣想法得意發言，原提案者吃驚，旁邊同伴皺眉看著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先由藍衣者提出雨水桶澆花想法，綠衣者後來照樣說、同伴不悅，照搬他人主張清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "兩位發言者攤掌五指、手按胸正常，聽者托腮和持筆肩臂自然，下肢被桌遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圖泡雨槽桶與灑水壺是想法示意，筆電桌腳和杯盆支撐正常。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "兩個圖泡全是相同圖畫，筆電無logo，筆記本空白，無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代青年共學討論空間，成人比例與便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

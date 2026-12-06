@@ -1,0 +1,55 @@
+{
+  "no": 264,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/264.webp",
+  "webp_src": "img/idioms/264.webp",
+  "webp_sha256": "390cc63323671ecbe51c685f4177d9e9ab20038f2f665c5e45591c0e8ec8106d",
+  "original_sha256": "df3501a28aa966fd36c28e878c3a537e4e8686842bdf949450068a0785abb0bc",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子站在滿桌撕碎的紙作前，瞪大眼睛、皺緊眉頭，雙手握拳怒吼，散亂髮絲向外翹起，桌上的房屋圖景已破成許多片。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女子對著撕毀作品握拳瞪眼怒吼，髮絲張揚及臉紅表情強烈，盛怒可辨非單純難過。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "雙拳各接一臂、指節與拇指自然，軀幹前傾合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙作撕裂折片落桌，筆筒與木盒有支撐，沒有漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙作只有建築植物圖案，無文字數字字母標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家美術桌，成年女子便服。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

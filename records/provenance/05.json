@@ -3,12 +3,32 @@
     {
       "kind": "local_record",
       "path": "/workspace/idiom-review/batch-1/1314.review.json"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1314"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1314"
     }
   ],
   "058347b8369c68e5893d9e964bd57bcf348a26406dbcb99fbd352a543b5a1c7a": [
     {
       "kind": "local_record",
       "path": "/workspace/idiom-review/batch-12-703022e/5118.review.json"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:5118"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/5118"
     }
   ],
   "056b543f4240747be17729d0f07f2b402279e5944e46839dcf2d039e26d621aa": [
@@ -1378,6 +1398,11 @@
       "path": "docs/illustration-prompts.json",
       "commit": "4e052f1edb45146052e302ec17b273c3ad64c7b2",
       "no": "347"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/347"
     }
   ],
   "054a929e160f8357242758b489d1c26ff4172eb79db8005810b536075d044028": [
@@ -4842,6 +4867,11 @@
       "path": "docs/illustration-reviews.json",
       "commit": "f26b6ac5035a94677ba83f19aaf3eace5cd8343f",
       "no": "681"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:681"
     }
   ],
   "051cb721d3e584f606b232ab74f887701030dabf5e3b0edae8c7d71bc441fd23": [
@@ -9013,6 +9043,16 @@
       "path": "docs/illustration-reviews.json",
       "commit": "bdd14993a500b93a6f2ff1179e370910bc711f76",
       "no": "1311"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1311"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1311"
     }
   ],
   "05e116fb15b6c449b07497b949134fae1d8f8b96975721470e91380efde98558": [
@@ -15106,6 +15146,16 @@
       "kind": "current_main_record",
       "batch": "batch-23-group-1-redraw-35",
       "source": "docs/illustration-reviews.json#entries/98"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:98"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/98"
     }
   ],
   "057636a628c6a34fa5d6abcf7d2929e60cb229ed35440b81cec08dfe184da4e1": [
@@ -15121,6 +15171,11 @@
       "kind": "current_main_record",
       "batch": "batch-28-group-4-redraw-41",
       "source": "docs/illustration-prompts.json#entries/241"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-prompts.json#entries/241"
     }
   ],
   "05f0d58a525a4367c4a2fb79ee9d125e8132326a0d6d21455031926dbdb707cd": [
@@ -15130,12 +15185,22 @@
       "source_file": "365.review.json",
       "reviewer": "independent-visual-review-2026-11-24",
       "reviewed_main": "68537ff07fa283f34fe7ff78580fa1da0f508b38"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/365"
     }
   ],
   "0520fc0e66cc98751c766824cd011d069639ad271770e9149c96eefcc573a636": [
     {
       "kind": "current_main_record",
       "batch": "batch-35-unresolved-25",
+      "source": "docs/illustration-prompts.json#entries/455"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
       "source": "docs/illustration-prompts.json#entries/455"
     }
   ],
@@ -15189,6 +15254,16 @@
       "kind": "current_main_record",
       "batch": "batches-49-50-51-52",
       "source": "docs/illustration-reviews.json#entries/1014"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "prior-main:1014"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/1014"
     }
   ],
   "052ab3c12614e47027f769378117ef11d4de0aa9f5827d044f4576f75846430f": [
@@ -15203,6 +15278,11 @@
     {
       "kind": "current_main_record",
       "batch": "batches-49-50-51-52",
+      "source": "docs/illustration-prompts.json#entries/1061"
+    },
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
       "source": "docs/illustration-prompts.json#entries/1061"
     }
   ],
@@ -15220,6 +15300,20 @@
       "batch": "batch-55-redraw-5",
       "source_file": "1101.metadata.json",
       "reviewer": "independent-visual-review-2026-12-06"
+    }
+  ],
+  "05fdb0353839a4c49e2d45df891f81e8eabc62efe8d6d09aeda2a74dd0d77146": [
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/821"
+    }
+  ],
+  "05ea05c1803021631d810810d5fb07ce56e6d8181b858a7737936d90dbcfcf8c": [
+    {
+      "kind": "completion_sweep",
+      "date": "2026-12-07",
+      "source": "docs/illustration-reviews.json#entries/844"
     }
   ]
 }

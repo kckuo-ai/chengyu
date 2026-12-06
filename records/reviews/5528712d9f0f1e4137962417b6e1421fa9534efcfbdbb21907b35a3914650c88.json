@@ -1,0 +1,55 @@
+{
+  "no": 132,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/132.webp",
+  "webp_src": "img/idioms/132.webp",
+  "webp_sha256": "aa18928b973d98f5e30eba7221b9a296ce65a8006ed0be5e0279803aeadb0e43",
+  "original_sha256": "9f820afd37f7c23dfb5b2f8af9f80fe3ad59d08ada108519d5df0e265517a9eb",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "家人帶著白花到紀念碑前悼念，女孩蹲下放好花束；上方回憶裡，一名男子伸臂擋住災難，把一群孩子保護在身後。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "紀念浮雕與獻花悼念確立人物已犧牲，回憶中他擋在孩子與災難前，為救人理想犧牲生命的因果可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景獻花握花手、女孩跪姿手臂正常，回憶人物伸掌五指連肩，雕刻手為人物圖像無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花束由手置於台階，石碑厚度基座自然，回憶與實景有雲化邊界不混為漂浮人。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紀念碑無銘文字，只有救人浮雕，花籃包裝和服裝無字母數字商標，無血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區紀念場所、成人長者與國小孩子比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

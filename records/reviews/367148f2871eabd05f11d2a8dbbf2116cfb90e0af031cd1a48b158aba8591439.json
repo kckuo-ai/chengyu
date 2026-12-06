@@ -1,0 +1,55 @@
+{
+  "no": 210,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/210.webp",
+  "webp_src": "img/idioms/210.webp",
+  "webp_sha256": "6649f6470989e3f0ad9b28fa33109a656bbcf714fc54af61e5f4ff61b51529a3",
+  "original_sha256": "0a542f1d79c5b28f300695838439c84844f90552b61691f7ac8ba72b4a5e4dee",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子寄出信後每天坐在窗邊等待，桌上的盒子一直空著，瓶中鮮花逐漸枯萎，他最後獨坐海邊，望著遠方仍等不到消息。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "寄信後長久等待，鮮花逐步枯萎而收信盒一直空，寄出音訊無回覆的結果可辨，非只畫泥牛。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "投信握封、托腮與扶盒手指自然，海邊盤腿坐姿正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "信封進郵槽，花瓶桌椅支撐合理，盒蓋斜靠盒邊。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "信封無收件字，郵筒無標示，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家郵筒與海岸，成年男子便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

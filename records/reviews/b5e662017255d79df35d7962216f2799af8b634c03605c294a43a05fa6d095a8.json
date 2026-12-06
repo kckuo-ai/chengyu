@@ -1,0 +1,130 @@
+{
+  "no": 817,
+  "kind": "existing",
+  "word": "不可一世",
+  "path": "/workspace/chengyu-preservation/originals/c4c1e35b3d58d2fdbc394c5db460814615d4be27f402a58f05fe0950ec0f50c9.png",
+  "original_sha256": "c4c1e35b3d58d2fdbc394c5db460814615d4be27f402a58f05fe0950ec0f50c9",
+  "original_available": true,
+  "review_source_sha256": "c4c1e35b3d58d2fdbc394c5db460814615d4be27f402a58f05fe0950ec0f50c9",
+  "webp_src": "img/idioms/817.webp",
+  "webp_sha256": "239ab787083731c79052ca304c2e0894ee3c3797556409ebe1d6ee2d586d4c5e",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-01",
+  "review_batch": "full-audit-20261123/group-15",
+  "alt": "男孩站在頒獎台上拿著獎盃，仰頭閉眼張開手臂，得意地向外說話；台下三位同伴抱著共同製作的機器人，皺眉望著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩獨占領獎、仰頭閉眼目空同伴，三位實際抱機器人成果的隊友不悅，驕橫自大無視他人可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "以男孩站在頒獎台上拿著獎盃為主要焦點，人物動作與物件關係集中，手機縮圖可辨主體活動，背景未遮核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持獎盃及攤掌五指、隊友扶機器雙手及持起子、教師搭肩與伸掌五指，肩肘相接，男孩雙鞋踩台。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "機器輪軸連架、夾爪有關節、獎盃柄接底座由手握，台面承身；補看鞋側灰色弧形拼片為鞋面結構，未見可辨字母品牌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖及原尺寸逐區看過衣物、工具、圖紙、書脊、泡泡及背景，未見可讀文字、字母、數字、類字標記、品牌、水印或不適內容。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小機器人活動、素色運動服孩子與便服教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "主景、遠景及回想人物逐一檢查頸部，普通衣領、非紅色領帶或圍裙帶，無紅領巾或紅圍巾。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖與原尺寸可見鉛筆輪廓、柔和透明水彩、色鉛筆顆粒及米白紙紋；自然綠、淡藍、暖棕配色，不是鮮豔扁平或立體渲染。"
+    }
+  },
+  "inspection": {
+    "full_image": true,
+    "full_image_view": "individual full-image view or four-image overview; overview scales only for initial composition inspection",
+    "native_detail_crops": true,
+    "native_size": [
+      1672,
+      941
+    ],
+    "native_crop_grid": "entire source image in unresized 512-pixel tiles, including every person, hand, foot, thought bubble, book and label area",
+    "comparison": {
+      "candidate_count": 214,
+      "sheets": [
+        "view/compare-1.jpg",
+        "view/compare-2.jpg",
+        "view/compare-3.jpg",
+        "view/compare-4.jpg",
+        "view/compare-5.jpg",
+        "view/compare-6.jpg",
+        "view/compare-7.jpg",
+        "view/compare-8.jpg",
+        "view/compare-9.jpg"
+      ],
+      "all_sheets_actually_viewed": true,
+      "extra_comparison_ids": [
+        424,
+        5389,
+        1170,
+        762,
+        180,
+        119,
+        697,
+        472,
+        502,
+        736,
+        113,
+        399
+      ],
+      "extra_sheets_actually_viewed": [
+        "view/extra-1.jpg",
+        "view/extra-2.jpg",
+        "view/extra-3.jpg"
+      ],
+      "native_extra_detail_ids": [
+        817,
+        841
+      ],
+      "near_duplicates": {
+        "851": "另實看現行697高談闊論大圖：同樣是背心男孩在大圖板旁張雙臂說話、三位同學坐桌前托腮或攤手；只換板上圖像仍易互換，需改掉演講圖板模板。"
+      },
+      "scope_limit": "214 current candidates and12 enlarged comparisons actually viewed; not a new review of all1466.",
+      "batch_internal_comparisons": true
+    },
+    "source_limit": "Original PNG available"
+  },
+  "meaning_reference": {
+    "meaning": "指人驕橫自大，目空一切，以為他人無與倫比。貶義。",
+    "syn": "目中無人、目空一切、目無餘子、妄自尊大、自命不凡、自高自大、唯我獨尊",
+    "ant": "虛己受人、虛懷若谷、謙沖自牧"
+  },
+  "resolved_findings": [
+    "legacy_format_review"
+  ],
+  "format_review": {
+    "reviewer": "independent-visual-review-2026-12-07",
+    "viewport": [
+      390,
+      844
+    ],
+    "image_size": [
+      1672,
+      941
+    ],
+    "display_size": [
+      358,
+      201
+    ],
+    "webp_sha256": "239ab787083731c79052ca304c2e0894ee3c3797556409ebe1d6ee2d586d4c5e",
+    "evidence": "已實際查看手機頁面截圖，完整保留原構圖、主要人物物件可辨；按原比例顯示，無裁切變形、無橫向溢出。保留歷史圖片比例。"
+  }
+}

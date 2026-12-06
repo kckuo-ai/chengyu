@@ -1,0 +1,57 @@
+{
+  "no": 936,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/936.webp",
+  "webp_src": "img/idioms/936.webp",
+  "webp_sha256": "3cc9ca2d29b15eb4ddc4566526b2a70883d77513d864931201d48d4e7eb8b726",
+  "original_sha256": "e3af446ebdc8b65f46a15e88735c73551c815dde362a56c215c8244021330abd",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子把小布片一塊塊縫成厚外套，孩子們圍著人台欣賞，桌上籃子裡還放著許多碎布、線軸和鈕扣，衣服已拼出繽紛花紋。",
+  "issues": [
+    "臉部骨骼、肌膚與手部採細密寫實光影，雖有紙紋水彩，人物仍不符根層指定的柔和日系動畫繪本造型。",
+    "縫紉室現代但多名孩子採歐美寫實面貌，未符指定台灣東亞動畫人物。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "零碎小布片拼接成完整厚外套，桌上散布與成品對照，積少成多可辨。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "捏針、按布與孩子托腮撫袖雙手自然，雙臂連肩。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "外套由人台支持，針線接衣袋，剪刀線軸落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "花布是點格花朵非字母，無數字商標。"
+    },
+    "style": {
+      "passed": false,
+      "evidence": "臉部骨骼、肌膚與手部採細密寫實光影，雖有紙紋水彩，人物仍不符根層指定的柔和日系動畫繪本造型。"
+    },
+    "taiwan_context": {
+      "passed": false,
+      "evidence": "縫紉室現代但多名孩子採歐美寫實面貌，未符指定台灣東亞動畫人物。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  }
+}

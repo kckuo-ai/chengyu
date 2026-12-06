@@ -1,0 +1,55 @@
+{
+  "no": 209,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/209.webp",
+  "webp_src": "img/idioms/209.webp",
+  "webp_sha256": "57e98a0f07c2d96e4ce169ee76367a4ae0be084c4cc1f6b3fc05ffb3c23a8297",
+  "original_sha256": "4b6179b98040ac41062924e3267955f14b05926f790a478e8b5ac74c021d3951",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "女子微笑展示精緻的小屋，同伴圍著欣賞，旁邊男子紅著臉低下頭，把自己的粗糙小雕像藏在背後，不好意思拿出來給大家看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子見女子精細小屋後臉紅低頭，把自己粗糙小雕像藏背後，與人相比自愧不如清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "背後兩手托雕像相接自然，女子雙掌托底板、旁人托腮雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "小屋置底板由雙手托，小雕像握在手中，桌上雕件有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "木雕與圍裙沒有文字數字或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣手作工作室，成年男女便服圍裙自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

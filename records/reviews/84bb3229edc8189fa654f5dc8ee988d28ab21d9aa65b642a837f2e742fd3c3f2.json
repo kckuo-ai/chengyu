@@ -1,0 +1,55 @@
+{
+  "no": 215,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/215.webp",
+  "webp_src": "img/idioms/215.webp",
+  "webp_sha256": "dcaea46ead3ffe571225ede9560e41767dc1c405027ccc8c53c23cb09d173fa1",
+  "original_sha256": "fc021c4f1f641a8c7a0803e534894a76d91ceee35c228517c5dd500f57ea46b7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "園丁在天還沒亮時背著工具出門，白天蹲在花圃裡忙碌照料植物，直到星月再度掛上天空才拖著疲憊步伐回到家門前。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "星月未退即出門，日間勞作，月升後疲倦返家，早出晚歸的因果及辛勞清楚。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "背包帶握手、垂手與戴手套整理花叢雙臂正常，步行腳掌方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "工具插袋，背帶承重，獨輪車支輪與支腳，門階支持人物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工具袋衣帽與房門無字母數字標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣城市近郊園藝工作，成年工人便服工作鞋。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}

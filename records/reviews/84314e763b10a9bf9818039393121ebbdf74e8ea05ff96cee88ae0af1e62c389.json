@@ -1,0 +1,55 @@
+{
+  "no": 123,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/123.webp",
+  "webp_src": "img/idioms/123.webp",
+  "webp_sha256": "7484aed263e315845ce12d4d8827cf9f2db609d032ff6e3f607af295f74f9a6a",
+  "original_sha256": "d0e1c55bd6efd5dc1ee2920bac2add2d9a56185e71ca0b3f195a093413a875f7",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "completion-sweep",
+  "alt": "男子捧著歪斜花瓶微笑比讚，說話圖泡把它描成漂亮花器，心中圖泡卻露出嫌棄表情；女子交握雙手，期待地看著他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子口頭圖泡把歪瓶說成漂亮花瓶，比讚微笑；心中圖泡卻皺眉嫌棄同瓶，心口不一明確。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "托瓶與比讚各一手，女子交握雙手自然，手腕肩臂無多肢，下腿被桌遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓶底接掌、工作轉盤與畫具落桌，泡泡中的花瓶為想像而非漂浮實物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "情緒亂線團不構成字母數字，器皿彩紋與衣服均無商標文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代陶藝工作室、兩位成年學員比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+    }
+  },
+  "composition_comparison": {
+    "candidate_index": "comparison-candidates.json",
+    "viewed_sheets": 12,
+    "focused_comparison": "comparison-focus.jpg",
+    "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+  },
+  "resolved_findings": []
+}
