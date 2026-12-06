@@ -1,0 +1,55 @@
+{
+  "no": 642,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-63-redraw-2/extracted-1/642.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-63-redraw-2",
+  "original_sha256": "6c31e3d405a313621ee536da0c41e3d57a762793b7e272597dd9e6f9e4e7bd98",
+  "alt": "男孩把布帶連著椅子和材料箱，想伸手拿桌上剪刀卻被腿前布帶擋住，最後垂眼坐著；同學指著仍然繫緊的布帶提醒他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "首格親手綁結，次格腿前布帶限制起身、指尖距剪刀仍遠，末格繩結和腿前帶仍在、男孩垂眼失望，自致困境明確。 已實際比較9張既有插圖及本批2張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格相同男孩椅箱由綁帶、受阻到後悔，藍帶突出且道具連續，縮圖焦點清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "中格張掌面向讀者，拇指與四根長指各有獨立完整輪廓，共五指；首格綁結、末格膝上雙手、女孩指帶與按膝手自然，肩肘相接、雙腳著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "三格布帶從椅側橫跨雙腿前方，右側同一繩結連至寬箱金屬固定片；末格手腕在帶上方、隔著短褲，沒有穿帶。中格箱體寬度、紙捲及支地延續；完整剪刀平放遠桌，指尖搆不到。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓶罐、紙捲、筆身、衣服箱子均素面，固定片圓鉚釘屬結構，無文字字母數字品牌浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆線、柔和水彩與色鉛筆紋理，暖米白紙紋清楚，非鮮豔扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室與現代木桌椅，男孩與制服女孩均國小年齡比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "兩位孩子皆普通領口，藍色帶子在腿前，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 9,
+    "comparison_record": "batch-63-redraw-2/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/284a7fdc5dd74ae1c14b1c41d54192f6a7abcbc368510a0dff595e702b729f4d.json",
+  "webp_src": "img/idioms/642-6c31e3d405a3.webp",
+  "webp_sha256": "dd7c96f13fc0947b7bf55ae412f288021ee34f00d517a4296100b7a17f6dace9"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1019,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-63-redraw-2/extracted-1/1019.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-63-redraw-2",
+  "original_sha256": "1c0104de1506bc0dc011cfb78a6d2c0748c57afbc06803a0e59b63859c08d38f",
+  "alt": "拔河時兩隊原本勢均，接著藍衣孩子屈膝向後跨步，把紅布拉過中線；橘衣孩子仍抓緊繩子，身體前傾、雙腳滑向前方。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格紅布對齊白中線，下格紅布移到左側約三分之一處、遠離固定中線與白錐；藍隊同時向左後跨、屈膝收肘，橘隊仍握繩前傾滑步，壓倒對手的氣勢有實際位移證據。 已實際比較9張既有插圖及本批2張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下固定校舍、白錐與中線構圖，藍橘兩隊各三人，紅布位置差距在縮圖明確，非只換表情。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "十二個人物呈現兩隊各三人跨格重現，每人兩臂接肩、雙手包握繩索，指節屈曲與拇指覆握自然；支撐腳方向和屈膝後傾、前傾滑步合理，無多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "所有人始終握同一繩，雙方手間繩索直而受拉力，兩端自然下垂落地；紅結與繩一起移動，白中線、白錐固定，橘隊腳旁短滑痕對應被拖向左，受力與接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "校舍球場無標語編號，衣服無字母數字商標，場地白線、圓角白錐及紅結不是字形，無浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆細線與淡藍橘水彩、地面及樹葉色鉛筆疊色、米白紙紋符合固定畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場、現代校舍與運動服，六名學童體型年齡自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅布僅繫在繩中央，所有領口普通素面，沒有人穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 9,
+    "comparison_record": "batch-63-redraw-2/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c4669d5ff15379ba128cebeaba6f7eaa7ab3cb052879a0a6ebde956363ae1d4c.json",
+  "webp_src": "img/idioms/1019-1c0104de1506.webp",
+  "webp_sha256": "cd0b7fbad9c41291a407ad30d6157dedcd55f17366503624680ed03f169c5289"
+}
