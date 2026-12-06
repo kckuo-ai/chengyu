@@ -1,0 +1,55 @@
+{
+  "no": 834,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/834.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6",
+  "original_sha256": "42c1dab2e81abbed3a241cfba21e7f4b8bc224776fda3e4160c6bff7f25acb3f",
+  "alt": "男子和短髮妻子在家用餐，旁邊擺著兩人的結婚照；另一格，他回望走廊，帶著鮮花珠寶來訪另一名長捲髮女子的公寓。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格同戴婚戒夫妻與相同兩人結婚照確認已婚；下格男子回望走廊、帶花珠寶到另一長捲髮女子住處，外遇關係明確。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下家庭婚姻與隱密送禮分明，短黑髮妻子和長棕髮女子可區分。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持筷、持碗雙手及婚照展示婚戒手自然，男子抱花托盒兩手、女子迎接張掌五指正常，肩臂完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筷子接食物、碗由手托，首飾盒有鉸鏈與托手，婚照立架、花瓶與珠寶盒置桌合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "婚照無文字、珠寶盒無商標，門口與走廊無房號，不含裸露或不適動作。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代台灣家庭飯菜與公寓走廊，人物皆成年，衣著合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c5293b1f97d73bd65347f37120a0f88933d526761f87de371dc77846c9e9270e.json",
+  "webp_src": "img/idioms/834-42c1dab2e81a.webp",
+  "webp_sha256": "1274211a2a135c3cf6f8049782cd92a898a26c6eeb44c637516a9b35dacaf5f2"
+}

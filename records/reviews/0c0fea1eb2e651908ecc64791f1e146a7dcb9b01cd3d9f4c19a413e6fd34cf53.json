@@ -1,0 +1,55 @@
+{
+  "no": 824,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/824.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6",
+  "original_sha256": "5ee5d42e0ee15cdb4c888ba7ff4d08bc97c7d3483a8da0e828113df07898b8cc",
+  "alt": "女孩用小螺絲起子輕鬆鎖緊木盒，旁邊男子卻扶著龐大齒輪壓具準備幫忙；老師攤開雙手，比較小工具與大型設備的差距。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩準備大型壓具，女孩用小起子就能鎖好小盒，教師攤掌指出工具差距，小事不必動大設備清楚。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "小盒與小工具居前景，大設備占右側，兩種規模對照鮮明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩握起子、按盒手五指自然，成人扶把與按桌兩手正常，教師雙攤掌各五指；下肢在桌後遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "起子尖接螺絲頭、手掌穩盒，壓具螺桿穿架且底座固定，齒輪為靜止結構未宣稱運轉。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "背景已移除尺規，工具無刻字，螺絲十字槽為真實結構，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小木工活動室、制服女孩與成人指導者年齡比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/026352a5bf31b5222ede2ef6ec8efcfe28eeac544ec6d5203e3a71da3d6ddb39.json",
+  "webp_src": "img/idioms/824-5ee5d42e0ee1.webp",
+  "webp_sha256": "ea3238a9502152a47b97a861a6ae484cdd194df3cd538e326fa6fd1d4ae2212d"
+}

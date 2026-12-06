@@ -1,0 +1,55 @@
+{
+  "no": 633,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/633.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6",
+  "original_sha256": "01182212456a9726ab7f1316550cb705f1d81afd771e4c67abcde65d847f786e",
+  "alt": "女孩看同伴成功拉上單槓，自己起初只能直臂懸掛，擦汗休息後繼續練習，終於屈肘讓下巴高過橫桿，老師和同伴鼓勵。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同伴先示範下巴過桿，女孩先直臂失敗、擦汗再練，末格屈肘下巴明確高過橫桿，達成原定目標。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左方失敗、中間練習、右方成功的大格，目標與結果同框易懂。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握桿雙手五指包握，肩肘連接正常，懸垂雙腿與腳尖自然；教師攤掌及同伴拍手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "握手接桿、桿端接支柱，腳確實懸空不靠踮腳，教師站穩在側保護。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只有方向箭頭和驚喜短線，服裝及單槓無字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小操場、自然運動服與成人教師，國小女孩體型正確。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/164caea7e9de0586a23e800362c00b107d2b8a2cccf5d798dc9211232fd9057c.json",
+  "webp_src": "img/idioms/633-01182212456a.webp",
+  "webp_sha256": "4c806ef6297a25932aab9ee74b95c2826febbd24c3dcb6901d41df8014df5d97"
+}

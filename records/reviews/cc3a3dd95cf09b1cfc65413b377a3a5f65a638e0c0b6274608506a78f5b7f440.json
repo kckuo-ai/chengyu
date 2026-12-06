@@ -1,0 +1,55 @@
+{
+  "no": 642,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/642.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6",
+  "original_sha256": "0adb0db359e0b72c9731acb3e2aae626cbd89ac61df313f3ca160ea33db8de56",
+  "alt": "男孩把自己、椅子和材料箱綁在一起，想起身拿剪刀時卻被布帶限制，只能坐回椅上；同學指著繩結提醒，他低頭後悔。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩為獨佔材料綁箱子椅子與自己，想起身拿剪刀卻受布帶限制，最後無奈，同伴指出原因，自己造成困境清楚。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格綁帶、站不起、後悔，箱子椅子和衣色連續。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握布雙手指節自然，中末格膝上雙掌各五指明確；同學指物、按桌及教師肩臂正常，鞋底著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "布帶跨過大腿連到椅及材料箱，把起身限制在座位；箱有底、剪刀置桌，支撐透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "材料本封面空白，剪刀與衣服沒有品牌文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美勞教室、制服同學和便服男孩與圍裙教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ca6eaaee94b6b99fd6780cc374b0f70410682668f2fc91b20a2727f14029dea2.json",
+  "webp_src": "img/idioms/642-0adb0db359e0.webp",
+  "webp_sha256": "b5c9d373e8c8b15ddb0bfff658fdfc53ef58717515ef4bbae049ed4601b86589"
+}

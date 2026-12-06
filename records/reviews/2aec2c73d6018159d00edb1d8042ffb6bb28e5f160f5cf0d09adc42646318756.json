@@ -1,0 +1,55 @@
+{
+  "no": 648,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-59-redraw-6/extracted-1/648.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6",
+  "original_sha256": "9942835e6271311eea0b0f00d5d6803d03d83a670871a5fe5580987827e27f0d",
+  "alt": "女孩看不懂兔形模型的影子變化，老師把模型移近光源，影子便放大；她忽然明白，笑著把模型推近白屏，影子隨即縮小。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩先不解，老師移兔形模型靠光源讓影變大，女孩理解後移近白屏讓影縮小，從困惑到理解清楚。 已實際比較21張既有插圖及本批6張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格光源模型白屏全可見，主角表情由皺眉轉驚喜再明亮。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師移動底座、女孩伸臂雙手推底座自然，男孩拇指鼓勵手正常，肩肘沒有多肢，腿在桌後遮蔽。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手電筒在左、白屏在右，模型靠光源時影大、靠白屏影近原尺寸，光學關係已修正；底座與屏腳接桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地球儀僅洲形，書背與黑板無字，設備無品牌編號。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "細鉛筆輪廓、淡水彩與色鉛筆疊色，暖米白紙紋可見。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小自然教室、制服學童與教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "各人物普通衣領，未穿戴紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 21,
+    "comparison_record": "batch-59-redraw-6/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5d27508180869efb7e99702b460116f02491c3b72a95ba831e564caa4e3fa789.json",
+  "webp_src": "img/idioms/648-9942835e6271.webp",
+  "webp_sha256": "015c4c393b45bf0539790fb4b5f1746f35b7d47f51fe497eb068554cec47c087"
+}

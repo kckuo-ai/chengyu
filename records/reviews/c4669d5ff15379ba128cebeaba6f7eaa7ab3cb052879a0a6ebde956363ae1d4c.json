@@ -1,0 +1,59 @@
+{
+  "no": 1019,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1019-5dccceafb4b7.webp",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-59-redraw-6-existing-rereview",
+  "original_sha256": "5dccceafb4b702f2a7aa9ba81c3e984492e6a08e2c79f568e65bc47a165f0188",
+  "alt": "操場上兩隊學童握繩對拉，紅布停在地面中線附近；下一格橘衣隊員鬆手跌倒，藍衣隊員仍維持原來的拉繩姿勢，老師在旁。",
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下兩格兩隊與中線清楚，紅布可見；問題是前後位移因果不足，已列meaning失敗。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "藍隊三人各雙手握繩，肩肘連接完整；橘隊跌倒雙掌五指、膝掌接地自然，教師雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "地面中線與跑道為場地線，服裝校舍無字母、數字、品牌或浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆輪廓、柔和藍橘水彩、草地色鉛筆與米白紙紋符合固定畫風。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校舍操場、兩隊運動服學童及成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "紅布只綁在繩索，所有人均普通衣領，無紅領巾或紅圍巾。"
+    }
+  },
+  "issues": [
+    "meaning: 上下格紅布皆幾乎對齊地面中線，未明確跨向左方藍隊；藍隊腳位和後傾角近乎不變，下格只有橘隊放手跌倒，無法證明勝方強勢拉過繩子。原先將失衡結果直接當成壓倒力量的證據不足，依使用者指出重新檢視後改判失敗。",
+    "objects_contact_perspective: 下格橘隊三人皆已放手，繩子仍橫向繃直伸往右側，沒有交代另一側拉力來源或鬆繩結果；物件受力不足以支持拔河勝出敘事。"
+  ],
+  "regenerate": true,
+  "webp_src": "img/idioms/1019-5dccceafb4b7.webp",
+  "webp_sha256": "2ca75dbf1b8f18b6bc38fba54c07e9247f758ea42bb05b311f1cb5304117ae60",
+  "previous_review_archive_path": "records/reviews/6e582763af36dae01414e5011f6c744180d0a16f8757bc997d5f7138f2d07e24.json",
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips of archived PNG;installed full WebP also viewed",
+    "existing_comparisons": 1,
+    "comparison_record": "batch-59-redraw-6/1019-comparison.json"
+  },
+  "rereview_reason": "User reports stationary rope marker and no winning-side pull; actual native-size reinspection confirms insufficient causality."
+}
