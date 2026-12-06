@@ -1,0 +1,55 @@
+{
+  "no": 967,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/967.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "5fe6f19f5ffe01432ff0327f82045246d4d5bcc6f0063ae392443e8bf8b2301b",
+  "alt": "科學館的透明罩內，一顆地球模型懸浮在電磁底座上方，孩子們睜大眼睛張口觀看，導覽員攤掌介紹，家長在後方微笑。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "無支柱地球模型浮在電磁底座上，孩子張口驚訝、導覽員展示，呈現超出日常直覺的現象。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "懸浮地球置中央透明罩，眾人視線集向球體。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "導覽員兩掌五指，學生雙手握欄或貼臉，四肢連接與鞋底接地合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球底與底座留空；下方完整電磁線圈和支架解釋懸浮，罩台與欄杆合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "電路板只有元件，無數字標籤；球面無地名字，恐龍展無文字牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代科學館，窗外台北地標，學童與家長身形符合。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e527dbb850434cfa73afe2eb7c7330b884b680f0d1b69cb682b6a6d72d8c1d0e.json",
+  "webp_src": "img/idioms/967-5fe6f19f5ffe.webp",
+  "webp_sha256": "507d608930bbc38caf755ddadd5dd377d84e7ce431e070359e1c250ec80624bd"
+}

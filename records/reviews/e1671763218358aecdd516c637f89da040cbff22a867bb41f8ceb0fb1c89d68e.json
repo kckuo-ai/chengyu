@@ -1,0 +1,55 @@
+{
+  "no": 940,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/940.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "e6470b366d00d5b999d0d72e3e1b3815800193205826d3bbd7d465f7ea63026b",
+  "alt": "老師示範瓶罐分類，男孩笑著把寶特瓶放進正確的藍箱，另一隻手卻在桌下偷偷把瓶子丟進混雜垃圾桶，被旁邊同學看見。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "桌上依教師分類示範投對瓶子，桌下另一手偷偷把瓶子丟進混雜垃圾，表面遵從暗中違反清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "桌面正確示範與桌下偷丟並置，同學側看揭露隱藏動作。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主角兩手各持一瓶，肩臂延伸合理；旁觀男孩雙手各五指按膝。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓶子種類與圖示對上；垃圾桶內混有鐵罐，桌下動作有空間。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "看板全是瓶罐圖畫，沒有書背亂字或桶上字母。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小資源分類教學，師生服裝與體型自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/c555d219bd23e26a317d390e045bd22e22b5d515954d01e120b4f53d7fa0ae5e.json",
+  "webp_src": "img/idioms/940-e6470b366d00.webp",
+  "webp_sha256": "0e4b001e14927238a38ff5c258f7c5059d2a621e170f35e4094ca0dd6d0ed004"
+}

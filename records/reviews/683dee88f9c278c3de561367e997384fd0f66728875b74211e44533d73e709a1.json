@@ -1,0 +1,55 @@
+{
+  "no": 1010,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1010.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "b3f412ad62793bc46d943708219cd0df0ad5ced28043b21293ece9ee9c9c59f5",
+  "alt": "男孩翻看書中的動滑輪圖，接著試做吊石裝置，再加上一個固定滑輪改為向下拉繩，開心比較兩種操作方式的差別。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩先翻看動滑輪舊課圖，再比較加入定滑輪改變拉力方向，呈現由複習舊知推得新方法。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "由左前翻書到兩座滑輪架，舊圖與實物呼應。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "翻書托腮與雙手拉繩各兩手，握繩指節自然，站姿腳底接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "動滑輪下方吊鉤綁石頭，繩一端固定橫梁、另一端繞過上方定滑輪，負載懸掛有完整支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書頁為滑輪示意圖而非文字，架子與鞋子無字母數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小自然教室，學生比例和制服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/7e5e7f02ae0ee70f5d76d3272df0f1b8d611ded667ac2552887287742e34427c.json",
+  "webp_src": "img/idioms/1010-b3f412ad6279.webp",
+  "webp_sha256": "2a61bd168d681b4a2f40ca2b595c37b9258070845a6a1a5e5d7967fa4b628bcc"
+}

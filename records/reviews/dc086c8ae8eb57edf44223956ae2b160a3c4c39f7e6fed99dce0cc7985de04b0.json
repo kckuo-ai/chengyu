@@ -1,0 +1,55 @@
+{
+  "no": 984,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/984.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "d28a45d494d3badf54680d1ed52417f919d203600c3f3fd1f4f27edcbcdd04e4",
+  "alt": "男孩拔起樹苗，拒絕同學展示的樹蔭計畫，改在長椅旁插小紙傘；後來紙傘破了，他曬得流汗，大家坐在大樹下乘涼。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩拔掉樹苗選小紙傘並拒絕長大遮蔭的示意，後來傘破日曬，同學享樹蔭，呈現只顧眼前。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格以同一男孩和長椅呈現選擇與長期後果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "拒絕掌五指、持樹苗拳握自然，後格扶額與垂手連接正確，雙腳著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹根帶土，紙傘插土支撐；後格破傘和成長大樹各有落地位置。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "成長圖只有樹與箭頭，鞋子、木椅及校舍沒有字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園花圃與學生制服，教師和孩子比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/325fdb3aee06bfac6b7a1406eab9294a3061de4f5b74ad9692842a183f2350ec.json",
+  "webp_src": "img/idioms/984-d28a45d494d3.webp",
+  "webp_sha256": "077e93bfc03569d285aa62f0ca835081f695c91fe3f02229695fd01963330343"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 977,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/977.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "fbe72992afd4da02cca2191022967a4292ed030455cd7516f6e57b14f2edf6db",
+  "alt": "男孩站在譜架前舉手指揮，後排同學卻各自看書、玩積木、照鏡子、聊天或戴耳機看手機，老師抱臂擔心地站在旁邊。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "指揮者在譜架前招呼，合唱隊卻讀書、玩積木、照鏡、滑手機聊天，缺乏共同合作。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景指揮與後排各做各事的學生對照，縮圖可見分散注意力。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "指揮兩掌五指，鏡子持握、聊天張掌、讀書雙手均自然；座姿肢體完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "鏡面持穩、積木相互支撐、譜架三腳落地，座階透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書本無字、手機純色屏幕，鋼琴及衣物無品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園音樂教室與國小制服學生，教師體型自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/80548535db45c7eb64f38bd667ab6e176e2ab36c4b22007c6834772f645800e3.json",
+  "webp_src": "img/idioms/977-fbe72992afd4.webp",
+  "webp_sha256": "ab37de76c143cb47848dec4fa3185254ce66bd0d295a649e452543786d773c75"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 935,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/935.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "bf658c91ec9409b7c32d36ca7e6ed70b2eaaeb6f70c6b7da26c51ed596c06927",
+  "alt": "取餐隊伍前，穿紅外套的男孩伸手推開端餐盤的同學，生氣地指著菜盤要求取餐，廚工舉掌制止，後方學生不安等待。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩插隊推開持餐盤同學，同時強勢指菜，廚工伸掌制止，呈現凶橫不講理。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "推人與指菜兩動作集中前景，排隊者形成背景對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "推掌及廚工制止掌各五指，兩手兩腳完整，推擠重心有反應。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "餐盤雙手支撐，取餐槽與菜勺結構完整，鞋子確實落地。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "素色鞋子及雙條外套無文字、字母或可辨商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小午餐取餐線、制服學童與戴帽廚工符合台灣校園。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/a15101a2d7751c86120253600248e37ca379bef538004499b5bf5672ccf1029f.json",
+  "webp_src": "img/idioms/935-bf658c91ec94.webp",
+  "webp_sha256": "c68b2df6e47c790f3eecd274abc82bfd5fd9201204ab05db0015fdac03c17721"
+}

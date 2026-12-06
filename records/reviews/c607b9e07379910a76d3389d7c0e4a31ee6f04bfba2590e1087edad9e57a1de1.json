@@ -1,0 +1,55 @@
+{
+  "no": 976,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/976.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "e4d64d32bb80f4ebe11dff5a0ad54dd7e21686c992477b87f39f38491f96b576",
+  "alt": "母親蹲在洗手台下旋緊排水管接頭，水滴原本不斷落進盆裡，下一幕管路立刻停止漏水，男孩開心指著修好的地方。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格旋緊滴水接頭，右格同一管件立即不再滴水，動作與快速成效直接對照。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "兩格同角度浴室與管路，漏水和停止差異明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "母親旋接頭兩手包握合理，右格手置膝五指；男孩蹲姿雙腳與手臂自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "U形排水管兩端接妥，漏水盆正置漏點下，右格管線位置維持一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鏡面、藥櫃、瓶罐和拖鞋皆無文字、數字或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住宅浴室，親子日常服裝與比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5cc44a6a8773ea405ffa08e82ef8a20b3e5b4797f0be9df5393fcc75a4c394b6.json",
+  "webp_src": "img/idioms/976-e4d64d32bb80.webp",
+  "webp_sha256": "86b522eb8134191d57d09ec3e4530e5d1cf64a2dc4e1f532a8dff9d2c141f78e"
+}

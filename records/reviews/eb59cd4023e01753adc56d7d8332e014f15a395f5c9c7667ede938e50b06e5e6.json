@@ -1,0 +1,55 @@
+{
+  "no": 1125,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1125.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "c01436cb43ef03cea00bcaa8f35164744e18abf5ce3da8c80b33443dc99e5d72",
+  "alt": "女孩曾在山路上遞水幫助疲倦的登山客，如今不慎跌坐石階，另一名登山客及時握住她的手扶起，同行女子在旁關心。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "小圖女孩先主動遞水幫人，大圖自己跌坐山徑卻及時獲登山客援助，善人遇難得助的因果可見。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左上過去行善與中央被扶起對照，表情由困境轉安心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "小圖女孩持水與抱衣兩手，成人一手接水一手按膝；主圖握手與撐地五指均自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "握手接觸確實，登山客分腿站穩施力，石階、欄杆和背包帶合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水瓶、登山鞋及衣服沒有品牌字母或數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣山徑和台北遠景，學童與成人登山客體型合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b5f51a178929e7af19a179b9a33bb1777183cdffc7810592e579b58a5e1899cb.json",
+  "webp_src": "img/idioms/1125-c01436cb43ef.webp",
+  "webp_sha256": "7547408e557a954a0eb12d6e15dfdfa03c3148ac24c75f8837bf61d24f899e62"
+}

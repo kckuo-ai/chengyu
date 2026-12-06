@@ -1,0 +1,55 @@
+{
+  "no": 1130,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1130.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "771710e9cdd77f09359bf9b04220ec1517f06af013129ce5c87b2cba5d4d1246",
+  "alt": "男孩玩車時撞倒顏料杯，弄髒大片畫作與女孩衣服，向老師說明時卻笑著只舉起沾了一點顏料的手指，女孩生氣指出現場。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格打翻顏料污損大畫與女孩衣服，右格男孩卻笑著只展示指尖小污點，避重點輕帶過的對照清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右實際損害與說明時的指尖小污點並置。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩張掌五指，男孩伸指與攤掌各一手，教師扶門手臂正常；站姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "顏料沿倒杯流至紙和桌沿，玩具車被手壓住，水彩盒及杯均接桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "純色玩具車、球鞋及畫紙無文字字母，指尖亮線不是文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小美術活動與制服學生，教師在教室門口。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0393fca83f0dc3b551d9bb85c03985d641203f9c1fe0b54dd7dde2a64fcaa9f9.json",
+  "webp_src": "img/idioms/1130-771710e9cdd7.webp",
+  "webp_sha256": "0436aa5c1dce5c685b5e947eb359a35095a255bd307305edb8babe689d7c0f0a"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 922,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/922.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "d18b4fd442075c10854c789c33d541c444b6ea6de84840d7722b1a2407e5ebe5",
+  "alt": "校園展示攤位上，男孩張開雙手介紹砂石分層的濾水裝置，桌上清水滴入透明杯，拿著混濁水杯的訪客微笑聆聽。",
+  "issues": [
+    "meaning: 只見男孩單向介紹濾水設備與成人點頭，沒有多個提問及即時對答的證據，容易誤認為一般報告。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "只見男孩單向介紹濾水設備與成人點頭，沒有多個提問及即時對答的證據，容易誤認為一般報告。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "展示板、濾水器與張掌說明的男孩為焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩掌五指，成人持杯及抱板手自然，沒有第三隻手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "倒置瓶口滴水入杯，支架落桌；砂石分層與杯子支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "流程只有杯子圖示及箭頭，板子和服裝未見文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園戶外成果展示，國小生與成人訪客比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f0997077113961813ce9aaff92112513593435de0c6a9ebc5d68f31bd4b65be3.json"
+}

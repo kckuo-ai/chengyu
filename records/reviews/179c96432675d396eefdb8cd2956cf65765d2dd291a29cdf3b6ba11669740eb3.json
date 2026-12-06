@@ -1,0 +1,55 @@
+{
+  "no": 1037,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1037.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "74c019f906cae1850ced323b5ce595a1e3362ff5711bde9cae581504891b7a49",
+  "alt": "文物館裡，男子把琴和書往裝滿破碎文物的大箱丟，另一人撕毀敬老圖畫，老師和孩子驚訝伸手阻止，地上散落紙片。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人把琴書和禮樂畫卷丟入廢棄箱，另一人撕毀敬老圖，孩童阻止，禮樂教化遭毀棄明確。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大廢棄箱與撕畫動作佔前景，驚訝反應清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "撕畫雙手抓紙、推琴手五指，伸掌制止師生各有正常手臂；鞋子接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "畫紙破口及碎片相連，琴底倚箱、陶片落於箱內，無懸空物。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "琴弦及畫卷人物皆無文字符號；鞋面素色無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣地方文物館與廟宇外景、現代家長和國小生，古物只作展品。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d717990a747f5c7a07c463bf4751135ca6edc53e052a65be56a08108dbf8dfbb.json",
+  "webp_src": "img/idioms/1037-74c019f906ca.webp",
+  "webp_sha256": "2ef293ce43ef59df72fcc9095764a0f506222fe25e9693e11e544ebbdfc9bba8"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1151,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1151.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "92b5f6699d324cad0d7c34dc1640c3b1ad5219c28c795f07320d0e137420eddd",
+  "alt": "圖書櫃檯前孩子接過借到的書，一名女孩抱書離開，後方家長和學生仍沿小路接連排來，長長隊伍延伸到樹蔭深處。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "借還書的人從櫃檯接續排到遠處，前景有人借完離開、後方持續到來，已非三人短隊。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "櫃台交接與長隊沿路延伸，連續人流縮圖可見。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交書者手臂正常、書本持握自然，抱書女孩兩手無多肢，步行站立姿勢合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "書本接觸手掌和櫃台，書架分層支撐，路徑與窗框透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "書背全部無字，電腦屏背、衣服、鞋面無品牌或數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園開放圖書區，家長與國小生排隊，成人學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f4bee77ad566918800954a90c69dac2e889c5f89a378d28d0f8f718176fa5f09.json",
+  "webp_src": "img/idioms/1151-92b5f6699d32.webp",
+  "webp_sha256": "6f8f2a0560bfeab5661d86aabfcd33c8adc49775176cf561b8a302801f0ae4e8"
+}

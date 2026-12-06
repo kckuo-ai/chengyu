@@ -1,0 +1,55 @@
+{
+  "no": 1109,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1109.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "4aa8412b46d9174e1819c808b1c18ca73c0346b580c063e82bb55fe72362f790",
+  "alt": "池邊的太陽能小船自行航行，展示板放著過去用長棍推船的照片，孩子和老師圍著池岸鼓掌，開心觀看水面上的成果。",
+  "issues": [
+    "meaning: 舊照片以棍子推船、現在船自行前進，只能證明這次改良成功，無法證明歷史從未有過，容易誤認一般發明成果。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "舊照片以棍子推船、現在船自行前進，只能證明這次改良成功，無法證明歷史從未有過，容易誤認一般發明成果。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "展示板舊照與主圖自航船以箭頭連結，觀眾鼓掌明確。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景鼓掌雙手及板中推棍手均正常，成人小孩各兩臂，蹲姿合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "太陽能板由立柱托在船頂，螺旋槳在船後形成水痕，池岸支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展示板只有照片和箭頭，船體無文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小生態池與現代太陽能手作，教師學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9d1d6d600729e50f0837c2a0da6ccb85a89e324d88aefda2d594a1e6b34741b1.json"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 938,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/938.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "d1970f61d091ea40aa5add89cb0c12f146fdbef6c77ac0158cf8120cbc7c58f0",
+  "alt": "老師看著男孩從同學手中接過掃把，他握拳表示願意負責；放學後大家背書包離開，他仍留下把教室地上的紙屑掃乾淨。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩主動接下掃把，同學離去後仍留下清掃，呈現承擔自己工作而不推卸。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右兩格交接工具與獨自完成工作，主角一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "接掃把兩人的指節自然，右格雙手包握同一柄；腳掌方向及接地合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "掃把毛接觸紙屑地面，桌椅有完整桌腳與合理透視。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "課桌不見編號字母；書背、掃把和鞋子都無標記。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "國小教室與放學背包，教師和學童比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/22799c4f2a5646ece887be1b527be18d950ed75e22f46e78b9adf4202ff7559b.json",
+  "webp_src": "img/idioms/938-d1970f61d091.webp",
+  "webp_sha256": "0cbd41c7ba38af6e0ba6fad03f91ff80cc469d07620896eaa107685f8b90eb1f"
+}

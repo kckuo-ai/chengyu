@@ -1,0 +1,55 @@
+{
+  "no": 895,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/895.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "0673fdca0ec7cc83a8a57d01452ea7e06434e22034fd769ed628edcfa01af89e",
+  "alt": "男孩設計軌道想把藍車引進紙箱，女孩趁他得意時轉動導板，讓黃車反而駛進陷阱，藍車沿安全路線通過，男孩驚訝張手。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩原設計讓藍車落箱，女孩反轉導板使黃車入箱，明確利用對方原計策反施。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格以藍黃車與導板串連設計、反轉與結果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "末格男孩雙掌五指，轉板握持與各人物手臂自然，未見額外肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "軌道導板有轉軸；黃車終點在箱內，藍車沿外側通過，顏色一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "只有方向箭頭與純色車體，沒有可讀文字、數字或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代教室的學齡兒童與桌面軌道玩具。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/499fa193a689367d3a4d6c80b14916d99077e612bb61ab5d0efcf891395ee4b0.json",
+  "webp_src": "img/idioms/895-0673fdca0ec7.webp",
+  "webp_sha256": "34df534664340e16d9494474dcea20987854b895c07434cb85bb35883196afba"
+}

@@ -8362,6 +8362,12 @@
       "kind": "current_main_record",
       "batch": "batches-46-47-48",
       "source": "docs/illustration-reviews.json#entries/966"
+    },
+    {
+      "kind": "independent_visual_review",
+      "batch": "full-audit-20261123/group-17",
+      "source_file": "/workspace/idiom-review/batches-53-54/prior-reviews/966.review.json",
+      "reviewer": "independent-visual-review-2026-12-01"
     }
   ],
   "82015a184b4e0cdf2ffcbfbe60031d82a53fdfdc7ed9f4e86b0f5b98199eab5b": [
@@ -8369,6 +8375,14 @@
       "kind": "current_main_record",
       "batch": "batches-49-50-51-52",
       "source": "docs/illustration-prompts.json#entries/1243"
+    }
+  ],
+  "82fe727eeca28579b3bb97812590d254d8a0a6535e3613603bfeb78fd1a5dbf7": [
+    {
+      "kind": "independent_visual_review",
+      "batch": "batches-53-54",
+      "source_file": "comparison-candidates.json",
+      "reviewer": "independent-visual-review-2026-12-06"
     }
   ]
 }

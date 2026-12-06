@@ -1,0 +1,55 @@
+{
+  "no": 930,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/930.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "7f762b4a797fd054ec6fd116c7cceee7bde9bc17c0fcb88b7ef8771267183243",
+  "alt": "家長在桌前直接指出天花板漏水照片上的裂縫，帶著工具袋的師傅豎起拇指回應，兩名孩子坐在一旁專心觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "家長一見修繕人員就指出漏水照片的破損處，沒有旁題，直接提出要處理的問題。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "指尖、漏水照片與點頭工人構成明確交流中心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照片五指、另一手食指指漏點，工人拇指讚及握包手連接自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片靠桌持穩，工具置於有底袋內，桌椅透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "照片、工具、帽子與公告板均無文字標籤。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園廊下修繕洽談，家長、工人及學童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/268017bf418d8d5842fa958ee1a33ec3c93617c89a3e6599754c606822c1e0c4.json",
+  "webp_src": "img/idioms/930-7f762b4a797f.webp",
+  "webp_sha256": "729a7849fd4bcd7af4bfcdb3d7225512073a8b58e60bb3c6cd054550aa5ca7be"
+}

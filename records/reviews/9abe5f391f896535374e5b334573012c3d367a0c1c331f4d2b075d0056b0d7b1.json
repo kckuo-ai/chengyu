@@ -1,0 +1,55 @@
+{
+  "no": 1013,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1013.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "72268c29dc67758d129a67b4263bdec5d5731ef2ccce260779a612b9a8b5837c",
+  "alt": "女孩用兩個房屋模型說明樹蔭的好處，原本抱臂反對的男子轉而蹲下鏟土，和她一起扶正樹苗，旁邊家人開心觀看。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "成人原本抱臂不悅，女孩以有無樹蔭模型說明後，成人主動幫忙種樹，顯示說理使其信服。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格由展示講解到一起種樹，表情與行動轉變清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩展示掌五指，下格雙手扶樹；成人雙手握鏟，蹲姿手腳完整自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "樹幹正確長在根球上方，細根自根球向下，鏟面接土；燈具和模型落桌。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "兩個模型均無數字溫度計，圖畫和衣物無文字或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣社區戶外綠化，家長長者與國小生比例合宜。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/49be1895144d79434c4dce0179bccc10287dde6e2fe69725efb49ae502903912.json",
+  "webp_src": "img/idioms/1013-72268c29dc67.webp",
+  "webp_sha256": "e79f67036a9f0ba8621bd871df4b4af5692fad3de783fa8ad797b1f136b0d113"
+}

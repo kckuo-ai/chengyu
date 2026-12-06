@@ -1,0 +1,56 @@
+{
+  "no": 907,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/907.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "49a4cfc41c5c77217e89f45f189c0a4df1789324b38f57409c8183e63dbc3609",
+  "alt": "男孩指著水槽中的小紙船和旁邊滿箱積木，接著抱起箱子困惑抓頭，水底散落積木與紙船，老師在旁舉指說明。",
+  "issues": [
+    "meaning: 上格男孩指向積木箱、下格空紙船與散塊沉底，沒有實際裝載過重的過程，也可能讀成浮沉實驗。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。",
+    "objects_contact_perspective: 外觀為普通木積木卻全沉底，空紙船也沉底；材質與浮沉結果缺乏合理依據。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "上格男孩指向積木箱、下格空紙船與散塊沉底，沒有實際裝載過重的過程，也可能讀成浮沉實驗。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "上下格同一水槽與男孩，時間順序容易辨認。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩指向及抓頭各一手，抱箱手五指；教師指示及同學托腮手臂自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": false,
+      "evidence": "外觀為普通木積木卻全沉底，空紙船也沉底；材質與浮沉結果缺乏合理依據。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "積木、紙箱、衣服及書背無文字或商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代教室自然實驗桌，師生身形與制服合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/136462ccd9ba2145747f370376d8def23ee9fd357eddc98de6b3a53744f95706.json"
+}

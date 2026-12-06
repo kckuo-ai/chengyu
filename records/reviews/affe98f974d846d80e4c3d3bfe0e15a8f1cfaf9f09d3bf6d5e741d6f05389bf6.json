@@ -1,0 +1,55 @@
+{
+  "no": 1155,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1155.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "7020848572f8466da17ed089889dd19e549346007e605a34911eec0632d37de6",
+  "alt": "躲避球場上，藍隊只剩一名男孩，他背靠邊線抱球張掌，仍準備迎戰三名逼近的黃隊球員，場邊老師同學緊張加油。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "藍隊只剩一名孩子被黃隊多人夾攻，仍抱球張掌準備反擊，絕境中持續抵抗清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三名黃隊環向唯一藍隊，藍隊背靠邊線形成受困焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景男孩一手持球一手張掌，沒有第三臂；兩隊張掌五指，腿腳自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "手指包住球面，持球與身體接觸自然；球場邊線、花台與人物尺度合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "球和運動鞋素面，制服沒有號碼字母商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小躲避球場、兩色運動服與師生觀賽，學童比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2062be1240b0690dd7d9cf1eba73728840259391816126cbb14286b5e7f8130a.json",
+  "webp_src": "img/idioms/1155-7020848572f8.webp",
+  "webp_sha256": "3f65adc1bd1ee989b41396d7b1c9bc192a45573cbeae79b4198a5e1903e5ef08"
+}

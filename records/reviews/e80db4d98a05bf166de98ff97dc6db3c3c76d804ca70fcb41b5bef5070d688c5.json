@@ -1,0 +1,55 @@
+{
+  "no": 1021,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1021.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "35ee7edd9cfe10538fd1b26f561f874cf53a218e0848903f12b12c6b9738c174",
+  "alt": "男孩拿噴瓶把紫色顏料噴向同學的畫，又抓破女孩的剪紙，老師和同學紛紛伸手制止，他仍露出得意表情繼續破壞。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩故意噴污同學畫作並撕破剪紙，無視教師和同學制止，任意破壞的負面行為明確。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "噴霧到畫面及撕紙兩個動作同指主角的破壞。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師及同學制止掌五指，噴瓶握把與另一手抓紙自然，兩腿站立完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "噴嘴朝畫紙、顏料落點相符；剪紙撕裂邊對應，桌椅和顏料瓶有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鞋面已素白無N或W樣符號，噴瓶與美術材料無標籤字樣。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小美術教室，教師圍裙和學童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1a34a7647f09786278e2ac92a775ea888b113b9d693cdfc741d9ea12e89067e1.json",
+  "webp_src": "img/idioms/1021-35ee7edd9cfe.webp",
+  "webp_sha256": "416cb6097a9a3f2e2e774eeeffeb4d6d9f8621e999348d42c8c9eb313e6734e0"
+}

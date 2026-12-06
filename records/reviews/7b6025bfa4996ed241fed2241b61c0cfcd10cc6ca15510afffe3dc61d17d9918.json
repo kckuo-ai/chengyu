@@ -1,0 +1,55 @@
+{
+  "no": 1084,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1084.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "9cbb29b4de8fbb6954b15dd61180d147e757ca0027a3efb552fe704ea877098d",
+  "alt": "女孩參照溪流花鳥照片專心寫作，接著把稿紙交給老師朗讀，同學聽得入神，想像優美山谷景色，有人鼓掌有人豎起拇指。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同一馬尾女孩在前景看風景圖動筆、後方交稿，教師讀稿後同學想像優美溪谷花鳥並讚賞，寫作者來源清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左前寫作、中央交稿和右上想像景相互連接，主次分明。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握筆三指及壓紙五指自然，教師持稿兩手正常，鼓掌與托腮無多手。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆尖接紙、參考圖平置桌上，文稿交接有持握，想像景有清楚泡泡界線。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "紙張正面無文字，風景圖無標題，筆身及制服無商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小作文分享課堂，教師與制服學童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d3df2970d8f4443e9bfb32068406f6687c847083e1df0b1bacdb1c030cc70e0c.json",
+  "webp_src": "img/idioms/1084-9cbb29b4de8f.webp",
+  "webp_sha256": "424ff93e2abfbdc95ead78dc3961e755f8196b4e9ccb3711389fa35cd98824c1"
+}

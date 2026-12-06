@@ -1,0 +1,55 @@
+{
+  "no": 1101,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1101.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "e4856943de055b416cb3c62a3dc032fd1ee6e9b3d25d43bf0cbd4a89be9bb5bf",
+  "alt": "女孩握著毛筆在長紙上畫出粗細起伏的大片墨線，另一手壓住紙張，老師合掌微笑，同學圍桌讚嘆觀看她的運筆。",
+  "issues": [
+    "meaning: 紙上只有一條長幅波浪與抽象粗墨，不能辨識是字跡或書法，容易理解成水墨畫而非書法筆勢。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "紙上只有一條長幅波浪與抽象粗墨，不能辨識是字跡或書法，容易理解成水墨畫而非書法筆勢。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "長紙與流動墨痕為主，女孩執筆和觀者讚賞清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "執筆指節、壓紙手五指自然，同學按桌與教師合掌無異常肢體。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "筆尖接紙帶出墨痕，筆架托筆、墨碗和杯子放桌，物件接觸合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "墨痕未構成可讀文字字母數字，筆與紙無品牌浮水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小毛筆課，制服學童和教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ac59f436611675fef11a650f04662d5a11ebdfed0a6c0edfbb592b4edfbed07c.json"
+}

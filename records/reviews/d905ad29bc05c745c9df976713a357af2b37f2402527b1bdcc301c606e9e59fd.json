@@ -1,0 +1,55 @@
+{
+  "no": 986,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/986.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "61a88f84732d32b0d60db6a3ed0036f5acf8cdc848bd8cdc4f6636c48c5a44b1",
+  "alt": "兩名男孩原本一起提滿水的桶，其中一人推拒後轉身拿走抹布，最後輕鬆擦桌，留下同學獨自吃力提桶，老師在旁提醒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "上格原本一起提重水桶，男孩明確推拒轉拿抹布，下格獨讓同學費力提桶，自己輕鬆擦桌。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "三格交代原工作、拒絕轉選與結果，主角辨識一致。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "推拒掌五指、持桶指節包握柄、擦桌手掌接觸布，腿腳方向自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水桶提柄兩端接桶，雙手負重姿態合理，抹布貼桌面。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水桶、抹布、桌椅及鞋子沒有文字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小清掃區、制服學童與教師身形自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1307a4a30f5d29ea7e84c44c1ffbf7ea9d92f151f4388b770e2000e7628686ba.json",
+  "webp_src": "img/idioms/986-61a88f84732d.webp",
+  "webp_sha256": "3ab77b67586b0c1ce80f199ced83ae22500fb2492c893106a2683c794892d63d"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 950,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/950.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "9d09fba5cd6b3e235bfc55616624aaa8a2e521ff6dddd2dae7e0685e0e6d4aad",
+  "alt": "男孩展開畫滿喝水小動作的長幅連環圖，桌上鋪滿相似圖紙，前方另放簡短三格圖，老師拿著紙張疲倦地扶著額頭。",
+  "issues": [
+    "meaning: 桌上內容是飲水動作的重複連環圖，並非文章；可讀成漫畫分鏡過細，無法明確指向文章篇幅冗長。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": false,
+      "evidence": "桌上內容是飲水動作的重複連環圖，並非文章；可讀成漫畫分鏡過細，無法明確指向文章篇幅冗長。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "鋪滿桌面的大量圖紙與前景簡短三格對照清楚。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持長紙兩手握住上緣，教師持紙及扶額手自然；圖中小人未見多臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "長紙折疊與散頁靠桌支撐，杯具在圖內均放在桌上。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "圖紙只畫人物和杯子，沒有文字字母數字，書背也空白。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室，教師和學生制服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/3d9cb0fb1887b7dd42124355a3ce09f0d9b61fc00137c15882fd6df3fc108b24.json"
+}

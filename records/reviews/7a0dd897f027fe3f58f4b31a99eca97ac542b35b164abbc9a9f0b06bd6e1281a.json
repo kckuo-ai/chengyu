@@ -1,0 +1,55 @@
+{
+  "no": 902,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/902.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "a413eac322ae14d04dcb6d3def66995e49fab70cde3d23e172bbef3103407479",
+  "alt": "工人輕鬆揮動刮刀，牆上大片老舊壁紙便垂落堆在地面，旁邊男孩費力刮著小角落，女孩驚訝地望著兩人的差別。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "工人輕鬆一刮即揭落大片老舊壁紙，孩子卻費力刮一角，易如反掌的對照清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大片剝落壁紙及微笑工人為主體，孩子吃力反應為對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "工人垂手五指，握刮刀手指包覆柄；兩學生手腳自然、鞋底落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "刮刀貼牆、壁紙自上沿撕落且堆地，梯子及桶有合理支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "工具、工作服、球鞋均素面，牆面無字形標記。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校舍修繕，成人工人及學童比例恰當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/cfb0416c0e25a4256b445ec412e556b31b41cd7c5c3bd1df7143f8e04498d057.json",
+  "webp_src": "img/idioms/902-a413eac322ae.webp",
+  "webp_sha256": "74d829f4b6181511c3dc20da7223721a430c64d88bddf1f5e3511f115149f51b"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 1038,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1038.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "3fa09c901eb22010a05f3f300dfe9b5bd0a9664cb4d0a092b249bb44b4435bf6",
+  "alt": "桌上的大型作品仍蓋著白布，老師捏住布角準備揭開，兩名孩子和家長睜大眼睛向前傾，興奮地等待看見裡面的成果。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "布仍遮住待展示物，家長孩子睜眼前傾注視、教師即將掀布，呈現期待揭曉的時刻。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "遮布佔中央，眾人視線與前傾姿態導向未揭曉內容。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師捏布手指包覆邊緣、垂手五指，家長按膝及女孩雙拳自然，雙腳接地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "布沿被罩物輪廓垂下，教師直接提布角，沒有拉繩結構問題；桌腳穩固。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "黑板只有裝飾花朵和彩旗，衣物與鞋子無文字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小教室的親子成果發表，成人與學童比例適當。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/4ed2fa43e2e8e8031f03c392bb7c7ee44d2244e8ff31c1a0fea6c3a4d3d0fe0a.json",
+  "webp_src": "img/idioms/1038-3fa09c901eb2.webp",
+  "webp_sha256": "98ad7fd626c0a1bb33e82e576f7617ca469dd498bf3472c272383afbbbeb6297"
+}

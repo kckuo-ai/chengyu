@@ -1,0 +1,55 @@
+{
+  "no": 1085,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1085.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "4a7ea5397048a2220fe47082c929b9acb08060300a373c2a8cd2858a83d79d94",
+  "alt": "男孩彎腰端點心並搧扇討好拿著器材室鑰匙的同學，對方靠著門框得意微笑，另一名男孩擋住後方想借器材的學生。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩向掌管器材室鑰匙者彎腰送點心搧風，另一人擋住普通同學，權力依附與奉承明確。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "鑰匙、傲慢持匙者和彎腰男孩形成中心，旁人不滿為對照。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "搧扇與托盤恰為兩手，盤底沒有第三手，制止掌五指；交叉站姿自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "盤子由手掌托底，扇柄握穩，鑰匙環由指尖捏住，器材架支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鞋面素色，鑰匙、球及扇面沒有品牌文字數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小運動器材室，學齡制服人物比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d0bffef0bc2c1611ee65af836e5645e2a0e4d9368585c100cb5fac918bbd6763.json",
+  "webp_src": "img/idioms/1085-4a7ea5397048.webp",
+  "webp_sha256": "1b563db96c6782a7bd4274c67831ffddaf454f4b450a79f27a374e05cd5f70a1"
+}

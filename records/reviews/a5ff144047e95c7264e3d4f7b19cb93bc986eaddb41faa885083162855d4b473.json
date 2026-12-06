@@ -1,0 +1,55 @@
+{
+  "no": 889,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-1/889.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "6a0620646ed1164628f65434ee1f6fba237518710e015b38ac60bb3e49361ddb",
+  "alt": "百貨休憩區擺滿精緻甜點與購物袋，男孩仍伸手想要櫥窗裡的玩具，父親疲倦地打開空錢包，母親在旁擔心地看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "空錢包與桌上未吃完的大量甜點、購物袋形成對照，男孩仍索求玩具，呈現過度享樂。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "櫥窗、索求男孩與疲倦父親構成單一焦點。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩伸掌五指，父母持物手與肩臂連接自然，人物站立穩定。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "錢包確實張開且無鈔票；甜點架、玻璃櫥窗與購物袋均有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "玩具為普通木船、積木與熊，鞋子、包袋與杯具未見商標或字形。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "現代百貨休憩區，學齡男孩與父母比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1a6049d54b2badfc4015ec72bc53e06442192d1b905b0c2dadeec6f03eee6767.json",
+  "webp_src": "img/idioms/889-6a0620646ed1.webp",
+  "webp_sha256": "6a9130df8c06f710642ea2aa079c24801ed14a7ab7d4fa14c7502d9e10396312"
+}

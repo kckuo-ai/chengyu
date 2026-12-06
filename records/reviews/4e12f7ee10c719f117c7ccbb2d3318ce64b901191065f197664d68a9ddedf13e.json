@@ -1,0 +1,55 @@
+{
+  "no": 1028,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1028.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "a67b60fb479904ed3842980fec9683cbfc4c53745833513f86f0fb17219f693f",
+  "alt": "老師指著枝頭由綠轉橙的番茄，孩子帶著空籃子期待觀看，上方圖畫顯示果實漸熟的過程，女孩想像它很快變得鮮紅。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "枝上果實仍橙黃未全紅，成熟示意最後紅果置想像泡泡，孩子空籃等待，清楚尚未完成但已接近。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "一株番茄與成熟三階段圖為主，圍觀表情有期待。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景托腮與按膝手五指，教師指果手臂自然，各蹲站腿腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "果梗連枝，竹架綁繩固定、植株紮根，籃子空置地上，沒有已收成的果實。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "示意只有果實和箭頭，校舍及籃子無可讀字樣。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小菜圃、制服學童與圍裙教師，遠處台北地標。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/2923db5d26eee66599f8d6ba059732ac9d3642b67c46ca9eeb5d82390cd0c7e6.json",
+  "webp_src": "img/idioms/1028-a67b60fb4799.webp",
+  "webp_sha256": "871dc65402271d8ebc799bbfc4c58528e1b8293c099f02504035259588f84659"
+}

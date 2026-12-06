@@ -1,0 +1,55 @@
+{
+  "no": 962,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/962.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "ea4f2fe255ff7d654ec0bd59090880c61802525cfb5ce7846beabf80dd3f9480",
+  "alt": "河岸邊大批軍人搬運沙包加固堤防，軍用卡車排成長龍延伸山路，志工在帳棚旁協調物資，孩子幫忙搬運紙箱。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "大量軍人與軍用卡車沿河岸和山路延伸，展現兵力眾多與浩大陣勢。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "前景運補、中景築堤及遠方車隊形成深度，隊伍規模縮圖可見。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "前景按地圖、搬箱、傳沙包手臂各兩隻，五指握持自然；遠景小人物無異常多肢。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "卡車沿道路行進，沙包由雙人托住並疊堤，紙箱與桌面接地合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "軍服與車身無字母號碼，地圖沒有地名字樣。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣河岸防汛與現代軍服，安全區學童運補，成人兒童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e0182d30a4b9539bebf445ff2957d3124e40863b11e7c7807cd6baba90929075.json",
+  "webp_src": "img/idioms/962-ea4f2fe255ff.webp",
+  "webp_sha256": "148a2b773c0e422b19a0fef0b6cc615a91fa1bdc024d9d21969bbe038183db67"
+}

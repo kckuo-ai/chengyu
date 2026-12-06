@@ -1,0 +1,55 @@
+{
+  "no": 998,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/998.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "aec5ba25f8da7b81b26271479633cd226d6cccefad435b4e165e969f3a00c38b",
+  "alt": "小圖裡男孩虛弱躺在病床接受醫師診治，如今已精神飽滿地坐起，雙手接過醫師遞來的水杯，母親在床邊合掌感謝。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "角落孩子病弱臥床、醫師診治，主圖同一孩子恢復精神坐起，母親合掌感謝，醫治轉好明確。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "病前小圖和病後主圖對照，醫師、孩子及水杯形成核心。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "診治手、持杯四手與母親合掌各有正常連接，未見多手；腿部合理被床被遮擋。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "聽診器連耳與胸口，水杯由孩子接握，點滴架及病床欄杆有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "氧氣插座純圓孔無O2，監視器空白，藥瓶點滴袋無標籤數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代病房、白袍醫師與國小年齡病童，成人兒童比例合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/63f970a140a2df700d72ab8a9d8a77faa5e3600b415291c7060700e0831b5c7d.json",
+  "webp_src": "img/idioms/998-aec5ba25f8da.webp",
+  "webp_sha256": "fac37b027df4dc5ebca340d682882542f32220785f38f5a9b2b803ecadd7ad30"
+}

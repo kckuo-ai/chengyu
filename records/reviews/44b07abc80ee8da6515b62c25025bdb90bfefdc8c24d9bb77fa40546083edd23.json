@@ -1,0 +1,55 @@
+{
+  "no": 1048,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-1/1048.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "f8487e0d6d17d9892bfab8389a2f6d3d6454aab9f9ae4f5b7328961978cdf4cb",
+  "alt": "四名孩子各拿不同地方的風景照片開口說話，上方泡泡畫著起伏各異的音線，老師和座位上的同學側耳仔細比較。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "四人持海岸、茶園、台北及湖景地域照片，泡泡以明顯不同長短升降音線表示各方腔調，聽眾側耳比較。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "四人並排、各自照片對應上方不同音線，手機仍可比較。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持照片雙手包邊自然、教師雙掌五指，聽眾手放耳邊且肩臂正常，站立雙腳完整。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "照片由兩手支撐，桌椅與講台透視自然，泡泡為說話圖示。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "音線為連續曲線、短橫與升降線，未構成可讀字母數字；照片無文字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣海岸、茶園、台北地標及湖景，國小方言交流課堂。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/84bcfa6049c2fab80597ff428d039adfc960472c19c10d0e2e24bcc277bf85bf.json",
+  "webp_src": "img/idioms/1048-f8487e0d6d17.webp",
+  "webp_sha256": "ba88b4d5861a308d235a0a26dbcc47c32e25918127efb0cd74a17997693cb1ac"
+}

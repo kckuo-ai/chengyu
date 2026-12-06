@@ -1,0 +1,55 @@
+{
+  "no": 966,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-53-redraw-22/extracted-2/966.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-53-redraw-22",
+  "original_sha256": "81121ecfefacfa393a0a26ba6adce1e1b3fa28fdae918577d1847e0db4b30233",
+  "alt": "大家圍桌討論防雨帳棚，兩名孩子抱著滴水紙箱，男孩卻興高采烈談起蛋糕、海魚與月球，老師指回桌上模型提醒。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "討論防雨物品時，男孩卻談蛋糕、魚與月球，老師指回帳棚，同學困惑，顯示說話偏離實際議題。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "大泡泡與桌上帳棚、防雨圖卡形成主題反差。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩雙掌五指，教師指向與撐桌手臂自然；持濕箱者兩手確實托邊。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "小帳棚有支架接桌，濕紙箱水滴沿底落下，泡泡清楚是談話想像。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "泡泡只含圖像，雨滴圖卡沒有字母或數字。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣校園戶外活動與國小制服，成人教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/826c12ea64a8356920c7dd0656255e85dcde1ef35f5067a144ff44eb126f9692.json",
+  "webp_src": "img/idioms/966-81121ecfefac.webp",
+  "webp_sha256": "54718b358f743db2d7c78b973c2ec15bdd85056651212373286a6283985e2cb7"
+}

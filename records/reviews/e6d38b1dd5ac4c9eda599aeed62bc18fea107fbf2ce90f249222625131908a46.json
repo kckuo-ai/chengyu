@@ -1,0 +1,55 @@
+{
+  "no": 1121,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-54-redraw-21/extracted-2/1121.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-06",
+  "review_batch": "batch-54-redraw-21",
+  "original_sha256": "4e399803e2509d563c68aa2dae9494cd47e907f1acba5454280f96e75fea0278",
+  "alt": "同學興奮指著把男孩畫成投籃高手的海報，大家滿懷期待圍觀；真正上場時，他卻慌張追著彈走的球，旁人驚訝失望。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "海報把同一男孩塑造成投籃高手、同學期待，實際卻接不住球，名聲與本領落差清楚。 已實際比較124張既有插圖及本批43張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "左右格同一海報與髮型主角，觀眾期待轉驚訝。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "伸掌五指與兩臂自然，男孩站姿跨步追球，無多手腳。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "球落在伸手之外呈失控，海報架支地，球場與籃框透視合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "海報只畫人物和投籃，鞋子和球體無文字數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "全圖可見鉛筆輪廓、柔和水彩暈染與色鉛筆疊色，米白紙紋保留。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小球場與制服學童，成人未混入學童。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一檢查人物頸部，沒有紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 124,
+    "comparison_record": "batches-53-54/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9bca2d71a4417f34b22bc1843aa8ba899bcd58a159f1271c11a8307d32a8b7d2.json",
+  "webp_src": "img/idioms/1121-4e399803e250.webp",
+  "webp_sha256": "23d868aaa3642a1cc3d3aa54801b15c0ab0bcf880f6fb596bd539f0b5dee729e"
+}
