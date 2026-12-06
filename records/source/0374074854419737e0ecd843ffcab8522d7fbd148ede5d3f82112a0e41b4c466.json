@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-02",
+  "audit_total": 1042,
+  "historical_passed": 426,
+  "historical_failed": 616,
+  "resolved_historical_failures": 546,
+  "active_redraws": 70,
+  "pack_size": 30,
+  "pack_count": 13,
+  "packs": [
+    {
+      "pack": 1,
+      "count": 4,
+      "ids": [
+        149,
+        520,
+        562,
+        564
+      ],
+      "file": "redraw-01.txt",
+      "sha256": "45927359039cdb94ea396c195cd9b6aa7bc2c5171a26c7527af35b7316e09d6b"
+    },
+    {
+      "pack": 2,
+      "count": 30,
+      "ids": [
+        581,
+        582,
+        583,
+        584,
+        586,
+        592,
+        594,
+        595,
+        596,
+        597,
+        598,
+        606,
+        610,
+        611,
+        614,
+        616,
+        618,
+        621,
+        624,
+        628,
+        629,
+        630,
+        633,
+        634,
+        636,
+        639,
+        642,
+        646,
+        647,
+        648
+      ],
+      "file": "redraw-02.txt",
+      "sha256": "b8eaf49efeb6f8666375521d6a14a80643942a138b1f949ef187aaf35eb9f8b8"
+    },
+    {
+      "pack": 3,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-03.txt",
+      "sha256": "4ac3c5c9af9cbb74e4ebf548d74b1e6e95923570638d8d6d9a32489cb2413687"
+    },
+    {
+      "pack": 4,
+      "count": 1,
+      "ids": [
+        724
+      ],
+      "file": "redraw-04.txt",
+      "sha256": "08c0d49c318a6eb19278ed98e78e06b993696310ce8ac3ba0332b65be8b81532"
+    },
+    {
+      "pack": 5,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-05.txt",
+      "sha256": "e48346b4a0d7faf4c44cedb9a42156ad0ea7ed34e797e38180bd920de6d73146"
+    },
+    {
+      "pack": 6,
+      "count": 30,
+      "ids": [
+        822,
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        831,
+        834,
+        835,
+        836,
+        837,
+        839,
+        841,
+        843,
+        846,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        856,
+        857,
+        859,
+        860,
+        861,
+        863
+      ],
+      "file": "redraw-06.txt",
+      "sha256": "e361479da895261f508e7b887d17b33a82b16b269d6b7671f6666b606d9f69cd"
+    },
+    {
+      "pack": 7,
+      "count": 1,
+      "ids": [
+        907
+      ],
+      "file": "redraw-07.txt",
+      "sha256": "914509ad8024eaf7f3d64d78d7782553bb115c5df50bfa6eb8e62f97de65e0df"
+    },
+    {
+      "pack": 8,
+      "count": 2,
+      "ids": [
+        922,
+        950
+      ],
+      "file": "redraw-08.txt",
+      "sha256": "9385310a0a3cd0f303ab68bc3146a82f57c774b900f4ceee462f6aeb0c33acd1"
+    },
+    {
+      "pack": 9,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-09.txt",
+      "sha256": "06890d03723cb1296bf4c89aa023e5ab215dca9a4d9941af43714ac0d3038c53"
+    },
+    {
+      "pack": 10,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-10.txt",
+      "sha256": "2eb867c285c58aae60c107ea6694f920ce2a2e13e897cd9040a600287d0852fb"
+    },
+    {
+      "pack": 11,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-11.txt",
+      "sha256": "22bf3811d0710bbab9c9223a62d5142b57d246c52412b265fcc2a465185ef833"
+    },
+    {
+      "pack": 12,
+      "count": 2,
+      "ids": [
+        1101,
+        1109
+      ],
+      "file": "redraw-12.txt",
+      "sha256": "f9bc5a19040217644a666d9dc7c39049916d5c0197aa2ed1e645b7f171abc850"
+    },
+    {
+      "pack": 13,
+      "count": 0,
+      "ids": [],
+      "file": "redraw-13.txt",
+      "sha256": "a6433635fc5df49a0570a9f6fcf30114aad5b6f161139507db7dd62627ff0bc5"
+    }
+  ],
+  "canonical_entry_store": "../../batches-53-54/remaining-redraw-index.json",
+  "style_source": "kckuo-ai/chengyu main docs/illustration-prompts.json root style_prompt",
+  "style_prompt_sha256": "08edc24101d8db3747ef1e10ef0bafa0eb3ec8bc8fbb18003067bda623e6f7e4",
+  "website": {
+    "count": 1466,
+    "version": "v141"
+  },
+  "latest_batch": 54,
+  "pack_membership": "stable original final groups;completed IDs removed without shifting other packs",
+  "latest_publication": "77d1b8af8d25799dd1c79bcb2df6fbc79b2d9af9"
+}

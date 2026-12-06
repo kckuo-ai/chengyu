@@ -1,10 +1,10 @@
 {
   "original_count": 2175,
   "original_bytes": 7539585133,
-  "record_count": 8420,
+  "record_count": 8434,
   "scanned_git_blobs": 2304,
   "website_count": 1466,
-  "website_originals_found": 1245,
+  "website_originals_found": 1395,
   "website_originals_missing": [
     {
       "no": "3",
@@ -13,28 +13,9 @@
       "original_sha256": "195fb0250ef04f78246d3695a302b0775313c84daed2def0803fddb7be713d40",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/3",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "6",
-      "word": "朝三暮四",
-      "webp": "img/idioms/6-d83eb4328683.webp",
-      "original_sha256": "d83eb43286830e3b9d1f789bbf1b7164183a7c7795a5f1d000a633d9e13321bb",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/6",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "7",
-      "word": "水落石出",
-      "webp": "img/idioms/7-aa6ea79cf4e2.webp",
-      "original_sha256": "aa6ea79cf4e21cdf2bc6584ccea974c73df79a029782718a135e1d9008ab0660",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/7",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/ddaf18f7c0f2fecd0711c903baaa06ba7f4f68398a48bd36dd9e75319a2eeb40.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/6bcab5db13274aeae12abbaa5c538dea864527a1d694c621bbe5fa8af31abc9a.json"
     },
     {
       "no": "24",
@@ -43,68 +24,27 @@
       "original_sha256": "cf8a4d790c16d7c7ea43f7c4bc673b3bd1b2ace785df6c89ede504b37dfa090d",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/24",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "48",
-      "word": "一鼓作氣",
-      "webp": "img/idioms/48-511561202b16.webp",
-      "original_sha256": "511561202b16efd3710c4e3857203db5932aa0cfb1ac795ab291ff878f7e44ce",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/48",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "61",
-      "word": "死灰復燃",
-      "webp": "img/idioms/61-a70c6436b47c.webp",
-      "original_sha256": "a70c6436b47c14c810caabe01be1b52b46abd16501cc025a7ac4d4447efbc014",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/61",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "88",
-      "word": "一言九鼎",
-      "webp": "img/idioms/88-e2e44ac3c66e.webp",
-      "original_sha256": "e2e44ac3c66e22cb4c20e3afe6db8517f71c47dd55cc9211268c5b5682038764",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/88",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/c99ee444b82589dfe9e63f07a88d0c54da4359ba23262dc3ef6d9a432a7b75c6.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/6c16c6cb1bb39d6ac0f199cf99b5dcb5983476e6674c83ca4e239681bfb3a8b3.json"
     },
     {
       "no": "149",
       "word": "笑裡藏刀",
       "webp": "img/idioms/149-cd8271aba325.webp",
       "original_sha256": "cd8271aba3251920d235575cb0acb91cd374e956017db291be44216b593810d7",
-      "original": null,
+      "original": "originals/cd8271aba3251920d235575cb0acb91cd374e956017db291be44216b593810d7.png",
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/149",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "170",
-      "word": "開門見山",
-      "webp": "img/idioms/170-9786252c1148.webp",
-      "original_sha256": "9786252c1148bd30046f7bc48cbe46385a1c4cc83ef5871a237a71b91d4f91bf",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/170",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "400",
-      "word": "順水推舟",
-      "webp": "img/idioms/400-3d5597e1cbad.webp",
-      "original_sha256": "3d5597e1cbad6ed2c9432ed0783b213f8e620a3d1c3d794bd56bf8c29c777d47",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/400",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/1189348b6ef6f368cd0d617f56aa1a77dedefcd3c69d81c88781fdbe3c26fd36.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/40a12882acec1af89406797e7ca6bff7edf2aa678c1d07963bc7935dacf3c6a8.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-38-final-group-01-redraw-30",
+        "original_sha256": "dae2a17b466d7978d0cc91efe82136e945ce7029292e49a04b243fb134163d3f",
+        "original_archive_path": "originals/dae2a17b466d7978d0cc91efe82136e945ce7029292e49a04b243fb134163d3f.png",
+        "review_archive_path": "records/reviews/96e7771409203a2ceddb9c75cf9e65b48cd566fd87ea84ef701384096302ed9d.json",
+        "passed": false
+      }
     },
     {
       "no": "413",
@@ -113,18 +53,27 @@
       "original_sha256": "51171727f36eebc2363f60f5624500e324825e0cc8f0c184879f4114b67911cc",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/413",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/7df1cde2c781058bd2833e36c6f7791dcda2c7e0cf41a4cf8160500900067f76.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/a2d240c0ed32c1fc837aecf1347afe06d96e0f9d10fcb2c5c22357d08f0129dd.json"
     },
     {
       "no": "520",
       "word": "一字千金",
       "webp": "img/idioms/520-9d8356176657.webp",
       "original_sha256": "9d83561766578c99f2c39505a2fa5f48a2688afdb0738b05837fd3efd3a30550",
-      "original": null,
+      "original": "originals/9d83561766578c99f2c39505a2fa5f48a2688afdb0738b05837fd3efd3a30550.png",
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/520",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/9ed5c19442e4b6a76dcf6280ef321281d094ca87228cdadef58f46cd798f5b31.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/fc3beffe900080c9f7e24e74784a5a27467d779b176a85977a7707208ad95567.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-38-final-group-01-redraw-30",
+        "original_sha256": "29cad1e279050824157defc63c61b1aa30da48ee8c17d9a23497e89e0923962a",
+        "original_archive_path": "originals/29cad1e279050824157defc63c61b1aa30da48ee8c17d9a23497e89e0923962a.png",
+        "review_archive_path": "records/reviews/f2ee870158e2c1d2530711ccc77892ac5542636ad9c7283ec789694ed83f9e35.json",
+        "passed": false
+      }
     },
     {
       "no": "571",
@@ -133,8 +82,9 @@
       "original_sha256": "3016e2e4b6f7f1daf6eab05299bbc8ecc6b459cb086a689a98ced5edb9dcfc66",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/571",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/2b83b7e33fc66f40c547dd6acd29e78e4d7e056cef7f93817fcec8aff6794057.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/fbf6b183c9083541f27650ec81af431b43c42236321ac2ab048eeeb1d7678316.json"
     },
     {
       "no": "647",
@@ -144,27 +94,8 @@
       "original": null,
       "review_record_present": false,
       "current_review_path": null,
-      "review_status": "missing_historical_review_record"
-    },
-    {
-      "no": "650",
-      "word": "言簡意賅",
-      "webp": "img/idioms/650.webp",
-      "original_sha256": "4e9ddb4f64eb1124e8801da5010f1e42118ae34e1768887d5e4ad58c7b67e273",
-      "original": null,
-      "review_record_present": false,
-      "current_review_path": null,
-      "review_status": "missing_historical_review_record"
-    },
-    {
-      "no": "657",
-      "word": "窮途末路",
-      "webp": "img/idioms/657.webp",
-      "original_sha256": "c939bbbd3809e99a0a754601f3af237fb8b424ee297f24ad888aac632eb65541",
-      "original": null,
-      "review_record_present": false,
-      "current_review_path": null,
-      "review_status": "missing_historical_review_record"
+      "review_status": "missing_historical_review_record",
+      "current_prompt_path": null
     },
     {
       "no": "658",
@@ -174,37 +105,8 @@
       "original": null,
       "review_record_present": false,
       "current_review_path": null,
-      "review_status": "missing_historical_review_record"
-    },
-    {
-      "no": "670",
-      "word": "落花流水",
-      "webp": "img/idioms/670-01d89556c4b6.webp",
-      "original_sha256": "01d89556c4b6ed1acba0430d52d658fa84b82b8e4cdb9cb076f3941a0289e828",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/670",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "671",
-      "word": "江河日下",
-      "webp": "img/idioms/671.webp",
-      "original_sha256": "4ee965c5625e78699a6dc4cf0b1443f44d91778a413c6be0ecfb060b2fbfeef5",
-      "original": null,
-      "review_record_present": false,
-      "current_review_path": null,
-      "review_status": "missing_historical_review_record"
-    },
-    {
-      "no": "677",
-      "word": "體無完膚",
-      "webp": "img/idioms/677-0774e3e1893d.webp",
-      "original_sha256": "0774e3e1893dade1a3155b6b008c918b4d07365c5e82e26b81aa3258ae99bde5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/677",
-      "review_status": "record_preserved_requires_future_review"
+      "review_status": "missing_historical_review_record",
+      "current_prompt_path": null
     },
     {
       "no": "705",
@@ -213,8 +115,9 @@
       "original_sha256": "1373400541adba4d62861b4dcbb22ce4238ffa85f8dd303cca163378ed0ee0b3",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/705",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/1302f8e5330c2f7599344eb9f33decfa96c92941b68ded1b3bd9a9892484630c.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/40f1be6401f91b5db80c256c927584e4a0820542bff11b4b26442b67abaafc64.json"
     },
     {
       "no": "934",
@@ -223,18 +126,9 @@
       "original_sha256": "db7108455b18c2d81fb9f01d5225078a31e8e6cd28f53027bdf2b6ce4604c143",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/934",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "935",
-      "word": "橫行霸道",
-      "webp": "img/idioms/935.webp",
-      "original_sha256": "4544bcb4b4c1fdf96aa060d820b217edcaa6ed8d71c6bcdadf2ec5cb968ebe5c",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/935",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/375fe9df903986fdd44e79cf054a93f7873782aba8d1a0b08a07c31159f715e1.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/853afe335b9ca72c0e49640182abf337c0ab7f3a974ffeaed1963e9561410b4b.json"
     },
     {
       "no": "936",
@@ -243,118 +137,9 @@
       "original_sha256": "e3af446ebdc8b65f46a15e88735c73551c815dde362a56c215c8244021330abd",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/936",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "937",
-      "word": "羊質虎皮",
-      "webp": "img/idioms/937.webp",
-      "original_sha256": "360786d297a5a693b8b560dcdab72d01e67a128f96e0facae69a9fbd3a95b7f7",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/937",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "938",
-      "word": "責無旁貸",
-      "webp": "img/idioms/938.webp",
-      "original_sha256": "e68c3623aca210467d931ae144fae1eb14294648655c5075af8136e698687e44",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/938",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "939",
-      "word": "幸災樂禍",
-      "webp": "img/idioms/939.webp",
-      "original_sha256": "61111ce91e12d2e3471c18c38fb233e61f464a7477d1d4ded1ca8cb4f072fb12",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/939",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "940",
-      "word": "陽奉陰違",
-      "webp": "img/idioms/940.webp",
-      "original_sha256": "547dd07da9c57f6d29e339736e222caead3dd0abac7f18f9900ae9ccead94ceb",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/940",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "941",
-      "word": "異曲同工",
-      "webp": "img/idioms/941.webp",
-      "original_sha256": "83254a258406e7c242a32ebde711268798f6b1a8986c636625c00564e12c59a4",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/941",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "942",
-      "word": "懷才不遇",
-      "webp": "img/idioms/942.webp",
-      "original_sha256": "cb201da0eb3909451d63e15dc09fed53847c8618c7741b2537b006b24538c919",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/942",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "943",
-      "word": "無理取鬧",
-      "webp": "img/idioms/943.webp",
-      "original_sha256": "8f574be437bbeaa51cc3fce6e3ac14e27897ffec33f1d27fa75819b74b47c934",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/943",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "944",
-      "word": "隨聲附和",
-      "webp": "img/idioms/944.webp",
-      "original_sha256": "e0f8122b24681d0e12eff8de81a4de1bcaa36884b3e3572462b08276ddcf44e6",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/944",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "945",
-      "word": "旗開得勝",
-      "webp": "img/idioms/945.webp",
-      "original_sha256": "deee9c74138fb97b7e4e6e4896566ccba5bbc09abd3b2e5d43285694bc63fb08",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/945",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "947",
-      "word": "披荊斬棘",
-      "webp": "img/idioms/947.webp",
-      "original_sha256": "924148bd2fd7195ce4c58e8e5f9a9113fb6e5228ce1b2e50e7bdb6e50cc352d3",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/947",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "948",
-      "word": "葉落歸根",
-      "webp": "img/idioms/948.webp",
-      "original_sha256": "dc8c58072bf7950ad21f6054fdfdaa05afc7937ef735b1dee229ab07cc728a7d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/948",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/44a179ff95c527276568b3edeedf9b328fae6eb5e885ab114b9408bfabaa8506.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/1cd120596ee9c9463df7524c2168f3558ae494cd5f31bb0115634de6b12bdbdb.json"
     },
     {
       "no": "949",
@@ -363,18 +148,27 @@
       "original_sha256": "53f994f2f2fe7932f740cdc1bdb8f4bb7731ff0a93a49c77b7710b41d42b3d0e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/949",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/6b4b2e9cd01cc5dad27472d80aa69c7719b8c6b32c7a121f70ba3fc19b100862.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/8a8dfaa96a1779e0ec4c5f5d3d3bca9583e2e1c9b12e471dc20007d6bde8f9f5.json"
     },
     {
       "no": "950",
       "word": "連篇累牘",
       "webp": "img/idioms/950.webp",
       "original_sha256": "5ef2d37ec55df76f9a4b92b828c23b166774c0fb6c0d1a3ab74460eca646a32c",
-      "original": null,
+      "original": "originals/5ef2d37ec55df76f9a4b92b828c23b166774c0fb6c0d1a3ab74460eca646a32c.png",
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/950",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/2fda4db8096fc26c2adaa49128cfe327a8bfef4b555e4f2f5edc3201ee57d8e5.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/f25579595b61975906ed2e95747e4bfb36528997e4ba0e1b9eba72871d2283dd.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-53-redraw-22",
+        "original_sha256": "9d09fba5cd6b3e235bfc55616624aaa8a2e521ff6dddd2dae7e0685e0e6d4aad",
+        "original_archive_path": "originals/9d09fba5cd6b3e235bfc55616624aaa8a2e521ff6dddd2dae7e0685e0e6d4aad.png",
+        "review_archive_path": "records/reviews/9ecba5481a12bb39d09fc44500b579a71f7840bf01f228ef630b7139c468e7be.json",
+        "passed": false
+      }
     },
     {
       "no": "951",
@@ -383,118 +177,9 @@
       "original_sha256": "fd55306a3a2277fad7d7edf8c9429e76249a62fee7aaf16fff9e5dc93115be91",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/951",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "952",
-      "word": "並駕齊驅",
-      "webp": "img/idioms/952.webp",
-      "original_sha256": "80fe51f6ba524a41d60bf9960101e535c8e7211bbe72f223343c01917efa65bc",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/952",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "953",
-      "word": "義憤填膺",
-      "webp": "img/idioms/953.webp",
-      "original_sha256": "c23911a1253f598a84550e49841fcd9a7b5bc514bcdd9e32f1ed1bd6b6c3df25",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/953",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "954",
-      "word": "揚眉吐氣",
-      "webp": "img/idioms/954.webp",
-      "original_sha256": "4edb919326fd95d2227aab3b8e7d4423fd561ca3555c46126b4d5d203f7aae1d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/954",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "956",
-      "word": "起死回生",
-      "webp": "img/idioms/956.webp",
-      "original_sha256": "a47ddd43f8ea370de2f760c803e1703a69119f3803969abfe8d1c96cb77816b8",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/956",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "957",
-      "word": "多多益善",
-      "webp": "img/idioms/957.webp",
-      "original_sha256": "672f3eae8f3ffc85a03c84fd6c6de8f1268d015368831a64761eb22276cf1314",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/957",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "958",
-      "word": "阮囊羞澀",
-      "webp": "img/idioms/958.webp",
-      "original_sha256": "3f18d257eb1dfb63634de88d6a0e2fae047c2e15c1f6ca1133649f3b0a5ce629",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/958",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "960",
-      "word": "大名鼎鼎",
-      "webp": "img/idioms/960.webp",
-      "original_sha256": "93e33b45483ebd6f45f9f7f8c1730dc5c68d101ad77fe75851fe85f120ae1fcb",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/960",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "961",
-      "word": "千頭萬緒",
-      "webp": "img/idioms/961.webp",
-      "original_sha256": "d7fdb34736533bdfe323ef47e90422953c8f567553757849fac2ce084cce417d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/961",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "962",
-      "word": "千軍萬馬",
-      "webp": "img/idioms/962.webp",
-      "original_sha256": "36b3e07b8224849c5486c91b1b3f3520ff54acc720ce0bcc4c98f605f14a5ee4",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/962",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "963",
-      "word": "左顧右盼",
-      "webp": "img/idioms/963.webp",
-      "original_sha256": "ce0ebd885b1e26515aa179ded7940b3ddba27dd4ce0febf68546d78209477d54",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/963",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "964",
-      "word": "各有千秋",
-      "webp": "img/idioms/964.webp",
-      "original_sha256": "044e38f379d9e58545df052115d88cd16ba0fe9b2658fa227f8a133a30d1dfc5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/964",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/c8f1c78c8f2f06b447225d2abc5d213785fc802b781f5b2f3d81a0da81d3851d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/ef2695ff592197656596637b05c3b0b20edcddd4eb6a6b5ded9b0bdd0dc4eba6.json"
     },
     {
       "no": "965",
@@ -503,28 +188,9 @@
       "original_sha256": "753e3199f1daf3200ba906e8249d63696de78689dac03d35c11fa20178856e88",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/965",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "966",
-      "word": "不著邊際",
-      "webp": "img/idioms/966.webp",
-      "original_sha256": "e6a3e0ad4cf483529d7576a4b68661db322edcd2c6d5c1c51346226467492578",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/966",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "967",
-      "word": "不可思議",
-      "webp": "img/idioms/967.webp",
-      "original_sha256": "6d4c2a00f2a00cb23209b8805c4b957f1e89b2a472f42f0a52acb23c334dbbd6",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/967",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/ef462f0ed5cf0799b3bc03a9b167e4a7b63295ccf3e3f75e942b3be2df0c8d5d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/bfc30c79714d4eb78ae9913d93a66039812da477db5ab8da4f72987a9a327d97.json"
     },
     {
       "no": "968",
@@ -533,48 +199,9 @@
       "original_sha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/968",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "969",
-      "word": "大智若愚",
-      "webp": "img/idioms/969.webp",
-      "original_sha256": "4896b788e5181b10e7a130e56295f62082de6a3208712d06cef00617c82be4c5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/969",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "970",
-      "word": "眾叛親離",
-      "webp": "img/idioms/970.webp",
-      "original_sha256": "34664d65f0fd8f13be076dcd9abe6f3c5124cb2b781c8ae595da53bd4a3e5fee",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/970",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "972",
-      "word": "以逸待勞",
-      "webp": "img/idioms/972.webp",
-      "original_sha256": "e7a6c39e7b56d1b1f222026c151eb270e7e1061c8158e5c599883ab3a009474d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/972",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "973",
-      "word": "人心不古",
-      "webp": "img/idioms/973.webp",
-      "original_sha256": "d686f504a18235a975295a1b1b5620c273d42cc0426f9d8c7c41bdea020adfce",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/973",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/2a6edeeee795ed186b9621558eaaf13b006c00e28df748a8886a4e2c073cb604.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/cee7229c5853a330868a8aebee511aac117b71535a52c818860d63954148f6fb.json"
     },
     {
       "no": "975",
@@ -583,28 +210,9 @@
       "original_sha256": "94a79de6e9067e2783906f7ae1be78c64213c17c3a8619201c38927b2976a75e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/975",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "976",
-      "word": "立竿見影",
-      "webp": "img/idioms/976-16b10a7aeb8b.webp",
-      "original_sha256": "16b10a7aeb8bfe5fb81071e9b44df49adb216e7cc5ea5bc0821c6d67ed68f07f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/976",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "977",
-      "word": "一盤散沙",
-      "webp": "img/idioms/977.webp",
-      "original_sha256": "dfbad9474e5c2ac56146055047445ecd7d0db403bb359511415310dad24a4483",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/977",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/30af5ee755e4c40857c2653aad36f2bedd79b8b588aa48515260f34754d0026b.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/b1597e32c8ebf9bebb7a515afd2e7442a9211f3a11727dd7a6fa87d5491ff72b.json"
     },
     {
       "no": "978",
@@ -613,18 +221,9 @@
       "original_sha256": "6a52e71ba0a40e02976771ca2535350518269377621c76fcffe04997b7584c84",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/978",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "979",
-      "word": "錦囊妙計",
-      "webp": "img/idioms/979.webp",
-      "original_sha256": "9dcfb0b2e8159927316c5af3d851cfb199b84717e8b8489e2e82dd4a6d970bbd",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/979",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/30a9da89aebe96132d85cc6621d7b7bd018d94cfd23e76992b29f42497da2831.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/e6c2fd40279abc9170228cd6a5abb10ba47614d481f3b323a13b59e86b4b91a5.json"
     },
     {
       "no": "980",
@@ -633,8 +232,9 @@
       "original_sha256": "43cc28c1b365e7d1127f2aae4acb189107457e24ac23240e5f4edb34bb29d911",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/980",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/a647617b9d886d0dde2282a5ebb351b88c20ac456db4fe2feb036d4aaefb02ca.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/d0315fc698e055a6d4174eadd16568f3a898e4498ee043795f7566518ebc739a.json"
     },
     {
       "no": "981",
@@ -643,8 +243,9 @@
       "original_sha256": "926eed719fd8bf14c782a6e28a1028912fbe9fedd0943eaedf06f5fa2767b91f",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/981",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/23818c9aa25b59015cfb42402bda17cae470af8d221026ed614df4d7cf80d4cd.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/d4e98078f58b4059d0aae0cddd4ce8d4fcd2939af45a358e6f7655abd293eb81.json"
     },
     {
       "no": "982",
@@ -653,148 +254,9 @@
       "original_sha256": "48ff14cc563c792c74895c999265570e37a6c784ed20144a25484fb6dd053518",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/982",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "984",
-      "word": "目光如豆",
-      "webp": "img/idioms/984.webp",
-      "original_sha256": "58d25680e2bc5d529f8c329369a8623548ae332227df5cbcda40b05448feb814",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/984",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "985",
-      "word": "全軍覆沒",
-      "webp": "img/idioms/985.webp",
-      "original_sha256": "ddd23864b5239b012b50bad5ed66ccf477d911e2c6232b6c6982defa77ac271f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/985",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "986",
-      "word": "避重就輕",
-      "webp": "img/idioms/986.webp",
-      "original_sha256": "e598e37554864ab5fbb6946c0d1b80e3313c79913e83e60d2900be1d3e1bc829",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/986",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "987",
-      "word": "矯揉造作",
-      "webp": "img/idioms/987.webp",
-      "original_sha256": "510fb1e8c78c00bc137af76f460c9bde79307007bdf22976429cebaba875946b",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/987",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "988",
-      "word": "老謀深算",
-      "webp": "img/idioms/988.webp",
-      "original_sha256": "2b68417cf7a15d0e5d685e228317f45926bfe8bbe5a0e7dc6c719c499effee7d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/988",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "989",
-      "word": "分崩離析",
-      "webp": "img/idioms/989.webp",
-      "original_sha256": "3c2b6eb793850e42a56991dcc87a975c1ad4c586312f47a43e75736730ca7df0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/989",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "992",
-      "word": "刮目相看",
-      "webp": "img/idioms/992.webp",
-      "original_sha256": "748763f8283baf364af6aa66ea182943b956e15cfaf81ee29c639cf57eba8ae0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/992",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "993",
-      "word": "五光十色",
-      "webp": "img/idioms/993.webp",
-      "original_sha256": "6ac7f0585a012d6c8d1c1583ca9bddf83da668413a646d7072acbe5320b43969",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/993",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "994",
-      "word": "引人入勝",
-      "webp": "img/idioms/994.webp",
-      "original_sha256": "0aa6264ca750c61b9c8ea9cde2b5656f6146aed5502dfd42e77935791018f227",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/994",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "995",
-      "word": "牛刀小試",
-      "webp": "img/idioms/995.webp",
-      "original_sha256": "99930232d83f4de5086a164815e0f38e6cbd18c6754db82da3ffc6116632f5f5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/995",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "996",
-      "word": "年高德劭",
-      "webp": "img/idioms/996.webp",
-      "original_sha256": "61a196e3af759609845b7cd66ee5ab0e06456c7cb97a622ca68055625a2bb348",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/996",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "997",
-      "word": "守望相助",
-      "webp": "img/idioms/997.webp",
-      "original_sha256": "b5a5237f035eb1ebecaec59170dc3a5d651764af4c3c941f833498c64032259d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/997",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "998",
-      "word": "妙手回春",
-      "webp": "img/idioms/998.webp",
-      "original_sha256": "532c290035e065d1565a95b1c7736895aa36c35f7dc7781c10db9bd2d9bb0b9c",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/998",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "999",
-      "word": "天翻地覆",
-      "webp": "img/idioms/999.webp",
-      "original_sha256": "d2ed1bc14980c1f9d3bcae015599c19a514e5a09d05006899d19cea3027d10c5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/999",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/a769a4e58f6973fbe26acb61ee0bb376c65723f6afa91b82b6666ae4f01469aa.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/61028659e9cf7d46d1b9ce4c8b56b673968b4a4df070811af9e575a9a4e64f3b.json"
     },
     {
       "no": "1000",
@@ -803,18 +265,9 @@
       "original_sha256": "fe747f1ec5e5d582fe8d126cafed9e9b0b03f8abc2bfb1f9f64e229f6d6c7df0",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1000",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1001",
-      "word": "快馬加鞭",
-      "webp": "img/idioms/1001.webp",
-      "original_sha256": "5c40fe692b417bb42c3453e9b19cc118f4ea91e680be73bf61c9c75665ab715f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1001",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/0e10f8a775b5249c9a0fd0a1fe75c7a8eabaef1783fd0431c7808a4d4be2363a.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/c99177ec1209aafd94a7da3875325e943eae07afe059c5ff8ab9c23072e9f9ad.json"
     },
     {
       "no": "1002",
@@ -823,18 +276,9 @@
       "original_sha256": "b72df58b8af19a3b92124b4bfffaad67233ebfb56f7b0ca5bead8c077ee3cab1",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1002",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1003",
-      "word": "冷言冷語",
-      "webp": "img/idioms/1003.webp",
-      "original_sha256": "eb9a8746d8adc2905a29e1406cbbd81fd7a45e077f5af06cd3ab4eaf6fe9c8b0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1003",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/0778b831fcbee9da075649ab0cd90cdf9b74dd42d2f0658b6823718324c40048.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/bec99833f2e7935eaf6370c2adc6ff197763a4311bc8f108b94360ceae359141.json"
     },
     {
       "no": "1005",
@@ -843,138 +287,9 @@
       "original_sha256": "b9928fcf36f13aa1c2a573a0e59a765a557ffef0464bc2867ff10319119460c3",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1005",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1006",
-      "word": "言之有物",
-      "webp": "img/idioms/1006.webp",
-      "original_sha256": "329d0c5db64dcbae2fa81ab27a37ca21e4e65294bc8d1dc93fa2c289e7b0292c",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1006",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1007",
-      "word": "投機取巧",
-      "webp": "img/idioms/1007.webp",
-      "original_sha256": "c7a3aaccb67463641a6832e8ebae3b8482364293be41514265c35107354a289f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1007",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1010",
-      "word": "溫故知新",
-      "webp": "img/idioms/1010.webp",
-      "original_sha256": "7b7408e67ef45c50a33a8b1a2c3db53d4738475fa512e2f24fb9f56a913ea07a",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1010",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1011",
-      "word": "狼心狗肺",
-      "webp": "img/idioms/1011.webp",
-      "original_sha256": "b30c91d9a3e7f98b95125f8fe46bb6b5bbd59a214b312811bd2ea324ca92a926",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1011",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1013",
-      "word": "頑石點頭",
-      "webp": "img/idioms/1013.webp",
-      "original_sha256": "a42834f8c54cf9c42a099a1cafe403559c1c264853c874b39eb60bfef3f75524",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1013",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1014",
-      "word": "罪魁禍首",
-      "webp": "img/idioms/1014.webp",
-      "original_sha256": "0e9aa2bbac2033b9342f9c9c19446f1a2c6e962fa5e1044f56b0fd6592c79963",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1014",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1015",
-      "word": "冤家路窄",
-      "webp": "img/idioms/1015.webp",
-      "original_sha256": "bd7c7fd375b2da3c152f14abe454b360a8359cf781cd3b4b5e779868d7c966ef",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1015",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1016",
-      "word": "珠圓玉潤",
-      "webp": "img/idioms/1016.webp",
-      "original_sha256": "bf2d092fe3de95dbe5727588deeb7acf5ebee2f2d62ec88969b9034586868ded",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1016",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1017",
-      "word": "焦頭爛額",
-      "webp": "img/idioms/1017.webp",
-      "original_sha256": "b0227c403c9d0a7b3df600d107159bed59d69daec6beb1f6f6652ddfa2afe82d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1017",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1018",
-      "word": "德高望重",
-      "webp": "img/idioms/1018.webp",
-      "original_sha256": "6aa3ddf9a78f0e3172f64a5c0a7e149232f478362c3decfa53517f556fd43809",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1018",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1019",
-      "word": "銳不可當",
-      "webp": "img/idioms/1019.webp",
-      "original_sha256": "375f76f43aec49897319850e306c538ed936f1ca283faccba555857292faa4d5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1019",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1021",
-      "word": "胡作非為",
-      "webp": "img/idioms/1021.webp",
-      "original_sha256": "6b9cf2c2c93c7b0d14b391515696f580aefd041099b08e2bd4a34df5e769e0fb",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1021",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1022",
-      "word": "漏網之魚",
-      "webp": "img/idioms/1022.webp",
-      "original_sha256": "7448d0199e343e1efe8cd7c4dcecff7196ce3cc16503d01b254ce82475792ba8",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1022",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/636bc446fb3dbd6c4734e72835fc82fa6fd2d2c8156a83b909c12d9ed3d7e559.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/49823db02c529574fe0343e216d0d59feeae0aea816062f8edeb0494382bcb25.json"
     },
     {
       "no": "1023",
@@ -983,18 +298,9 @@
       "original_sha256": "47d7c2edb01c4b90575f29caa34b7a599d78a14dfc11025035f8ba1e8e0c3e33",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1023",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1024",
-      "word": "無所適從",
-      "webp": "img/idioms/1024.webp",
-      "original_sha256": "f281d82669b424137a40ca437b0b5048f9641f2a40000043d66a2ad54765fcd9",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1024",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/df084d6e65a2c39c85ca597766ab7d87493ae6d56a96890e33f2107a54d35a35.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/f7e3e325e6d74b804ec4b26910ce717f491e3826bb5de9a36484763687d7c9a2.json"
     },
     {
       "no": "1025",
@@ -1003,98 +309,9 @@
       "original_sha256": "428814bc5516d968de51f595ebec6e1bba419424a805d0224dfe27fbe1013fa5",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1025",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1026",
-      "word": "錙銖必較",
-      "webp": "img/idioms/1026.webp",
-      "original_sha256": "68c0dfe7e1f0fda52456dda96d649fe5fd020d8690f1553688b9fd51c4b87e18",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1026",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1027",
-      "word": "苟且偷安",
-      "webp": "img/idioms/1027.webp",
-      "original_sha256": "f33193b145568dd4e8ad69a4c868a20411b43ec9e96cc24c1b7ddd5587aeeeb5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1027",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1028",
-      "word": "指日可待",
-      "webp": "img/idioms/1028.webp",
-      "original_sha256": "b36d23856f436b8d642e656fdf8e5cd19671b26fbb74b4da7017f8cad79d496e",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1028",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1029",
-      "word": "蛛絲馬跡",
-      "webp": "img/idioms/1029.webp",
-      "original_sha256": "f54d834c0c84cfff527f425eb8e1e68790063abb305e3bb0e94eee7ac83eae76",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1029",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1030",
-      "word": "藏頭露尾",
-      "webp": "img/idioms/1030.webp",
-      "original_sha256": "76d3ba0a231e66f554b7cbfc3d06e95f029e96349e1c76c6f9509a71d723371a",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1030",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1031",
-      "word": "離鄉背井",
-      "webp": "img/idioms/1031.webp",
-      "original_sha256": "ed52a808b4095068e8992149876a57f7bfcc5959bb1424a6adf3a93bd00dd1fa",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1031",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1032",
-      "word": "尋花問柳",
-      "webp": "img/idioms/1032.webp",
-      "original_sha256": "44e3ada782d0fbc5cd37e0709589248ac8092416212f176ba379c6592113a202",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1032",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1033",
-      "word": "苦心孤詣",
-      "webp": "img/idioms/1033.webp",
-      "original_sha256": "249b8be9d9ee7b8f6ca7130b2239e90c0ee79bd7a49232e9400755b2bf088ce0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1033",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1034",
-      "word": "飢不擇食",
-      "webp": "img/idioms/1034.webp",
-      "original_sha256": "4b1814b3342f11fca0d1bae26397c8a78bcbe290f25c4dac7da02f9ae44e1331",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1034",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/e92c3a15e7925e5078d62ca72184dd8b7f5840a99800b91b7606aa37db31246c.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/fc32a0a702c210e40de48e9e11e4b99e35993d85393981509a4a8507f0683549.json"
     },
     {
       "no": "1035",
@@ -1103,38 +320,9 @@
       "original_sha256": "95806e96a2e693b2bdd31c051b8f7647d0511a00f08054d2a6851790629555b1",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1035",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1036",
-      "word": "繁文縟節",
-      "webp": "img/idioms/1036.webp",
-      "original_sha256": "aeb8b645be31c9d5821ca1b1f9e7192966ad1832ad65853b50dd98041eaae045",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1036",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1037",
-      "word": "斯文掃地",
-      "webp": "img/idioms/1037.webp",
-      "original_sha256": "825069bc5c4d3bcb9e3ce209ca4da526ed8bc38edd76d97be1758b26bd058f75",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1037",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1038",
-      "word": "拭目以待",
-      "webp": "img/idioms/1038.webp",
-      "original_sha256": "0fd81b3970d44bc46b7397f01af10b597795f340bd14fdb1ebf59c280966125e",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1038",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/83978a15d3744c43f1dc0db9f2d0df080bce73522ded223522ff5df14eb2496e.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/40ac6ab2af481e90a6f4ae73c6d069e9a5350917d76aedf6169265c0da3fef06.json"
     },
     {
       "no": "1039",
@@ -1143,8 +331,9 @@
       "original_sha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1039",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/e8bfc4da0a1b07edab30a3f0e6bc51d623fb41d4be47d64dcc053ce62208a8c0.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/68353ab6578b1bfbe871eb6c40771d17911549543d03daf4b4dd0aec9750f5ba.json"
     },
     {
       "no": "1041",
@@ -1153,28 +342,9 @@
       "original_sha256": "972dc0c5a2c70be15babd688472c49bfd829b0bc40856776af9a3d449a07553e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1041",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1042",
-      "word": "疊床架屋",
-      "webp": "img/idioms/1042.webp",
-      "original_sha256": "274590a8490c4e077e153a0be5fa7507f74f7fa251addcecf71869f504e171df",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1042",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1043",
-      "word": "風花雪月",
-      "webp": "img/idioms/1043.webp",
-      "original_sha256": "ba23f980cedf3717ac564ea66f73aa81dc1efe1a19ad0c9c5615f9b64f047796",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1043",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/14959ece0cc0a799efa9d9387fe77dda68fb0341cc72cdf729d5e551328ba0b5.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/466c92e9f5e68dc436a525d6f76071ec3711db0519d73625a93f6ffc2a87151f.json"
     },
     {
       "no": "1044",
@@ -1183,18 +353,9 @@
       "original_sha256": "7bdc989e4033bc814fd275c45fd3b25b5d5e9b028c2bc18f5bb2c27af535954c",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1044",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1045",
-      "word": "移樽就教",
-      "webp": "img/idioms/1045.webp",
-      "original_sha256": "5f0bb62a38b78ddec26b4a35bac7a927302bb5e5f1dd69e93f9e486e070367c8",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1045",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/6b4ee7ad392c6ad826a30b31e23123f7496209c7a2693d468b370d8f604950ad.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/8534bd34eaa31bcbc9da33556784a552daa0beb9ba65c0dd42903cfca16c4ca6.json"
     },
     {
       "no": "1046",
@@ -1203,8 +364,9 @@
       "original_sha256": "08809675a675a687aa963f01cc148c887445df07161b612d257ca1a3a659ff67",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1046",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/39bfa55e19c457683bf5df348b0b319c0ae46fbdf0ab5227a9064b0f7f4907bc.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/4e3a82983b1a6c8f460f124d6e4bac25b03492f1fa794ce9bd106db908095a02.json"
     },
     {
       "no": "1047",
@@ -1213,18 +375,9 @@
       "original_sha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1047",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1048",
-      "word": "南腔北調",
-      "webp": "img/idioms/1048.webp",
-      "original_sha256": "a6a8fd6eeb742023f97d8a360748a4370d566dd90483918d5758c5a4bc255ee7",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1048",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/921d070a0d2a8c693a101f25d53e430ccf9bd804727748e2d3235bd15dc782a7.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/694f755dcb21e49330077333cd9089a7764058a95e5f80fdc945a49b50b8284d.json"
     },
     {
       "no": "1049",
@@ -1233,28 +386,9 @@
       "original_sha256": "87fc577d87316e6f7f2cffb9f755aa57edcf7d1612b7540bd50451fa12cafebf",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1049",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1050",
-      "word": "咫尺天涯",
-      "webp": "img/idioms/1050.webp",
-      "original_sha256": "7055a347c510c97a8e45670520fa7e8eb886ac7ad702dd0ff20b4c84abab280b",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1050",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1051",
-      "word": "事在人為",
-      "webp": "img/idioms/1051.webp",
-      "original_sha256": "acab5508e8a82eb33166ebea88f0130ade59f76506a52336997ed969c3926808",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1051",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/21581d1d974a8e37ce3ae159e3ac295079ea90362641ce6ca56288f1bca91ef2.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/671a27a4190434a1fb67e97efdfd129ae3e406785ee602176a18afed306a870a.json"
     },
     {
       "no": "1052",
@@ -1263,8 +397,9 @@
       "original_sha256": "7d8d41f300cabe81c759dad333004f110eb995d6da902b4ecfc234df37350ecd",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1052",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/5e9a8cb4ddf2f91307472e01fc2c5df0f9c5da98c00dae3a97a96a10cfff75c4.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/0f04269a5e17b42c3ddbaf8167e6f2290c32c21fd45ba0333405d749c5d3133d.json"
     },
     {
       "no": "1053",
@@ -1273,8 +408,9 @@
       "original_sha256": "69a720c6d1e8bd811ffb0ceb4013e51da18211ee2703660b84aa411b76e23e02",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1053",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/bece8a612b053806dc541c66fb1cdaff63cc1c466dc21868b23b11c9cf74befb.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/ac7ab595fbcf775318cdbaa7a1bb0ea022ce691957c599bc8318b5ac5b090922.json"
     },
     {
       "no": "1054",
@@ -1283,38 +419,9 @@
       "original_sha256": "6951276ccac191e83bc371d232dc99596390dff53a1d55246ae4b88f4033d617",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1054",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1057",
-      "word": "金玉其外，敗絮其中",
-      "webp": "img/idioms/1057.webp",
-      "original_sha256": "c2db6538290be21b3d006ca88d24399bce77d213e88a2a00225528fa99bfe4af",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1057",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1058",
-      "word": "一言難盡",
-      "webp": "img/idioms/1058.webp",
-      "original_sha256": "da2624259cfb325ed37dc75be03aa42572f7a0966fc85661625fbf3369b2f554",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1058",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1059",
-      "word": "一笑置之",
-      "webp": "img/idioms/1059.webp",
-      "original_sha256": "79070b2f93509de64cc60702755a8fec1e40294ac2249159bd25f17851a00840",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1059",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/fae9c3ef05e4b1e9bb956651e2b35d968285206ec2a7ea826f0208be1f876776.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/80ad161eab24f5cabc8a7df0adc63c1541100b5e001184876af8a5fd657e33cc.json"
     },
     {
       "no": "1060",
@@ -1323,38 +430,9 @@
       "original_sha256": "170b2dd2f235e65d7dd7571c8311c4e75dc3d1882034d77bb9d642f95eb6fd90",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1060",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1061",
-      "word": "推陳出新",
-      "webp": "img/idioms/1061.webp",
-      "original_sha256": "9883a5ab2a02e5deb04da904b551c2c7e2278b20784baa96affd11186c55fb87",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1061",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1062",
-      "word": "深謀遠慮",
-      "webp": "img/idioms/1062.webp",
-      "original_sha256": "6b74c827f93a34f10d636882abf992270d9db218c471d656026c4127abcce6d7",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1062",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1063",
-      "word": "一語道破",
-      "webp": "img/idioms/1063.webp",
-      "original_sha256": "45aa9e29a5037c17a2d30601da55f3c27c50f1fec315cb2e46ad7361381e3389",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1063",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/adbbf5dc613edaa18e3aaedd129ea781acdbde4e821f4e83d6285b405ea205bd.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/610050889d50dcaef5c8e9862a8eec3056d336025312080636e4973b941658be.json"
     },
     {
       "no": "1064",
@@ -1363,18 +441,9 @@
       "original_sha256": "13dcc699fecd20948ec31d117c62daf0a83297d0ecc8d9b02417c9b8bf151979",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1064",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1065",
-      "word": "層出不窮",
-      "webp": "img/idioms/1065.webp",
-      "original_sha256": "f1bd1edc2ae6d265bc4f48242cb567874e8debad46c080ecb01f161573feddfe",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1065",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/0d367e3fb47468ccf4fbf269770b6d5baff822799ee01d375a4260855caa1a1d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/b30c8932803b3da89196d7ef5d5c3ff5caf339e1f856926089e54060025110a9.json"
     },
     {
       "no": "1066",
@@ -1383,8 +452,9 @@
       "original_sha256": "95567e98498dcae6680d8d5e9d09d2171b60f1b59b3b4aefeff255cf97495e3e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1066",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/30450ce2aedb08665354e18cbf25bf28efae70bc8f765c70e8917f88db114ba6.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/cc60db2c9246d3272b4a709d67ead9c6cf7a290ce835064a2e48539c096e6498.json"
     },
     {
       "no": "1067",
@@ -1393,78 +463,9 @@
       "original_sha256": "a24a2829df682d9608010f970c3a696a519a352c7ba421e821a23edbfcb976ac",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1067",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1068",
-      "word": "一葉知秋",
-      "webp": "img/idioms/1068.webp",
-      "original_sha256": "2c26870c32c3c33992cc36e3d62f54605453c4318e5aff0dcc2a41f5901a9204",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1068",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1069",
-      "word": "一擲千金",
-      "webp": "img/idioms/1069.webp",
-      "original_sha256": "d84570395b3c1b6cc071b7611730c40a477984b01cb37d5ccd447473f7da2736",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1069",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1070",
-      "word": "入不敷出",
-      "webp": "img/idioms/1070.webp",
-      "original_sha256": "27d37a625b1afe1ac3158f94f07a3ec8d3bd1021559771abed4d26a7905178b0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1070",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1071",
-      "word": "動輒得咎",
-      "webp": "img/idioms/1071.webp",
-      "original_sha256": "ee3b6acefef2e42d358d2547dc084c451dc4d5c9ee6a432c549981b1dce4658d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1071",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1072",
-      "word": "海枯石爛",
-      "webp": "img/idioms/1072.webp",
-      "original_sha256": "0fda97d943d6ddc49b7d436522cacccefb0eabb55dd80d8775e56bf8ce087504",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1072",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1073",
-      "word": "十全十美",
-      "webp": "img/idioms/1073.webp",
-      "original_sha256": "0c08ed931d3f194fe4b910f58fb27bb202884dc38ddac94d96fc6d7d5b8843af",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1073",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1074",
-      "word": "人山人海",
-      "webp": "img/idioms/1074.webp",
-      "original_sha256": "7b701fb6512257bdadb8610c1918760d7a6a54bd5cd8e566643951f90f9ecd4e",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1074",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/de46f4b74134badea6e2d94690ea1c6e31d40aa39180e336dcd7d5abc4365be8.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/eb8551e9b5b4553172d2791f30d59d28025daa561b7dda52f53d84864e44402c.json"
     },
     {
       "no": "1075",
@@ -1473,8 +474,9 @@
       "original_sha256": "a53551830f686fdebf1019aa00d06255da628571e6d2fd94f421d4ba7e97c5c5",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1075",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/a62559c4630a2e21d53654b8d868e52b11fda5f13102f492458bd0486485bccb.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/e20ccca8013fad1576912cc34d93de6f8dec8a79a5aae8f021761348fcae2e3c.json"
     },
     {
       "no": "1076",
@@ -1483,18 +485,9 @@
       "original_sha256": "b4f015dbcf5da0caa646fa0826cfb762e75b0a97a24803fb2f2e59307f8471d8",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1076",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1077",
-      "word": "神機妙算",
-      "webp": "img/idioms/1077.webp",
-      "original_sha256": "3543a6e383d4af377ef0178665591bec78f37b6dc5323879332efa5e0190f03d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1077",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/4f763a4183a47f8430ea9b49be466fbbfd971a087630aba8750a49fc395eda39.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/defe700f73c5c1c7de8093db397b0ff37f45fcc903c1dc28afac121cd44c0294.json"
     },
     {
       "no": "1078",
@@ -1503,8 +496,9 @@
       "original_sha256": "2275dfca6e712739d18cd15089bb5cebf1dae63fa259677ea8ca515f34683748",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1078",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/505425f00348a8ebb32961f5454ed071d34981c6d93a0d81c6712a4802c38c09.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/f914693e9cebd9824bd95582d760eddc2e522bd57ef8d4bc38ec435527c34671.json"
     },
     {
       "no": "1079",
@@ -1513,8 +507,9 @@
       "original_sha256": "01247cd14138fe4557dea07f2439ff90e3cb0d5fe25a2d48b8e9b712a56e1cab",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1079",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/76d315df3e723624d6c41c1450aa16c40b15daa1d53fb3d7b8a0a68f194ba405.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/742fd001c3c6f963572b5b88e27e1d316a6e812a5589cc110cffae4687a00e4b.json"
     },
     {
       "no": "1080",
@@ -1523,8 +518,9 @@
       "original_sha256": "c5d1e221e52d52fdca709b5c39560d45c9fff5c7811e2a9d535a59b076c4986d",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1080",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/8eed88ea4a611199c53ee284cfb221d0841c8fe6c4fceab857b8b0087b877570.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/65438e8f45987645334083a7216a6f3919d545b62b3a464b7edda6c276760b1f.json"
     },
     {
       "no": "1081",
@@ -1533,98 +529,9 @@
       "original_sha256": "d2be9764d4a7765726f740e2309c5920829f50de5d9673e938cfc788c859100e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1081",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1082",
-      "word": "無微不至",
-      "webp": "img/idioms/1082.webp",
-      "original_sha256": "4909b050715324312495f3bdcb4086d3f8830eef299ec27eee090b9d3048b189",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1082",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1084",
-      "word": "生花妙筆",
-      "webp": "img/idioms/1084.webp",
-      "original_sha256": "81893f5630fdd7a72524301d4e6d3c0f5f432b71e65cb2148eb5ada8889ca1b8",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1084",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1085",
-      "word": "趨炎附勢",
-      "webp": "img/idioms/1085.webp",
-      "original_sha256": "630e00b1c873f43fdc3ec14e403f8e520eadc5ee8fe3027dceae8dece29c2e80",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1085",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1086",
-      "word": "翻雲覆雨",
-      "webp": "img/idioms/1086.webp",
-      "original_sha256": "5f800349682ca059ca33ee3f0a2382ea81ac40effbc1209808cc1c6f23c70622",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1086",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1088",
-      "word": "不合時宜",
-      "webp": "img/idioms/1088.webp",
-      "original_sha256": "73e1fbb232ddf5d4da058053df2b92b65ce1f21161acec41dbfacb3b34cee81f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1088",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1089",
-      "word": "不遺餘力",
-      "webp": "img/idioms/1089.webp",
-      "original_sha256": "b27e0999a5d45ae7b04bdca771c35b1205ac3cc6d2e15e39f2d45e25519eb0a6",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1089",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1090",
-      "word": "不得要領",
-      "webp": "img/idioms/1090.webp",
-      "original_sha256": "ed92934eebfd8b903e8398e1c68a7e8cf38e5bf0101e2346c989ae24fb37c5fd",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1090",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1092",
-      "word": "藕斷絲連",
-      "webp": "img/idioms/1092.webp",
-      "original_sha256": "dab7320b898b83ed7ce2e3a8cca58e865da045a83bf162b81df7fc2c50349a90",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1092",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1093",
-      "word": "心驚肉跳",
-      "webp": "img/idioms/1093.webp",
-      "original_sha256": "5ee76bee051cd30ff650ff140cf57c1a55a4194669a3264f47549e312c980f64",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1093",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/976b76e7c90a17145ff81cc7cf5873bca29f632a9db8ce8c91c3fced41b7724d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/9bac7e199900df7141fca0de42d69e201ab42e43b619f4ea3c8c92e3881160cf.json"
     },
     {
       "no": "1094",
@@ -1633,18 +540,9 @@
       "original_sha256": "bc82a13da1c4baa1890ccd9881fc8517a78184a297dfcb2f830ec38dfc1f865e",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1094",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1095",
-      "word": "囊空如洗",
-      "webp": "img/idioms/1095.webp",
-      "original_sha256": "b9426071b43919751418329754f509dfad02f699b2e79bfc1f8ea38c4a9f0235",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1095",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/21479a4d35e97a16b8083e43b174950888acd09a065ce761609db76e4b003faa.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/01e4791ab60a77f56c9adc933c97021d4e217eef52e07cf9c6da40545bfde542.json"
     },
     {
       "no": "1097",
@@ -1653,18 +551,9 @@
       "original_sha256": "a589d26581943032339385f4c5f41655b93faec274e19d83543a6f1175e8f006",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1097",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1098",
-      "word": "予取予求",
-      "webp": "img/idioms/1098.webp",
-      "original_sha256": "cbe2012be5fbf724616e5f328b12b8c32bb315d0bd438511c23892f14c82c4a7",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1098",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/c22d8a0a5c8735bf7f74706a6015ddc37c1b49274f27341988a495ac1ff0be77.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/fa46cb577ee39232619bf1d67eb3ee67afa0d636587cdc3ca45c835cdecd18b6.json"
     },
     {
       "no": "1099",
@@ -1673,28 +562,27 @@
       "original_sha256": "b57aa0650b4d0967171819ee4b081193e80ab90ce6d3f1069cd98eb6fe67c60c",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1099",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/cc7c2ff1717cbff44eb3e03bcf8415a70255ee175397369fd9cd7a1964655b4d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/081dce9864725f31965498ef5651f3aa9aca1b166b7b448ef42facc00b4fbbab.json"
     },
     {
       "no": "1101",
       "word": "龍飛鳳舞",
       "webp": "img/idioms/1101.webp",
       "original_sha256": "193a8649d4c55d7a72b7579257e2225d0d02b3a459e84fb913ee262639dd7a92",
-      "original": null,
+      "original": "originals/193a8649d4c55d7a72b7579257e2225d0d02b3a459e84fb913ee262639dd7a92.png",
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1101",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1102",
-      "word": "心直口快",
-      "webp": "img/idioms/1102.webp",
-      "original_sha256": "8c8f975dea9200c337ace8dcd16a09dfaac10ac67ae7047bafb1575541a82ca9",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1102",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/fa940880a1829bda5c56b7d8f15fead540021ca665bd4aa89291f0378edcb73a.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/8b4537c2ab311a9233619c6987b68b2008cf689e596789122656080f7468336b.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-54-redraw-21",
+        "original_sha256": "e4856943de055b416cb3c62a3dc032fd1ee6e9b3d25d43bf0cbd4a89be9bb5bf",
+        "original_archive_path": "originals/e4856943de055b416cb3c62a3dc032fd1ee6e9b3d25d43bf0cbd4a89be9bb5bf.png",
+        "review_archive_path": "records/reviews/4c374f37728301347480bbf73cc829511445f31864730c0265a860fafd3f17c7.json",
+        "passed": false
+      }
     },
     {
       "no": "1103",
@@ -1703,8 +591,9 @@
       "original_sha256": "27c60dcb864fbf78be74be78e7b530c93202c6f838088aa33c4c583ade89dcf6",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1103",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/e91c856ce79f690677bee52a1950e38c3198b9b6b247776aec414c0f6e9bd262.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/50af9cd8939ae60fdd529f69489d6539548d283aab8c05e0a7c5c3745598c8f5.json"
     },
     {
       "no": "1104",
@@ -1713,28 +602,9 @@
       "original_sha256": "7644acb7debbf798badff9dd76c1bf894d4f555ce5f2a517cb1bea5479cc15ec",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1104",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1105",
-      "word": "權宜之計",
-      "webp": "img/idioms/1105.webp",
-      "original_sha256": "d70fe8589ad946156b4e3cadb214d57dd9d6e7725d1b94e3cda5d14d0560254e",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1105",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1106",
-      "word": "耀武揚威",
-      "webp": "img/idioms/1106.webp",
-      "original_sha256": "adee434ce5b6c97a978c12928c48c813b07f51ff3743ed1e318594917d68e43c",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1106",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/654565deb76327bca6fcfed2049295b4400f67805e97b4cefc0155dd5b2ec4c9.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/b448cbe879f411d8e060dc8f3d46afacf18397f5f7648b79c6826b62a7b4eabb.json"
     },
     {
       "no": "1107",
@@ -1743,28 +613,27 @@
       "original_sha256": "f73e30037d31e90811f2bd45ef9e787ce56604d671898eec921cf055297cb208",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1107",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1108",
-      "word": "以身作則",
-      "webp": "img/idioms/1108.webp",
-      "original_sha256": "19001dd204d7542bb33348afdceff7e6a3978870f9777e87f998b107329de366",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1108",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/0d3793968e12aa9323b02185728140ef427e6a9df33b88acba7b775c9ce70c99.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/82ce11a7b231bdc1333be77dfff74ac956411c1a4c697f128ccc20ef919e542f.json"
     },
     {
       "no": "1109",
       "word": "史無前例",
       "webp": "img/idioms/1109.webp",
       "original_sha256": "6519f55fc145a1bec648233ec961265270ad48d621822728a0747133d69cdf66",
-      "original": null,
+      "original": "originals/6519f55fc145a1bec648233ec961265270ad48d621822728a0747133d69cdf66.png",
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1109",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/a8a76f27a9c43b3323856fee1838e29a1e62d097cb2cb988b54507d54c7d4074.json",
+      "review_status": "failed_independent_visual_review_retained_pending_replacement",
+      "current_prompt_path": "records/prompts/04d1b7d4c329a8161e4037a0369bf096fb0505ae461183fe9151ffc8a383fd5d.json",
+      "latest_rejected_candidate": {
+        "batch": "batch-54-redraw-21",
+        "original_sha256": "4aa8412b46d9174e1819c808b1c18ca73c0346b580c063e82bb55fe72362f790",
+        "original_archive_path": "originals/4aa8412b46d9174e1819c808b1c18ca73c0346b580c063e82bb55fe72362f790.png",
+        "review_archive_path": "records/reviews/b40bd7e33293d2995b24db96581fdf02fb36c552fc2f22e6ab97661f79c6b614.json",
+        "passed": false
+      }
     },
     {
       "no": "1111",
@@ -1773,68 +642,9 @@
       "original_sha256": "6b6851908498d992c8c9a844e764ddf9887a8ac04688b3f4494c4e68d8f00d41",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1111",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1112",
-      "word": "衣冠楚楚",
-      "webp": "img/idioms/1112.webp",
-      "original_sha256": "f57295dcbb737382150def2d5d964cddf96ec95c7d0161c49e1a8e974ec36fa5",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1112",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1114",
-      "word": "少不更事",
-      "webp": "img/idioms/1114.webp",
-      "original_sha256": "c85a529dc8bcf169d5d1a926e57ce7007c78acdfd9912c258d0fb7594b364951",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1114",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1115",
-      "word": "回頭是岸",
-      "webp": "img/idioms/1115.webp",
-      "original_sha256": "f63a01fcecf7f61d1585c10b2ec3b1743d963b5ab8e3fc58cf86dec1ecf48d44",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1115",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1117",
-      "word": "孤苦伶仃",
-      "webp": "img/idioms/1117.webp",
-      "original_sha256": "e5b8900d025158aa8bcb43905ad24d66d99fdf5d83ffc84a8e4ed7c562c10910",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1117",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1118",
-      "word": "回心轉意",
-      "webp": "img/idioms/1118.webp",
-      "original_sha256": "2758a479053146352bce2f90d2e9718c287ef954f5cf4cd746a19deff2a79d8b",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1118",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1119",
-      "word": "獨當一面",
-      "webp": "img/idioms/1119.webp",
-      "original_sha256": "66684262df2a89fe42a86e6af15543e1b53aea9a8b29b652136ea017a39345ea",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1119",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/018420caa096a07de716ab40465c82e6ffd99bfa90e7129379f646a669019b4c.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/41bde112c59d9d7160053664ef6f3c087f654292aa42c548a6a2ada02e01d6d0.json"
     },
     {
       "no": "1120",
@@ -1843,28 +653,9 @@
       "original_sha256": "f378baf65d3fcd6ebf2e9f70da9bc5ed3b643664711b935225cd598ae9039feb",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1120",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1121",
-      "word": "名不副實",
-      "webp": "img/idioms/1121.webp",
-      "original_sha256": "2119966df42aef80779e97584d4ecc3853b5257c469ae88fb994c5c16f558eb2",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1121",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1123",
-      "word": "寥若晨星",
-      "webp": "img/idioms/1123.webp",
-      "original_sha256": "9bcca95f02fbddeae7cab5dab02a88b948fdcc24d147b7e4eb625e0ad29a2354",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1123",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/9f9eb37bf68a9f2a46adc20d88cbae532839f96ff7921e0d059f617bc7a7abb7.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/b249e3a9f1ef23ecb125541baab9745df5cb30e47cee5ce609bc93728f935f1b.json"
     },
     {
       "no": "1124",
@@ -1873,18 +664,9 @@
       "original_sha256": "1568afaa6d6eefc020dfb61d7c7567ff101f820c7a7496ddf1140ade7fa7a908",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1124",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1125",
-      "word": "吉人天相",
-      "webp": "img/idioms/1125.webp",
-      "original_sha256": "2d9b7eb768d989fea22f602d1ee943b2347df4268226482d40ea7fb5954a8008",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1125",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/ba6b3fc9fb52931174bb93dfb5a91bc7989fd38f22b8f12735ab2b8083c8b932.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/f87b0c6d93a6f5b65342133ec0bcacf2a833e29649bc33a5ee130f1d7d04f74f.json"
     },
     {
       "no": "1126",
@@ -1893,58 +675,9 @@
       "original_sha256": "02c2b9e915f0eb8574e40ad3864444637c3fc733e9c0c58074658027791be3ca",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1126",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1127",
-      "word": "安居樂業",
-      "webp": "img/idioms/1127.webp",
-      "original_sha256": "fd801964d2c5f185775adf554de80e4d045746a6c179d3d7508c579b41c22395",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1127",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1128",
-      "word": "不識抬舉",
-      "webp": "img/idioms/1128.webp",
-      "original_sha256": "137e493f55662fc31da42390dd319a01aef402eb158810b046ac4485e15e0956",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1128",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1129",
-      "word": "餘音繞梁",
-      "webp": "img/idioms/1129.webp",
-      "original_sha256": "0a9ba37cb0df7f5186a32fcbc770b99251777f1acc44670d83962cbb4d291f6d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1129",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1130",
-      "word": "輕描淡寫",
-      "webp": "img/idioms/1130.webp",
-      "original_sha256": "2681fed3a2e3eaee94865fb198cbf92ad015081c2fa51f640043d5a304668ca3",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1130",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1131",
-      "word": "彈丸之地",
-      "webp": "img/idioms/1131.webp",
-      "original_sha256": "8fab85d68025a71033dc2a45d3a9438a19614f790ac674e5615b1fc676da3d7a",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1131",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/424685a7e9d27fbef37e2048d0ae5823ee9e9b0fa013c6115c2d1ef2a9f0e7fe.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/558c898f0f3c639fe2edbfc7b115147ca71847a7ec2d3c34d20f0ba58c45a3ad.json"
     },
     {
       "no": "1132",
@@ -1953,8 +686,9 @@
       "original_sha256": "535b4a0a2d85b4b522e23cb755195a008806af00ce2812293a06281b694b7b4b",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1132",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/8b2ca821f4cda5fef3dbf17379f792f2527b5693f64802cee9de93aad4bdad64.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/89e107a7b7d16f8606d5774323e5b0666fa29172de827d59d720403cc70d2430.json"
     },
     {
       "no": "1134",
@@ -1963,28 +697,9 @@
       "original_sha256": "151fc7cc5d1de35f7b1f8caf300563065bd6d2b1fe0e1855d528871b05e5cb38",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1134",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1135",
-      "word": "刎頸之交",
-      "webp": "img/idioms/1135.webp",
-      "original_sha256": "a2f47c1517ce5652f85f42181f3ac5a63f4a13d012dbec335ad549dc95f8197f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1135",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1137",
-      "word": "改頭換面",
-      "webp": "img/idioms/1137.webp",
-      "original_sha256": "8b4d141b31124f26bbe189c9be6199673ffb08efb261c2add1cc422a7777648d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1137",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/9b6adc586bd0a5a27714a6208adca8cd4c6f3c6033f1cdf3d7d18ef5d2639aea.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/c2d9be0019702a80e120a83df82e5682cdb4c1206ae8390e38f4f0d7804c12fc.json"
     },
     {
       "no": "1138",
@@ -1993,38 +708,9 @@
       "original_sha256": "bdd1c2433f3bb3ab0b976d280b8816c0fb03c8f808a6882bfd9b1d234d08c989",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1138",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1139",
-      "word": "路不拾遺",
-      "webp": "img/idioms/1139.webp",
-      "original_sha256": "4db5739d1888b33080bd9e081c45aa13011f7122b5c6038dcf2b9ae8a9c7be41",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1139",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1140",
-      "word": "群龍無首",
-      "webp": "img/idioms/1140.webp",
-      "original_sha256": "c8c95d5f445fb74a1c82862bb9d74bda010c202300fcf23d3a130abebc4a8fe8",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1140",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1141",
-      "word": "妙手空空",
-      "webp": "img/idioms/1141.webp",
-      "original_sha256": "112b35e26b17519974cb49cc75129f2d19ebadd021050618d35c6606df8b2178",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1141",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/d25ab241b88e5914f6017b8ee0ee52c4919eb9fbb3f630067ff70b23192b3679.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/916ea69c8253437b2e63002dcd95a46054bcbc9a0a8cadeb8479623d18cc14ff.json"
     },
     {
       "no": "1142",
@@ -2033,18 +719,9 @@
       "original_sha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1142",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1143",
-      "word": "改邪歸正",
-      "webp": "img/idioms/1143.webp",
-      "original_sha256": "72f55cd6e7af0b1d9be7a7e405fb64effcf6cb4bb0201986ed08e84606269e6c",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1143",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/4e2179beaf503f73313afdecfb0929879d58cdb3987c4f2398ac61164d96d2af.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/4e857070be3066a2886b6a3ac15ede47c56e1aaa302625dee1a3e23099a02a3b.json"
     },
     {
       "no": "1144",
@@ -2053,28 +730,9 @@
       "original_sha256": "f15fd32e9e84c1e7b38bf90f12d54e907dbe2e1f1eee18555f8d42b27a17b154",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1144",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1145",
-      "word": "逐臭之夫",
-      "webp": "img/idioms/1145.webp",
-      "original_sha256": "e471fc5a8eebe2dd8f7fdad07a3e3af2aa8a60dd80906c24aa135809ff344cee",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1145",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1146",
-      "word": "道聽塗說",
-      "webp": "img/idioms/1146.webp",
-      "original_sha256": "cb8dc620cf8fe30ef8dad6cdb9a05fa025baebdc7a77ec1a5b7f879c1cdfab51",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1146",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/fbfa7a2bf31178d957333ed4715af4a9fe65cdfbcd28af3764faeeca7c7678c4.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/0e430193ee58a620e1d5b1d8633f9fe2069f71ceba6a77bcc0ba55dc4e36d17a.json"
     },
     {
       "no": "1147",
@@ -2083,8 +741,9 @@
       "original_sha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1147",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/61252869c5bb3014a018eb43e72b486f3114a6b61f4a8c66e20d839c43d8be12.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/db7761407e275f8e2b7d231991a3dd0201622b4acd345b2719da48b1bd86fc2a.json"
     },
     {
       "no": "1148",
@@ -2093,28 +752,9 @@
       "original_sha256": "dc177c888383404bad7d9dbc36ec540071c751269e72d1eb7d9f5c18505986ab",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1148",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1149",
-      "word": "忠心耿耿",
-      "webp": "img/idioms/1149.webp",
-      "original_sha256": "c46755c191ce53f11f735c3a138027c4856d057557a71950da84f23f9216d75d",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1149",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1151",
-      "word": "絡繹不絕",
-      "webp": "img/idioms/1151.webp",
-      "original_sha256": "2b4929056b70be909f78d72881c8e61df7eceff92d67152ba83dbd6c2f927e97",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1151",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/92b31f58fde97a22a5d571585869c721049543fbf74d1ebc56bd8246ede00790.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/8159ff06a6bc738bb34182cad9602d224c34387dca0a69adba1c6676b6077cba.json"
     },
     {
       "no": "1152",
@@ -2123,8 +763,9 @@
       "original_sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1152",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/7d939db5d6953d49ced52ef8908c6892d3b2f7ebb56962e4492f5ad97fd2adf8.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/49dcf51ef74b28b7ebc40d10f5048c1bdf8003d82e28e01f65aaf44295cc92d8.json"
     },
     {
       "no": "1153",
@@ -2133,18 +774,9 @@
       "original_sha256": "c0d8002a25830755a2a99bbc94ee0799e6b4745b992fe3f4f7f0f3eee3a7df5c",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1153",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1155",
-      "word": "困獸猶鬥",
-      "webp": "img/idioms/1155.webp",
-      "original_sha256": "25ad8436c809e9c1dbe9fb811d061a32b6b81154fd178c34c21a53e480c286c0",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1155",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/aeb751c8ad0e48ce62df42ae2316b295fa6b7bf8cdf4768636e956095f5a4ba0.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/c4cd90e8e55af610be87a580646b88e6787c18db9ed7cdaedf9ece6bd4a1e623.json"
     },
     {
       "no": "1156",
@@ -2153,28 +785,9 @@
       "original_sha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1156",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1157",
-      "word": "順手牽羊",
-      "webp": "img/idioms/1157-1512d827b5b9.webp",
-      "original_sha256": "1512d827b5b91d4fe72c0046249035f33c90a735ea5d5d17d751721a7a89d66f",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1157",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1158",
-      "word": "無獨有偶",
-      "webp": "img/idioms/1158.webp",
-      "original_sha256": "b09b64a90abf3b7ebe313ee622527c7179c28d61823437b1fc2ac646b7099432",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1158",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/95dabf63f9b5aa39c7f194f862c7bee5f882fc45a21fc8a09157fd8f4b7d0362.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/0455718b834ec63d882394f7bd141ddcaf9fd296bf8e90900326db2028aec6b9.json"
     },
     {
       "no": "1159",
@@ -2183,18 +796,9 @@
       "original_sha256": "b759cf9c40b4127b55594ad4ce3a8041bc2e167853239701d5d837f8c0e0a8da",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1159",
-      "review_status": "record_preserved_requires_future_review"
-    },
-    {
-      "no": "1160",
-      "word": "爭先恐後",
-      "webp": "img/idioms/1160.webp",
-      "original_sha256": "f9a9da7f3a2df741e23f7369e4ffae10a87286e656340373d676af55036270c4",
-      "original": null,
-      "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1160",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/2fed2819f2ac507f230cbecaafc6d0d206af665e9fdb8d474bd32db322492938.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/d026250816bfd1f98468d456605c03c76dc1bf0cf45e167489bb0702f82f32f0.json"
     },
     {
       "no": "1161",
@@ -2203,8 +807,9 @@
       "original_sha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1161",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/e4cf596601a57c1db2b9532431d8e368d768610d8800925c48255348c0145eae.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/38cbac3ac43c4e8c71e8a890ef21421b636f84d4d69a7924998dd4972fe2f5f0.json"
     },
     {
       "no": "1162",
@@ -2213,8 +818,9 @@
       "original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
       "original": null,
       "review_record_present": true,
-      "current_review_path": "records/current/illustration-reviews.json#entries/1162",
-      "review_status": "record_preserved_requires_future_review"
+      "current_review_path": "records/reviews/08e8592e630cb731586cf1d14a078c3c4b50085fdc74f6890abcf00495721e0d.json",
+      "review_status": "record_preserved_requires_future_review",
+      "current_prompt_path": "records/prompts/0df292717abef743198c4d01e4ce30366c364a4ea531b32c8e88f26b598e2ea0.json"
     }
   ],
   "website_reviews_present": 1237,
@@ -2513,5 +1119,5 @@
     658,
     1305
   ],
-  "note": "All available originals and records are preserved. Missing original hashes and missing historical reviews remain explicit; no visual approval was fabricated. Re-review 01 adds 20 actual visual reviews (9 passed, 11 failed); failed installed images are retained pending replacements. Re-review 02 adds 20 actual visual reviews (7 passed, 13 failed); all installed website assets remain unchanged. Batch 18 source preservation adds 11 originals and independently reviewed candidates (8 passed, 3 rejected); existing website mapping retained until publication. Eight passing batch 18 replacements published on main, three installed images retained. Website remains 1466 entries at v112. Batch 19 source preservation adds 13 originals and independently reviewed candidates (9 passed, 4 rejected); existing website mapping retained until publication. Nine passing batch 19 replacements published on main, four installed images retained. Website remains 1466 entries at v113. Batch 20 source preservation adds 3 originals and independently reviewed candidates (3 passed, 0 rejected); existing website mapping retained until publication. Three passing batch 20 replacements published on main, all candidates accepted. Website remains 1466 entries at v114. Batch 21 source preservation adds 4 originals and independently reviewed candidates (4 passed, 0 rejected); existing website mapping retained until publication. Third re-review adds 20 actual reviews, 11 passed and 9 failed; website assets retained pending replacements. Four passing batch 21 replacements published on main, all candidates accepted. Website remains 1466 entries at v115. Batch22 preserves nine original candidates and actual independent reviews, all accepted; website mappings remain prior published state until main publication. All nine batch22 replacements published; 1466 website entries, v120. Batch23 preserves 35 original candidates and actual independent reviews,27 accepted and8 rejected, plus prior35 group01 reviews; website mappings remain prior published state until main publication. 27 batch23 replacements published,8 rejected candidates retained off-site;1466 website entries,v121. Batches24/25 preserve39 candidates and actual independent reviews,32 accepted and7 rejected, with prior39 reviews; website mappings remain previous published state until main publication. Batches24/25:32 replacements published,7 rejected retained off-site;1466 entries,v122. Full-audit group05:50 actual full/native reviews,24pass26redraw,212comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group06 not started. Batches26/27 preserve33 candidates and actual independent reviews,28 accepted and5 rejected, with prior33 reviews; website mappings remain previous published state until main publication. Batches26/27:28 replacements published,5 rejected retained off-site;1466 entries,v123. Batch28 preserve41 candidates and actual independent reviews,36 accepted and5 rejected, with prior41 reviews; website mappings remain previous published state until main publication. Batch28:36 replacements published,5 rejected retained off-site;1466 entries,v124. Batches29/30 preserve31 candidates and actual independent reviews,25 accepted and6 rejected, with prior31 reviews; website mappings remain previous published state until main publication. Batches29/30:25 replacements published,6 rejected retained off-site;1466 entries,v125. Full-audit group06:50 actual full/native reviews,32pass18redraw,207comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group07 not started. Full-audit group07:50 actual full/native reviews,30pass20redraw,212comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group08 not started. Batches32/33 preserve49 candidates and actual independent reviews,48 accepted and1 rejected, with prior49 reviews; website mappings remain previous published state until main publication. Batches32/33:48 replacements published,1 rejected retained off-site;1466 entries,v126. Full-audit group08:50 actual full/native reviews,26pass24redraw,211comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group09 not started. Batch34 preserves1 candidate, rejected due near-duplicate397; all8 checks and prior review chain retained; website mappings remain previous published state until main publication. Batch34:308 rejected due composition duplicate397; original and full review preserved, current website1466/v126 and main unchanged;25active redraws after group08. Batch34:308 rejected due composition duplicate397; original and full review preserved, current website1466/v126 and main unchanged;25active redraws after group08. Batch35 preserves25 candidates and actual independent reviews,24accepted1rejected, with prior25 reviews; website mappings remain previous published state until main publication. Batch35:24replacements published,1rejected retained off-site;1466entries,v127. Full-audit group09:50 actual full/native reviews,27pass23redraw,179comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group10 not started. Batch36 preserves1 candidate481 and its actual independent review, accepted, with prior review; website mappings remain previous published state until main publication. Batch36:481 replacement published;1466entries,v128. Full-audit group10:50 actual full/native reviews,19pass31redraw,207comparison candidates. 41 review records linked to existing originals;9 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group11 not started. Group10 completed checkpoint:500/1042 audited,542unreviewed,54 active redraws. Main1466/v133 unchanged. Full-audit group11:50 actual full/native reviews,26pass24redraw,197comparison candidates. 41 review records linked to existing originals;9 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group12 not started. Group11 completed checkpoint:550/1042 audited,492unreviewed,78 active redraws. Main1466/v133 unchanged. Full-audit group12:50 actual full/native reviews,20pass30redraw,213comparison candidates. 48 review records linked to existing originals;2 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group13 not started. Group12 completed checkpoint:600/1042 audited,442unreviewed,108 active redraws. Main1466/v133 unchanged. Full-audit group13:50 actual full/native reviews,24pass26redraw,209comparison candidates. 49 review records linked to existing originals;1 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group14 not started. Group13 completed checkpoint:650/1042 audited,392unreviewed,134 active redraws. Main1466/v133 unchanged. Full-audit group14:50 actual full/native reviews,20pass30redraw,207comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group15 not started. Group14 completed checkpoint:700/1042 audited,342unreviewed,164 active redraws. Main1466/v133 unchanged. Batch37 preserves23 candidate PNGs and individual actual reviews (20accepted,3rejected), with prior reviews; website mappings remain previous published state until main publication. Batch37:20replacements published,3current images retained;1466entries,v134. Full-audit group15:50 actual full/native reviews,16pass34redraw,214comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group16 not started. Group15 completed checkpoint:750/1042 audited,292unreviewed,178 active redraws. Main1466/v134 unchanged. Full-audit group16:50 actual full/native reviews,15pass35redraw,203comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group17 not started. Group16 completed checkpoint:800/1042 audited,242unreviewed,213 active redraws. Main1466/v134 unchanged. Full-audit group17:50 actual full/native reviews(17 original PNGs,33 installed WebPs),11pass39redraw,182comparison candidates. 17 review records linked to existing originals;33 installed native WebP reviews explicitly recorded with unavailable original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group18 not started. Group17 completed checkpoint:850/1042 audited,192unreviewed,252 active redraws. Main1466/v134 unchanged. Full-audit group18:50 actual full/native installed WebP reviews,10pass40redraw,177comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group19 not started. Group18 completed checkpoint:900/1042 audited,142unreviewed,292 active redraws. Main1466/v134 unchanged. Full-audit group19:50 actual full/native installed WebP reviews,20pass30redraw,188comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group20 not started. Group19 completed checkpoint:950/1042 audited,92unreviewed,322 active redraws. Main1466/v134 unchanged. Full-audit group20:50 actual full/native installed WebP reviews,14pass36redraw,201comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group21 not started. Group20 completed checkpoint:1000/1042 audited,42unreviewed,358 active redraws. Main1466/v134 unchanged. Full-audit group21:42 actual full/native reviews,25pass17redraw,159comparison candidates.25 originalPNG and17 nativeWebP fallback sources, with limitations recorded. All1042 complete:426 historical passes616failures;241 resolved;375 active redraws in13 final packs.10 proposals improved in final consolidation. All available originals and main mappings unchanged; no group22. Full audit completed checkpoint:1042/1042 audited,0unreviewed,375 active redraws in13 finalpacks. Main1466/v134 unchanged. Batch38 preserves30 candidate PNGs and individual actual reviews (26accepted,4rejected), with prior reviews; website mappings remain previous published state until main publication. Batch38:26replacements published,4current images retained;1466entries,v135. Batch40 preserves38 candidate PNGs for30idioms and individual actual reviews (27accepted,3rejected), with prior reviews; website mappings remain previous published state until main publication. Batch40:27replacements published,3current images retained;1466entries,v136. Batches41-42-43 preserves75 candidate PNGs for63idioms and individual actual reviews (54accepted replacements,9pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches41-42-43:54replacements published,9current images retained;1466entries,v137. Batch45 preserves9 candidate PNGs for9idioms and individual actual reviews (8accepted replacements,1pending idiom), with prior reviews; website mappings remain previous published state until main publication. Batch45:8replacements published,1current image retained;1466entries,v138. Batches46-47-48 preserves90 candidate PNGs for90idioms and individual actual reviews (68accepted replacements,22pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches46-47-48:68replacements published,22current images retained;1466entries,v139. Batches49-50-51-52 preserves105 candidate PNGs for105idioms and individual actual reviews (84accepted replacements,21pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches49-50-51-52:84replacements published,21current images retained;1466entries,v140. Batches53-54 preserves43 candidate PNGs for43idioms and individual actual reviews (38accepted replacements,5pending idioms), with prior reviews; website mappings remain previous published state until main publication."
+  "note": "All available originals and records are preserved. Missing original hashes and missing historical reviews remain explicit; no visual approval was fabricated. Re-review 01 adds 20 actual visual reviews (9 passed, 11 failed); failed installed images are retained pending replacements. Re-review 02 adds 20 actual visual reviews (7 passed, 13 failed); all installed website assets remain unchanged. Batch 18 source preservation adds 11 originals and independently reviewed candidates (8 passed, 3 rejected); existing website mapping retained until publication. Eight passing batch 18 replacements published on main, three installed images retained. Website remains 1466 entries at v112. Batch 19 source preservation adds 13 originals and independently reviewed candidates (9 passed, 4 rejected); existing website mapping retained until publication. Nine passing batch 19 replacements published on main, four installed images retained. Website remains 1466 entries at v113. Batch 20 source preservation adds 3 originals and independently reviewed candidates (3 passed, 0 rejected); existing website mapping retained until publication. Three passing batch 20 replacements published on main, all candidates accepted. Website remains 1466 entries at v114. Batch 21 source preservation adds 4 originals and independently reviewed candidates (4 passed, 0 rejected); existing website mapping retained until publication. Third re-review adds 20 actual reviews, 11 passed and 9 failed; website assets retained pending replacements. Four passing batch 21 replacements published on main, all candidates accepted. Website remains 1466 entries at v115. Batch22 preserves nine original candidates and actual independent reviews, all accepted; website mappings remain prior published state until main publication. All nine batch22 replacements published; 1466 website entries, v120. Batch23 preserves 35 original candidates and actual independent reviews,27 accepted and8 rejected, plus prior35 group01 reviews; website mappings remain prior published state until main publication. 27 batch23 replacements published,8 rejected candidates retained off-site;1466 website entries,v121. Batches24/25 preserve39 candidates and actual independent reviews,32 accepted and7 rejected, with prior39 reviews; website mappings remain previous published state until main publication. Batches24/25:32 replacements published,7 rejected retained off-site;1466 entries,v122. Full-audit group05:50 actual full/native reviews,24pass26redraw,212comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group06 not started. Batches26/27 preserve33 candidates and actual independent reviews,28 accepted and5 rejected, with prior33 reviews; website mappings remain previous published state until main publication. Batches26/27:28 replacements published,5 rejected retained off-site;1466 entries,v123. Batch28 preserve41 candidates and actual independent reviews,36 accepted and5 rejected, with prior41 reviews; website mappings remain previous published state until main publication. Batch28:36 replacements published,5 rejected retained off-site;1466 entries,v124. Batches29/30 preserve31 candidates and actual independent reviews,25 accepted and6 rejected, with prior31 reviews; website mappings remain previous published state until main publication. Batches29/30:25 replacements published,6 rejected retained off-site;1466 entries,v125. Full-audit group06:50 actual full/native reviews,32pass18redraw,207comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group07 not started. Full-audit group07:50 actual full/native reviews,30pass20redraw,212comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group08 not started. Batches32/33 preserve49 candidates and actual independent reviews,48 accepted and1 rejected, with prior49 reviews; website mappings remain previous published state until main publication. Batches32/33:48 replacements published,1 rejected retained off-site;1466 entries,v126. Full-audit group08:50 actual full/native reviews,26pass24redraw,211comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group09 not started. Batch34 preserves1 candidate, rejected due near-duplicate397; all8 checks and prior review chain retained; website mappings remain previous published state until main publication. Batch34:308 rejected due composition duplicate397; original and full review preserved, current website1466/v126 and main unchanged;25active redraws after group08. Batch34:308 rejected due composition duplicate397; original and full review preserved, current website1466/v126 and main unchanged;25active redraws after group08. Batch35 preserves25 candidates and actual independent reviews,24accepted1rejected, with prior25 reviews; website mappings remain previous published state until main publication. Batch35:24replacements published,1rejected retained off-site;1466entries,v127. Full-audit group09:50 actual full/native reviews,27pass23redraw,179comparison candidates. Review records linked to existing originals; canonical main mappings and all original/assets unchanged, pending later audit integration. Group10 not started. Batch36 preserves1 candidate481 and its actual independent review, accepted, with prior review; website mappings remain previous published state until main publication. Batch36:481 replacement published;1466entries,v128. Full-audit group10:50 actual full/native reviews,19pass31redraw,207comparison candidates. 41 review records linked to existing originals;9 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group11 not started. Group10 completed checkpoint:500/1042 audited,542unreviewed,54 active redraws. Main1466/v133 unchanged. Full-audit group11:50 actual full/native reviews,26pass24redraw,197comparison candidates. 41 review records linked to existing originals;9 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group12 not started. Group11 completed checkpoint:550/1042 audited,492unreviewed,78 active redraws. Main1466/v133 unchanged. Full-audit group12:50 actual full/native reviews,20pass30redraw,213comparison candidates. 48 review records linked to existing originals;2 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group13 not started. Group12 completed checkpoint:600/1042 audited,442unreviewed,108 active redraws. Main1466/v133 unchanged. Full-audit group13:50 actual full/native reviews,24pass26redraw,209comparison candidates. 49 review records linked to existing originals;1 explicitly reviewed native installed WebPs due missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group14 not started. Group13 completed checkpoint:650/1042 audited,392unreviewed,134 active redraws. Main1466/v133 unchanged. Full-audit group14:50 actual full/native reviews,20pass30redraw,207comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group15 not started. Group14 completed checkpoint:700/1042 audited,342unreviewed,164 active redraws. Main1466/v133 unchanged. Batch37 preserves23 candidate PNGs and individual actual reviews (20accepted,3rejected), with prior reviews; website mappings remain previous published state until main publication. Batch37:20replacements published,3current images retained;1466entries,v134. Full-audit group15:50 actual full/native reviews,16pass34redraw,214comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group16 not started. Group15 completed checkpoint:750/1042 audited,292unreviewed,178 active redraws. Main1466/v134 unchanged. Full-audit group16:50 actual full/native reviews,15pass35redraw,203comparison candidates. 50 review records linked to existing originals;0 native WebP fallbacks and no missing original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group17 not started. Group16 completed checkpoint:800/1042 audited,242unreviewed,213 active redraws. Main1466/v134 unchanged. Full-audit group17:50 actual full/native reviews(17 original PNGs,33 installed WebPs),11pass39redraw,182comparison candidates. 17 review records linked to existing originals;33 installed native WebP reviews explicitly recorded with unavailable original PNGs; canonical main mappings and all original/assets unchanged, pending later audit integration. Group18 not started. Group17 completed checkpoint:850/1042 audited,192unreviewed,252 active redraws. Main1466/v134 unchanged. Full-audit group18:50 actual full/native installed WebP reviews,10pass40redraw,177comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group19 not started. Group18 completed checkpoint:900/1042 audited,142unreviewed,292 active redraws. Main1466/v134 unchanged. Full-audit group19:50 actual full/native installed WebP reviews,20pass30redraw,188comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group20 not started. Group19 completed checkpoint:950/1042 audited,92unreviewed,322 active redraws. Main1466/v134 unchanged. Full-audit group20:50 actual full/native installed WebP reviews,14pass36redraw,201comparison candidates. All50 original PNGs unavailable and explicitly recorded; no original reconstructed from WebP. Canonical main mappings and all available original/assets unchanged, pending later audit integration. Group21 not started. Group20 completed checkpoint:1000/1042 audited,42unreviewed,358 active redraws. Main1466/v134 unchanged. Full-audit group21:42 actual full/native reviews,25pass17redraw,159comparison candidates.25 originalPNG and17 nativeWebP fallback sources, with limitations recorded. All1042 complete:426 historical passes616failures;241 resolved;375 active redraws in13 final packs.10 proposals improved in final consolidation. All available originals and main mappings unchanged; no group22. Full audit completed checkpoint:1042/1042 audited,0unreviewed,375 active redraws in13 finalpacks. Main1466/v134 unchanged. Batch38 preserves30 candidate PNGs and individual actual reviews (26accepted,4rejected), with prior reviews; website mappings remain previous published state until main publication. Batch38:26replacements published,4current images retained;1466entries,v135. Batch40 preserves38 candidate PNGs for30idioms and individual actual reviews (27accepted,3rejected), with prior reviews; website mappings remain previous published state until main publication. Batch40:27replacements published,3current images retained;1466entries,v136. Batches41-42-43 preserves75 candidate PNGs for63idioms and individual actual reviews (54accepted replacements,9pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches41-42-43:54replacements published,9current images retained;1466entries,v137. Batch45 preserves9 candidate PNGs for9idioms and individual actual reviews (8accepted replacements,1pending idiom), with prior reviews; website mappings remain previous published state until main publication. Batch45:8replacements published,1current image retained;1466entries,v138. Batches46-47-48 preserves90 candidate PNGs for90idioms and individual actual reviews (68accepted replacements,22pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches46-47-48:68replacements published,22current images retained;1466entries,v139. Batches49-50-51-52 preserves105 candidate PNGs for105idioms and individual actual reviews (84accepted replacements,21pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches49-50-51-52:84replacements published,21current images retained;1466entries,v140. Batches53-54 preserves43 candidate PNGs for43idioms and individual actual reviews (38accepted replacements,5pending idioms), with prior reviews; website mappings remain previous published state until main publication. Batches53-54:38replacements published,5current images retained;1466entries,v141."
 }
