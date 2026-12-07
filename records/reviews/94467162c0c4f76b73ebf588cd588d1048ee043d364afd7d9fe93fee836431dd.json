@@ -1,0 +1,55 @@
+{
+  "no": 275,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/275.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "a55dfa00c35619c40d9218d8df458e3b2748f002e04d52b4a29d1305e6a3fb5a",
+  "alt": "強風吹掀活動帳篷，女子握住主柱指揮同伴拉緊繩索、帶孩子進屋；固定好後，大家在安全的室內繼續摺紙，長者與孩子都露出笑容。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "強風吹掀帳篷時女子握穩主柱並指揮固定繩與孩子入屋，後格大家安全活動，危機中擔重任穩住大局明確。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握柱與指路雙手正常，拉繩者雙掌接繩、腿張開鞋著地；帶孩童大人手搭背自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩從棚架斜拉至地釘，另有柱上繩結固定，支柱著地；前棚布掀起後格固定平整，物理連接自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "飛紙皆空白，志工胸牌素面，後格摺紙及衣物無字母數字標誌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代社區公共空間，成人志工和長者國小兒童比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/9fb7dbfc2fc5735cadd013dcc3fcfb5707031d37e6725862b8ca3ff71af1baf6.json",
+  "webp_src": "img/idioms/275-a55dfa00c356.webp",
+  "webp_sha256": "478e84dc04a44ff8f3be6e2e7931acca0cfc9dbea03463226acca06b8100b2a0"
+}

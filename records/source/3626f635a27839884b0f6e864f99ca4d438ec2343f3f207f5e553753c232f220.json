@@ -1,0 +1,205 @@
+{
+  "batch": 64,
+  "part": 2,
+  "total_parts": 2,
+  "batch_scope": [
+    78,
+    101,
+    144,
+    150,
+    168,
+    194,
+    205,
+    275,
+    339,
+    680,
+    730,
+    901,
+    908,
+    913,
+    936,
+    949,
+    951,
+    1132,
+    1152
+  ],
+  "status": "awaiting independent review",
+  "style_prompt": "Create ONE original children's picture-book illustration for a Traditional Chinese idiom learning website for elementary students in Taiwan. Landscape 3:2. Characters: Taiwanese (East Asian) children and adults drawn in a gentle Japanese anime picture-book style, natural expressions, age-appropriate child proportions (elementary-school kids look 7-12 years old). Setting: present-day Taiwan (Taiwanese schools, streets, homes, parks). Taiwanese school uniform = plain polo shirt or white shirt with shorts/skirt, or sports PE uniform; NO red neckerchief, NO red scarf. Hand-drawn delicate graphite pencil contours, soft translucent watercolor washes layered with colored-pencil grain on warm ivory textured paper, paper texture visible. Restrained natural grass green, pale sky blue, warm earthy brown, generous ivory breathing room; no bright flat digital colors, no glossy 3D, no imitation of a named artist. Every person has five fingers per hand, arms clearly attached to shoulders, feet grounded and pointing naturally. NO readable text, letters, numerals, captions, logos, brands or watermarks; no identifiable existing characters. Scene: ",
+  "required_review_checks": [
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "review_checks": [
+    "meaning",
+    "composition",
+    "hands_feet_pose",
+    "objects_contact_perspective",
+    "text_brand_watermark",
+    "style",
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "independent_review_record": "draft visual observations, official status not changed",
+  "entries": [
+    {
+      "no": 949,
+      "word": "牽強附會",
+      "current_src": "img/idioms/949.webp",
+      "redraw_reason": "用台灣東亞日系繪本並明示勉強把無關兩事硬連起來。",
+      "scene_prompt": "台灣國小教室，十歲男孩煞有其事用棕色細繩把兩張橫放圖卡強行連結，左卡純圖是戶外日照中孩子用水壺澆花，右卡純圖是室內壞掉的鬧鐘，鐘面只有指針，全無刻度、數字或字母。老師並列指出兩個情境不同，一位同學疑惑搖頭。人物台灣東亞、柔和日系動畫繪本五官與國小比例，勿用照片寫實或類字。",
+      "priority_position": 16,
+      "png": "949.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "476789bf0a802b7cf2a3e5d61becc706f0e0a110fb43f40e4f7f0ce55bf49fae",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "中央男生用繩強行把晴天戶外澆花與室內損壞鬧鐘接在一起；老師分別指兩件事，女孩以皺眉與偏頭表現無法理解這個連結。",
+          "composition": "兩張無字大卡及中間的繩清楚位於桌前。右側女學生雙手放低在桌面，兩隻手完整納入畫面，疑惑視線仍成立。",
+          "hands_feet_pose": "放大右側女孩雙手，畫面左方那隻手可見四根長指與拇指，右方那隻斜放手可見四根長指，拇指由掌側及桌面貼合自然遮住；雙腕到肩連續。兩手皆無末端被裁切，中央雙拳握繩，老師指卡姿勢連續。",
+          "objects_contact_perspective": "兩張卡片由桌面支撐，繩穿越靠內側的孔再由男孩分握拉緊。",
+          "text_brand_watermark": "放大看背景書脊、空白黑板與兩張卡片，鬧鐘只有指針而無刻度、字母或號碼；未見文字或標誌。",
+          "style": "日系動畫繪本表情、溫和米白紙紋、鉛筆線、水彩和色鉛筆疊色，角色非寫實。",
+          "taiwan_context": "白藍素色制服、東亞孩童國小身形、木桌與現代校舍窗景吻合台灣國小情境。",
+          "no_red_neckerchief": "學生藍領，教師淡紫外套配米衣。紅色主要出現在鬧鐘及花，無人物紅色領巾或圍巾。"
+        },
+        "sha256": "476789bf0a802b7cf2a3e5d61becc706f0e0a110fb43f40e4f7f0ce55bf49fae",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "補修疑惑女孩雙手與表情，無關圖卡被硬用布繩接連。"
+    },
+    {
+      "no": 951,
+      "word": "家徒四壁",
+      "current_src": "img/idioms/951.webp",
+      "redraw_reason": "以乾淨卻物資匱乏的台灣住宅呈現貧困，改用指定人物。",
+      "scene_prompt": "台灣城市老公寓，斑駁米色四壁、開著的空櫥櫃、僅一張舊桌與少量椅子。穿乾淨補綴衣服的母親及九歲孩子面前只有稀飯。門口志工雙手托著裝有米和素色日用品的小紙箱，母親伸雙手接住，孩子感激微笑。柔和日系動畫繪本的台灣東亞五官、微表情，比例為國小年齡，並非寫實。全室整潔，紙箱、包裝、門牌均素面。",
+      "priority_position": 17,
+      "png": "951.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "013b39cbcdb926c520087c4d004321968690b6eb571d6aca460e9938c667cd3a",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "013b39cbcdb926c520087c4d004321968690b6eb571d6aca460e9938c667cd3a",
+        "checks": {
+          "meaning": {
+            "observation": "斑駁屋內簡單桌椅、稀飯、縫補衣和幾無存糧的櫃子，志工把米及日用品交給母親，孩子感謝，能讀出生活拮据。",
+            "finding": "observed"
+          },
+          "composition": {
+            "observation": "前景接箱與右側母子用餐相互補足，空間少家具但乾淨，沒有污物。",
+            "finding": "observed"
+          },
+          "hands_feet_pose": {
+            "observation": "兩名成人前手托住箱緣，部分手指因握持遮蔽；孩子雙掌自然相合，近手四長指及拇指側線可循。志工一鞋被畫幅遮裁，非多肢。",
+            "finding": "observed"
+          },
+          "objects_contact_perspective": {
+            "observation": "箱底由成人雙方托住，碗底與桌面對齊，窗櫃和外側陽台透視相容。",
+            "finding": "observed"
+          },
+          "text_brand_watermark": {
+            "observation": "放大查門內淡色紙、紙箱、米袋及用具，只見無字平面及紙紋。",
+            "finding": "observed"
+          },
+          "style": {
+            "observation": "柔和日系繪本眼鼻、石墨輪廓、淡水彩和米白紙紋明顯。",
+            "finding": "observed"
+          },
+          "taiwan_context": {
+            "observation": "鐵門、陽台欄杆與對面加鐵窗的舊公寓符合台灣都市住宅，東亞人物比例合適。",
+            "finding": "observed"
+          },
+          "no_red_neckerchief": {
+            "observation": "衣領、圍裙及志工背心均未見紅色頸飾。",
+            "finding": "observed"
+          }
+        },
+        "independent_review_group": "C"
+      },
+      "producer_review_notes": "舊公寓、空櫥櫃、稀飯與接過救助物資；人物使用日系繪本式比例。"
+    },
+    {
+      "no": 1132,
+      "word": "自欺欺人",
+      "current_src": "img/idioms/1132.webp",
+      "redraw_reason": "避免展示板仿字，讓拒認失敗及對外欺瞞都入畫。",
+      "scene_prompt": "台灣國小科展左右兩格。左格男孩親眼見自己的盆栽枯死，閉眼搖頭拒不承認，旁邊有葉片茂盛、不同造型盆中的買來植物。右格同一男孩把原枯盆藏在桌後，老師前方只見他得意展示茂盛的替代植株，同學見到藏盆而發愁。海報全以單一大葉片、整株植物或星形展示，大塊留白，沒有文字、類字細線、刻度和標誌。",
+      "priority_position": 18,
+      "png": "1132.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b06a731830423df3300e4d0a904306ee79cb281c1d8adcf9c3b2967c0772398a",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "首格男孩對親手實驗的枯盆閉眼撇頭，後格得意向教師大幅比劃展示茂盛盆栽，同學掀起後桌布看到藏起的同一枯盆，兩層欺瞞可見。另盆的購買過程未入畫。",
+          "composition": "兩格主角衣著髮型可追蹤；老師只見桌前茂盛植物，讀者同時看到後方藏盆與擔憂同學。",
+          "hands_feet_pose": "展示者兩隻攤手放大均能追出五個指尖；掀桌布的小手呈自然抓握。其餘手腿多被桌或畫框合理遮蔽，未見肢體錯接。",
+          "objects_contact_perspective": "健壯盆落在展示桌面；同一土色枯盆底落後方地面，後桌布被同學拇指和四指抓起。",
+          "text_brand_watermark": "原尺寸查看數幅展示板、盆身、制服與背景，展示板只見星形和完整單葉，沒有仿文字橫列。",
+          "style": "幼齡日系繪本輪廓、柔水彩及米白紙紋；面部暈染簡潔。",
+          "taiwan_context": "現代校舍窗景，學生東亞形貌、國小白藍領制服與校內植物展一致。",
+          "no_red_neckerchief": "學生都是素白衣配藍領，老師米色衣領，無紅色領巾或圍巾。"
+        },
+        "sha256": "b06a731830423df3300e4d0a904306ee79cb281c1d8adcf9c3b2967c0772398a",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "左格拒認枯盆，右格藏到桌後而展示另一盆。所有展示圖僅為葉片和星形。 原圖可辨另一盆替代植株，未直接畫出購買過程。"
+    },
+    {
+      "no": 1152,
+      "word": "顧此失彼",
+      "current_src": "img/idioms/1152.webp",
+      "redraw_reason": "消除書頁及書脊仿字，並畫出轉顧倉鼠而失手的因果。",
+      "scene_prompt": "台灣國小教室，十歲女孩同時照顧小盆栽、搬書和餵桌上倉鼠，頭與目光專向倉鼠，右手餵食，左手的水壺失去對準，水倒到離盆栽一掌遠的桌面，臂彎夾的書往地上滑落。一名同學近旁拿只有三個大彩色實物圖案的分工板準備協助，分工板畫盆栽、閉合空白書與倉鼠。所有書頁、書封書脊、器物全空白，杯壺腳部接觸合理，無類字。",
+      "priority_position": 19,
+      "png": "1152.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b4ad9b6c3bedea972bfdc458314e36f39e660e7fed34864e85e84092ea4fe538",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "b4ad9b6c3bedea972bfdc458314e36f39e660e7fed34864e85e84092ea4fe538",
+        "checks": {
+          "meaning": {
+            "observation": "女孩視線專注於倉鼠，右手向飼料皿投種子，左手偏離盆栽把水灑在桌面，腋下書本同時滑落，能讀出兼顧不及。",
+            "finding": "observed"
+          },
+          "composition": {
+            "observation": "手、種子、盆外水窪與下落書本構成清晰的視覺因果，同學的三圖分工板居左。",
+            "finding": "observed"
+          },
+          "hands_feet_pose": {
+            "observation": "雙臂皆由肩至腕連續，捏種子和握水壺時部分指尖自然遮擋。同學握圖卡、老師捧板的手相連，人物腳部部分受框線或桌面遮擋，未見多肢或斷接。",
+            "finding": "observed"
+          },
+          "objects_contact_perspective": {
+            "observation": "新版改為低緣敞盤，種子到盤中飼料皿有直接無阻的路徑。盆底與敞盤均落桌，水束流到盆旁形成水窪，書本沿下方滑落。",
+            "finding": "observed"
+          },
+          "text_brand_watermark": {
+            "observation": "放大前景三圖板、掉落的書、老師的板、黑板、盒盤與器具，表面僅圖示或無字紙紋；未見文字、數字、類字或品牌。",
+            "finding": "observed"
+          },
+          "style": {
+            "observation": "柔和日系繪本輪廓、水彩色塊、色鉛筆描邊與米白紙紋一致。",
+            "finding": "observed"
+          },
+          "taiwan_context": {
+            "observation": "大窗外的校舍與操場、藍白國小制服與台灣現代教室家具等線索一致。",
+            "finding": "observed"
+          },
+          "no_red_neckerchief": {
+            "observation": "可見領口是藍邊白衣與素色上衣，未見紅領巾或紅圍巾。",
+            "finding": "observed"
+          }
+        },
+        "independent_review_group": "C"
+      },
+      "producer_review_notes": "改成開放托盤餵食，食物落進飼料皿，前方同時可見灑水與滑落書本。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "no": 101,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/101.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "db15a70cc4155d2fc0891d268d040cb2d61eefa22de3da757163e85292ecf54d",
+  "alt": "男子摔碎鄰居珍惜的花鳥瓷盤，鄰居蹲地痛哭；到了秋天，碎盤仍留在石台上，兩人抱臂怒視，長者居中調停仍無法化解怨恨。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男子故意摔碎花鳥紀念盤，屋主痛哭；隔季仍保存碎盤，第三人調停而雙方怒視拒絕和解，深刻長久仇怨清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "摔盤展掌五指、痛哭扶地五指及握拳正常，下格抱臂與調停者雙展掌皆連肩，蹲姿鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "瓷盤落地碎裂、碎片平放，哭者手掌支石地，後格碎盤置石台，屋牆透視自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "瓷盤僅花鳥圖，衣物屋門無文字數字字母或品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代紅磚老屋巷道，便服成年居民與長者，非古裝情境。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/d8b5ca3e064ae1611df0d2639c226ceacc9b68b6182cc174f932c6f05bae993c.json",
+  "webp_src": "img/idioms/101-db15a70cc415.webp",
+  "webp_sha256": "0c6088dcc884da88e036a87793ae542ec01932adeea1139243d9378ccbcc6f82"
+}

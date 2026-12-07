@@ -1,0 +1,55 @@
+{
+  "no": 1152,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-2/1152.png",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "b4ad9b6c3bedea972bfdc458314e36f39e660e7fed34864e85e84092ea4fe538",
+  "alt": "女孩一邊餵倉鼠、一邊提著水壺，卻把水倒到桌上，手臂夾著的書也滑落，同學拿著植物、書本和小動物圖板，準備幫忙分工。",
+  "issues": [
+    "text_brand_watermark: 書頁、書脊及板面均無仿文字；但男孩右腳球鞋外側有三條平行斜帶，外觀近似可辨識運動品牌三線標誌，保守不通過。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩顧著餵鼠，卻把澆花水倒到桌上，夾書滑落，同時多項工作不能兼顧清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "一手握壺一手捏飼料，沒有額外手臂；男孩握板兩掌、教師雙手持紙正常，女孩前傾姿勢合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "水由壺嘴連續落桌形成水窪、書有下落動態，鼠與碗在飼養盤底，托盤桌椅支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": false,
+      "evidence": "書頁、書脊及板面均無仿文字；但男孩右腳球鞋外側有三條平行斜帶，外觀近似可辨識運動品牌三線標誌，保守不通過。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室，藍白制服國小生與成年教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/8e6c210fd8478a70704875e38ce35ddef522aaca2984248e8bbfc53fd7be458d.json"
+}

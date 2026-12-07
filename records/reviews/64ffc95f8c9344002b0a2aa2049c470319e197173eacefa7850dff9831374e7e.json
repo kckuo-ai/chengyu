@@ -1,0 +1,55 @@
+{
+  "no": 730,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/730.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "e0b6e7f341d8d5b571c31c14df98bff359e93202a4f016523954177631f2c22d",
+  "alt": "老師伸長網桿努力想取下高樹上的風箏，卻仍搆不到，只好蹲下攤手向孩子表示無奈；男孩難過拭淚，同學搭肩安慰他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "教師拿長網努力取風箏，網端仍與高枝有距離，最後收網無奈攤手安慰哭童，想幫卻辦不到清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握網桿雙手對應兩臂，伸展前後腳落地；下格攤手各五指、孩子搭肩抱膝拭淚手自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "網框與伸縮桿連接，上格距樹梢確實不足，下格網倚樹根有接觸，風箏卡枝未漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "制服、網桿、風箏與校舍無字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小操場大樹旁，國小童制服及老師便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/e2a4378bc8ba972f194f011652ecb7317bd416ba89cb0df28392fcbf17444669.json",
+  "webp_src": "img/idioms/730-e0b6e7f341d8.webp",
+  "webp_sha256": "5d32b220355110941e9548326254565800cb3395705e27e6c5c1b17cdb34afd8"
+}

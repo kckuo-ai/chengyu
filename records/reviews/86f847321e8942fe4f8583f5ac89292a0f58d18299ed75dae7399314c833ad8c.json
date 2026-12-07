@@ -1,0 +1,55 @@
+{
+  "no": 1132,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-2/1132.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "b06a731830423df3300e4d0a904306ee79cb281c1d8adcf9c3b2967c0772398a",
+  "alt": "男孩面對枯萎盆栽仍閉眼搖頭，接著把它藏到桌下，只向老師展示茂盛植物，笑著介紹成果；同學掀開桌布，擔心地看著被藏的枯盆。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先對枯萎實驗閉眼搖頭不肯認錯，後藏枯盆只對老師展示健康盆栽而得意，拒認事實及蒙蔽他人兩層可辨。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "抱臂、兩展掌五指、同學揭布與掩口、老師托腮手正常，肩肘無多臂。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "枯盆由台面移至桌下由布遮，揭布有手握，健康盆支桌，前後盆形一致。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "展板只有星星葉片，沒有仿文字，制服盆器無數字字母品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室科展，藍白制服國小童與老師便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1dd327e29b953307753f2df5229b6c9ea45a38c507db30668227a1840edb51a8.json",
+  "webp_src": "img/idioms/1132-b06a73183042.webp",
+  "webp_sha256": "02cb97ab12769682586d7760c15ff1025b403c11d35a0406cad1da6f2fcbda09"
+}

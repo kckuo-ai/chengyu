@@ -1,0 +1,55 @@
+{
+  "no": 144,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/144.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "01ec909f2cad3e364ed5297d6089bdfad134b3bd8fba71d3313230b740bdcb20",
+  "alt": "主管生氣地拍著桌面，空白紙被震得翹起，同事原本想舉手卻縮了回去，有人掩住嘴、有人低頭，大家緊張得不敢發出聲音。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "主管怒拍桌，同事縮回欲發言的手、掩口垂眼不敢出聲，威嚇導致沉默的關係明確。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "主管雙掌各五指、手腕接臂；同事半抬手及掩口扶桌手自然，肩肘連接正確。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "拍桌震起空白紙，有短動態線，資料夾筆落桌，椅桌支撐合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "全圖紙張資料夾皆空白，手錶只有簡單刻線與指針，無字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代辦公室，窗外台北地景、成年同事穿便服襯衫自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/11d30fdd702d30dd907bcd3dea50453f340d7b4ed205c28884d00e92dcfa7237.json",
+  "webp_src": "img/idioms/144-01ec909f2cad.webp",
+  "webp_sha256": "9d05099769b2367e7b39bdec81da52efde928a259ad193192f061641eedf1c52"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 951,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-2/951.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "013b39cbcdb926c520087c4d004321968690b6eb571d6aca460e9938c667cd3a",
+  "alt": "母子住在只有舊桌椅的簡樸屋裡，衣服縫著補丁，桌上兩碗稀飯還冒著熱氣，志工送來米和日用品，母親接過紙箱，孩子合掌感謝。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "斑駁空屋僅舊桌椅及稀飯，母子衣服有補丁、櫃子少量餐具，志工送米和用品，貧困清楚而不以骯髒表現。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "志工母親四手托箱角底，孩子合掌指頭自然，雙臂連肩，坐姿及鞋方向合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "紙箱由四手托底，用品在箱內，碗匙落桌、櫃子有鉸鏈支承，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "米袋及日用品完全空白，衣物補丁只有縫線，無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代老公寓、窗鐵格與陽台可見，國小男孩及母親志工比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5a4e8d8601ed378c686104e19e949e3718891565beb5b603500f8a93699ed954.json",
+  "webp_src": "img/idioms/951-013b39cbcdb9.webp",
+  "webp_sha256": "655ef29fca01098753c727ad2e4d0bf0701178e6953962c824b8f5a4e6f619c1"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 168,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/168.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "053c0f82cf5722dd3588e63df4985fa36cdc86cc7b1b4826591346f9173cb3a8",
+  "alt": "植物先由茂盛變得全枯，老師取出腐朽的根團，女孩輕碰枝條就掉下碎葉；同學抱著水壺站在旁邊，難過地看著已無生機的植株。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "同盆植物由茂盛變全枯，老師取出腐朽根團、枝葉一碰碎落，孩子雖拿水壺仍無法救，無法挽回清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "教師可見手套拇指與屈指托根底，另一手在根團後遮擋；女孩捏枝與抱壺雙手自然，肩臂正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "根枝連續接在土團上，土與葉往下落入木箱，水壺由兩掌抱持，桌箱承重自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "制服、壺身與花盆均素面，沒有字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣國小校園園藝課，教師圍裙及藍白制服國小生比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/448527408c78f8f5371c3a0ff0b1fa66de85bb012d50793e101a821425c91601.json",
+  "webp_src": "img/idioms/168-053c0f82cf57.webp",
+  "webp_sha256": "8f5dcc7042fda933529d245f0e01991eca384d7ece5fa6adb62fe5ba1873a41c"
+}

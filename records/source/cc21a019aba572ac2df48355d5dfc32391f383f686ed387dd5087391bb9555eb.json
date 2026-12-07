@@ -1,0 +1,551 @@
+{
+  "batch": 64,
+  "part": 1,
+  "total_parts": 2,
+  "batch_scope": [
+    78,
+    101,
+    144,
+    150,
+    168,
+    194,
+    205,
+    275,
+    339,
+    680,
+    730,
+    901,
+    908,
+    913,
+    936,
+    949,
+    951,
+    1132,
+    1152
+  ],
+  "status": "awaiting independent review",
+  "style_prompt": "Create ONE original children's picture-book illustration for a Traditional Chinese idiom learning website for elementary students in Taiwan. Landscape 3:2. Characters: Taiwanese (East Asian) children and adults drawn in a gentle Japanese anime picture-book style, natural expressions, age-appropriate child proportions (elementary-school kids look 7-12 years old). Setting: present-day Taiwan (Taiwanese schools, streets, homes, parks). Taiwanese school uniform = plain polo shirt or white shirt with shorts/skirt, or sports PE uniform; NO red neckerchief, NO red scarf. Hand-drawn delicate graphite pencil contours, soft translucent watercolor washes layered with colored-pencil grain on warm ivory textured paper, paper texture visible. Restrained natural grass green, pale sky blue, warm earthy brown, generous ivory breathing room; no bright flat digital colors, no glossy 3D, no imitation of a named artist. Every person has five fingers per hand, arms clearly attached to shoulders, feet grounded and pointing naturally. NO readable text, letters, numerals, captions, logos, brands or watermarks; no identifiable existing characters. Scene: ",
+  "required_review_checks": [
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "review_checks": [
+    "meaning",
+    "composition",
+    "hands_feet_pose",
+    "objects_contact_perspective",
+    "text_brand_watermark",
+    "style",
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "independent_review_record": "draft visual observations, official status not changed",
+  "entries": [
+    {
+      "no": 78,
+      "word": "易如反掌",
+      "current_src": "img/idioms/78.webp",
+      "redraw_reason": "從繩圈改為一眼可見的輕鬆完成。",
+      "scene_prompt": "台灣國小教室；左小右大兩格，同一位九歲男孩懶洋洋坐在桌前。左格平放厚木教具板有三個等大圓孔，兩個已嵌圓柱，最後一個孔空著，男孩一手捏其對應圓柱在孔正上方，另一手悠閒拿餅乾。右格同一教具板三個圓柱全部平整吻合嵌入，沒剩空孔，他輕鬆鬆手拿餅乾，旁邊一位同學驚嘆。略俯視雙板，開始與完成清楚，無複雜技巧。",
+      "priority_position": 1,
+      "png": "78.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9b25de1557791017e431632ee90bfd5be0e79d7a0d7a0be293c3cb0d345b9b40",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "9b25de1557791017e431632ee90bfd5be0e79d7a0d7a0be293c3cb0d345b9b40",
+        "checks": {
+          "meaning": {
+            "observation": "左格保留一個空孔，男孩單手把最後一柱對到孔上，另一手拿餅乾。右格三孔皆平整填滿，男孩仍輕鬆吃餅乾，旁人驚訝。",
+            "finding": "observed"
+          },
+          "composition": {
+            "observation": "左右兩格對讀簡明，同一教具均位於前景，起始與結果容易掃視。",
+            "finding": "observed"
+          },
+          "hands_feet_pose": {
+            "observation": "放大見女孩兩掌各五指；左格男孩握柱時可辨拇指及四指，握餅乾手其餘指彎曲重疊；右格另一手被頭部自然遮住。",
+            "finding": "observed"
+          },
+          "objects_contact_perspective": {
+            "observation": "圓柱直徑與圓孔相稱，前兩柱已與板平齊，木板有桌面承托。",
+            "finding": "observed"
+          },
+          "text_brand_watermark": {
+            "observation": "展板只有山林圖，餅乾與教具沒有字或商標，袖口僅條紋。",
+            "finding": "observed"
+          },
+          "style": {
+            "observation": "鉛筆細輪廓、水彩色塊與米白紙紋清楚，人物為柔和日系繪本造型。",
+            "finding": "observed"
+          },
+          "taiwan_context": {
+            "observation": "台灣現代國小風格校舍透窗入畫，配有素白藍邊制服、木桌椅及教具，人物為國小比例。",
+            "finding": "observed"
+          },
+          "no_red_neckerchief": {
+            "observation": "三個可見領口為白底藍邊，無紅領巾或紅圍巾。",
+            "finding": "observed"
+          }
+        },
+        "independent_review_group": "C"
+      },
+      "producer_review_notes": "補修末格三圓柱與木板齊平，使最後一孔由空到嵌合清楚可見。"
+    },
+    {
+      "no": 101,
+      "word": "不共戴天",
+      "current_src": "img/idioms/101.webp",
+      "redraw_reason": "明示不可逆的故意毀損與長期拒絕和解。",
+      "scene_prompt": "現代台灣巷弄三格，固定兩位成年男子：方臉藍外套、短鬍鬚棕背心。首格藍外套男子故意推落棕背心鄰居祖屋前珍惜的獨特祖傳陶刻雙燕紀念盤，盤沿撞在院子石地並碎成多片。第二格棕背心男子蹲在陶片旁悲痛握拳，破碎的雙燕盤可認出。第三格秋季數月後，同一件姿色的兩人隔院落矮牆怒視，一名調解者示意握手仍雙雙斷然拒絕，棕衣人台旁只餘破盤。成人五指可辨，無暴力傷人或血腥，祖屋巷無牌。",
+      "priority_position": 2,
+      "png": "101.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "db15a70cc4155d2fc0891d268d040cb2d61eefa22de3da757163e85292ecf54d",
+      "independent_review_draft": {
+        "candidate": "101-r2.png",
+        "sha256": "db15a70cc4155d2fc0891d268d040cb2d61eefa22de3da757163e85292ecf54d",
+        "decision": "recommend_review_accept",
+        "failed_checks": [],
+        "evidence": "故意推落雙燕盤、哭泣及末格隔牆拒絕和解，時間及因果可辨。",
+        "checks": {
+          "meaning": "故意推落雙燕盤、哭泣及末格隔牆拒絕和解，時間及因果可辨。",
+          "composition": "燕紋盤、棕背心與藍外套貫穿分格，秋色提示經過一段時間。",
+          "hands_feet_pose": "上格棕衣改握拳，另一隻手自然收在背後。藍衣攤掌、觸地掌、調解者兩掌可辨五指。",
+          "objects_contact_perspective": "陶片自然置於地面和石台，矮牆合理遮擋調解者。",
+          "text_brand_watermark": "盤沿是波形裝飾，服飾及屋牆無可辨字號品牌。",
+          "style": "石地和衣料保留鉛筆、水彩、米色紙紋。",
+          "taiwan_context": "現代衣著、紅磚老厝、石庭院及街巷設施可見。",
+          "no_red_neckerchief": "所有領口均無紅頸飾。"
+        },
+        "independent_review_group": "A"
+      },
+      "producer_review_notes": "同一雙燕陶盤從落地破碎到末格留下碎片，末格隔牆拒絕調解。補修首格棕背心男子的手。"
+    },
+    {
+      "no": 144,
+      "word": "噤若寒蟬",
+      "current_src": "img/idioms/144.webp",
+      "redraw_reason": "避免文具與筆電任何文字或符號，強調因恐懼不敢說。",
+      "scene_prompt": "現代台灣辦公室，素白上衣主管剛用開掌拍桌發怒，一張完全空白紙震起，三名同事已噤聲。中間新人微張口立即用一手掩口，旁人本要舉手卻縮回半舉的手、低頭緊抿嘴；視線指向主管。桌上只用素色資料夾、沒有刻度的鉛筆，素面筆電可省略，牆面全無公告內容或標誌，人物手掌清楚。",
+      "priority_position": 3,
+      "png": "144.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "01ec909f2cad3e364ed5297d6089bdfad134b3bd8fba71d3313230b740bdcb20",
+      "independent_review_draft": {
+        "candidate": "144-r2.png",
+        "sha256": "01ec909f2cad3e364ed5297d6089bdfad134b3bd8fba71d3313230b740bdcb20",
+        "decision": "recommend_review_accept",
+        "failed_checks": [],
+        "evidence": "主管拍桌，同事因畏懼掩嘴、收手、低頭。",
+        "checks": {
+          "meaning": "主管拍桌，同事因畏懼掩嘴、收手、低頭。",
+          "composition": "拍桌者、噤聲同事及飄起空白紙同畫形成因果。",
+          "hands_feet_pose": "主管兩掌均完整可辨五指；掩口與收手輪廓合理。",
+          "objects_contact_perspective": "雙掌支撐桌面，震起的紙與下方影分離。",
+          "text_brand_watermark": "原白盒正面連同類字疑慮已移除。錶面、文件、背景無可讀字或品牌。",
+          "style": "鉛筆邊緣、淡水彩與米白紙紋，日系繪本比例。",
+          "taiwan_context": "當代辦公器具、素襯衫、台北101窗景。",
+          "no_red_neckerchief": "衣領素色且無紅巾。"
+        },
+        "independent_review_group": "A"
+      },
+      "producer_review_notes": "補修移除帶細筆標記的背景盒和識別帶，空白紙與素色資料夾入畫。"
+    },
+    {
+      "no": 150,
+      "word": "望塵莫及",
+      "current_src": "img/idioms/150.webp",
+      "redraw_reason": "用連續跑道交代追趕者竭力仍遠遠落後，避免木模型。",
+      "scene_prompt": "現代台灣國小操場長跑，一條無號碼的磚紅跑道自前景沿大片空曠草地延伸到畫面遠端寬彎。近處一名十歲女跑者已竭力，仍愈跑愈落後，雙腿沉重，上身彎下喘氣、焦急抬眼追看。唯一另一名選手已在非常遠的下一個彎道，仍保持穩定步伐，僅為遠處小小剪影且手被遠側衣身遮住。兩者之間跑道均空，無其他比賽人物、獎牌、數字、標誌。",
+      "priority_position": 4,
+      "png": "150.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d356bfcbce94727443a53392d636fff5be35f7b6fc2557a69c119407c1bd227e",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "d356bfcbce94727443a53392d636fff5be35f7b6fc2557a69c119407c1bd227e",
+        "checks": {
+          "meaning": {
+            "observation": "前景女孩流汗、手扶膝停喘，焦急望著同一條跑道遠端的領跑者；先後差距清楚。",
+            "finding": "observed"
+          },
+          "composition": {
+            "observation": "操場跑道連續入深處，同一彎道把兩人連起來；沒有獎牌或第三人分散焦點。",
+            "finding": "observed"
+          },
+          "hands_feet_pose": {
+            "observation": "近手可辨五指，另一手自然側扶膝、四指輪廓部分相疊；全身兩腳著地。遠景跑者以小背影呈現，手無可見異常。",
+            "finding": "observed"
+          },
+          "objects_contact_perspective": {
+            "observation": "鞋底接地，投影與位置吻合，跑道遠近比例一致。",
+            "finding": "observed"
+          },
+          "text_brand_watermark": {
+            "observation": "未見跑道號碼、文字或鞋面標誌；遠方塔樓是建築輪廓。",
+            "finding": "observed"
+          },
+          "style": {
+            "observation": "柔和鉛筆水彩與米白紙紋可見，運動服和樹影層次自然。",
+            "finding": "observed"
+          },
+          "taiwan_context": {
+            "observation": "校舍、國小藍白運動服、磚紅操場和台北地標構成現代台灣校園。",
+            "finding": "observed"
+          },
+          "no_red_neckerchief": {
+            "observation": "可見領口為藍白運動衫，無紅頸飾。",
+            "finding": "observed"
+          }
+        },
+        "independent_review_group": "C"
+      },
+      "producer_review_notes": "以同一長跑道串連近處喘氣的追趕者與遠彎領先者。"
+    },
+    {
+      "no": 168,
+      "word": "不可救藥",
+      "current_src": "img/idioms/168.webp",
+      "redraw_reason": "呈現根腐枝脆的不可挽救狀態。",
+      "scene_prompt": "台灣國小園藝角，兩幅連續小格顯示同一個素綠陶盆的植物從生機到多日無人澆水、葉乾枝裂；右側主景園藝老師將枯植與根團放於木盆架，用戴素手套的一手托住完全腐朽的暗褐根，看著孩子輕觸即碎落的脆枝無奈搖頭。孩子還捧水壺，表情難過，四周沒有新芽或可復健暗示。根團與斷裂特寫清楚，無文字或符號。",
+      "priority_position": 5,
+      "png": "168.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "053c0f82cf5722dd3588e63df4985fa36cdc86cc7b1b4826591346f9173cb3a8",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "左兩小格用同一綠盆連接健康與乾枯；右格老師托出變黑破碎的根團，女孩指尖觸枝時枝葉斷落，另名孩子仍抱著水壺，清楚表達已無法單靠澆水挽救。",
+          "composition": "小格建立前後，右半近景把土根團、斷枝與園藝老師的無奈表情放在共同焦點。",
+          "hands_feet_pose": "孩子兩手分別扣住水壺壺身與壺嘴根部，另一人食指前伸而其他手指自然內彎；老師的手套拇指與托住根部的掌姿合理，部分手指被根團及褶皺遮蔽。畫幅未涵蓋腳部。",
+          "objects_contact_perspective": "兩個綠盆由台面承托，老師握住根團，碎枝葉和落土往下方木槽掉落。",
+          "text_brand_watermark": "放大看過綠盆、壺身、衣領與背景窗框；壺嘴小點為規整出水孔，未見類字或品牌。",
+          "style": "五官及眼神屬柔和日系動畫繪本，鉛筆、水彩及可見米白紙粒一致。",
+          "taiwan_context": "東亞小學生藍領校服、現代校舍窗格和戶外園藝角一致。",
+          "no_red_neckerchief": "學生為素白衣藍領，成人為米衣綠圍裙，無紅色頸飾。"
+        },
+        "sha256": "053c0f82cf5722dd3588e63df4985fa36cdc86cc7b1b4826591346f9173cb3a8",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "葉乾、枝條碎裂、腐根三個狀態入畫。"
+    },
+    {
+      "no": 194,
+      "word": "喪心病狂",
+      "current_src": "img/idioms/194.webp",
+      "redraw_reason": "以明知居民急需仍蓄意毀棄乾淨飲水凸顯極端惡行。",
+      "scene_prompt": "台灣暴雨後的社區臨時物資站，一個成年男子眼看一位長者和一個十歲孩子拿空杯等待，仍惡意把最後一桶乾淨飲水整股倒進旁邊滿是髒污積水的開放排水溝，並用一腳把靠近的空塑桶踢開。其餘水桶已倒空。志工震驚張手制止，長者痛心，孩子抱緊空杯。桶由兩手穩握，水循重力，人物都站乾燥地面。無血腥傷害、無標籤與類字標記。",
+      "priority_position": 6,
+      "png": "194.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ce90f116ce514e4856f8a799c38db7d54bc8497df466fd0a00fd88e184d53075",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "老人與孩子手持空杯，旁邊一大桶已倒空；男子看向他們仍把整桶清水倒進髒水溝，並踢開空容器，清楚表現蓄意毀棄急需物資而非普通怒罵。",
+          "composition": "左側物資棚、空杯及志工伸手，右側惡行和水溝，全幅動作因果完整。",
+          "hands_feet_pose": "放大看兩隻制止手可辨五指，老人和男孩抱杯、男子分握桶的兩側；大人支撐腳腳底著地，另一鞋抬高踢桶。",
+          "objects_contact_perspective": "倒水由桶口連續向下進溝，另一空容器順踢力傾翻，短動作線顯示剛接觸後離腳。",
+          "text_brand_watermark": "衣服、紙杯、空桶、帳篷和鞋面原尺寸未見文字或標誌。",
+          "style": "色鉛筆輪廓、薄水彩和米白紙紋，人物表情為簡潔日系繪本筆法。",
+          "taiwan_context": "臺灣現代校舍型公共空間、臨時藍白物資棚、遮雨排水設施與素色藍領小學生。",
+          "no_red_neckerchief": "志工的反光背心為黃灰色，孩子的翻領藍色，全圖無紅色頸飾。"
+        },
+        "sha256": "ce90f116ce514e4856f8a799c38db7d54bc8497df466fd0a00fd88e184d53075",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "補修移除其餘直立水罐，保留空桶、空杯和被倒進水溝的乾淨水。"
+    },
+    {
+      "no": 205,
+      "word": "青黃不接",
+      "current_src": "img/idioms/205.webp",
+      "redraw_reason": "清楚串起最後成品售出、新批濕泥坯未能接續。",
+      "scene_prompt": "現代台灣陶作店，兩格固定視角。左格店主把成列木架上最後一件燒成帶青釉的杯交給顧客，他身後架面已全空；可見顧客雙手接杯、離門。右格同一店主及同一空架，工作檯新一批泥杯、泥碗呈濕褐柔軟，陶輪仍在手塑，同樣杯型的未燒粗坯擺成列。新客人空手在旁等待，店主看向空架露為難。所有貨架杯底、入口與圍裙全素面。",
+      "priority_position": 7,
+      "png": "205.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "51fa3131ebb47655d9992ca35b143caf0d67b140410107294280f6360abd16d8",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "先見顧客接過最後的青釉杯、背後杯架全空；後格同一店主在拉坯轉盤上塑杯，旁邊一排濕泥杯碗仍未上架，下一位顧客空手等待。",
+          "composition": "相同櫃架、吊燈與門窗清楚鎖定是同一間店，左右故事才接得起來。",
+          "hands_feet_pose": "交接杯子時兩人的可見指節沿杯身和杯底，重疊的手部符合持杯姿勢；後格店主手扶杯坯及頭側，學生雙手低垂相握。畫面截至下身，腳不在重點鏡位。",
+          "objects_contact_perspective": "杯底由手承托，泥坯貼轉盤和木板，桌面承托陶具。",
+          "text_brand_watermark": "無字貨架、門扇、陶器、工具和衣著；放大窗外招棚與騎樓背景只見色塊。",
+          "style": "簡潔動畫輪廓和柔水彩保留紙粒；木層板與未施釉泥色區分良好。",
+          "taiwan_context": "國小生藍白素色服裝與店外騎樓式街景、停放機車及現代室內陶作工作區具台灣脈絡。",
+          "no_red_neckerchief": "店主為棕圍裙，客人為白衣或藍領校服，無紅色頸飾。"
+        },
+        "sha256": "51fa3131ebb47655d9992ca35b143caf0d67b140410107294280f6360abd16d8",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "最後一只已燒成的杯交給顧客後，右格空架與粗泥坯並列。"
+    },
+    {
+      "no": 275,
+      "word": "中流砥柱",
+      "current_src": "img/idioms/275.webp",
+      "redraw_reason": "從突發強風到負責人撐住支柱、眾人安全。",
+      "scene_prompt": "台灣社區家庭活動，橫幅雙景。主景一陣強風吹掀棚布，紙物飛起，成年女負責人雙腳穩踏地面、用一手抱住最重要的帳棚金屬柱，另手明確指揮兩名志工各拉緊一條繩索，另一成人帶一名國小生進旁邊社區屋。右小格同一支柱已穩，拉繩穩定，居民在屋內平安繼續活動。結構受力、鞋底接地、人物五指，無招牌、標記或紅領巾。",
+      "priority_position": 8,
+      "png": "275.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a55dfa00c35619c40d9218d8df458e3b2748f002e04d52b4a29d1305e6a3fb5a",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "a55dfa00c35619c40d9218d8df458e3b2748f002e04d52b4a29d1305e6a3fb5a",
+        "checks": {
+          "meaning": {
+            "observation": "風掀棚布、空白紙飛起時女負責人一手握住中心柱、一手指揮；兩人控繩、成人引孩子避入室內，右格繼續活動。",
+            "finding": "observed"
+          },
+          "composition": {
+            "observation": "大格危機、小格結果，主柱位置醒目，女負責人兩格圍裙可辨。",
+            "finding": "observed"
+          },
+          "hands_feet_pose": {
+            "observation": "主角握柱與指向姿態可追溯兩肩，兩位志工握繩自然；安全小格的手多握折紙或被家具遮住，個別指尖受尺度與遮擋限制。",
+            "finding": "observed"
+          },
+          "objects_contact_perspective": {
+            "observation": "主柱和鐵環落地，繩結與張力延伸可循；棚布先鼓起後回平，桌椅有支撐。",
+            "finding": "observed"
+          },
+          "text_brand_watermark": {
+            "observation": "核對飛紙、桌面及志工背心，只見素紙與空白矩形口袋，未見文字或品牌。",
+            "finding": "observed"
+          },
+          "style": {
+            "observation": "淡彩、石墨輪廓、色鉛筆顆粒及米白紙紋明顯。",
+            "finding": "observed"
+          },
+          "taiwan_context": {
+            "observation": "磁磚公寓背景及現代社區活動室、素色志工背心和孩子制服相符。",
+            "finding": "observed"
+          },
+          "no_red_neckerchief": {
+            "observation": "紅色在棚面及主角圍裙，領口為素白或素灰。",
+            "finding": "observed"
+          }
+        },
+        "independent_review_group": "C"
+      },
+      "producer_review_notes": "負責人抓主柱，志工受指揮穩住拉繩，右格帳篷及活動恢復穩定。"
+    },
+    {
+      "no": 339,
+      "word": "當頭棒喝",
+      "current_src": "img/idioms/339.webp",
+      "redraw_reason": "以面臨危險時的強烈警告及即刻醒悟代替溫和提醒。",
+      "scene_prompt": "台灣社區公園安全步道兩格：首格男孩只盯滾出去的球，剛抬腳準備跨過鬆動木欄，一名同伴神情急切張口喝止，伸掌攔在男孩肩前，老師明確指向斜坡上的鬆脫欄木與陡坡，讓危險清楚；次格同一男孩驚醒睜大眼睛，迅速縮回抬起的腳、後退到平地，衣著和地形完全延續。人物都在護欄安全側，無符號和文字。",
+      "priority_position": 9,
+      "png": "339.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a0a9256c1e57877d063d5f7c0a025a49685abb8c7b1082b3ae04f35abe569378",
+      "independent_review_draft": {
+        "candidate": "339-r4.png",
+        "decision": "recommend_review_accept",
+        "failed_checks": [],
+        "evidence": "兩格最近護欄柱已在同一位置，與破欄及路燈的關係連續；上格主角一足蹬地、一足抬起、手扶實柱，末格雙腳已回步道。兩個張掌均可辨拇指及四根長指。",
+        "checks": {
+          "meaning": "同伴大聲警告、教師指向破欄與陡坡，孩子由盯球欲跨轉為驚醒後退。",
+          "composition": "兩格以同一顆球、欄杆及景物連接前後，主要動作與警示關係清楚。",
+          "hands_feet_pose": "上格同伴示警掌和下格主角攤掌均可辨一拇指四指；另一手握拳。上格跨欄腳抬起且另一腳接地，下格完整兩鞋回到步道。",
+          "objects_contact_perspective": "兩格近柱正面位置一致，連接中段破欄、路燈及樹的相對關係連續。上格扶柱手壓柱頂，前方抬起鞋尖在柱前呈自然遮擋。",
+          "text_brand_watermark": "放大見掛牌素面，運動鞋、球、戶外設施及衣服均未見可讀或類字標誌。",
+          "style": "柔和鉛筆邊、透明水彩、色鉛筆顆粒及米白紙紋一致。",
+          "taiwan_context": "當代台灣公園的石磚步道、涼亭、城市遠景與素白藍邊的國小生制服。",
+          "no_red_neckerchief": "三位人物領口素色、成人只有深色掛繩，無紅領巾或圍巾。"
+        },
+        "sha256": "a0a9256c1e57877d063d5f7c0a025a49685abb8c7b1082b3ae04f35abe569378",
+        "independent_review_group": "A"
+      },
+      "producer_review_notes": "第四版把上下兩格的前景護欄柱移到相同位置。上格同伴張掌大聲制止，下格男孩退回安全步道、近側手握拳，鬆脫護欄、陡坡和球仍可辨。"
+    },
+    {
+      "no": 680,
+      "word": "虛懷若谷",
+      "current_src": "img/idioms/680.webp",
+      "redraw_reason": "表達有經驗老師虛心採納孩子的意見並修正。",
+      "scene_prompt": "台灣國小校園花圃三個有呼吸感的橫格。老師胸有成竹展示親手設計、由兩個可移動種植箱構成的步道入口。輪椅使用者是十歲孩子，坐自己的輪椅指明入口窄得擋住兩輪；老師蹲低平視，認真接納並點頭。末格老師已主動移開其中一座花箱，輪椅順利通過較闊入口，孩子微笑。始終同一地形、花箱、人物，無牌示；車輪與地面接觸正確。",
+      "priority_position": 10,
+      "png": "680.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "df0a7124f6c32ff1ac3f5a94fafc88fee148b61a8279612951bb280852ccbdcb",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "failed_checks": [],
+        "evidence": "老師先展示入口，輪椅男孩指出卡住之處，老師蹲低傾聽並重置花箱，他便自行從放寬入口通過；三格對照清楚。手掌已放大，合掌處屬自然重疊。",
+        "checks": {
+          "meaning": "設計者聽取孩子意見並親手改動，呈現願意接納建議。",
+          "composition": "三格從展示、指出問題到形成有效結果，前後空隙明顯變大。",
+          "hands_feet_pose": "老師兩張手掌及抓箱手、學生指向手輪廓正常；拍手有自然遮擋。",
+          "objects_contact_perspective": "木箱帶輪且四周有支撐，輪椅末格輪子及腳踏接觸合理，放寬後輪椅可過。",
+          "text_brand_watermark": "放大衣飾、輪椅、花箱及背景窗戶，未見類字、數字或品牌。",
+          "style": "米白分格紙、筆線、淡彩疊色和日系柔和東亞繪本人物可見。",
+          "taiwan_context": "台灣校園窗廊、庭院可移花箱、白衫藍裙短褲與國小比例。",
+          "no_red_neckerchief": "只有白色衣領與暖棕外套領，無紅領巾。"
+        },
+        "independent_review_group": "A",
+        "sha256": "df0a7124f6c32ff1ac3f5a94fafc88fee148b61a8279612951bb280852ccbdcb"
+      },
+      "producer_review_notes": "老師蹲下接受輪椅使用者建議，移開花箱後孩子通過。"
+    },
+    {
+      "no": 730,
+      "word": "愛莫能助",
+      "current_src": "img/idioms/730.webp",
+      "redraw_reason": "用工具高度不足證明關心且嘗試仍無力。",
+      "scene_prompt": "台灣國小校園，高樹細枝卡住素面藍黃風箏。主景老師留在平地，雙手舉起長柄網盡力伸高，網口距風箏仍遠超一整個成人手臂，構圖把整個空間差、工具與樹明白畫出；小格同老師收回網，靠在地面，攤手露出抱歉神情。十歲男孩哭泣，另一孩子搭肩安慰。頭腳完整，無爬梯或文字、標誌。",
+      "priority_position": 11,
+      "png": "730.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e0b6e7f341d8d5b571c31c14df98bff359e93202a4f016523954177631f2c22d",
+      "independent_review_draft": {
+        "candidate": "730-r3.png",
+        "sha256": "e0b6e7f341d8d5b571c31c14df98bff359e93202a4f016523954177631f2c22d",
+        "decision": "recommend_review_accept",
+        "failed_checks": [],
+        "evidence": "老師在地面努力伸網仍離風箏很遠，後攤手抱歉，孩子哭泣且同伴搭肩。 二格上下人物與雙腳均完整入畫，近遠間距清楚且人物反應可辨。 上格長柄兩段各有一個分開的清楚握點，肩臂可追蹤。下格攤掌可數五指，蹲姿鞋底合理接地。",
+        "checks": {
+          "meaning": "老師在地面努力伸網仍離風箏很遠，後攤手抱歉，孩子哭泣且同伴搭肩。",
+          "composition": "二格上下人物與雙腳均完整入畫，近遠間距清楚且人物反應可辨。",
+          "hands_feet_pose": "上格長柄兩段各有一個分開的清楚握點，肩臂可追蹤。下格攤掌可數五指，蹲姿鞋底合理接地。",
+          "objects_contact_perspective": "長柄網上格仍不及高枝，末格網圈觸地，長柄靠樹幹。可見接觸支撐皆合理。",
+          "text_brand_watermark": "校園、球架、鞋、衣與風箏無可讀文字或品牌。",
+          "style": "鉛筆細線、柔水彩、米白紙紋與柔和台灣東亞繪本比例一致。",
+          "taiwan_context": "當代台灣窗廊式校舍、操場、白衣藍裙短褲及孩子國小年齡。",
+          "no_red_neckerchief": "所有人領口素面無紅頸飾；風箏為藍黃。"
+        },
+        "independent_review_group": "A"
+      },
+      "producer_review_notes": "補修左右人物全身入格，網與高處風箏仍有清楚距離，末格收網道歉。 第三版上格兩手分開握在同一根網柄。"
+    },
+    {
+      "no": 901,
+      "word": "精益求精",
+      "current_src": "img/idioms/901.webp",
+      "redraw_reason": "把木鳥修整畫成台灣東亞日系繪本人物。",
+      "scene_prompt": "台灣家庭木工室，台灣東亞父親與十歲孩子，清楚柔和日系動畫繪本人物造型，眼鼻簡潔、柔和五官與平塗水彩，避免皮膚寫實打光。近景桌上已有完整光滑輪廓的小木鳥，父親手托第二隻羽紋精緻的木鳥，仍用平砂紙輕磨同一翅膀最後毛邊。孩子專注看磨點，兩隻鳥的細節程度可比較。砂紙接觸木翼，雙手各五指，工具和衣物無標記。",
+      "priority_position": 12,
+      "png": "901.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "fdf615bba5093957ed3f9a83371d183759e0ad9370db5fffac1d0b1f970c7323",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "桌上已有成形、打磨平順的素木鳥，父親仍細磨已刻滿羽紋的另一隻木鳥，清楚顯示完成後再求更好。",
+          "composition": "兩隻木鳥同時完整入畫，可立即對比完成程度；孩子的視線指向砂紙接觸點。",
+          "hands_feet_pose": "孩子兩前臂倚桌；父親一手壓砂紙、另一手托鳥。伸出的指節合理，貼工具或貼鳥的一側局部自然遮擋，未見額外指掌或分岔。畫幅為胸至腰近景，不見腳。",
+          "objects_contact_perspective": "砂紙平貼木翼羽尖，另一掌托住鳥身；素鳥落在桌面有陰影，工具入槽或靠桌。",
+          "text_brand_watermark": "查過工具柄、砂紙、衣服與背景盒子，木紋和布紋以外未見文字、類字或品牌。",
+          "style": "角色眼鼻與面部用簡潔動畫輪廓和少量暈色，木面有淡鉛筆線、水彩與紙粒，皮膚非照片式打光。",
+          "taiwan_context": "兩名東亞繪本人物，孩童為國小年齡比例與白藍素色 polo，庭院植栽、窗格、紅瓦與現代家庭木工室一致。",
+          "no_red_neckerchief": "父親穿藍格襯衫配棕圍裙；孩子白色藍邊領，頸部無紅色配件。"
+        },
+        "sha256": "fdf615bba5093957ed3f9a83371d183759e0ad9370db5fffac1d0b1f970c7323",
+        "independent_review_group": "B"
+      },
+      "producer_review_notes": "兩隻木鳥與砂紙接觸點近景可見；父子為台灣校園繪本系列人物造型。"
+    },
+    {
+      "no": 908,
+      "word": "深惡痛絕",
+      "current_src": "img/idioms/908.webp",
+      "redraw_reason": "從寫實改為台灣東亞日系繪本，將厭惡連到故意破壞。",
+      "scene_prompt": "台灣國小美術教室，明確柔和日系動畫繪本造型的七至十二歲台灣東亞學生與老師。畫已被故意撕裂，破壞者低著頭站桌對面並握著剛扯下的一角；受害者含淚用雙手按著同一幅破畫。老師和一位同學目睹後眉頭深皺，嚴肅隔桌張掌拒絕這種行為。畫作只含花木景物，撕裂邊緣吻合，無類字，無照片寫實表現。",
+      "priority_position": 13,
+      "png": "908.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "5a727c0fc756c04b1ceffa30e758778e7a6a2d8037c24fa4256175d9607382f8",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "低頭的男孩手上留有撕下的花景畫角；受害同學含淚護住破畫，老師與另一學生同時皺眉伸掌制止，強烈反感直接指向破壞行為。",
+          "composition": "前景桌上破畫和左側手持花景碎角都清楚，桌後老師和學生形成兩道拒絕手勢；重點由視線和手掌集中到男孩。",
+          "hands_feet_pose": "老師及同學各一隻朝前手掌清楚可數五指，受害同學兩隻按紙手可數五指；其他持物／扶桌手沒有異常分岔。近景桌遮住下半身。",
+          "objects_contact_perspective": "兩掌按在紙面，左側手指夾握破紙，畫紙由桌面完整承托。碎頁與破圖同色花卉，分開角度下無法確認精確拼合，但沒有可見漂浮或錯接。",
+          "text_brand_watermark": "原尺寸看過花景、素面顏料瓶、筆筒、調色盤、書脊與衣物，未見可讀字、類字與品牌。",
+          "style": "簡潔日系繪本五官、大眼與柔化皮膚色塊，花草及原木桌有水彩暈染和色鉛筆紙粒；未見寫實人像處理。",
+          "taiwan_context": "師生為東亞動畫繪本形象，三名孩童的比例與素白藍領校服符合國小；窗外可見現代樓房，室內使用校園美術桌。",
+          "no_red_neckerchief": "師生領口全為素面白、藍或米色，沒有紅領巾或紅圍巾。"
+        },
+        "sha256": "5a727c0fc756c04b1ceffa30e758778e7a6a2d8037c24fa4256175d9607382f8",
+        "independent_review_group": "B"
+      },
+      "producer_review_notes": "皺眉張掌拒絕破壞行為；撕下的畫紙與桌上主畫相對。"
+    },
+    {
+      "no": 913,
+      "word": "得不償失",
+      "current_src": "img/idioms/913.webp",
+      "redraw_reason": "主角明顯是國小年齡，凸顯一塊餅乾換來整個蛋糕摔壞。",
+      "scene_prompt": "台灣家庭廚房，小格十歲男孩有明顯學童比例，單手伸去拿一塊小圓餅乾，不慎以另一前臂碰翻精心裝飾的大蛋糕托盤。主景同一男孩手中只有一塊餅乾，地面卻是整個大蛋糕壓扁破碎、盤子傾倒，他後悔垂眼。母親蹲下指向地面損失。餅乾無字，蛋糕無字母裝飾，兩者份量對比明顯。",
+      "priority_position": 14,
+      "png": "913.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4a0db7374337e2181858ab654684470b3f64bdf69a9379ed3b38fc3bf124187f",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "checks": {
+          "meaning": "左上小格男孩伸手拿小餅乾時牽動大蛋糕盤傾倒，主景他只捏著一小塊餅乾，完整大蛋糕已摔碎，低頭神情後悔。",
+          "composition": "插格明確是同一人物、同一事件的較早片刻，碎蛋糕在地面佔據主景中心。",
+          "hands_feet_pose": "主角空手放大可數拇指與四根分開長指；持餅乾的指節靠物遮掩自然，母親指向手趨勢合理。兩人腳均接地。",
+          "objects_contact_perspective": "插格盤托住滑向桌邊的蛋糕並逐步傾斜，主景盤翻倒，糕體、果粒、奶油落在地磚。",
+          "text_brand_watermark": "餅乾點是一般烘焙配料，放大看瓶身、衣服、餐盤及鞋面無文字和品牌。",
+          "style": "米白紙粒、鉛筆線、溫淡水彩和日系繪本造型一致。",
+          "taiwan_context": "東亞男孩呈國小身形，白藍 polo、家用小廚房與窗外樓房吻合現代台灣生活。",
+          "no_red_neckerchief": "孩子藍邊白領，母親米色開領與粉色圍裙，沒有人戴紅色頸飾。"
+        },
+        "sha256": "4a0db7374337e2181858ab654684470b3f64bdf69a9379ed3b38fc3bf124187f",
+        "independent_review_group": "D"
+      },
+      "producer_review_notes": "補修加入取餅乾時碰翻完整蛋糕的小格，主格只得小餅乾而蛋糕摔毀。"
+    },
+    {
+      "no": 936,
+      "word": "集腋成裘",
+      "current_src": "img/idioms/936.webp",
+      "redraw_reason": "用台灣東亞日系繪本師生交代由零碎到完整保暖外套。",
+      "scene_prompt": "台灣國小手作教室，台灣東亞學生九到十一歲，與成人老師皆為柔和日系動畫繪本造型。三個前後相連區域依次顯示先撿起多枚不同淡色小布片收進籃子，桌上同樣配色布片逐一縫成衣片，最後中央近景人台展示由這些小布片拼成的完整有袖保暖外套。只畫少數清楚的手，連貫用色與紋樣，剪刀和針線接觸合理，外套無牌。",
+      "priority_position": 15,
+      "png": "936.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "44aa20f9a84384f1ec8f3c72d861cdb414561c85674f2197dd208cf42e4e6e9d",
+      "independent_review_draft": {
+        "decision": "recommend_review_accept",
+        "sha256": "44aa20f9a84384f1ec8f3c72d861cdb414561c85674f2197dd208cf42e4e6e9d",
+        "checks": {
+          "meaning": "可由左上收集粉色、藍格、黃色花布小布片，接著右上用針線縫成衣片，讀到下方中央人台上由相同花樣組成的完整有袖外套，積少成多的成果清楚。",
+          "composition": "上方兩組工序及前景成品分層，色彩與紋樣延續；主景手勢避開外套中線，不遮住完整外套。",
+          "hands_feet_pose": "前景右側女孩的手腕接前臂，掌面朝向讀者。2 倍細節中拇指朝上，往左可獨立追蹤四個圓弧指尖和各指分界。其他持布、握針與合掌呈自然彎曲遮擋，無明顯額外手肢；左上蹲姿的鞋踩地。",
+          "objects_contact_perspective": "桌面承托剪刀、針插和拼合布片，縫線朝衣片延伸。木人台的直桿連到底座，整件外套套在模型上。",
+          "text_brand_watermark": "放大查看上方書脊、顏料／針線器材、外套口袋和衣領，未見字母、數字、類字、品牌或浮水印。小布片上是格子、花朵或圓點。",
+          "style": "人物採簡潔日系動畫繪本的大眼與柔和臉部線條；木紋、米色底與淡色布料可見鉛筆邊線及水彩紙粒。",
+          "taiwan_context": "師生呈東亞繪本外貌，孩童是國小年齡身形，白色藍邊短袖校服、校園建築窗景與現代手作教室一致。",
+          "no_red_neckerchief": "成人米色上衣圍裙，孩子白色藍邊衣領；粉紅只出現在手作衣料，人物無紅領巾或圍巾。"
+        },
+        "independent_review_group": "B"
+      },
+      "producer_review_notes": "補修右側前景女孩的攤掌。三階段從碎布到拼衣片與保暖外套。"
+    }
+  ]
+}

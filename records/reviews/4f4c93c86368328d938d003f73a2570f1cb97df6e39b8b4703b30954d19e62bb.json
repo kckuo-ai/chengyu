@@ -1,0 +1,55 @@
+{
+  "no": 78,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/78.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "9b25de1557791017e431632ee90bfd5be0e79d7a0d7a0be293c3cb0d345b9b40",
+  "alt": "男孩一手拿餅乾，一手把圓柱輕放進木板的最後空孔，轉眼三個圓孔都已填平，他悠閒靠著椅背，同學驚訝地張開雙手。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格一圓孔空著，男孩單手輕放圓柱；右格三孔已填平而男孩悠閒吃餅乾，同學驚訝，輕鬆完成清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "放柱手拇指及四指相連，握餅乾指頭自然；右格扶頭手遮在髮後，女孩兩掌各五指正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "圓柱正對同徑孔洞，嵌好後與板齊平，木板桌椅有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "教具圓形為孔與柱非字母；風景圖、衣領及餅乾無文字數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室、素白藍邊制服，男女童七至十二歲比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/110fd8d60987ac0c0a1798de1838e529d4fcaace8857b2f8f098e558ecbb9752.json",
+  "webp_src": "img/idioms/78-9b25de155779.webp",
+  "webp_sha256": "2fb1b139ef4f4b7e7233f94971c880eb07be42dfbf7e2485df1e6a8fd8b6c5e8"
+}

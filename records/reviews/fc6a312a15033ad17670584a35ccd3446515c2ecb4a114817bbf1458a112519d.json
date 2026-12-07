@@ -1,0 +1,55 @@
+{
+  "no": 949,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-2/949.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "476789bf0a802b7cf2a3e5d61becc706f0e0a110fb43f40e4f7f0ce55bf49fae",
+  "alt": "男孩用力拉繩，把戶外澆花與室內破鬧鐘兩張無關圖卡綁在一起，老師分別指著兩幅畫提醒，同學們皺眉看著，顯得疑惑不解。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "澆花與室內破鐘兩張無關情境，被男孩用繩強行連在一起，老師分指兩圖、同學疑惑，勉強湊合不相干內容可辨。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "男孩兩拳拉繩、教師雙指圖、旁人托腮及雙手放桌正常，各臂接肩。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "繩穿圖卡邊孔相連、結點連續不漂浮；圖卡平放桌，圖內水流與鐘裂紋合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "鐘面只有指針無刻度文字，黑板與書脊空白，所有圖卡衣物無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室，兒童藍白制服及成年女教師便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ea30381411e4a38a0cb3f3839af19d9f10aa06967b33a531c2077566e37a8b59.json",
+  "webp_src": "img/idioms/949-476789bf0a80.webp",
+  "webp_sha256": "03b044b6128f7119ed249e165b00836bb0a6245de79c2183a024b1b333adb380"
+}

@@ -1,0 +1,55 @@
+{
+  "no": 913,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/913.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "4a0db7374337e2181858ab654684470b3f64bdf69a9379ed3b38fc3bf124187f",
+  "alt": "男孩為拿一塊餅乾碰倒整個蛋糕，現在握著小餅乾低頭後悔，地上的蛋糕已摔得散碎，母親蹲下指著損失，耐心提醒他。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "回想拿小餅乾時撞翻大蛋糕，現場手上小收穫、地上整個大損失與悔恨對照，所得不足抵失清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "握餅乾手、張掌五指、母親指地與扶膝雙手正常，孩子雙腳及母親蹲姿鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "前格蛋糕被手肘撞離台緣，現場摔碎落地，盤及托板倚蛋糕後，碗盤桌物有支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "餅乾僅圓點、蛋糕只水果奶油，衣服與瓶器無字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代住家廚房，母親與國小年齡男孩制服便服自然，非幼兒比例。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/b4ccfa3a7fec9241b1c95027be6be08e00140bcc85734c9f2d8133c8c7177a51.json",
+  "webp_src": "img/idioms/913-4a0db7374337.webp",
+  "webp_sha256": "84b0a951a7d86977da277724452ca30af1db3eae482094ecb0f5a41ec565a62a"
+}

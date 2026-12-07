@@ -1,0 +1,55 @@
+{
+  "no": 194,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/194.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "ce90f116ce514e4856f8a799c38db7d54bc8497df466fd0a00fd88e184d53075",
+  "alt": "居民拿著空杯等待飲水，男子卻怒氣沖沖把整桶清水倒進髒水溝，還踢開地上的水罐，長者急得流淚，志工伸手阻止他的惡行。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "長者孩童拿空杯急需水，男子仍故意把大桶清水倒進髒溝並踢開水罐，居民痛哭制止，蓄意害人的極惡行清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "倒桶雙手握邊緣接兩臂，志工雙掌各五指、長者按胸及孩子握杯正常；踢罐腳抬起、支撐腳落地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "桶傾斜開口向下水流連續入溝，水罐受踢傾起，桌帳篷支柱落地，接觸自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "水杯桶罐衣服均無字母數字商標，無血腥。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代學校社區供水處，成人志工、長者與國小男孩便服制服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0f8a4ac402167ae959b863302f5a63864d531fbe8b77ed65aecf3bc7fc9c9a08.json",
+  "webp_src": "img/idioms/194-ce90f116ce51.webp",
+  "webp_sha256": "fd03c8db0067c367e1b9b0adc50aff89770b2cb6da520463b536eb9ce00ccf6d"
+}

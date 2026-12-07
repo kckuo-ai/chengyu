@@ -1,0 +1,55 @@
+{
+  "no": 339,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/339.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "a0a9256c1e57877d063d5f7c0a025a49685abb8c7b1082b3ae04f35abe569378",
+  "alt": "男孩抬腳想越過護欄撿球，同學急忙伸掌喊停，老師指向斷裂欄杆與陡坡；他這才驚訝退回安全步道，足球仍留在坡下。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "男孩欲翻欄撿球，同學大聲張掌制止、老師指斷欄陡坡；下一格主角驚醒後退，警示使人立即醒悟清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "攀欄者扶柱與握拳、抬膝腳後腳著地，警告張掌五指；後格退步手勢與老師按膝兩手自然。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "斷欄只一端接柱、斷口朝坡，足球落坡，扶柱接觸正常，木欄與地面連接合理。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "空白胸牌，制服、球、木欄無字母數字商標。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代公園步道戶外課，國小生藍白制服與教師便服自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/0725ad2eefcea4dcebe4d2ac486ed66579559d091733c7e552ea18b8c39d937f.json",
+  "webp_src": "img/idioms/339-a0a9256c1e57.webp",
+  "webp_sha256": "5ef902da5be3e3bb6946d96c267248a20361f048ad3db4b0b3d84f1ebb90470b"
+}

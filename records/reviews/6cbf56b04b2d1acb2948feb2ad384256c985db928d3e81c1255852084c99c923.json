@@ -1,0 +1,55 @@
+{
+  "no": 936,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/936.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "44aa20f9a84384f1ec8f3c72d861cdb414561c85674f2197dd208cf42e4e6e9d",
+  "alt": "孩子們先收集地上的小塊碎布，再坐到桌前一片片縫起來，最後做出完整的拼布外套，大家圍著人台開心欣賞，老師也笑著鼓勵。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "先蒐集小碎布、再逐塊縫接、最後完整外套展示，零碎少量累積為有用大成品的因果清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "撿布放籃、捏針按布、合掌展掌及老師搭肩手皆正常；蹲姿鞋掌落地，肩臂相連。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "針線穿布接合，碎布與成衣花色對應，人台底座落桌，剪刀線軸有支持。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "碎布只花格點紋，黑板空白，線軸衣服沒有字母數字品牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小手作教室，三名國小制服兒童與教師自然比例，無寫實肖像。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/5930716ae650758ee7019d1fc888a8359fff05c71e82e9d6048c802211e6444e.json",
+  "webp_src": "img/idioms/936-44aa20f9a843.webp",
+  "webp_sha256": "727f4ae43158381871a59fafe99f86f1cefb83da32832f65ebdbbf8581e21536"
+}

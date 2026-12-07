@@ -1,0 +1,55 @@
+{
+  "no": 680,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/680.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "df0a7124f6c32ff1ac3f5a94fafc88fee148b61a8279612951bb280852ccbdcb",
+  "alt": "老師介紹花園入口，坐輪椅的孩子指出通道太窄，她蹲低認真聆聽，接著親手把花箱移開，讓輪椅順利通過，大家開心鼓掌。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "老師先展示自己的狹窄花圃入口，孩子指出輪椅受阻；老師蹲低聆聽後親手挪開花箱、邀輪椅通行，虛心接受晚輩意見清楚。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "老師雙展掌五指、扶膝與推箱雙手正常，孩童指物合掌，輪椅童扶圈雙手與踏板雙腳合理。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "花箱有輪且被雙掌推，輪椅大輪小輪及腳踏完整，通道確實由窄變寬，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "衣服手錶與花箱無字母數字商標，無可讀字牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小無障礙花園，制服國小生與成年教師便服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/ff0714351da8f729b5eb3ddef53e224b15a2cbf433068bd20a3969977f9e2180.json",
+  "webp_src": "img/idioms/680-df0a7124f6c3.webp",
+  "webp_sha256": "7d297142163406434cfda8c073afbf63b7d85f986b3bc334dcb0e2cbcfc9ee30"
+}

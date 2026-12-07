@@ -1,0 +1,55 @@
+{
+  "no": 150,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/150.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "d356bfcbce94727443a53392d636fff5be35f7b6fc2557a69c119407c1bd227e",
+  "alt": "女孩在跑道上彎腰扶膝、滿頭大汗，張口喘氣望向前方，另一位同學已跑到遠遠的彎道，兩人之間隔著很長一段空蕩跑道。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "前景跑者已彎腰喘息而另一人遠在跑道彎道，連續跑道交代遠遠落後，避免舊模型能力比較混淆。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "女孩雙手各五指按膝、兩臂接肩，膝腿及雙鞋方向正常；遠景跑者可辨兩臂兩腿自然交替。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "前景雙鞋落跑道，按膝掌有接觸，跑道沿草坪透視向遠方收束，無漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "跑道無號碼、校舍窗外無字牌，制服球鞋無品牌字母。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小操場、台北地景，國小女生藍白運動服比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1e68edb31fa884df0dd1847a44faaed81079247dfbc2495600651c76ef191e4f.json",
+  "webp_src": "img/idioms/150-d356bfcbce94.webp",
+  "webp_sha256": "cd1627f453589853f63cc689785247d1390a12d1a7f6bf5f373f4cf2467ab42f"
+}

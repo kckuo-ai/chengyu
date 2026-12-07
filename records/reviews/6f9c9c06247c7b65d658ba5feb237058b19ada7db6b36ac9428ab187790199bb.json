@@ -1,0 +1,55 @@
+{
+  "no": 205,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-64-redraw-19/extracted-1/205.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-64-redraw-19",
+  "original_sha256": "51fa3131ebb47655d9992ca35b143caf0d67b140410107294280f6360abd16d8",
+  "alt": "店主把最後一只上釉杯交給顧客，身後架子已空；新客人來時，他只能望著尚未燒成的泥杯搔頭，桌上新做的杯碗還不能出售。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左格最後一只上釉杯售出架已空，右格新客人來時只剩未燒成泥杯，店主搔頭為難，舊貨斷供新貨未就緒可辨。 已實際比較72張既有插圖、12張額外焦點圖及本批19張，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "交接杯雙方四手有托底扶側，右格持泥杯和搔頭雙臂、女孩交疊雙手正常。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "杯由掌托、泥杯落轉盤及木板，濕泥色與成品釉色不同，架台桌支撐自然。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "杯器、衣裙袋子無字母數字商標，空架無價牌。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代街邊陶作店、窗外機車與騎樓，成年店家顧客及國小女生自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 72,
+    "comparison_record": "batch-64-redraw-19/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/1f08e28584fbb4d23b4be8602035d688537e2182ec93c97a4b9637360d101224.json",
+  "webp_src": "img/idioms/205-51fa3131ebb4.webp",
+  "webp_sha256": "eaba2e90d722a4e967b772336d1170658e16d21f8f51083dc45b491fccb8bc36"
+}
