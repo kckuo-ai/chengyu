@@ -1,7 +1,7 @@
 {
-  "original_count": 2318,
-  "original_bytes": 8036336723,
-  "record_count": 9155,
+  "original_count": 1722,
+  "original_bytes": 5985785800,
+  "record_count": 9156,
   "scanned_git_blobs": 2304,
   "website_count": 1466,
   "website_originals_found": 1406,
@@ -788,9 +788,9 @@
     "verification_record_path": "records/source/ba30a1e2c61cb46059ebda4f6436656bd39607acafa829b9a6614fd08f75b325.json",
     "workspace_cleanup_record_path": "records/source/710524245a71e6e0125ff2c7b4c2bb325fa273ec075a833168e4da7ee3a300a0.json"
   },
-  "retired_original_count": 0,
+  "retired_original_count": 596,
   "historical_original_retention": {
-    "status": "planned",
+    "status": "original_pngs_removed",
     "date": "2026-12-07",
     "classification_record_path": "records/source/d23774b98225bd9f88eb339d51d18a7570f5ddc60b80df392983686366d371db.json",
     "plan_record_path": "records/source/1a7e63530aa7a8c6f2c0e3c99cb7b349425c04e304e1f2647eb661a56433fb45.json",
@@ -803,6 +803,9 @@
     "protected_previously_approved": 206,
     "retained_uncertain": 110,
     "website_count": 1466,
-    "website_version": "v151"
+    "website_version": "v151",
+    "removal_record_path": "records/source/9184b705f3dd960fba270f9f8588229ecd195e38afb50b58d6443d8f15087dcd.json",
+    "removed_at": "2026-12-07T20:35:51.361860+08:00",
+    "removed_originals": 596
   }
 }
