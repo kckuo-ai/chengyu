@@ -1,0 +1,85 @@
+{
+  "publication": {
+    "main": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+    "backup": "backup/batch-65-20261207-142819",
+    "count": 1466,
+    "version": "v150",
+    "accepted": [
+      1152
+    ],
+    "batch_candidate_rejected": [],
+    "existing_recheck_failed": [
+      1349
+    ]
+  },
+  "pages": {
+    "url": "https://kckuo-ai.github.io/chengyu/",
+    "main": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+    "version": "v150",
+    "count": 1466,
+    "catalog_matches_local": true,
+    "published_original_webp_hashes_verified": 1,
+    "deployment_run": {
+      "id": 47764032678,
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "9373df50ac407f9f2d2edbef1199456c43ffc890"
+    },
+    "original_source_recheck": {
+      "no": 1349,
+      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
+      "native_png_crop_bounds": [
+        0,
+        340,
+        640,
+        850
+      ],
+      "confirmed_arm_disconnection_not_webp_compression": true
+    }
+  },
+  "public_mobile": {
+    "passed": true,
+    "viewport": [
+      390,
+      844
+    ],
+    "cases": [
+      {
+        "no": 1152,
+        "full": "img/idioms/1152-11b69bba8786.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1152-11b69bba8786.avif",
+        "width": 800,
+        "scrollWidth": 390
+      },
+      {
+        "no": 1349,
+        "full": "img/idioms/1349.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1349.avif",
+        "width": 800,
+        "scrollWidth": 390
+      }
+    ]
+  },
+  "local_checks": {
+    "published_replacements": 1,
+    "rejected_retained": [
+      1349
+    ],
+    "count": 1466,
+    "version": "v150",
+    "originals_and_individual_reviews_hash_verified": 1,
+    "unchanged_other_images": 1465,
+    "removed_superseded_encodings": 3,
+    "full_mobile_lqip_valid": true,
+    "all_eight_checks_passed_for_accepted": true,
+    "unique_remaining_task_ids": 61,
+    "originals_missing": 60
+  },
+  "pages_actions_run": {
+    "id": 47764032678,
+    "head": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "local_browser_tests": "PASS every ready entry displays its own image on mobile\nPASS pending entries retain readable dictionary content\nPASS picture quiz: distinct images, four choices, correct scoring and saved results\nPASS one-picture scoring, wrong-answer tracking and empty pools\nPASS unavailable artwork catalog keeps text usable and picture quiz disabled\nPASS failed download can retry; downloaded dictionary, illustrations and picture quiz work offline\nPASS no JavaScript runtime errors; screenshot /tmp/chengyu-picture-quiz.png\n"
+}
