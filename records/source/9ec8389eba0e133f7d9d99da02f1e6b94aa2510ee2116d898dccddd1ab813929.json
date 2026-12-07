@@ -1,0 +1,660 @@
+{
+  "schema_version": 2,
+  "sources": {
+    "completion": "data/illustrations.json",
+    "scope": "data/moe-index.json",
+    "reviews": "docs/illustration-reviews.json",
+    "prompts": "docs/illustration-prompts.json",
+    "P1": "docs/illustration-regeneration-queue.json",
+    "resolved_findings": "docs/illustration-revisions.json",
+    "historical_findings": "docs/reviews/2026-11-14-independent-review.json",
+    "original_availability": "docs/illustration-originals.json",
+    "original_archive": {
+      "repository": "kckuo-ai/chengyu",
+      "branch": "illustration-archive",
+      "commit": "ee9f1ae1522fd3062bce765ad11b540ba9a0483f",
+      "index_path": "index.json"
+    }
+  },
+  "limits": "Record and asset audit only; no new visual pass is implied. Missing/legacy evidence is not a failed image. Task categories overlap; count unique tasks, not the sum of action counts.",
+  "summary": {
+    "total_idioms": 1466,
+    "published_illustrations": 1466,
+    "missing_illustrations": 0,
+    "coverage_percent": 100.0,
+    "P1_published": 21,
+    "P1_total": 21,
+    "originals_found": 1406,
+    "originals_missing": 60,
+    "review_records": 1466,
+    "review_missing": 0,
+    "review_legacy": 0,
+    "review_eight_checks": 1466,
+    "review_complete_failed": 0,
+    "unique_task_idioms": 60,
+    "action_counts": {
+      "original_archive_missing": 60,
+      "prompt_record_missing": 1
+    }
+  },
+  "priority": [
+    "review_unresolved: preserve installed images while awaiting reviewed replacements",
+    "review_record_missing: inspect originals first; use WebP when original is missing",
+    "original_archive_missing: recover source; do not substitute a WebP-to-PNG conversion",
+    "create_new_art: complete any missing catalog entries",
+    "P1_replacement: resume only unresolved P1; published P1 is closed",
+    "after full coverage: verify historical style/scarf findings, then optional P3, adding any confirmed failure to regeneration",
+    "backfill missing/legacy review evidence and missing prompts; inspect alt and legacy format candidates without inventing evidence"
+  ],
+  "integrity": {
+    "errors": [],
+    "duplicate_asset_paths": [],
+    "duplicate_original_sha256": [],
+    "duplicate_webp_sha256": [],
+    "unreferenced_historical_webps": [],
+    "historical_webps_action": "retain: outside temporary-branch cleanup scope"
+  },
+  "tasks": [
+    {
+      "no": 3,
+      "word": "一丘之貉",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/3-195fb0250ef0.webp",
+      "original_sha256": "195fb0250ef04f78246d3695a302b0775313c84daed2def0803fddb7be713d40",
+      "original_available": false
+    },
+    {
+      "no": 24,
+      "word": "勢如破竹",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/24-cf8a4d790c16.webp",
+      "original_sha256": "cf8a4d790c16d7c7ea43f7c4bc673b3bd1b2ace785df6c89ede504b37dfa090d",
+      "original_available": false
+    },
+    {
+      "no": 413,
+      "word": "難兄難弟",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/413-51171727f36e.webp",
+      "original_sha256": "51171727f36eebc2363f60f5624500e324825e0cc8f0c184879f4114b67911cc",
+      "original_available": false
+    },
+    {
+      "no": 571,
+      "word": "一刻千金",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/571-3016e2e4b6f7.webp",
+      "original_sha256": "3016e2e4b6f7f1daf6eab05299bbc8ecc6b459cb086a689a98ced5edb9dcfc66",
+      "original_available": false
+    },
+    {
+      "no": 658,
+      "word": "櫛風沐雨",
+      "actions": [
+        "original_archive_missing",
+        "prompt_record_missing"
+      ],
+      "src": "img/idioms/658.webp",
+      "original_sha256": "0dcf5997222e18d6d8994662ae91d1653af80c4d76f309b5d36739f0e00d2bbb",
+      "original_available": false
+    },
+    {
+      "no": 705,
+      "word": "喧賓奪主",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/705-1373400541ad.webp",
+      "original_sha256": "1373400541adba4d62861b4dcbb22ce4238ffa85f8dd303cca163378ed0ee0b3",
+      "original_available": false
+    },
+    {
+      "no": 934,
+      "word": "養精蓄銳",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/934.webp",
+      "original_sha256": "db7108455b18c2d81fb9f01d5225078a31e8e6cd28f53027bdf2b6ce4604c143",
+      "original_available": false
+    },
+    {
+      "no": 965,
+      "word": "化險為夷",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/965.webp",
+      "original_sha256": "753e3199f1daf3200ba906e8249d63696de78689dac03d35c11fa20178856e88",
+      "original_available": false
+    },
+    {
+      "no": 968,
+      "word": "風雨飄搖",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/968.webp",
+      "original_sha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f",
+      "original_available": false
+    },
+    {
+      "no": 975,
+      "word": "九霄雲外",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/975.webp",
+      "original_sha256": "94a79de6e9067e2783906f7ae1be78c64213c17c3a8619201c38927b2976a75e",
+      "original_available": false
+    },
+    {
+      "no": 978,
+      "word": "因材施教",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/978.webp",
+      "original_sha256": "6a52e71ba0a40e02976771ca2535350518269377621c76fcffe04997b7584c84",
+      "original_available": false
+    },
+    {
+      "no": 980,
+      "word": "一目了然",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/980.webp",
+      "original_sha256": "43cc28c1b365e7d1127f2aae4acb189107457e24ac23240e5f4edb34bb29d911",
+      "original_available": false
+    },
+    {
+      "no": 981,
+      "word": "好事多磨",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/981.webp",
+      "original_sha256": "926eed719fd8bf14c782a6e28a1028912fbe9fedd0943eaedf06f5fa2767b91f",
+      "original_available": false
+    },
+    {
+      "no": 982,
+      "word": "目光如炬",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/982.webp",
+      "original_sha256": "48ff14cc563c792c74895c999265570e37a6c784ed20144a25484fb6dd053518",
+      "original_available": false
+    },
+    {
+      "no": 1000,
+      "word": "肝腦塗地",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1000-fe747f1ec5e5.webp",
+      "original_sha256": "fe747f1ec5e5d582fe8d126cafed9e9b0b03f8abc2bfb1f9f64e229f6d6c7df0",
+      "original_available": false
+    },
+    {
+      "no": 1002,
+      "word": "志同道合",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1002.webp",
+      "original_sha256": "b72df58b8af19a3b92124b4bfffaad67233ebfb56f7b0ca5bead8c077ee3cab1",
+      "original_available": false
+    },
+    {
+      "no": 1005,
+      "word": "衣錦還鄉",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1005.webp",
+      "original_sha256": "b9928fcf36f13aa1c2a573a0e59a765a557ffef0464bc2867ff10319119460c3",
+      "original_available": false
+    },
+    {
+      "no": 1023,
+      "word": "適可而止",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1023.webp",
+      "original_sha256": "47d7c2edb01c4b90575f29caa34b7a599d78a14dfc11025035f8ba1e8e0c3e33",
+      "original_available": false
+    },
+    {
+      "no": 1025,
+      "word": "賞心悅目",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1025.webp",
+      "original_sha256": "428814bc5516d968de51f595ebec6e1bba419424a805d0224dfe27fbe1013fa5",
+      "original_available": false
+    },
+    {
+      "no": 1035,
+      "word": "豐衣足食",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1035.webp",
+      "original_sha256": "95806e96a2e693b2bdd31c051b8f7647d0511a00f08054d2a6851790629555b1",
+      "original_available": false
+    },
+    {
+      "no": 1039,
+      "word": "風調雨順",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1039.webp",
+      "original_sha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241",
+      "original_available": false
+    },
+    {
+      "no": 1041,
+      "word": "刻骨銘心",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1041.webp",
+      "original_sha256": "972dc0c5a2c70be15babd688472c49bfd829b0bc40856776af9a3d449a07553e",
+      "original_available": false
+    },
+    {
+      "no": 1044,
+      "word": "觸目驚心",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1044.webp",
+      "original_sha256": "7bdc989e4033bc814fd275c45fd3b25b5d5e9b028c2bc18f5bb2c27af535954c",
+      "original_available": false
+    },
+    {
+      "no": 1046,
+      "word": "委曲求全",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1046-08809675a675.webp",
+      "original_sha256": "08809675a675a687aa963f01cc148c887445df07161b612d257ca1a3a659ff67",
+      "original_available": false
+    },
+    {
+      "no": 1047,
+      "word": "康莊大道",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1047.webp",
+      "original_sha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0",
+      "original_available": false
+    },
+    {
+      "no": 1049,
+      "word": "風塵僕僕",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1049.webp",
+      "original_sha256": "87fc577d87316e6f7f2cffb9f755aa57edcf7d1612b7540bd50451fa12cafebf",
+      "original_available": false
+    },
+    {
+      "no": 1052,
+      "word": "排山倒海",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1052.webp",
+      "original_sha256": "7d8d41f300cabe81c759dad333004f110eb995d6da902b4ecfc234df37350ecd",
+      "original_available": false
+    },
+    {
+      "no": 1053,
+      "word": "眾矢之的",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1053-69a720c6d1e8.webp",
+      "original_sha256": "69a720c6d1e8bd811ffb0ceb4013e51da18211ee2703660b84aa411b76e23e02",
+      "original_available": false
+    },
+    {
+      "no": 1054,
+      "word": "情投意合",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1054.webp",
+      "original_sha256": "6951276ccac191e83bc371d232dc99596390dff53a1d55246ae4b88f4033d617",
+      "original_available": false
+    },
+    {
+      "no": 1060,
+      "word": "物極必反",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1060.webp",
+      "original_sha256": "170b2dd2f235e65d7dd7571c8311c4e75dc3d1882034d77bb9d642f95eb6fd90",
+      "original_available": false
+    },
+    {
+      "no": 1064,
+      "word": "魂不附體",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1064.webp",
+      "original_sha256": "13dcc699fecd20948ec31d117c62daf0a83297d0ecc8d9b02417c9b8bf151979",
+      "original_available": false
+    },
+    {
+      "no": 1066,
+      "word": "物換星移",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1066.webp",
+      "original_sha256": "95567e98498dcae6680d8d5e9d09d2171b60f1b59b3b4aefeff255cf97495e3e",
+      "original_available": false
+    },
+    {
+      "no": 1067,
+      "word": "執迷不悟",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1067.webp",
+      "original_sha256": "a24a2829df682d9608010f970c3a696a519a352c7ba421e821a23edbfcb976ac",
+      "original_available": false
+    },
+    {
+      "no": 1075,
+      "word": "不假思索",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1075.webp",
+      "original_sha256": "a53551830f686fdebf1019aa00d06255da628571e6d2fd94f421d4ba7e97c5c5",
+      "original_available": false
+    },
+    {
+      "no": 1076,
+      "word": "不動聲色",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1076.webp",
+      "original_sha256": "b4f015dbcf5da0caa646fa0826cfb762e75b0a97a24803fb2f2e59307f8471d8",
+      "original_available": false
+    },
+    {
+      "no": 1078,
+      "word": "輕諾寡信",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1078.webp",
+      "original_sha256": "2275dfca6e712739d18cd15089bb5cebf1dae63fa259677ea8ca515f34683748",
+      "original_available": false
+    },
+    {
+      "no": 1079,
+      "word": "冠冕堂皇",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1079.webp",
+      "original_sha256": "01247cd14138fe4557dea07f2439ff90e3cb0d5fe25a2d48b8e9b712a56e1cab",
+      "original_available": false
+    },
+    {
+      "no": 1080,
+      "word": "大同小異",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1080.webp",
+      "original_sha256": "c5d1e221e52d52fdca709b5c39560d45c9fff5c7811e2a9d535a59b076c4986d",
+      "original_available": false
+    },
+    {
+      "no": 1081,
+      "word": "大言不慚",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1081.webp",
+      "original_sha256": "d2be9764d4a7765726f740e2309c5920829f50de5d9673e938cfc788c859100e",
+      "original_available": false
+    },
+    {
+      "no": 1094,
+      "word": "天真爛漫",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1094.webp",
+      "original_sha256": "bc82a13da1c4baa1890ccd9881fc8517a78184a297dfcb2f830ec38dfc1f865e",
+      "original_available": false
+    },
+    {
+      "no": 1097,
+      "word": "心平氣和",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1097.webp",
+      "original_sha256": "a589d26581943032339385f4c5f41655b93faec274e19d83543a6f1175e8f006",
+      "original_available": false
+    },
+    {
+      "no": 1099,
+      "word": "高瞻遠矚",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1099.webp",
+      "original_sha256": "b57aa0650b4d0967171819ee4b081193e80ab90ce6d3f1069cd98eb6fe67c60c",
+      "original_available": false
+    },
+    {
+      "no": 1103,
+      "word": "心血來潮",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1103.webp",
+      "original_sha256": "27c60dcb864fbf78be74be78e7b530c93202c6f838088aa33c4c583ade89dcf6",
+      "original_available": false
+    },
+    {
+      "no": 1104,
+      "word": "盤根錯節",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1104.webp",
+      "original_sha256": "7644acb7debbf798badff9dd76c1bf894d4f555ce5f2a517cb1bea5479cc15ec",
+      "original_available": false
+    },
+    {
+      "no": 1107,
+      "word": "平心靜氣",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1107.webp",
+      "original_sha256": "f73e30037d31e90811f2bd45ef9e787ce56604d671898eec921cf055297cb208",
+      "original_available": false
+    },
+    {
+      "no": 1111,
+      "word": "隨遇而安",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1111.webp",
+      "original_sha256": "6b6851908498d992c8c9a844e764ddf9887a8ac04688b3f4494c4e68d8f00d41",
+      "original_available": false
+    },
+    {
+      "no": 1120,
+      "word": "興師問罪",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1120.webp",
+      "original_sha256": "f378baf65d3fcd6ebf2e9f70da9bc5ed3b643664711b935225cd598ae9039feb",
+      "original_available": false
+    },
+    {
+      "no": 1124,
+      "word": "針鋒相對",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1124.webp",
+      "original_sha256": "1568afaa6d6eefc020dfb61d7c7567ff101f820c7a7496ddf1140ade7fa7a908",
+      "original_available": false
+    },
+    {
+      "no": 1126,
+      "word": "安貧樂道",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1126.webp",
+      "original_sha256": "02c2b9e915f0eb8574e40ad3864444637c3fc733e9c0c58074658027791be3ca",
+      "original_available": false
+    },
+    {
+      "no": 1134,
+      "word": "爾虞我詐",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1134.webp",
+      "original_sha256": "151fc7cc5d1de35f7b1f8caf300563065bd6d2b1fe0e1855d528871b05e5cb38",
+      "original_available": false
+    },
+    {
+      "no": 1138,
+      "word": "意氣用事",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1138.webp",
+      "original_sha256": "bdd1c2433f3bb3ab0b976d280b8816c0fb03c8f808a6882bfd9b1d234d08c989",
+      "original_available": false
+    },
+    {
+      "no": 1142,
+      "word": "求全責備",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1142.webp",
+      "original_sha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0",
+      "original_available": false
+    },
+    {
+      "no": 1144,
+      "word": "滔滔不絕",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1144.webp",
+      "original_sha256": "f15fd32e9e84c1e7b38bf90f12d54e907dbe2e1f1eee18555f8d42b27a17b154",
+      "original_available": false
+    },
+    {
+      "no": 1147,
+      "word": "楚楚可憐",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1147.webp",
+      "original_sha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7",
+      "original_available": false
+    },
+    {
+      "no": 1148,
+      "word": "無濟於事",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1148.webp",
+      "original_sha256": "dc177c888383404bad7d9dbc36ec540071c751269e72d1eb7d9f5c18505986ab",
+      "original_available": false
+    },
+    {
+      "no": 1153,
+      "word": "言聽計從",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1153.webp",
+      "original_sha256": "c0d8002a25830755a2a99bbc94ee0799e6b4745b992fe3f4f7f0f3eee3a7df5c",
+      "original_available": false
+    },
+    {
+      "no": 1156,
+      "word": "信手拈來",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1156.webp",
+      "original_sha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4",
+      "original_available": false
+    },
+    {
+      "no": 1159,
+      "word": "盛氣凌人",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1159.webp",
+      "original_sha256": "b759cf9c40b4127b55594ad4ce3a8041bc2e167853239701d5d837f8c0e0a8da",
+      "original_available": false
+    },
+    {
+      "no": 1161,
+      "word": "迥然不同",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1161.webp",
+      "original_sha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a",
+      "original_available": false
+    },
+    {
+      "no": 1162,
+      "word": "如出一轍",
+      "actions": [
+        "original_archive_missing"
+      ],
+      "src": "img/idioms/1162.webp",
+      "original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
+      "original_available": false
+    }
+  ]
+}

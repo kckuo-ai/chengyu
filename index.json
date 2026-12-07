@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Content-addressed original PNGs and source/review records. Preservation is not a new visual approval.",
   "source_repository": "kckuo-ai/chengyu",
-  "main_commit": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+  "main_commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
   "originals": {
     "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2": {
       "sha256": "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2",
@@ -59488,6 +59488,7 @@
         "1349"
       ],
       "related_records": [
+        "records/prompts/09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae.json",
         "records/reviews/10c3b9783089311fce1a8b99f90a1d663e556ae219fedb0107de390a5c0d04e0.json",
         "records/source/10f65ed01eb75fc94857f9e39567cb4314ecfc3c7f932ca089463c3e17493445.json"
       ],
@@ -113815,6 +113816,72 @@
       "path": "records/source/caa8ce0ef9d092b0f8fded5118d0fe2711b07be5354d1c7e16d8521b8d31ac16.json",
       "bytes": 177,
       "provenance": "records/provenance/ca.json#caa8ce0ef9d092b0f8fded5118d0fe2711b07be5354d1c7e16d8521b8d31ac16"
+    },
+    "09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae": {
+      "sha256": "09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae",
+      "path": "records/prompts/09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae.json",
+      "bytes": 3105,
+      "provenance": "records/provenance/09.json#09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae"
+    },
+    "57541030d0a74b7c3dda2eafc8c94087fae3621ff36a3e6861438b111e41c75f": {
+      "sha256": "57541030d0a74b7c3dda2eafc8c94087fae3621ff36a3e6861438b111e41c75f",
+      "path": "records/source/57541030d0a74b7c3dda2eafc8c94087fae3621ff36a3e6861438b111e41c75f.json",
+      "bytes": 3581,
+      "provenance": "records/provenance/57.json#57541030d0a74b7c3dda2eafc8c94087fae3621ff36a3e6861438b111e41c75f"
+    },
+    "2409d4620521d70b3bb8def90bcc5662a71d283f995e6158683e26a31f6dab94": {
+      "sha256": "2409d4620521d70b3bb8def90bcc5662a71d283f995e6158683e26a31f6dab94",
+      "path": "records/source/2409d4620521d70b3bb8def90bcc5662a71d283f995e6158683e26a31f6dab94.json",
+      "bytes": 602,
+      "provenance": "records/provenance/24.json#2409d4620521d70b3bb8def90bcc5662a71d283f995e6158683e26a31f6dab94"
+    },
+    "574bdbd943429fd3b75a72798eadc793391f955c9a3d22a2eee48b9324013060": {
+      "sha256": "574bdbd943429fd3b75a72798eadc793391f955c9a3d22a2eee48b9324013060",
+      "path": "records/source/574bdbd943429fd3b75a72798eadc793391f955c9a3d22a2eee48b9324013060.json",
+      "bytes": 3362,
+      "provenance": "records/provenance/57.json#574bdbd943429fd3b75a72798eadc793391f955c9a3d22a2eee48b9324013060"
+    },
+    "78835fada1f6d83554da05cba571cdd8cd0b133dfa44d7f5fa34841aae815cf7": {
+      "sha256": "78835fada1f6d83554da05cba571cdd8cd0b133dfa44d7f5fa34841aae815cf7",
+      "path": "records/source/78835fada1f6d83554da05cba571cdd8cd0b133dfa44d7f5fa34841aae815cf7.json",
+      "bytes": 239,
+      "provenance": "records/provenance/78.json#78835fada1f6d83554da05cba571cdd8cd0b133dfa44d7f5fa34841aae815cf7"
+    },
+    "11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a": {
+      "sha256": "11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a",
+      "path": "records/source/11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a.json",
+      "bytes": 1064,
+      "provenance": "records/provenance/11.json#11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a"
+    },
+    "7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5": {
+      "sha256": "7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5",
+      "path": "records/source/7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5.json",
+      "bytes": 214,
+      "provenance": "records/provenance/7f.json#7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5"
+    },
+    "ec3eea38dba225c5db4a73eaa293b995d4fa422036591133735634c532320ab3": {
+      "sha256": "ec3eea38dba225c5db4a73eaa293b995d4fa422036591133735634c532320ab3",
+      "path": "records/source/ec3eea38dba225c5db4a73eaa293b995d4fa422036591133735634c532320ab3.json",
+      "bytes": 908,
+      "provenance": "records/provenance/ec.json#ec3eea38dba225c5db4a73eaa293b995d4fa422036591133735634c532320ab3"
+    },
+    "9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929": {
+      "sha256": "9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929",
+      "path": "records/source/9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929.json",
+      "bytes": 19761,
+      "provenance": "records/provenance/9e.json#9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929"
+    },
+    "789ed0268c3a5030036c62b84df2df013fb81fb35c09c577d70ae2f3a88ed85e": {
+      "sha256": "789ed0268c3a5030036c62b84df2df013fb81fb35c09c577d70ae2f3a88ed85e",
+      "path": "redraw/remaining-0-after-batch-66.txt",
+      "bytes": 259,
+      "provenance": "records/provenance/78.json#789ed0268c3a5030036c62b84df2df013fb81fb35c09c577d70ae2f3a88ed85e"
+    },
+    "f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679": {
+      "sha256": "f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679",
+      "path": "records/source/f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679.json",
+      "bytes": 36813,
+      "provenance": "records/provenance/f4.json#f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679"
     }
   },
   "website_entries": {
@@ -126229,13 +126296,13 @@
     },
     "1349": {
       "word": "付之一笑",
-      "webp": "img/idioms/1349.webp",
-      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
-      "original": "originals/aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752.png",
+      "webp": "img/idioms/1349-3f0abdfcffe0.webp",
+      "original_sha256": "3f0abdfcffe087476a3d8a641f03832e4e07e9aab281c7d23c3a7f3e35ba63f0",
+      "original": "originals/3f0abdfcffe087476a3d8a641f03832e4e07e9aab281c7d23c3a7f3e35ba63f0.png",
       "review_record_present": true,
-      "current_review_path": "records/reviews/0e2dd8dc1567c2da908ad4b6f784e81000f6b75050bca2d702412b6ae7fea328.json",
-      "review_status": "failed_independent_visual_review_retained_pending_replacement",
-      "current_prompt_path": "records/prompts/96c4a0f49036769bf25204b572a875b1196720c96048e3789dc7bd092ece5816.json"
+      "current_review_path": "records/reviews/10c3b9783089311fce1a8b99f90a1d663e556ae219fedb0107de390a5c0d04e0.json",
+      "review_status": "passed_independent_visual_review",
+      "current_prompt_path": "records/prompts/09d3d6c4ac2b18e4d67faa51cacabe7064296992bebbda1a9802fa40c18865ae.json"
     },
     "1351": {
       "word": "因時制宜",
@@ -128533,20 +128600,18 @@
     "prompts": "records/prompts-policy/96249d52a9bbb5c7578dc049ab22ac4b4cf060385651201ac3e2bab3be442555.json"
   },
   "current_redraw_delivery": {
-    "count": 1,
-    "text_record_path": "redraw/remaining-1-after-batch-65.txt",
-    "index_record_path": "records/source/910bfb0e4306ad44c8a5a07b0ef9c657c968a9f068b03cc43f23aa7d9d0ace54.json",
-    "verification_record_path": "records/source/26fdd63681b2e9385cc79d1e26829521e93477490ac9cefd2080ca4dd0a21b0e.json",
-    "website_main_commit": "9373df50ac407f9f2d2edbef1199456c43ffc890",
-    "website_version": "v150",
-    "updated": "2026-12-07",
-    "publication_verification_record_path": "records/source/b7213dd78a90a8f6b8e293f1f49ed7bbe7c00c8d4fc1e24a9273c73f278c77c6.json"
+    "count": 0,
+    "text_record_path": "redraw/remaining-0-after-batch-66.txt",
+    "index_record_path": "records/source/caa8ce0ef9d092b0f8fded5118d0fe2711b07be5354d1c7e16d8521b8d31ac16.json",
+    "verification_record_path": "records/source/7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5.json",
+    "website_main_commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "website_version": "v151",
+    "updated": "2026-12-07"
   },
   "latest_all_lists_audit": {
-    "record_path": "records/source/69b462261bb70683e50d3b7a284bfb33fa67f15473da267300d933a8f81a61c0.json",
-    "worklist_record_path": "records/source/8d2fa344cc544c093c699aba79c398f819bab3c1f0160c6948ad77da2fc14c1d.json",
-    "main": "9373df50ac407f9f2d2edbef1199456c43ffc890",
-    "unique_unfinished_idioms": 61,
-    "publication_verification_record_path": "records/source/b7213dd78a90a8f6b8e293f1f49ed7bbe7c00c8d4fc1e24a9273c73f278c77c6.json"
+    "record_path": "records/source/11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a.json",
+    "worklist_record_path": "records/source/9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929.json",
+    "main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "unique_unfinished_idioms": 60
   }
 }
