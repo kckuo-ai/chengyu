@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Content-addressed original PNGs and source/review records. Preservation is not a new visual approval.",
   "source_repository": "kckuo-ai/chengyu",
-  "main_commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+  "main_commit": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
   "originals": {
     "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2": {
       "sha256": "ff8f5b88d4b5eb8c5b7e971c8b31cb8229333980e588e4dd1ca3ab31c0cdf5c2",
@@ -115300,6 +115300,30 @@
       "path": "records/source/1fc6e62b984856a984cb355dabf8f138027664ddb1f8859873cf7f446a277e5d.json",
       "bytes": 29922,
       "provenance": "records/provenance/1f.json#1fc6e62b984856a984cb355dabf8f138027664ddb1f8859873cf7f446a277e5d"
+    },
+    "813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5": {
+      "sha256": "813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5",
+      "path": "records/source/813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5.json",
+      "bytes": 771,
+      "provenance": "records/provenance/81.json#813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5"
+    },
+    "289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12": {
+      "sha256": "289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12",
+      "path": "records/source/289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12.json",
+      "bytes": 426,
+      "provenance": "records/provenance/28.json#289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12"
+    },
+    "1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86": {
+      "sha256": "1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86",
+      "path": "records/source/1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86.json",
+      "bytes": 16314,
+      "provenance": "records/provenance/1e.json#1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86"
+    },
+    "0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07": {
+      "sha256": "0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07",
+      "path": "records/source/0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07.json",
+      "bytes": 19761,
+      "provenance": "records/provenance/0d.json#0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07"
     }
   },
   "website_entries": {
@@ -130022,15 +130046,15 @@
     "text_record_path": "redraw/remaining-0-after-batch-66.txt",
     "index_record_path": "records/source/caa8ce0ef9d092b0f8fded5118d0fe2711b07be5354d1c7e16d8521b8d31ac16.json",
     "verification_record_path": "records/source/7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5.json",
-    "website_main_commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "website_main_commit": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
     "website_version": "v151",
     "updated": "2026-12-07",
     "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
   },
   "latest_all_lists_audit": {
     "record_path": "records/source/11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a.json",
-    "worklist_record_path": "records/source/9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929.json",
-    "main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "worklist_record_path": "records/source/0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07.json",
+    "main": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
     "unique_unfinished_idioms": 60,
     "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
   },
@@ -130045,6 +130069,10 @@
     "remaining_original_gap_ids": 60,
     "original_prompt_658_recovered": false,
     "additional_historical_originals_preserved": 41,
-    "independent_visual_approvals_added": 0
+    "independent_visual_approvals_added": 0,
+    "publication_main": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "verification_record_path": "records/source/813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5.json",
+    "publication_record_path": "records/source/289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12.json",
+    "main_report_record_path": "records/source/1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86.json"
   }
 }

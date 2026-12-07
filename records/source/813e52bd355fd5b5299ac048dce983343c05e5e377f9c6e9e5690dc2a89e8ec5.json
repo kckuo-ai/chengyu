@@ -1,0 +1,19 @@
+{
+  "website_count": 1466,
+  "website_version": "v151",
+  "catalog_and_image_assets_unchanged": true,
+  "all_existing_originals_retained": 2277,
+  "new_historical_candidate_originals": 41,
+  "archive_original_count": 2318,
+  "target_originals_recovered": 0,
+  "target_originals_remaining": 60,
+  "658_prompt_found": false,
+  "current_visual_redraws": 0,
+  "all_current_reviews_pass_eight_checks": 1466,
+  "source_report_matches_archived_bytes": true,
+  "worklist_tasks_unchanged": true,
+  "unit_test": "python3 tests/illustration_audit.py:1passed",
+  "status_check": "1466/1466;pending0",
+  "diff_check": "passed",
+  "website_browser_regression": "not rerun: only3 documentation/availability files changed;all website assets,catalog,reviews,prompts andsw.js unchanged"
+}
