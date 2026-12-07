@@ -37658,66 +37658,58 @@
     },
     "1152": {
       "no": 1152,
-      "kind": "existing",
-      "path": "/workspace/chengyu/img/idioms/1152.webp",
-      "webp_src": "img/idioms/1152.webp",
-      "webp_sha256": "9bc493f758b5658afe5b2f07eb8012f65a155510b08dc2b392cdba5e7e44ffcc",
-      "original_sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
-      "passed": false,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-65-redraw-1/extracted-1/1152.png",
+      "passed": true,
       "reviewer": "independent-visual-review-2026-12-07",
-      "review_batch": "completion-sweep",
-      "alt": "女孩夾著電話，一手澆花、一手餵倉鼠，手臂上堆的書接連滑落，旁邊花盆仍枯萎，同伴拿著分工圖，準備幫她分擔事情。",
-      "issues": [
-        "打開書頁出現仿文字密集細筆與書脊類字母橫直符號，需去除所有類文字。"
-      ],
-      "regenerate": true,
+      "review_batch": "batch-65-redraw-1",
+      "original_sha256": "11b69bba8786cb9be7b9b1b10fe6d3df64948351deb69158ae37185cdc1110eb",
+      "alt": "女孩顧著餵倉鼠，水壺卻把水倒到桌上，手臂夾著的書也滑落；同學拿植物、書本與小動物圖板站在旁邊，老師關心地看著。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "女孩同時澆花搬書餵鼠接電話，顧餵食便把水倒錯盆、書掉地，不能全面兼顧清楚。"
+          "evidence": "女孩專心餵鼠時水倒桌上、夾書滑落，其他人示意可分工，顧一項而漏掉另兩項的因果清楚。 已實際比較6張既有插圖，見comparison-confirmation.json。"
         },
         "composition": {
           "passed": true,
-          "evidence": "主要人物動作與所指物件集中，前後關係清楚，縮至手機寬仍可辨識。"
+          "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
         },
         "hands_feet_pose": {
           "passed": true,
-          "evidence": "一手握壺一手持匙，電話夾肩非第三手，其他人握板比讚抱盆正常。"
+          "evidence": "持壺掌、捏飼料拇指食指與屈指正常，兩臂連肩；持板女孩雙掌及教師托腮垂掌五指自然，三人雙鞋著地。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "書有下落動勢，壺水落旁盆、鼠籠食碗接糧，無漂浮固定物。"
+          "evidence": "壺嘴水流連續落桌成水窪，書向下滑有動態線，夾書靠肘受壓；鼠盤、花盆桌子有完整支撐。"
         },
         "text_brand_watermark": {
-          "passed": false,
-          "evidence": "打開書頁出現仿文字密集細筆與書脊類字母橫直符號，需去除所有類文字。"
+          "passed": true,
+          "evidence": "逐一看過三人球鞋均全白素面，鞋面縫線與鞋帶非品牌；書頁書脊、分工板與黑板沒有字母數字仿文字，無水印。"
         },
         "style": {
           "passed": true,
-          "evidence": "細鉛筆輪廓、柔和水彩與色鉛筆疊色，米白紙紋保留，非扁平或3D。"
+          "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "台灣現代國小教室，國小童便服與照顧植物小動物情境自然。"
+          "evidence": "台灣現代國小教室，制服國小女生與成年女教師比例自然，窗外校舍與木桌椅合理。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "已查看前後景人物頸部，無紅領巾或紅圍巾。"
+          "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
         }
       },
-      "composition_comparison": {
-        "candidate_index": "comparison-candidates.json",
-        "viewed_sheets": 12,
-        "focused_comparison": "comparison-focus.jpg",
-        "evidence": "已比較視覺近鄰、近反義候選與模型/庭園重複題材；150與217的模型能力對比易混淆，150列為不通過。其他通過項的主要行為與因果可區分。"
+      "visual_inspection": {
+        "full_image": true,
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 6,
+        "comparison_record": "batch-65-redraw-1/comparison-confirmation.json"
       },
-      "latest_rejected_candidate": {
-        "batch": "batch-64-redraw-19",
-        "original_sha256": "b4ad9b6c3bedea972bfdc458314e36f39e660e7fed34864e85e84092ea4fe538",
-        "original_archive_path": "originals/b4ad9b6c3bedea972bfdc458314e36f39e660e7fed34864e85e84092ea4fe538.png",
-        "review_archive_path": "records/reviews/5e1bf86ba2b852b3561f2c20bb5d69d706504604b8a1123d37f4305b0476d30b.json",
-        "passed": false
-      }
+      "previous_review_archive_path": "records/reviews/f8057f9e66ac2152e1a5f8f48c290f72a07fec35c07564330b375a5c347d1388.json",
+      "webp_src": "img/idioms/1152-11b69bba8786.webp",
+      "webp_sha256": "97f085a1b20ceea609968622921948bd008159744b60ad5ece27bbf98d002ea0"
     },
     "1153": {
       "no": 1153,
@@ -47066,46 +47058,59 @@
     },
     "1349": {
       "no": 1349,
-      "kind": "new",
-      "path": "/workspace/idiom-review/batch-2/1349.png",
-      "passed": true,
-      "reviewer": "independent-visual-review-2026-11-16",
+      "kind": "existing",
+      "path": "/workspace/chengyu/img/idioms/1349.webp",
+      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
+      "original_available": true,
+      "webp_src": "img/idioms/1349.webp",
+      "webp_sha256": "1feb2d7944752ba61667059e294ab5c98e26246c2b183138a33fc38e8df3e853",
+      "passed": false,
+      "reviewer": "independent-visual-review-2026-12-07",
+      "review_batch": "batch-65-user-recheck-1349",
       "alt": "同學皺眉指著男孩的陶土小貓批評，女孩緊握雙手擔心；男孩卻閉眼微笑，放鬆拿著工具，沒有被對方的態度影響。",
-      "issues": [],
-      "regenerate": false,
+      "issues": [
+        "composition: 陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。",
+        "hands_feet_pose: 左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
+      ],
+      "regenerate": true,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "指責者皺眉指物與旁人擔憂，對比被批評者閉眼笑、手臂放鬆，呈現毫不在意以笑置之。 已視覺比對全站感知雜湊候選419、671、1135及同類情境比較圖，未見與已發布成語近乎相同的關鍵構圖。"
+          "evidence": "左側皺眉指責與中央閉眼笑對照，採對批評不計較義仍可辨；但不能依靠難辨的斷耳當作清楚前因。"
         },
         "composition": {
-          "passed": true,
-          "evidence": "三張表情與中央作品相鄰，手機能辨負面反應對比平靜笑容。"
+          "passed": false,
+          "evidence": "陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。"
         },
         "hands_feet_pose": {
-          "passed": true,
-          "evidence": "核對取木片、桌面放掌、批評指示手、女孩雙拳及教師扶桌，五指結構合理，無多臂。"
+          "passed": false,
+          "evidence": "左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "陶貓置木板、工具接桌、手肘有桌面支撐，陶作與櫃中物品未懸浮。"
+          "evidence": "陶貓與工具落在板和桌上，中央持工具手接觸木片，櫃子桌面有支撐，未見物件漂浮。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "陶貓只有五官、衣物與陶具沒有文字字母數字品牌浮水印。"
+          "evidence": "陶貓五官屬圖畫，衣物、器具與窗景無文字字母數字品牌水印。"
         },
         "style": {
           "passed": true,
-          "evidence": "暖棕陶土、白藍衣服與柔綠窗景有鉛筆水彩色鉛筆紙紋。"
+          "evidence": "鉛筆輪廓、柔和水彩與色鉛筆顆粒及米白紙紋可見，人物為動畫繪本造型。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "現代國小陶藝教室、白藍運動制服與圍裙教師符合台灣校園。"
+          "evidence": "台灣現代國小陶藝教室，白藍制服國小生與圍裙教師比例自然。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "全體學生白藍上衣、教師米白襯衫棕圍裙，頸部無紅巾。"
+          "evidence": "前後景四人皆普通衣領、圍裙肩帶，無紅領巾或紅圍巾。"
         }
+      },
+      "visual_inspection": {
+        "full_image": true,
+        "native_pixels": "both1536x512 strips; all1536x1024 pixels viewed",
+        "trigger": "User identified disconnected left boy arm and insufficiently visible damaged cat ear."
       }
     },
     "1351": {

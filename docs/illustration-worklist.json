@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "5ba4bcc1b2920d92d7ba8d4a8b7ccc105005311c",
+      "commit": "d5770781df7ceef71fc9d509dd27972cf850fe55",
       "index_path": "index.json"
     }
   },
@@ -24,8 +24,8 @@
     "coverage_percent": 100.0,
     "P1_published": 21,
     "P1_total": 21,
-    "originals_found": 1405,
-    "originals_missing": 61,
+    "originals_found": 1406,
+    "originals_missing": 60,
     "review_records": 1466,
     "review_missing": 0,
     "review_legacy": 0,
@@ -33,10 +33,9 @@
     "review_complete_failed": 1,
     "unique_task_idioms": 61,
     "action_counts": {
-      "original_archive_missing": 61,
+      "original_archive_missing": 60,
       "prompt_record_missing": 1,
-      "review_unresolved": 1,
-      "P2_style_review": 1
+      "review_unresolved": 1
     }
   },
   "priority": [
@@ -609,18 +608,6 @@
       "original_available": false
     },
     {
-      "no": 1152,
-      "word": "顧此失彼",
-      "actions": [
-        "original_archive_missing",
-        "review_unresolved",
-        "P2_style_review"
-      ],
-      "src": "img/idioms/1152.webp",
-      "original_sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
-      "original_available": false
-    },
-    {
       "no": 1153,
       "word": "言聽計從",
       "actions": [
@@ -669,6 +656,17 @@
       "src": "img/idioms/1162.webp",
       "original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
       "original_available": false
+    },
+    {
+      "no": 1349,
+      "word": "付之一笑",
+      "actions": [
+        "review_unresolved"
+      ],
+      "src": "img/idioms/1349.webp",
+      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
+      "original_available": true,
+      "original_archive_path": "originals/aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752.png"
     }
   ]
 }
