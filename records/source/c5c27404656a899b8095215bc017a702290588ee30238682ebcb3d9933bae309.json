@@ -1,0 +1,55 @@
+{
+  "batch": 60,
+  "part": 1,
+  "total_parts": 1,
+  "batch_scope": [
+    642,
+    1019
+  ],
+  "status": "awaiting independent review",
+  "style_prompt": "Create ONE original children's picture-book illustration for a Traditional Chinese idiom learning website for elementary students in Taiwan. Landscape 3:2. Characters: Taiwanese (East Asian) children and adults drawn in a gentle Japanese anime picture-book style, natural expressions, age-appropriate child proportions (elementary-school kids look 7-12 years old). Setting: present-day Taiwan (Taiwanese schools, streets, homes, parks). Taiwanese school uniform = plain polo shirt or white shirt with shorts/skirt, or sports PE uniform; NO red neckerchief, NO red scarf. Hand-drawn delicate graphite pencil contours, soft translucent watercolor washes layered with colored-pencil grain on warm ivory textured paper, paper texture visible. Restrained natural grass green, pale sky blue, warm earthy brown, generous ivory breathing room; no bright flat digital colors, no glossy 3D, no imitation of a named artist. Every person has five fingers per hand, arms clearly attached to shoulders, feet grounded and pointing naturally. NO readable text, letters, numerals, captions, logos, brands or watermarks; no identifiable existing characters. Scene: ",
+  "required_review_checks": [
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "review_checks": [
+    "meaning",
+    "composition",
+    "hands_feet_pose",
+    "objects_contact_perspective",
+    "text_brand_watermark",
+    "style",
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "entries": [
+    {
+      "no": 642,
+      "word": "作繭自縛",
+      "meaning": "自己做事反使自己受困",
+      "current_src": "img/idioms/642.webp",
+      "scene_prompt": "台灣國小美勞教室，橫幅三格，固定略從正面偏右的鏡位，清楚看到椅背右側導引點、男孩正面雙腿及材料箱的側面繫點。畫中的寬布帶是靛藍色，中央有天然淡藍布邊，和淺黃上衣、米白短褲明顯區別。這條布帶從木椅背柱繞出，穿過椅側至男孩正面，實實在在橫壓兩腿大腿中段的正前方（膝蓋上方一掌寬、位於兩個膝蓋之間也有連續的藍布帶，絕不放在膝後或僅貼椅面），然後到男孩右側接著同一個雙圈打結及箱側拉帶；材料箱在畫面右側。每格男孩上身和大腿在布帶後方，藍布帶可以遮住一部分米白短褲，不能有任何東西遮住布帶。第一格男孩把最後一端親手打好，布帶已在兩腿前。第二格他身體向前、臀部稍抬，藍布帶仍橫跨兩腿正前方且張緊，他看向畫面右後方桌上的閉合圓頭剪刀而過不去。第三格他無奈坐回原位，兩手放在膝蓋正面偏下（低於布帶），同側結與箱側拉帶仍在，完整正面藍布帶仍跨過兩側大腿，一位同學指向這一段。沒有解綁，三格側邊繩路一樣。不要畫額外人群或類字。兒童安全教室情境，布帶只在大腿，頸部和胸部無繩。",
+      "redraw_reason": "meaning、objects_contact_perspective：上次末格布帶移到大腿後，無法證明男孩仍被自己束縛。三格維持同一穿法、前方束帶與固定結。",
+      "priority_position": 1,
+      "png": "642.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ecf5a991764ca035952a2ae85203f8a0aa753a5873a03bfa454083ced819bddd",
+      "producer_review_notes": "採第三版。放大逐格核對同一條藍布帶均自椅側繞出，完整跨在兩腿大腿的正前方，由同側結連至材料箱側面固定點。第一格親手束帶，中格雙手抓椅側試圖起身、眼看剪刀，末格坐回且前方布帶仍在。改用雙手抓椅側表達起身受阻，末格雙手可辨五指。場景採台灣美勞教室，素衣，未見紅領巾、類字或品牌。"
+    },
+    {
+      "no": 1019,
+      "word": "銳不可當",
+      "meaning": "氣勢威猛，所向無敵",
+      "current_src": "img/idioms/1019.webp",
+      "scene_prompt": "台灣國小運動會拔河，橫幅上下兩個等寬長格，固定相同廣角視角，全身及整條繩都看得到，構圖用水平繩和明顯地線。每格正中央固定白色地面中線接近垂直方向，且延伸到遠處跑道邊一個固定的矮白錐，不在其他位置畫任何白線。左側恰三名靛藍素運動衣孩子，右側恰三名橘色素運動衣孩子；位置及順序穩定、全徒手運動。粗原色麻繩中央唯一鮮紅布條，以結綁在同一根繩上垂下，遠離頸部。上格紅布條恰好在畫面水平中心並與白色地線對齊，兩隊各三位都雙手實握，腳尖和後跟撐地，拉鋸勢均。下格顯示同一六人和同一地線。整條受力麻繩及紅結明顯向左移了超過一個孩子的身寬（紅結在距左緣約四成、和正中白線間要有十分顯眼的實際水平距離）；藍隊三人整齊跨向畫面左側，屈膝後傾，手肘收在腰邊，與上格腳位截然不同；橘隊三人仍各用雙手抓緊，身軀向畫面左側前傾、雙腳往左滑並留下很短滑痕，全員仍站立，沒有放手、跌倒或鬆脫。雙方最靠內的雙手間繩拉直，兩個握手區外的末端在重力下自然下垂。人物大小足以查驗手指和足部，背景無觀眾小人，只有平實台灣操場、圍欄、樹、校舍。紅布條只出現在繩子上，所有領口素面，無文字數字品牌。",
+      "redraw_reason": "meaning、objects_contact_perspective：上次紅布未越線，橘隊放手而繩仍繃直。兩隊全程握繩，藍隊向左跨步，紅布明顯越線向左。",
+      "priority_position": 2,
+      "png": "1019.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "5755a3db00ce10dc040fc8a37e8e7ddc7a544fb1fc18cf9191ea9df90a39cc65",
+      "producer_review_notes": "放大核對兩格白色地面中線固定，首格紅布結與白線對齊，次格紅布結向左約180像素，藍隊三人向左移動、屈膝拉繩，橘隊三人雙手仍握、身體朝左前傾且腳下有滑痕。兩隊間的麻繩連續拉緊，兩端自然垂地。已檢查各人握繩及肩臂、足部與鞋面，操場與制服保持台灣校園風格，無紅領巾或可見文字品牌。"
+    }
+  ]
+}

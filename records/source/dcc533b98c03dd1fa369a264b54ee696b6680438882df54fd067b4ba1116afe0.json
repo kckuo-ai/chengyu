@@ -1,0 +1,40 @@
+{
+  "batch": 61,
+  "part": 1,
+  "total_parts": 1,
+  "batch_scope": [
+    642
+  ],
+  "status": "awaiting independent review",
+  "style_prompt": "Create ONE original children's picture-book illustration for a Traditional Chinese idiom learning website for elementary students in Taiwan. Landscape 3:2. Characters: Taiwanese (East Asian) children and adults drawn in a gentle Japanese anime picture-book style, natural expressions, age-appropriate child proportions (elementary-school kids look 7-12 years old). Setting: present-day Taiwan (Taiwanese schools, streets, homes, parks). Taiwanese school uniform = plain polo shirt or white shirt with shorts/skirt, or sports PE uniform; NO red neckerchief, NO red scarf. Hand-drawn delicate graphite pencil contours, soft translucent watercolor washes layered with colored-pencil grain on warm ivory textured paper, paper texture visible. Restrained natural grass green, pale sky blue, warm earthy brown, generous ivory breathing room; no bright flat digital colors, no glossy 3D, no imitation of a named artist. Every person has five fingers per hand, arms clearly attached to shoulders, feet grounded and pointing naturally. NO readable text, letters, numerals, captions, logos, brands or watermarks; no identifiable existing characters. Scene: ",
+  "required_review_checks": [
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "review_checks": [
+    "meaning",
+    "composition",
+    "hands_feet_pose",
+    "objects_contact_perspective",
+    "text_brand_watermark",
+    "style",
+    "taiwan_context",
+    "no_red_neckerchief"
+  ],
+  "entries": [
+    {
+      "no": 642,
+      "word": "作繭自縛",
+      "meaning": "自己做事反使自己受困",
+      "current_src": "img/idioms/642.webp",
+      "scene_prompt": "台灣國小美勞教室三格。男孩先把藍布帶繞過椅側、橫跨兩腿正前方、打結連到材料箱；中格一手扶椅、一手朝閉合圓頭剪刀伸出，剪刀連同刀刃及握環完整平放桌上，和手指間仍有空隙，橫跨大腿的布帶限制他起身；末格男孩坐回原位，雙手與手腕完全在布帶上方，未穿過也未壓住布帶。同學指向依舊橫跨雙腿的布帶，繫結和材料箱固定處延續。素面無標記，紙紋與鉛筆水彩照根層設定。",
+      "redraw_reason": "composition、meaning、objects_contact_perspective：上一版中格剪刀被格邊裁切，末格雙手看似伸到布帶裡。中格剪刀完整平放桌面，男孩伸手仍有距離；末格兩手完全位於布帶外。",
+      "priority_position": 1,
+      "png": "642.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b84b409b2c0d447c1e7b1cb29627cd357daa348b33b0ab58a41f97d2ae0bf1d2",
+      "producer_review_notes": "放大逐格複查。中格改用較完整的桌面視角，兩個握環和閉合刀刃全部在格內，手指與剪刀之間有空隙，另一手扶椅。末格兩手和前臂放在布帶上方，手指與布帶之間留出清楚的米色短褲區域。三格布帶仍在兩腿正前方，藍布結和箱側固定點延續。素面工具、瓶罐、衣物和鞋面未見可讀文字、類字、品牌及紅領巾；沿用根層鉛筆水彩與紙紋設定。"
+    }
+  ]
+}

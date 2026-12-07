@@ -1,0 +1,2521 @@
+{
+  "date": "2026-12-07",
+  "website_main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+  "website_count": 1466,
+  "website_version": "v151",
+  "requested_source_gap_ids": 60,
+  "exact_original_pngs_recovered": 0,
+  "remaining_original_png_gap_ids": 60,
+  "original_prompt_658_recovered": false,
+  "current_visual_redraw_requests": 0,
+  "search_scope": {
+    "remote_heads_and_tags": 75,
+    "reachable_commits": 526,
+    "shallow_repository": false,
+    "reachable_objects": 29653,
+    "reachable_png_blob_paths": 2280,
+    "reachable_zip_blobs": 58,
+    "known_preserved_zip_ledgers": 78,
+    "known_zip_original_member_hashes_verified": 1153,
+    "additional_zip_blobs_downloaded_and_git_sha1_verified": 5,
+    "additional_zip_png_members": 47,
+    "new_unique_historical_pngs": 41,
+    "workspace_roots": [
+      "/workspace",
+      "/tmp",
+      "/mnt/data",
+      "/home/agent/share",
+      "/home/oai/share"
+    ],
+    "workspace_unique_files": 24378,
+    "workspace_png_files": 2536,
+    "workspace_archives": 9,
+    "local_git_blobs_scanned": 7760,
+    "local_git_bytes_scanned": 3307417947,
+    "local_git_pngs": 425,
+    "local_git_zip_blobs": 1,
+    "local_lfs_pointers": 1,
+    "catalog_history_versions": 291,
+    "prompt_history_versions": 292,
+    "history_blobs_read": 583,
+    "all_archived_original_pngs_hash_verified": 2277,
+    "all_existing_archive_records_hash_verified": 9065,
+    "releases": 0,
+    "live_pages_artifacts": 9,
+    "pull_request_head_refs": 0,
+    "limitations": [
+      "Only accessible current environment and GitHub repository sources were searched; other generation sessions, external backups, expired artifacts, deleted/unreferenced server objects cannot be declared absent everywhere.",
+      "Nine available github-pages artifacts were checked through their exact repository source trees; only three PNG app icons occur in each, not original illustration PNGs. Artifact archives were not downloaded.",
+      "Known ZIPs were checked using the previously hash-verified full member ledgers and the canonical PNG bytes; five absent ledgers were downloaded and all members examined now.",
+      "Historical source paths that contain a WebP identify a review source, not a recovered original PNG."
+    ]
+  },
+  "findings": [
+    {
+      "no": 3,
+      "word": "一丘之貉",
+      "expected_original_sha256": "195fb0250ef04f78246d3695a302b0775313c84daed2def0803fddb7be713d40",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/3-195fb0250ef0.webp",
+      "current_review_record": "records/reviews/f6a8e80e0e47414cd7b0ee75b1a331dc206801f433965107270df8cf086e3672.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "2d11d02bf7f3520df3c18ab37321cf2ba4f39c91",
+        "date": "2026-11-14T13:10:47Z",
+        "message": "Regenerate reviewed illustration 3 with P0 checks",
+        "blob": "74e364e7be1436f309b18410547b4ae046373e06",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/f6a8e80e0e47414cd7b0ee75b1a331dc206801f433965107270df8cf086e3672.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/3-195fb0250ef0.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 24,
+      "word": "勢如破竹",
+      "expected_original_sha256": "cf8a4d790c16d7c7ea43f7c4bc673b3bd1b2ace785df6c89ede504b37dfa090d",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/24-cf8a4d790c16.webp",
+      "current_review_record": "records/reviews/da0c3079859d748f919d977bc0af1d58d5356ee252b755fafd1cc6cc75f3ee9e.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "edac4b411c13204ede3b53a22a6ca347ddc921cd",
+        "date": "2026-11-14T13:54:21Z",
+        "message": "Publish regenerated illustration 24 and bump cache",
+        "blob": "00e364cf0e337907f253ff613b7f66be740e1cc4",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/da0c3079859d748f919d977bc0af1d58d5356ee252b755fafd1cc6cc75f3ee9e.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/24-cf8a4d790c16.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 413,
+      "word": "難兄難弟",
+      "expected_original_sha256": "51171727f36eebc2363f60f5624500e324825e0cc8f0c184879f4114b67911cc",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/413-51171727f36e.webp",
+      "current_review_record": "records/reviews/639ce70b37b44d46b1ca83d665e7aec6b9097890a726f8670d95e70170caee1d.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "7d4c035f0d016bec52581e814d268a61578774dc",
+        "date": "2026-11-14T17:00:05Z",
+        "message": "Regenerate reviewed illustration 413",
+        "blob": "ea2d029e1aaa3d1e7568f45cf462030f5fb57d16",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/639ce70b37b44d46b1ca83d665e7aec6b9097890a726f8670d95e70170caee1d.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/413-51171727f36e.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 571,
+      "word": "一刻千金",
+      "expected_original_sha256": "3016e2e4b6f7f1daf6eab05299bbc8ecc6b459cb086a689a98ced5edb9dcfc66",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/571-3016e2e4b6f7.webp",
+      "current_review_record": "records/reviews/6a1900aa0c5f69ab0c6f70b1dd24f9a2c3f9ee68f8980959e9974e3cac302397.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "c7de17964cf70edf872d50a11ffbfedf879b08c5",
+        "date": "2026-11-14T19:07:58Z",
+        "message": "Regenerate reviewed illustration 571",
+        "blob": "ec270125459e26221d1e72668195e351a6acabc1",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/6a1900aa0c5f69ab0c6f70b1dd24f9a2c3f9ee68f8980959e9974e3cac302397.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/571-3016e2e4b6f7.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 658,
+      "word": "櫛風沐雨",
+      "expected_original_sha256": "0dcf5997222e18d6d8994662ae91d1653af80c4d76f309b5d36739f0e00d2bbb",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/658.webp",
+      "current_review_record": "records/reviews/9453e85affa12356030c9e20c7ec9786bda8b16b3c947995e4e090bba27aca6f.json",
+      "current_review_passed": true,
+      "prompt_result": "not_found_in_accessible_history",
+      "first_recorded_original_hash": {
+        "commit": "f26b6ac5035a94677ba83f19aaf3eace5cd8343f",
+        "date": "2026-11-05T11:32:06Z",
+        "message": "Add reviewed idiom illustrations",
+        "blob": "fd53cbbeb2bb9e916562a2607a7ed5697cba2555",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/9453e85affa12356030c9e20c7ec9786bda8b16b3c947995e4e090bba27aca6f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/658.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 705,
+      "word": "喧賓奪主",
+      "expected_original_sha256": "1373400541adba4d62861b4dcbb22ce4238ffa85f8dd303cca163378ed0ee0b3",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/705-1373400541ad.webp",
+      "current_review_record": "records/reviews/66d120ecefb4554f235532c1eac52522d20f18a52e758443efca6cf26037d3c4.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "e153eb761699cd5dedde3e93cbec94ec19379848",
+        "date": "2026-11-14T21:06:54Z",
+        "message": "Regenerate reviewed illustration 705",
+        "blob": "f4dc08fa39ce5d361e4b0cc05d9063307dd68d92",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/66d120ecefb4554f235532c1eac52522d20f18a52e758443efca6cf26037d3c4.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/705-1373400541ad.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 934,
+      "word": "養精蓄銳",
+      "expected_original_sha256": "db7108455b18c2d81fb9f01d5225078a31e8e6cd28f53027bdf2b6ce4604c143",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/934.webp",
+      "current_review_record": "records/reviews/c52dd33c0cd627e3fcfb4eef9d6376bec066c782b1aa6268abd85a6e7f4a7eb7.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "c074e79f991b922a048481e6be65f4157ac1943f",
+        "date": "2026-11-09T05:12:57Z",
+        "message": "Publish reviewed illustrations 934-957",
+        "blob": "7b9c86256f774b0454ed83978cc8844da81d83b9",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/c52dd33c0cd627e3fcfb4eef9d6376bec066c782b1aa6268abd85a6e7f4a7eb7.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/934.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 965,
+      "word": "化險為夷",
+      "expected_original_sha256": "753e3199f1daf3200ba906e8249d63696de78689dac03d35c11fa20178856e88",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/965.webp",
+      "current_review_record": "records/reviews/9400c994b1ab590e381482f79dd7ebab275ad1152caf70404600baa2dcfc90cb.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "7841d2befa2df08b3c7f169f633f36c29e07f9f0",
+        "date": "2026-11-09T11:01:09Z",
+        "message": "Publish reviewed illustration 965",
+        "blob": "7a8b9066d9bff3d2849830fabe207faca1c65b64",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/9400c994b1ab590e381482f79dd7ebab275ad1152caf70404600baa2dcfc90cb.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/965.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 968,
+      "word": "風雨飄搖",
+      "expected_original_sha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/968.webp",
+      "current_review_record": "records/reviews/864fc8ff7ffd4ce9969eaa1c417695f0c56285458d5b8b2cc4ad0e6942a1739d.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "bd1fb6f7806ff197799efa5ded513b0a3890366c",
+        "date": "2026-11-09T14:03:06Z",
+        "message": "Publish reviewed illustration 968",
+        "blob": "d47f1d73862fd727fe07174f6a0202b4f61b3de5",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/819d3c98a0be3ca3e2da06d15ae94ecb219e61b44bf39a7704fc855e73c73cae.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/968.webp"
+        },
+        {
+          "record": "records/reviews/864fc8ff7ffd4ce9969eaa1c417695f0c56285458d5b8b2cc4ad0e6942a1739d.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/968.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 975,
+      "word": "九霄雲外",
+      "expected_original_sha256": "94a79de6e9067e2783906f7ae1be78c64213c17c3a8619201c38927b2976a75e",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/975.webp",
+      "current_review_record": "records/reviews/6a1f65a4e44d203fecf8094f5f2ca09c1cb8872ce9fc9dfc0b71fb4a9824ae32.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "9043d272ecfa24786a615086fd32f6e193ded2f2",
+        "date": "2026-11-09T19:02:55Z",
+        "message": "Publish reviewed illustration 975",
+        "blob": "9645e62d8c9489082361cd29d45105926d8fef24",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/6a1f65a4e44d203fecf8094f5f2ca09c1cb8872ce9fc9dfc0b71fb4a9824ae32.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/975.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 978,
+      "word": "因材施教",
+      "expected_original_sha256": "6a52e71ba0a40e02976771ca2535350518269377621c76fcffe04997b7584c84",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/978.webp",
+      "current_review_record": "records/reviews/f53469944de76103f861fd63b6f6a6953564a6b5b1f325fe36b50feffa18312f.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "16f8a1bbf9cd20df50d40bbeddce9b1b7bb5ae38",
+        "date": "2026-11-09T21:59:22Z",
+        "message": "Publish reviewed illustration 978",
+        "blob": "263481994e7e5ee9f7c60be8fceaba2cf24d0875",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/f53469944de76103f861fd63b6f6a6953564a6b5b1f325fe36b50feffa18312f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/978.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 980,
+      "word": "一目了然",
+      "expected_original_sha256": "43cc28c1b365e7d1127f2aae4acb189107457e24ac23240e5f4edb34bb29d911",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/980.webp",
+      "current_review_record": "records/reviews/b8c59ed5cb221cb40f31f50e2f90f47ae508de7a87264641f2ca72da67df4496.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "8c934f1b4bc267df8dc6f22fccf2357c3b89a827",
+        "date": "2026-11-10T00:01:03Z",
+        "message": "Publish reviewed illustration 980",
+        "blob": "5ca812eeb7b241a4af91ffbbcb4c2635d8118419",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b8c59ed5cb221cb40f31f50e2f90f47ae508de7a87264641f2ca72da67df4496.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/980.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 981,
+      "word": "好事多磨",
+      "expected_original_sha256": "926eed719fd8bf14c782a6e28a1028912fbe9fedd0943eaedf06f5fa2767b91f",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/981.webp",
+      "current_review_record": "records/reviews/6540faaf6ce33210c1c9f593789d1639ccd3705a1b91db1c10f7fdba24b21534.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "507f89f63eff0e4e0141f689d3f1c050c9c9ca13",
+        "date": "2026-11-10T01:06:40Z",
+        "message": "Publish reviewed illustration 981",
+        "blob": "eec01260fd085d05e338a0bc83bb1862a4d6d60b",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/6540faaf6ce33210c1c9f593789d1639ccd3705a1b91db1c10f7fdba24b21534.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/981.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 982,
+      "word": "目光如炬",
+      "expected_original_sha256": "48ff14cc563c792c74895c999265570e37a6c784ed20144a25484fb6dd053518",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/982.webp",
+      "current_review_record": "records/reviews/a8b86dd3c726b6b0de03f0fc106485a66c151a4db119f1a0255e406c3080c277.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "c17feaa620b003514399be8bcdc89b0c97ac3aa4",
+        "date": "2026-11-10T01:58:57Z",
+        "message": "Publish reviewed illustration 982",
+        "blob": "133799afa1441d12f20e1ad53926e734ede399b5",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/a8b86dd3c726b6b0de03f0fc106485a66c151a4db119f1a0255e406c3080c277.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/982.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1000,
+      "word": "肝腦塗地",
+      "expected_original_sha256": "fe747f1ec5e5d582fe8d126cafed9e9b0b03f8abc2bfb1f9f64e229f6d6c7df0",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1000-fe747f1ec5e5.webp",
+      "current_review_record": "records/reviews/f15647021a45e29e3838aa8bd609d319451244a066dd4db0f615e7f25d10e239.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "95fa23ae53eee0563a5bfa1d40391d6d7c96eed1",
+        "date": "2026-11-14T21:10:14Z",
+        "message": "Regenerate reviewed illustration 1000",
+        "blob": "5534c257f673f262373fe02f92d71dbd1ecb234a",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/f15647021a45e29e3838aa8bd609d319451244a066dd4db0f615e7f25d10e239.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1000-fe747f1ec5e5.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1002,
+      "word": "志同道合",
+      "expected_original_sha256": "b72df58b8af19a3b92124b4bfffaad67233ebfb56f7b0ca5bead8c077ee3cab1",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1002.webp",
+      "current_review_record": "records/reviews/241ccc6f7182b0a13af546395f38794023bf9612b052b61119685154e4e09b1b.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "007e3f9b8b44a184306af9952e9e620e3c3a1028",
+        "date": "2026-11-10T18:01:38Z",
+        "message": "Publish reviewed illustration 1002",
+        "blob": "db0c6da28ed1e4519d616db3c036ad843a81ef1d",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/241ccc6f7182b0a13af546395f38794023bf9612b052b61119685154e4e09b1b.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1002.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1005,
+      "word": "衣錦還鄉",
+      "expected_original_sha256": "b9928fcf36f13aa1c2a573a0e59a765a557ffef0464bc2867ff10319119460c3",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1005.webp",
+      "current_review_record": "records/reviews/706e8b6c747d46a922fbc3a5f905420aa9bb229f3db6ed5f5430ba3d0ef062a6.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "2212afa9013262c6c24faf9ddcd9f36645802ff2",
+        "date": "2026-11-10T20:00:13Z",
+        "message": "Publish reviewed illustration 1005",
+        "blob": "d51ac2cfe5a05e020731f902879a6f92d9b41245",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/706e8b6c747d46a922fbc3a5f905420aa9bb229f3db6ed5f5430ba3d0ef062a6.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1005.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1023,
+      "word": "適可而止",
+      "expected_original_sha256": "47d7c2edb01c4b90575f29caa34b7a599d78a14dfc11025035f8ba1e8e0c3e33",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1023.webp",
+      "current_review_record": "records/reviews/b67e85659a3789cacf6462b552f27edb497d8226e2d36b2c24c3222b13ffc65b.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "eec822e528e5a52e13c6926db8b1253e5b46cf6d",
+        "date": "2026-11-11T12:00:31Z",
+        "message": "Publish reviewed illustration 1023",
+        "blob": "3463a49b22edacf821aa8612e19a3536d41c2059",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b67e85659a3789cacf6462b552f27edb497d8226e2d36b2c24c3222b13ffc65b.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1023.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1025,
+      "word": "賞心悅目",
+      "expected_original_sha256": "428814bc5516d968de51f595ebec6e1bba419424a805d0224dfe27fbe1013fa5",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1025.webp",
+      "current_review_record": "records/reviews/c46f8468183c68cc553fdca0bf2f40d23a65166ac630e0dd535ab3da36cdccb0.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "abf0be0fb84d5c1ab1c8538e9aaeaa003d7ce4c1",
+        "date": "2026-11-11T13:07:25Z",
+        "message": "Publish reviewed illustration 1025",
+        "blob": "aaeb269a796e84ca75253169163b54cd5877a109",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/c46f8468183c68cc553fdca0bf2f40d23a65166ac630e0dd535ab3da36cdccb0.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1025.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1035,
+      "word": "豐衣足食",
+      "expected_original_sha256": "95806e96a2e693b2bdd31c051b8f7647d0511a00f08054d2a6851790629555b1",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1035.webp",
+      "current_review_record": "records/reviews/35afb3a0e2816fe7c54f6ba227520778587e00db76aa4e4620033d6c328370c0.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "7136b55fc5f199930b146959cabb7d13fcbfbfd8",
+        "date": "2026-11-11T20:04:05Z",
+        "message": "Publish reviewed illustration 1035",
+        "blob": "9f10b684e01198229231ca614bb0a246b6997756",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/35afb3a0e2816fe7c54f6ba227520778587e00db76aa4e4620033d6c328370c0.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1035.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1039,
+      "word": "風調雨順",
+      "expected_original_sha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1039.webp",
+      "current_review_record": "records/reviews/7af75ddd048709622edb41cdd82be9be937d72994cb8eaa20756cffeb5acac41.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "3ec0dece9d8106b4974b55e02117a6521690f906",
+        "date": "2026-11-11T23:59:43Z",
+        "message": "Publish reviewed illustration 1039",
+        "blob": "36d5fe3a6dcdd440d660caa840f4b49089c0b7e9",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/7af75ddd048709622edb41cdd82be9be937d72994cb8eaa20756cffeb5acac41.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1039.webp"
+        },
+        {
+          "record": "records/reviews/f72b8ef1b54479cdf42e8544725a0a8c901b5ed72c113dcc708462f6915917d4.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1039.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1041,
+      "word": "刻骨銘心",
+      "expected_original_sha256": "972dc0c5a2c70be15babd688472c49bfd829b0bc40856776af9a3d449a07553e",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1041.webp",
+      "current_review_record": "records/reviews/e82afb1f574e908dd11a083d76408eaa6680d71d3b3983cd5c9bf0fb18552156.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "9bd335ebcde6be614681150262efe7385b44e27f",
+        "date": "2026-11-12T01:07:28Z",
+        "message": "Publish reviewed illustration 1041",
+        "blob": "69b23c24918b4f29380b2aceb7e0d2130aee50f9",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/e82afb1f574e908dd11a083d76408eaa6680d71d3b3983cd5c9bf0fb18552156.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1041.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1044,
+      "word": "觸目驚心",
+      "expected_original_sha256": "7bdc989e4033bc814fd275c45fd3b25b5d5e9b028c2bc18f5bb2c27af535954c",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1044.webp",
+      "current_review_record": "records/reviews/b3776a72bc4916e89b643f308de6705d8f06f17b3f44b08b2d3b1e52e7a38a10.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "266ef7853ebae20e84bdf0ee7cb2da42d6a2d006",
+        "date": "2026-11-12T04:07:08Z",
+        "message": "Publish reviewed illustration 1044",
+        "blob": "b787a0578747a257e9cee7a085b7e51df4e25c3b",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b3776a72bc4916e89b643f308de6705d8f06f17b3f44b08b2d3b1e52e7a38a10.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1044.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1046,
+      "word": "委曲求全",
+      "expected_original_sha256": "08809675a675a687aa963f01cc148c887445df07161b612d257ca1a3a659ff67",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1046-08809675a675.webp",
+      "current_review_record": "records/reviews/9bcd222d1502492d1a3c751247f3f890ef34907c030e913d2b98e5aff2f4a871.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "c6cf2c20550adc8075cbedf880a455cf6b5406d3",
+        "date": "2026-11-14T22:01:11Z",
+        "message": "Regenerate reviewed illustration 1046",
+        "blob": "089a5854f340104e3496d7e7df0f73937bc94302",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/9bcd222d1502492d1a3c751247f3f890ef34907c030e913d2b98e5aff2f4a871.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1046-08809675a675.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1047,
+      "word": "康莊大道",
+      "expected_original_sha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1047.webp",
+      "current_review_record": "records/reviews/4eaa6645099629c941bb02efc5130ebcbca72c6f2134340023bed998d244cc0a.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "b3b0cdf1edba537a936b15f2e496494816f917f5",
+        "date": "2026-11-12T07:04:57Z",
+        "message": "Publish reviewed illustration 1047",
+        "blob": "1ecc164cab8d320412eea0479a647dd91ffb25b2",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/da0162cc368fb7d354ff411150302a41feadc5fa01baa8e15cae24f509920c4a.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1047.webp"
+        },
+        {
+          "record": "records/reviews/4eaa6645099629c941bb02efc5130ebcbca72c6f2134340023bed998d244cc0a.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1047.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1049,
+      "word": "風塵僕僕",
+      "expected_original_sha256": "87fc577d87316e6f7f2cffb9f755aa57edcf7d1612b7540bd50451fa12cafebf",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1049.webp",
+      "current_review_record": "records/reviews/b9b4bb5594967a6e21964b0c9781f5b582356e29c0ef5a7ab1095d6ca1574fbb.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "a20d7295af80a78105bc242561ef8974da99498c",
+        "date": "2026-11-12T09:06:44Z",
+        "message": "Publish reviewed illustration 1049",
+        "blob": "7882e5007284f1cf13f11e23b8002ebcd5990839",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b9b4bb5594967a6e21964b0c9781f5b582356e29c0ef5a7ab1095d6ca1574fbb.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1049.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1052,
+      "word": "排山倒海",
+      "expected_original_sha256": "7d8d41f300cabe81c759dad333004f110eb995d6da902b4ecfc234df37350ecd",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1052.webp",
+      "current_review_record": "records/reviews/99d52cf426893452c47b384777a9f3b056a0c6c57875e47f2a2351180c3c24b3.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "2eae0ff30f2db287313b95d4dcae7203507eed5a",
+        "date": "2026-11-12T09:14:01Z",
+        "message": "Publish reviewed illustration 1052",
+        "blob": "c36f721b069095d03e5418227e6f001cfeea2f50",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/99d52cf426893452c47b384777a9f3b056a0c6c57875e47f2a2351180c3c24b3.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1052.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1053,
+      "word": "眾矢之的",
+      "expected_original_sha256": "69a720c6d1e8bd811ffb0ceb4013e51da18211ee2703660b84aa411b76e23e02",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1053-69a720c6d1e8.webp",
+      "current_review_record": "records/reviews/5f295db2d9a5cad7f974a4c79f0592bacaf7c57619869d9756ae3ef88b2e453f.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "96d86eaf2d1f17809bb01f5b72b0e108e9226af3",
+        "date": "2026-11-14T22:02:54Z",
+        "message": "Regenerate reviewed illustration 1053",
+        "blob": "4d58947bc7636e2cec6cad0a5f5c1218c88c03a8",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/5f295db2d9a5cad7f974a4c79f0592bacaf7c57619869d9756ae3ef88b2e453f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1053-69a720c6d1e8.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1054,
+      "word": "情投意合",
+      "expected_original_sha256": "6951276ccac191e83bc371d232dc99596390dff53a1d55246ae4b88f4033d617",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1054.webp",
+      "current_review_record": "records/reviews/7f453df0406d6cc49303d9e1f0c03f111e4ac087ef1c51c2d8e0081ba978db04.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "8ef7930c0b3eaa2f18b26a09cfb67a94b734f550",
+        "date": "2026-11-12T10:07:54Z",
+        "message": "Publish reviewed illustration 1054",
+        "blob": "449031cbf1019f1946d4c0ddf84f28c0177d80da",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/7f453df0406d6cc49303d9e1f0c03f111e4ac087ef1c51c2d8e0081ba978db04.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1054.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1060,
+      "word": "物極必反",
+      "expected_original_sha256": "170b2dd2f235e65d7dd7571c8311c4e75dc3d1882034d77bb9d642f95eb6fd90",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1060.webp",
+      "current_review_record": "records/reviews/b9842845dda54e5a1feb0b3afcc1c08e312f4dd6527fdd8266e2c89a7abb0bfe.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "184cab5208d560783e7cc2a6ac03f0ea6e55a995",
+        "date": "2026-11-12T10:16:28Z",
+        "message": "Publish reviewed illustration 1060",
+        "blob": "efbe67a0cce90a65be7f4b9b672c63ebcd6b2ecb",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b9842845dda54e5a1feb0b3afcc1c08e312f4dd6527fdd8266e2c89a7abb0bfe.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1060.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1064,
+      "word": "魂不附體",
+      "expected_original_sha256": "13dcc699fecd20948ec31d117c62daf0a83297d0ecc8d9b02417c9b8bf151979",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1064.webp",
+      "current_review_record": "records/reviews/22bbe99b95831b527df98a905977137a75e671a92aca4e421afc28f59dfcad0a.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "4008d7f8052b6251e62102974eaf8231c9d14c7a",
+        "date": "2026-11-12T12:07:03Z",
+        "message": "Publish reviewed illustration 1064",
+        "blob": "40538cb29b967ad318ca7b7f2222ba37defc9b14",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/22bbe99b95831b527df98a905977137a75e671a92aca4e421afc28f59dfcad0a.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1064.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1066,
+      "word": "物換星移",
+      "expected_original_sha256": "95567e98498dcae6680d8d5e9d09d2171b60f1b59b3b4aefeff255cf97495e3e",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1066.webp",
+      "current_review_record": "records/reviews/0037c3042fa7ddddacb9de2788b5f88d220c259740180d15a38a30de46df3b94.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "d1cec3f44c733dbdadd9596627e266ee7820f569",
+        "date": "2026-11-12T12:59:53Z",
+        "message": "Publish reviewed illustration 1066",
+        "blob": "1c158b9c40911d265215e7ff709a8d68449f57b1",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/0037c3042fa7ddddacb9de2788b5f88d220c259740180d15a38a30de46df3b94.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1066.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1067,
+      "word": "執迷不悟",
+      "expected_original_sha256": "a24a2829df682d9608010f970c3a696a519a352c7ba421e821a23edbfcb976ac",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1067.webp",
+      "current_review_record": "records/reviews/234b8a846f8c39a31ac36338ecc0bff59d5cb4badd775074a30d9298f3a0af21.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "cafcaa5788091d869da2e2b4a8b8d18bcf37b065",
+        "date": "2026-11-12T13:02:30Z",
+        "message": "Publish reviewed illustration 1067",
+        "blob": "2f6559a19bf663b8c1898d0e3271217817a99475",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/234b8a846f8c39a31ac36338ecc0bff59d5cb4badd775074a30d9298f3a0af21.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1067.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1075,
+      "word": "不假思索",
+      "expected_original_sha256": "a53551830f686fdebf1019aa00d06255da628571e6d2fd94f421d4ba7e97c5c5",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1075.webp",
+      "current_review_record": "records/reviews/bb0180ec5f1acb1f3f41e55d7098a55e118191724a00e504fa4c7ac09995963b.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "d58f2fd9c4972b3c3e7b028d1afe85047d66a4b2",
+        "date": "2026-11-12T17:09:48Z",
+        "message": "Publish reviewed illustration 1075",
+        "blob": "98778b8d72693d8da5bbc9421a2c2f9f1367ecd9",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/bb0180ec5f1acb1f3f41e55d7098a55e118191724a00e504fa4c7ac09995963b.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1075.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1076,
+      "word": "不動聲色",
+      "expected_original_sha256": "b4f015dbcf5da0caa646fa0826cfb762e75b0a97a24803fb2f2e59307f8471d8",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1076.webp",
+      "current_review_record": "records/reviews/8bcaa0fca2e63dc7292e4ce97700bed4d998de37ffe7d39738ab59879b0ad5ed.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "1c1a104a55ba5a1a75680e17cf2c9db8d4f114c3",
+        "date": "2026-11-12T17:11:57Z",
+        "message": "Publish reviewed illustration 1076",
+        "blob": "940fa8a97b72c3f0aa9cb36a25e436282a7f390a",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/8bcaa0fca2e63dc7292e4ce97700bed4d998de37ffe7d39738ab59879b0ad5ed.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1076.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1078,
+      "word": "輕諾寡信",
+      "expected_original_sha256": "2275dfca6e712739d18cd15089bb5cebf1dae63fa259677ea8ca515f34683748",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1078.webp",
+      "current_review_record": "records/reviews/3848dbe2ea03bf18894dda85386c2f62c911f60155b15c550705cab07edd7655.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "dd774e15c27cc244be4f1a3ae6c8bd2a47f135b4",
+        "date": "2026-11-12T17:59:21Z",
+        "message": "Publish reviewed illustration 1078",
+        "blob": "1fc97a446f249f1f1d3a220c6ec38c372ea1aa55",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/3848dbe2ea03bf18894dda85386c2f62c911f60155b15c550705cab07edd7655.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1078.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1079,
+      "word": "冠冕堂皇",
+      "expected_original_sha256": "01247cd14138fe4557dea07f2439ff90e3cb0d5fe25a2d48b8e9b712a56e1cab",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1079.webp",
+      "current_review_record": "records/reviews/b656a77cb8e3aa355f19953de7929c9488376b950a807ee23b75713b9ddaf24c.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "3c158d980673909518f3a84c9efea8a445134489",
+        "date": "2026-11-12T18:01:31Z",
+        "message": "Publish reviewed illustration 1079",
+        "blob": "969ec6cf98e97e27d6ccdc43cdbef5f9da8dd71c",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b656a77cb8e3aa355f19953de7929c9488376b950a807ee23b75713b9ddaf24c.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1079.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1080,
+      "word": "大同小異",
+      "expected_original_sha256": "c5d1e221e52d52fdca709b5c39560d45c9fff5c7811e2a9d535a59b076c4986d",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1080.webp",
+      "current_review_record": "records/reviews/cd9fdbe8c4aab13a6b57caa54ea8a3263f3dff83d5f227ad3df1317877f1e103.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "4783fdd73626fd7f474699cf113320572c11fc3b",
+        "date": "2026-11-12T19:02:07Z",
+        "message": "Publish reviewed illustration 1080",
+        "blob": "94dff80ddb67ada490beeab7d65338911daec525",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/cd9fdbe8c4aab13a6b57caa54ea8a3263f3dff83d5f227ad3df1317877f1e103.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1080.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1081,
+      "word": "大言不慚",
+      "expected_original_sha256": "d2be9764d4a7765726f740e2309c5920829f50de5d9673e938cfc788c859100e",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1081.webp",
+      "current_review_record": "records/reviews/acad3515604d9dc6b62491ef4ac249b280af8a9daaa0bf4cf61f6865f983ed9f.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "a9defe050bfcf8a62e3befb54240b5ae5061de7c",
+        "date": "2026-11-12T19:04:13Z",
+        "message": "Publish reviewed illustration 1081",
+        "blob": "ff1b184da157bb6412d05007be9c371f9c4b4c95",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/acad3515604d9dc6b62491ef4ac249b280af8a9daaa0bf4cf61f6865f983ed9f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1081.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1094,
+      "word": "天真爛漫",
+      "expected_original_sha256": "bc82a13da1c4baa1890ccd9881fc8517a78184a297dfcb2f830ec38dfc1f865e",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1094.webp",
+      "current_review_record": "records/reviews/82524a26b9db52fc08a582ad2c4835689b33f60aa5177fb17a438d8a9f49c7dd.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "0e5890d7170d96a1f67b0b89868bfabdafe77f25",
+        "date": "2026-11-13T00:09:28Z",
+        "message": "Publish reviewed illustration 1094",
+        "blob": "2206189f8127f76c2b13a970386e6b9ebee72684",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/82524a26b9db52fc08a582ad2c4835689b33f60aa5177fb17a438d8a9f49c7dd.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1094.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1097,
+      "word": "心平氣和",
+      "expected_original_sha256": "a589d26581943032339385f4c5f41655b93faec274e19d83543a6f1175e8f006",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1097.webp",
+      "current_review_record": "records/reviews/3334db2040730cdb753c362835cbb11815a86faf053e98abc052a789cb0dda9a.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "93b17e1df2a5c092371d9e14fccf89347bef9bb2",
+        "date": "2026-11-13T01:04:11Z",
+        "message": "Publish reviewed illustration 1097",
+        "blob": "6e3eaf8f341e6dea98a0c15f8043b99deb762727",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/3334db2040730cdb753c362835cbb11815a86faf053e98abc052a789cb0dda9a.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1097.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1099,
+      "word": "高瞻遠矚",
+      "expected_original_sha256": "b57aa0650b4d0967171819ee4b081193e80ab90ce6d3f1069cd98eb6fe67c60c",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1099.webp",
+      "current_review_record": "records/reviews/b8e8641d86533941b4ba6b4d078162fa452b38dd9580bed218eab789f49678ee.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_legacy_prompt_without_explicit_png_sha256",
+      "first_recorded_original_hash": {
+        "commit": "3f84a860233a137789fe4e04c611ed597fa55d4f",
+        "date": "2026-11-13T02:04:36Z",
+        "message": "Publish reviewed illustration 1099",
+        "blob": "fce4fa818639cd05f0cabb9b7f96c3abf51e504d",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b8e8641d86533941b4ba6b4d078162fa452b38dd9580bed218eab789f49678ee.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1099.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1103,
+      "word": "心血來潮",
+      "expected_original_sha256": "27c60dcb864fbf78be74be78e7b530c93202c6f838088aa33c4c583ade89dcf6",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1103.webp",
+      "current_review_record": "records/reviews/e0038c1beb0b0617bccc05bc6d2aecabe3bdb0c8a046c0596302d2de113c4a33.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "2b2021ecc2c0d997afe1831e93b25331ea2ec287",
+        "date": "2026-11-13T04:02:40Z",
+        "message": "Publish reviewed illustration 1103",
+        "blob": "a145a14966e60bed68b6c7eade3daadd396d2032",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/e0038c1beb0b0617bccc05bc6d2aecabe3bdb0c8a046c0596302d2de113c4a33.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1103.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1104,
+      "word": "盤根錯節",
+      "expected_original_sha256": "7644acb7debbf798badff9dd76c1bf894d4f555ce5f2a517cb1bea5479cc15ec",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1104.webp",
+      "current_review_record": "records/reviews/2f9c46639e9538e2449dd425d6a6c795636d339e95a6b80b936c470a7d4a1eda.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "bb3dfadb3441d2007fa42445b9c2a27baf2a31ff",
+        "date": "2026-11-13T04:04:47Z",
+        "message": "Publish reviewed illustration 1104",
+        "blob": "d59d7dd5953aa2b58ec0965c80beef297999ab72",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/2f9c46639e9538e2449dd425d6a6c795636d339e95a6b80b936c470a7d4a1eda.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1104.webp"
+        },
+        {
+          "record": "records/reviews/9ec337a344012015b605082501087bc284efc3a29d6dfa021534c5c48aaada63.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1104.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1107,
+      "word": "平心靜氣",
+      "expected_original_sha256": "f73e30037d31e90811f2bd45ef9e787ce56604d671898eec921cf055297cb208",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1107.webp",
+      "current_review_record": "records/reviews/71bd17c2537915fb90ce552b1dd6f410389bb95d5dea4ec9eab649126b47f111.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "b7e5d14d379763d6b8335cad4552135364aee0d9",
+        "date": "2026-11-13T06:02:00Z",
+        "message": "Publish reviewed illustration 1107",
+        "blob": "01c2618d4251a33bae0f7cb25d9beb27938f4b34",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/c1b5c7f7e94d730b91315514612a64c6f129d8c2bcfd7f7fa4a400d4859deeac.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1107.webp"
+        },
+        {
+          "record": "records/reviews/71bd17c2537915fb90ce552b1dd6f410389bb95d5dea4ec9eab649126b47f111.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1107.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1111,
+      "word": "隨遇而安",
+      "expected_original_sha256": "6b6851908498d992c8c9a844e764ddf9887a8ac04688b3f4494c4e68d8f00d41",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1111.webp",
+      "current_review_record": "records/reviews/262ed0bdf5d0995614c2d723c65932eb7be62cfba3df4f1506c14718956db8d0.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "5c92384df944549c5bfef03edb47a76550ad5fb8",
+        "date": "2026-11-13T09:07:37Z",
+        "message": "Publish reviewed illustration 1111",
+        "blob": "23e09f13ad6d7be05b53860337c9b8507b593c4d",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/262ed0bdf5d0995614c2d723c65932eb7be62cfba3df4f1506c14718956db8d0.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1111.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1120,
+      "word": "興師問罪",
+      "expected_original_sha256": "f378baf65d3fcd6ebf2e9f70da9bc5ed3b643664711b935225cd598ae9039feb",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1120.webp",
+      "current_review_record": "records/reviews/5b446ccf794e4944163a4c734f3c3b059c61d2ef056db55fc60f8760e51b461f.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "ea8b7faba2b273c3145e654ed12c20c76ed78490",
+        "date": "2026-11-13T15:07:39Z",
+        "message": "Publish reviewed illustration 1120",
+        "blob": "1f0d6b494fcfa08bd402da08f26a7b7a2e6fb510",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/dfaf6a02f24241b017cd7736870e8a6e5d326c2f4183401b53007cc8d8966a69.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1120.webp"
+        },
+        {
+          "record": "records/reviews/5b446ccf794e4944163a4c734f3c3b059c61d2ef056db55fc60f8760e51b461f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1120.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1124,
+      "word": "針鋒相對",
+      "expected_original_sha256": "1568afaa6d6eefc020dfb61d7c7567ff101f820c7a7496ddf1140ade7fa7a908",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1124.webp",
+      "current_review_record": "records/reviews/065724db41685e76052d2debcfe3b40dedcbd1c7105bd1add5fd01b010da718f.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "5a704ecdb47b307376d0382c98c7a2a8db3a8dff",
+        "date": "2026-11-13T18:04:40Z",
+        "message": "Publish reviewed illustration 1124",
+        "blob": "cf3a97ee53d70c6a0061c664c170758b065da41d",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/065724db41685e76052d2debcfe3b40dedcbd1c7105bd1add5fd01b010da718f.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1124.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1126,
+      "word": "安貧樂道",
+      "expected_original_sha256": "02c2b9e915f0eb8574e40ad3864444637c3fc733e9c0c58074658027791be3ca",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1126.webp",
+      "current_review_record": "records/reviews/b22ec28a59057e993f88c17c36cd68965bab3eab5b500e6f3a7cfb028b5541f9.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "fa26f5ada93e947993cd3559b88ede4af4d98b0f",
+        "date": "2026-11-13T20:08:23Z",
+        "message": "Publish reviewed illustration 1126",
+        "blob": "d177d49888df2621d4726cc94ad3edd6854ec289",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/b22ec28a59057e993f88c17c36cd68965bab3eab5b500e6f3a7cfb028b5541f9.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1126.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1134,
+      "word": "爾虞我詐",
+      "expected_original_sha256": "151fc7cc5d1de35f7b1f8caf300563065bd6d2b1fe0e1855d528871b05e5cb38",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1134.webp",
+      "current_review_record": "records/reviews/1015bbe44cbf42b36f5130637181e46c241348fe0e976bd222d8b601f82c0afe.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "0da55bafd95e95296b41ad202b7512ba293a6ae2",
+        "date": "2026-11-14T00:04:33Z",
+        "message": "Publish reviewed illustration 1134",
+        "blob": "a21649927431f6110e8e37e2a194dbed616e46f1",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/1015bbe44cbf42b36f5130637181e46c241348fe0e976bd222d8b601f82c0afe.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1134.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1138,
+      "word": "意氣用事",
+      "expected_original_sha256": "bdd1c2433f3bb3ab0b976d280b8816c0fb03c8f808a6882bfd9b1d234d08c989",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1138.webp",
+      "current_review_record": "records/reviews/9ecb911bee5261019df17ac47aeb09f101057c3fbf76689728a3ab90725a2f77.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "428be8e83a4cfc6d73ce8bed99b8952958708d08",
+        "date": "2026-11-14T02:01:55Z",
+        "message": "Publish reviewed illustration 1138",
+        "blob": "c84d5b8a2cbb41192fbee1642b060d492832d44b",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/249f8136260a0068302a52b015cae0ae44e9a64256e9bbd7dc6e37db8fd0dab0.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1138.webp"
+        },
+        {
+          "record": "records/reviews/9ecb911bee5261019df17ac47aeb09f101057c3fbf76689728a3ab90725a2f77.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1138.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1142,
+      "word": "求全責備",
+      "expected_original_sha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1142.webp",
+      "current_review_record": "records/reviews/7527d3cd08c74e58f945528c0b19738425052f20b94b3e4db9dd67583b7a8a7e.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "29e89c06862e578f18317237c18335dab3ba6c8d",
+        "date": "2026-11-14T04:01:02Z",
+        "message": "Publish reviewed illustration 1142",
+        "blob": "d2a2fe95326a61ba5f05376607bcefb4498824ed",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/7527d3cd08c74e58f945528c0b19738425052f20b94b3e4db9dd67583b7a8a7e.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1142.webp"
+        },
+        {
+          "record": "records/reviews/c9e9470608bbda563647395968e6a6d6c712cab17d15531215a994a251406705.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1142.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1144,
+      "word": "滔滔不絕",
+      "expected_original_sha256": "f15fd32e9e84c1e7b38bf90f12d54e907dbe2e1f1eee18555f8d42b27a17b154",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1144.webp",
+      "current_review_record": "records/reviews/329d14f5bd0682f1e5ada6925b0a56e0df40ff7ef6aa096192d8bb97c8655d51.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "c382f12bf6ee31e3a48d0de9a4cc37e20adda835",
+        "date": "2026-11-14T05:05:07Z",
+        "message": "Publish reviewed illustration 1144",
+        "blob": "aa47c448e8dfcdeffa8aaf101295a54876b25142",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/2ae9e9299e430f52b5640a6f33b0b639643f6bb5bf6529f9ffb91523112d0097.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1144.webp"
+        },
+        {
+          "record": "records/reviews/329d14f5bd0682f1e5ada6925b0a56e0df40ff7ef6aa096192d8bb97c8655d51.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1144.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1147,
+      "word": "楚楚可憐",
+      "expected_original_sha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1147.webp",
+      "current_review_record": "records/reviews/03712e94eac8f053aa57605620d0d8426db14204fea6c2d986aed952ca6f7954.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "dda0cbffb8e2e614087b265a0b369e832df6ff26",
+        "date": "2026-11-14T07:02:27Z",
+        "message": "Publish reviewed illustration 1147",
+        "blob": "aa687f84e76e9669dbf630c9ce039ce0c9d8153f",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/03712e94eac8f053aa57605620d0d8426db14204fea6c2d986aed952ca6f7954.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1147.webp"
+        },
+        {
+          "record": "records/reviews/bf60d2054ec1b79f17c530dad103233c648c5ecfd6706f8cf2b6e2b387712862.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1147.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1148,
+      "word": "無濟於事",
+      "expected_original_sha256": "dc177c888383404bad7d9dbc36ec540071c751269e72d1eb7d9f5c18505986ab",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1148.webp",
+      "current_review_record": "records/reviews/0f2303a4da60d2e1bbde03fc3e46547e1947ac14a03c49f520fad05bacdc19dd.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "727c463bed664fa3c2adb6781608958c80d1415d",
+        "date": "2026-11-14T07:04:27Z",
+        "message": "Publish reviewed illustration 1148",
+        "blob": "9f8a6eae4b8c576a794fe63d4c1c950d058731e8",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/3a22b71947a50ebe78ef090e49e202303a0f8d7b59fa70e3ad223278fcbcf7d9.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1148.webp"
+        },
+        {
+          "record": "records/reviews/0f2303a4da60d2e1bbde03fc3e46547e1947ac14a03c49f520fad05bacdc19dd.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1148.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1153,
+      "word": "言聽計從",
+      "expected_original_sha256": "c0d8002a25830755a2a99bbc94ee0799e6b4745b992fe3f4f7f0f3eee3a7df5c",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1153.webp",
+      "current_review_record": "records/reviews/ac932d2360b673d8c8cf9675d5cee1494191a5dfe4517fecbb72b9add776bed4.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "734eff7ed6f2129a4e299e70e7753aa9fa104c63",
+        "date": "2026-11-14T10:02:30Z",
+        "message": "Publish reviewed illustration 1153",
+        "blob": "5f6f28ab1499017f9bc3f95302f8c2cbc84c9728",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/ac932d2360b673d8c8cf9675d5cee1494191a5dfe4517fecbb72b9add776bed4.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1153.webp"
+        },
+        {
+          "record": "records/reviews/56f978bb805f39cac37246c3cad917f76ecd0400185b223147ac8d3653d7bd7c.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1153.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1156,
+      "word": "信手拈來",
+      "expected_original_sha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1156.webp",
+      "current_review_record": "records/reviews/5ae2e730fe2f95e605609f7da4af0bd9e4bc50cb5915a758eccc79bbe15d1a01.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "792145278f707521dde3b1c2f620d840e214e26d",
+        "date": "2026-11-14T11:06:12Z",
+        "message": "Publish reviewed illustration 1156",
+        "blob": "35045014d438a05e73f3aa6fff46078a2fadd786",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/5ae2e730fe2f95e605609f7da4af0bd9e4bc50cb5915a758eccc79bbe15d1a01.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1156.webp"
+        },
+        {
+          "record": "records/reviews/57b9ce87094a9f507a08f86653a9a3897af6ccd3abef6f98ecaa4c06afd614eb.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1156.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1159,
+      "word": "盛氣凌人",
+      "expected_original_sha256": "b759cf9c40b4127b55594ad4ce3a8041bc2e167853239701d5d837f8c0e0a8da",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1159.webp",
+      "current_review_record": "records/reviews/2db3d4e16d08a05b29d54ac1780a64942f9f4c719772d8fa0d9ca664b74911b3.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "2e644f7bd258fff695d54dee41ec1a55f539d3a8",
+        "date": "2026-11-14T12:32:42Z",
+        "message": "Publish reviewed illustration 1159",
+        "blob": "8f3dbb5da19ce836636287e45927b2b1033be7ba",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/2db3d4e16d08a05b29d54ac1780a64942f9f4c719772d8fa0d9ca664b74911b3.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1159.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1161,
+      "word": "迥然不同",
+      "expected_original_sha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1161.webp",
+      "current_review_record": "records/reviews/473d4d1d8ea9cbf2cff22f396c25066b8e8d39837c04ade71a5718a05b3386a6.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "20446fc253fcb1b63874ddd599d710b5daffa287",
+        "date": "2026-11-14T23:18:25Z",
+        "message": "Register reviewed illustration 1161",
+        "blob": "abfdc11d705852c08f164fb4b534066dbd8c3fce",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/6f9e685b6ced1faac173516c427f866c70d0d4baaa19af75a193a2e6e62d7575.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1161.webp"
+        },
+        {
+          "record": "records/reviews/473d4d1d8ea9cbf2cff22f396c25066b8e8d39837c04ade71a5718a05b3386a6.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1161.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    },
+    {
+      "no": 1162,
+      "word": "如出一轍",
+      "expected_original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
+      "result": "not_found_in_accessible_sources",
+      "website_image_retained": "img/idioms/1162.webp",
+      "current_review_record": "records/reviews/dbc506174227e92667ec6051128ab1777d3f5ebfc50c1ff728c03026304bcf33.json",
+      "current_review_passed": true,
+      "prompt_result": "existing_prompt_matches_original_sha256",
+      "first_recorded_original_hash": {
+        "commit": "a513896b03e1eb4c1f7b0ada764e30ae166dd884",
+        "date": "2026-11-14T23:20:03Z",
+        "message": "Register reviewed illustration 1162",
+        "blob": "0c23a760e8e9e3091bc54a2a9bb9a6fb91ab63ad",
+        "path": "data/illustrations.json"
+      },
+      "historical_path_references": [
+        {
+          "record": "records/reviews/dbc506174227e92667ec6051128ab1777d3f5ebfc50c1ff728c03026304bcf33.json",
+          "field": "path",
+          "path": "/workspace/chengyu/img/idioms/1162.webp"
+        }
+      ],
+      "next_action": "recover_exact_original_from_external_generation_session_or_backup; no redraw required by current visual review"
+    }
+  ],
+  "additional_historical_originals": [
+    {
+      "sha256": "c7dc1a8fb440f6b8f0ced5ff7071ece43da2d7707c09035274411d4ee6e43d35",
+      "no": 295,
+      "word": "聲東擊西",
+      "bytes": 3026504,
+      "previously_archived": true,
+      "installed_current_original": true,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-32-unresolved-11",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/295.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "d91a973c18cea034eee8fc3e9f782471dd05199e821eac1dbf6256b7e3270f89",
+      "no": 297,
+      "word": "六神無主",
+      "bytes": 3329525,
+      "previously_archived": true,
+      "installed_current_original": true,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-32-unresolved-11",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/297.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "8cc43589e3aaf347c7bd0ad2d1d74a65b7452ac246e0858703d03e976b502233",
+      "no": 301,
+      "word": "曲高和寡",
+      "bytes": 3165453,
+      "previously_archived": true,
+      "installed_current_original": true,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-32-unresolved-11",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/301.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "26c1241837e79dd1021db5b64b1b4ac5d5caf91ce717e9ffa99cde40f9b5189d",
+      "no": 305,
+      "word": "指桑罵槐",
+      "bytes": 3225184,
+      "previously_archived": true,
+      "installed_current_original": true,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-32-unresolved-11",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/305.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "ffade878b4999e928f8cb57421b1057d0738ff1aaa2c24a01fb5e56313e6f820",
+      "no": 308,
+      "word": "空前絕後",
+      "bytes": 3713561,
+      "previously_archived": true,
+      "installed_current_original": false,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-35-unresolved-25",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/308.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "a3a70e6966b94d5ca287e594d3882e8f8ba129bd2e799e3dcdac91f172a28b7a",
+      "no": 309,
+      "word": "水乳交融",
+      "bytes": 3672036,
+      "previously_archived": true,
+      "installed_current_original": true,
+      "review_status": "existing_archival_record",
+      "current_accepted_batch": "batch-32-unresolved-11",
+      "sources": [
+        {
+          "zip_blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba",
+          "zip_path": "batch-31-redraw-6.zip",
+          "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+          "member": "batch-31/309.png",
+          "delivered_at": "2026-11-24T09:59:37+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "7c6cf3cbd05efd9683ad02eb5f334f6c97d0cbab136d64ab21d4e394e82f9b4c",
+      "no": 822,
+      "word": "如願以償",
+      "bytes": 3324405,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "822.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "528acd0c15c38e10af098e31bb38a2fa4039888c5fedb2a4d9916fe29d9e942c",
+      "no": 822,
+      "word": "如願以償",
+      "bytes": 3435485,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "822-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "bfd152db85f4a1bb1352ea0557a83b755bd3aa8efffcd7a98ee6d0445bccfbb6",
+      "no": 822,
+      "word": "如願以償",
+      "bytes": 3300195,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "822-r3.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "f86a8d0f865cc3dd2bce1bce5b9c4053bb43d7433e0818a91804dfaee30bdc17",
+      "no": 823,
+      "word": "脫穎而出",
+      "bytes": 3501800,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "823.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "24ca1b53aebe6d57836a82514f6361efc9c295c5a1feff56263f8363192a3eca",
+      "no": 824,
+      "word": "割雞焉用牛刀",
+      "bytes": 3657322,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-59-redraw-6",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "824.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "f7ab72dd1ba598b245fca521b4cba355ad3a191462608d2941a9fecbce74d7c7",
+      "no": 825,
+      "word": "低聲下氣",
+      "bytes": 3558734,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "825.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "76262648148efc4c62710c57e90f881c6ee710563c25db78d4bec4ca161dc6ee",
+      "no": 826,
+      "word": "楚材晉用",
+      "bytes": 3396827,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "826.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "95c15d424c469b9aaa3d091ec1ad071d2889164321788c32dce51078c91a2797",
+      "no": 827,
+      "word": "引狼入室",
+      "bytes": 3626374,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "827.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "5acc580fd66fd2bc9ec82314b1936574190fe75c4c73da4b14d44ec2eb8aa6ca",
+      "no": 828,
+      "word": "解衣推食",
+      "bytes": 3502585,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "828.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "8c367a04bf7a7daa44d7a4cea8b846caa828830abb54bcfb2e9b0eabebadd11a",
+      "no": 829,
+      "word": "兵不厭詐",
+      "bytes": 3594108,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "829.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "89d8e3f2ed6447a6fd39af9d3bb3243975702b7d71f88e5d8871a5792367bf38",
+      "no": 829,
+      "word": "兵不厭詐",
+      "bytes": 3817865,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "829-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "9885cb45405fd7b207ebe04f6a5eb8e387b7f07e5daa64988f92fdffc9a4e0ed",
+      "no": 831,
+      "word": "老成持重",
+      "bytes": 3733367,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "831.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "c934b5f0cd75b551ed1b331ebfed2d0e3179e733d7f96bcb767f777bec7a0cca",
+      "no": 834,
+      "word": "金屋藏嬌",
+      "bytes": 3607397,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-59-redraw-6",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "834.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "24b22d367e91f1b83f8efc75280c33058e508eaf7a952b34beb58a5a2bf1ec2a",
+      "no": 834,
+      "word": "金屋藏嬌",
+      "bytes": 3525053,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-59-redraw-6",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "834-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "1de9fcc51481d904d3f0a03a9d6bee4ec26b915952a0ed9c21e5274ce9088337",
+      "no": 835,
+      "word": "任重道遠",
+      "bytes": 3634097,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "835.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "b97e9db658fbc87972e0f111adf5703d2617886e2e260849f36a80f1889dad3b",
+      "no": 836,
+      "word": "一蹶不振",
+      "bytes": 3547486,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "836.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "1c178f9966de1ceb4b9cc5104e1d745e82416a850819ec76561a9a517ea0fc71",
+      "no": 836,
+      "word": "一蹶不振",
+      "bytes": 3565970,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "836-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "2199b08edd28bb7f1174f3f17b249d5e32381a9587089d9a56178e54ebe7a287",
+      "no": 837,
+      "word": "近悅遠來",
+      "bytes": 3557134,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "837.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "ccc6e5b0ec4a26bae06f2cee6f8d4aa1697f9a99c7ad6acc99c84b826c35e334",
+      "no": 839,
+      "word": "冷眼旁觀",
+      "bytes": 3495072,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "839.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "89bf63be12401c691ef4fe3b079591b13ef7d4c0978664478cecf0773e2c583e",
+      "no": 841,
+      "word": "七零八落",
+      "bytes": 3315471,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "841.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "d85de5e7fb8082744bd40a500223f5b29c51378736065869728add988d4d4385",
+      "no": 843,
+      "word": "光明磊落",
+      "bytes": 3400570,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "843.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "5e63569198d962880b0f90df481c474927ba56995fd292e5932995198f161fda",
+      "no": 843,
+      "word": "光明磊落",
+      "bytes": 3641180,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "843-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "157df53449cea4cf171b00a33898ff0c6d2e405fc112da1b6e1e4b88b42b1ada",
+      "no": 846,
+      "word": "大刀闊斧",
+      "bytes": 3548901,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "846.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "e11aef476ed17efc29b7756d3da1d367d63c5c29b75e4bffe1ebc11f1f097d07",
+      "no": 846,
+      "word": "大刀闊斧",
+      "bytes": 3416683,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "846-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "a5855a8f9ac9127eda058388959174970edcf559b7642a7c5001d623a6f4508c",
+      "no": 848,
+      "word": "同床異夢",
+      "bytes": 3615406,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "848.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "54d34516307744b94eebc3755db25f5751f04e5dedc1c1fa40e49962b905144a",
+      "no": 849,
+      "word": "出其不意",
+      "bytes": 3468183,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "849.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "1f658d16a7858c569ec2e805a64db1ae0205c5838840cab2794a015d40700c66",
+      "no": 850,
+      "word": "交頭接耳",
+      "bytes": 3417772,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "850.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "00f274a64f07c69679307f247f70e13d7758454515420548b7e8c4b40dc6d0d3",
+      "no": 851,
+      "word": "不知所云",
+      "bytes": 3352164,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "851.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "9687e6cf19926d6826304448f847d3fae782d17be873adc6c4b02a3f67525089",
+      "no": 852,
+      "word": "寸草不留",
+      "bytes": 3574466,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "852.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "cc9ba7a7d56923a50db3332aad93b1a763897e3221598224f84a0ea2a8d68910",
+      "no": 853,
+      "word": "巧言令色",
+      "bytes": 3331858,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "853.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "46b516fc3e918e78786275b73d335be298057fd575f29ec277b7a9ece9976cf9",
+      "no": 854,
+      "word": "木已成舟",
+      "bytes": 3315768,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "854.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "d6f4a812c3eb6b7ee9ae546a67975a9db32854c90fc001d64c1c693d49fd4fc1",
+      "no": 854,
+      "word": "木已成舟",
+      "bytes": 3460665,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "854-r2.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "624ab4624ccf173b7a0f6f549e97e3d6d6d9c33aafaa7392710a9dd82da44ab6",
+      "no": 856,
+      "word": "不苟言笑",
+      "bytes": 3354916,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-57-redraw-30",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "856.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "d207a4acd4085754b1dfbcb47dc13c5cf86b10de2e110c6d6b262c9040045238",
+      "no": 857,
+      "word": "出言不遜",
+      "bytes": 3331160,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-58-redraw-7",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "857.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "d7095f3314dda80aec719faf24db59d8d1f20f74ddcda3723ccfddb90fffe542",
+      "no": 859,
+      "word": "大驚小怪",
+      "bytes": 3405487,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-58-redraw-7",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "859.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "5bf89dd76660ffff6fc13a422595110dddee36ea52d9a7d603b42c0927296cd2",
+      "no": 860,
+      "word": "見利忘義",
+      "bytes": 3368320,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-58-redraw-7",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "860.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "f3dd5f01be702fc6f8e8eb2e4c731b61785db32f22f789c978bd7c8dde000eff",
+      "no": 861,
+      "word": "手足無措",
+      "bytes": 3435290,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-58-redraw-7",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "861.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "20ca42056ce7ea4819fbf13a53a79a5aa0505314a7713591d456c85456f6fb36",
+      "no": 863,
+      "word": "膠柱鼓瑟",
+      "bytes": 3854342,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-58-redraw-7",
+      "sources": [
+        {
+          "zip_blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5",
+          "zip_path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+          "member": "863.png",
+          "delivered_at": "2026-12-04T22:30:45+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "ecf5a991764ca035952a2ae85203f8a0aa753a5873a03bfa454083ced819bddd",
+      "no": 642,
+      "word": "作繭自縛",
+      "bytes": 2836087,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-63-redraw-2",
+      "sources": [
+        {
+          "zip_blob": "a2ade4d4467e8ce48e1d99154a2e3aebe7307cac",
+          "zip_path": "batch-60-redraw-2.zip",
+          "commit": "976fc6825c637343593133d73921cb492b75b513",
+          "member": "642.png",
+          "delivered_at": "2026-12-06T21:39:44+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "5755a3db00ce10dc040fc8a37e8e7ddc7a544fb1fc18cf9191ea9df90a39cc65",
+      "no": 1019,
+      "word": "銳不可當",
+      "bytes": 3695852,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-63-redraw-2",
+      "sources": [
+        {
+          "zip_blob": "a2ade4d4467e8ce48e1d99154a2e3aebe7307cac",
+          "zip_path": "batch-60-redraw-2.zip",
+          "commit": "976fc6825c637343593133d73921cb492b75b513",
+          "member": "1019.png",
+          "delivered_at": "2026-12-06T21:39:44+08:00"
+        }
+      ]
+    },
+    {
+      "sha256": "b84b409b2c0d447c1e7b1cb29627cd357daa348b33b0ab58a41f97d2ae0bf1d2",
+      "no": 642,
+      "word": "作繭自縛",
+      "bytes": 2862560,
+      "previously_archived": false,
+      "installed_current_original": false,
+      "review_status": "historical_candidate_no_independent_review_claim",
+      "current_accepted_batch": "batch-63-redraw-2",
+      "sources": [
+        {
+          "zip_blob": "255f230ab714316359178c267df87eb505364ca9",
+          "zip_path": "batch-61-redraw-1.zip",
+          "commit": "dfd05dbd591c50545a0406bdb405eae8d51c359a",
+          "member": "642.png",
+          "delivered_at": "2026-12-06T21:42:24+08:00"
+        }
+      ]
+    }
+  ],
+  "future_generation_rule": "Preserve each original PNG, exact prompt and review in illustration-archive before publishing; WebP-to-PNG conversion or new prompts cannot repair historical provenance."
+}

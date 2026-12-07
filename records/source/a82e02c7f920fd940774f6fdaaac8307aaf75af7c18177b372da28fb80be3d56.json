@@ -1,0 +1,2140 @@
+{
+  "catalog_versions": 291,
+  "prompt_versions": 292,
+  "unique_blobs": 583,
+  "first_current_original_mapping": {
+    "658": {
+      "commit": "f26b6ac5035a94677ba83f19aaf3eace5cd8343f",
+      "date": "2026-11-05T11:32:06Z",
+      "message": "Add reviewed idiom illustrations",
+      "blob": "fd53cbbeb2bb9e916562a2607a7ed5697cba2555",
+      "path": "data/illustrations.json"
+    },
+    "934": {
+      "commit": "c074e79f991b922a048481e6be65f4157ac1943f",
+      "date": "2026-11-09T05:12:57Z",
+      "message": "Publish reviewed illustrations 934-957",
+      "blob": "7b9c86256f774b0454ed83978cc8844da81d83b9",
+      "path": "data/illustrations.json"
+    },
+    "965": {
+      "commit": "7841d2befa2df08b3c7f169f633f36c29e07f9f0",
+      "date": "2026-11-09T11:01:09Z",
+      "message": "Publish reviewed illustration 965",
+      "blob": "7a8b9066d9bff3d2849830fabe207faca1c65b64",
+      "path": "data/illustrations.json"
+    },
+    "968": {
+      "commit": "bd1fb6f7806ff197799efa5ded513b0a3890366c",
+      "date": "2026-11-09T14:03:06Z",
+      "message": "Publish reviewed illustration 968",
+      "blob": "d47f1d73862fd727fe07174f6a0202b4f61b3de5",
+      "path": "data/illustrations.json"
+    },
+    "975": {
+      "commit": "9043d272ecfa24786a615086fd32f6e193ded2f2",
+      "date": "2026-11-09T19:02:55Z",
+      "message": "Publish reviewed illustration 975",
+      "blob": "9645e62d8c9489082361cd29d45105926d8fef24",
+      "path": "data/illustrations.json"
+    },
+    "978": {
+      "commit": "16f8a1bbf9cd20df50d40bbeddce9b1b7bb5ae38",
+      "date": "2026-11-09T21:59:22Z",
+      "message": "Publish reviewed illustration 978",
+      "blob": "263481994e7e5ee9f7c60be8fceaba2cf24d0875",
+      "path": "data/illustrations.json"
+    },
+    "980": {
+      "commit": "8c934f1b4bc267df8dc6f22fccf2357c3b89a827",
+      "date": "2026-11-10T00:01:03Z",
+      "message": "Publish reviewed illustration 980",
+      "blob": "5ca812eeb7b241a4af91ffbbcb4c2635d8118419",
+      "path": "data/illustrations.json"
+    },
+    "981": {
+      "commit": "507f89f63eff0e4e0141f689d3f1c050c9c9ca13",
+      "date": "2026-11-10T01:06:40Z",
+      "message": "Publish reviewed illustration 981",
+      "blob": "eec01260fd085d05e338a0bc83bb1862a4d6d60b",
+      "path": "data/illustrations.json"
+    },
+    "982": {
+      "commit": "c17feaa620b003514399be8bcdc89b0c97ac3aa4",
+      "date": "2026-11-10T01:58:57Z",
+      "message": "Publish reviewed illustration 982",
+      "blob": "133799afa1441d12f20e1ad53926e734ede399b5",
+      "path": "data/illustrations.json"
+    },
+    "1002": {
+      "commit": "007e3f9b8b44a184306af9952e9e620e3c3a1028",
+      "date": "2026-11-10T18:01:38Z",
+      "message": "Publish reviewed illustration 1002",
+      "blob": "db0c6da28ed1e4519d616db3c036ad843a81ef1d",
+      "path": "data/illustrations.json"
+    },
+    "1005": {
+      "commit": "2212afa9013262c6c24faf9ddcd9f36645802ff2",
+      "date": "2026-11-10T20:00:13Z",
+      "message": "Publish reviewed illustration 1005",
+      "blob": "d51ac2cfe5a05e020731f902879a6f92d9b41245",
+      "path": "data/illustrations.json"
+    },
+    "1023": {
+      "commit": "eec822e528e5a52e13c6926db8b1253e5b46cf6d",
+      "date": "2026-11-11T12:00:31Z",
+      "message": "Publish reviewed illustration 1023",
+      "blob": "3463a49b22edacf821aa8612e19a3536d41c2059",
+      "path": "data/illustrations.json"
+    },
+    "1025": {
+      "commit": "abf0be0fb84d5c1ab1c8538e9aaeaa003d7ce4c1",
+      "date": "2026-11-11T13:07:25Z",
+      "message": "Publish reviewed illustration 1025",
+      "blob": "aaeb269a796e84ca75253169163b54cd5877a109",
+      "path": "data/illustrations.json"
+    },
+    "1035": {
+      "commit": "7136b55fc5f199930b146959cabb7d13fcbfbfd8",
+      "date": "2026-11-11T20:04:05Z",
+      "message": "Publish reviewed illustration 1035",
+      "blob": "9f10b684e01198229231ca614bb0a246b6997756",
+      "path": "data/illustrations.json"
+    },
+    "1039": {
+      "commit": "3ec0dece9d8106b4974b55e02117a6521690f906",
+      "date": "2026-11-11T23:59:43Z",
+      "message": "Publish reviewed illustration 1039",
+      "blob": "36d5fe3a6dcdd440d660caa840f4b49089c0b7e9",
+      "path": "data/illustrations.json"
+    },
+    "1041": {
+      "commit": "9bd335ebcde6be614681150262efe7385b44e27f",
+      "date": "2026-11-12T01:07:28Z",
+      "message": "Publish reviewed illustration 1041",
+      "blob": "69b23c24918b4f29380b2aceb7e0d2130aee50f9",
+      "path": "data/illustrations.json"
+    },
+    "1044": {
+      "commit": "266ef7853ebae20e84bdf0ee7cb2da42d6a2d006",
+      "date": "2026-11-12T04:07:08Z",
+      "message": "Publish reviewed illustration 1044",
+      "blob": "b787a0578747a257e9cee7a085b7e51df4e25c3b",
+      "path": "data/illustrations.json"
+    },
+    "1047": {
+      "commit": "b3b0cdf1edba537a936b15f2e496494816f917f5",
+      "date": "2026-11-12T07:04:57Z",
+      "message": "Publish reviewed illustration 1047",
+      "blob": "1ecc164cab8d320412eea0479a647dd91ffb25b2",
+      "path": "data/illustrations.json"
+    },
+    "1049": {
+      "commit": "a20d7295af80a78105bc242561ef8974da99498c",
+      "date": "2026-11-12T09:06:44Z",
+      "message": "Publish reviewed illustration 1049",
+      "blob": "7882e5007284f1cf13f11e23b8002ebcd5990839",
+      "path": "data/illustrations.json"
+    },
+    "1052": {
+      "commit": "2eae0ff30f2db287313b95d4dcae7203507eed5a",
+      "date": "2026-11-12T09:14:01Z",
+      "message": "Publish reviewed illustration 1052",
+      "blob": "c36f721b069095d03e5418227e6f001cfeea2f50",
+      "path": "data/illustrations.json"
+    },
+    "1054": {
+      "commit": "8ef7930c0b3eaa2f18b26a09cfb67a94b734f550",
+      "date": "2026-11-12T10:07:54Z",
+      "message": "Publish reviewed illustration 1054",
+      "blob": "449031cbf1019f1946d4c0ddf84f28c0177d80da",
+      "path": "data/illustrations.json"
+    },
+    "1060": {
+      "commit": "184cab5208d560783e7cc2a6ac03f0ea6e55a995",
+      "date": "2026-11-12T10:16:28Z",
+      "message": "Publish reviewed illustration 1060",
+      "blob": "efbe67a0cce90a65be7f4b9b672c63ebcd6b2ecb",
+      "path": "data/illustrations.json"
+    },
+    "1064": {
+      "commit": "4008d7f8052b6251e62102974eaf8231c9d14c7a",
+      "date": "2026-11-12T12:07:03Z",
+      "message": "Publish reviewed illustration 1064",
+      "blob": "40538cb29b967ad318ca7b7f2222ba37defc9b14",
+      "path": "data/illustrations.json"
+    },
+    "1066": {
+      "commit": "d1cec3f44c733dbdadd9596627e266ee7820f569",
+      "date": "2026-11-12T12:59:53Z",
+      "message": "Publish reviewed illustration 1066",
+      "blob": "1c158b9c40911d265215e7ff709a8d68449f57b1",
+      "path": "data/illustrations.json"
+    },
+    "1067": {
+      "commit": "cafcaa5788091d869da2e2b4a8b8d18bcf37b065",
+      "date": "2026-11-12T13:02:30Z",
+      "message": "Publish reviewed illustration 1067",
+      "blob": "2f6559a19bf663b8c1898d0e3271217817a99475",
+      "path": "data/illustrations.json"
+    },
+    "1075": {
+      "commit": "d58f2fd9c4972b3c3e7b028d1afe85047d66a4b2",
+      "date": "2026-11-12T17:09:48Z",
+      "message": "Publish reviewed illustration 1075",
+      "blob": "98778b8d72693d8da5bbc9421a2c2f9f1367ecd9",
+      "path": "data/illustrations.json"
+    },
+    "1076": {
+      "commit": "1c1a104a55ba5a1a75680e17cf2c9db8d4f114c3",
+      "date": "2026-11-12T17:11:57Z",
+      "message": "Publish reviewed illustration 1076",
+      "blob": "940fa8a97b72c3f0aa9cb36a25e436282a7f390a",
+      "path": "data/illustrations.json"
+    },
+    "1078": {
+      "commit": "dd774e15c27cc244be4f1a3ae6c8bd2a47f135b4",
+      "date": "2026-11-12T17:59:21Z",
+      "message": "Publish reviewed illustration 1078",
+      "blob": "1fc97a446f249f1f1d3a220c6ec38c372ea1aa55",
+      "path": "data/illustrations.json"
+    },
+    "1079": {
+      "commit": "3c158d980673909518f3a84c9efea8a445134489",
+      "date": "2026-11-12T18:01:31Z",
+      "message": "Publish reviewed illustration 1079",
+      "blob": "969ec6cf98e97e27d6ccdc43cdbef5f9da8dd71c",
+      "path": "data/illustrations.json"
+    },
+    "1080": {
+      "commit": "4783fdd73626fd7f474699cf113320572c11fc3b",
+      "date": "2026-11-12T19:02:07Z",
+      "message": "Publish reviewed illustration 1080",
+      "blob": "94dff80ddb67ada490beeab7d65338911daec525",
+      "path": "data/illustrations.json"
+    },
+    "1081": {
+      "commit": "a9defe050bfcf8a62e3befb54240b5ae5061de7c",
+      "date": "2026-11-12T19:04:13Z",
+      "message": "Publish reviewed illustration 1081",
+      "blob": "ff1b184da157bb6412d05007be9c371f9c4b4c95",
+      "path": "data/illustrations.json"
+    },
+    "1094": {
+      "commit": "0e5890d7170d96a1f67b0b89868bfabdafe77f25",
+      "date": "2026-11-13T00:09:28Z",
+      "message": "Publish reviewed illustration 1094",
+      "blob": "2206189f8127f76c2b13a970386e6b9ebee72684",
+      "path": "data/illustrations.json"
+    },
+    "1097": {
+      "commit": "93b17e1df2a5c092371d9e14fccf89347bef9bb2",
+      "date": "2026-11-13T01:04:11Z",
+      "message": "Publish reviewed illustration 1097",
+      "blob": "6e3eaf8f341e6dea98a0c15f8043b99deb762727",
+      "path": "data/illustrations.json"
+    },
+    "1099": {
+      "commit": "3f84a860233a137789fe4e04c611ed597fa55d4f",
+      "date": "2026-11-13T02:04:36Z",
+      "message": "Publish reviewed illustration 1099",
+      "blob": "fce4fa818639cd05f0cabb9b7f96c3abf51e504d",
+      "path": "data/illustrations.json"
+    },
+    "1103": {
+      "commit": "2b2021ecc2c0d997afe1831e93b25331ea2ec287",
+      "date": "2026-11-13T04:02:40Z",
+      "message": "Publish reviewed illustration 1103",
+      "blob": "a145a14966e60bed68b6c7eade3daadd396d2032",
+      "path": "data/illustrations.json"
+    },
+    "1104": {
+      "commit": "bb3dfadb3441d2007fa42445b9c2a27baf2a31ff",
+      "date": "2026-11-13T04:04:47Z",
+      "message": "Publish reviewed illustration 1104",
+      "blob": "d59d7dd5953aa2b58ec0965c80beef297999ab72",
+      "path": "data/illustrations.json"
+    },
+    "1107": {
+      "commit": "b7e5d14d379763d6b8335cad4552135364aee0d9",
+      "date": "2026-11-13T06:02:00Z",
+      "message": "Publish reviewed illustration 1107",
+      "blob": "01c2618d4251a33bae0f7cb25d9beb27938f4b34",
+      "path": "data/illustrations.json"
+    },
+    "1111": {
+      "commit": "5c92384df944549c5bfef03edb47a76550ad5fb8",
+      "date": "2026-11-13T09:07:37Z",
+      "message": "Publish reviewed illustration 1111",
+      "blob": "23e09f13ad6d7be05b53860337c9b8507b593c4d",
+      "path": "data/illustrations.json"
+    },
+    "1120": {
+      "commit": "ea8b7faba2b273c3145e654ed12c20c76ed78490",
+      "date": "2026-11-13T15:07:39Z",
+      "message": "Publish reviewed illustration 1120",
+      "blob": "1f0d6b494fcfa08bd402da08f26a7b7a2e6fb510",
+      "path": "data/illustrations.json"
+    },
+    "1124": {
+      "commit": "5a704ecdb47b307376d0382c98c7a2a8db3a8dff",
+      "date": "2026-11-13T18:04:40Z",
+      "message": "Publish reviewed illustration 1124",
+      "blob": "cf3a97ee53d70c6a0061c664c170758b065da41d",
+      "path": "data/illustrations.json"
+    },
+    "1126": {
+      "commit": "fa26f5ada93e947993cd3559b88ede4af4d98b0f",
+      "date": "2026-11-13T20:08:23Z",
+      "message": "Publish reviewed illustration 1126",
+      "blob": "d177d49888df2621d4726cc94ad3edd6854ec289",
+      "path": "data/illustrations.json"
+    },
+    "1134": {
+      "commit": "0da55bafd95e95296b41ad202b7512ba293a6ae2",
+      "date": "2026-11-14T00:04:33Z",
+      "message": "Publish reviewed illustration 1134",
+      "blob": "a21649927431f6110e8e37e2a194dbed616e46f1",
+      "path": "data/illustrations.json"
+    },
+    "1138": {
+      "commit": "428be8e83a4cfc6d73ce8bed99b8952958708d08",
+      "date": "2026-11-14T02:01:55Z",
+      "message": "Publish reviewed illustration 1138",
+      "blob": "c84d5b8a2cbb41192fbee1642b060d492832d44b",
+      "path": "data/illustrations.json"
+    },
+    "1142": {
+      "commit": "29e89c06862e578f18317237c18335dab3ba6c8d",
+      "date": "2026-11-14T04:01:02Z",
+      "message": "Publish reviewed illustration 1142",
+      "blob": "d2a2fe95326a61ba5f05376607bcefb4498824ed",
+      "path": "data/illustrations.json"
+    },
+    "1144": {
+      "commit": "c382f12bf6ee31e3a48d0de9a4cc37e20adda835",
+      "date": "2026-11-14T05:05:07Z",
+      "message": "Publish reviewed illustration 1144",
+      "blob": "aa47c448e8dfcdeffa8aaf101295a54876b25142",
+      "path": "data/illustrations.json"
+    },
+    "1147": {
+      "commit": "dda0cbffb8e2e614087b265a0b369e832df6ff26",
+      "date": "2026-11-14T07:02:27Z",
+      "message": "Publish reviewed illustration 1147",
+      "blob": "aa687f84e76e9669dbf630c9ce039ce0c9d8153f",
+      "path": "data/illustrations.json"
+    },
+    "1148": {
+      "commit": "727c463bed664fa3c2adb6781608958c80d1415d",
+      "date": "2026-11-14T07:04:27Z",
+      "message": "Publish reviewed illustration 1148",
+      "blob": "9f8a6eae4b8c576a794fe63d4c1c950d058731e8",
+      "path": "data/illustrations.json"
+    },
+    "1153": {
+      "commit": "734eff7ed6f2129a4e299e70e7753aa9fa104c63",
+      "date": "2026-11-14T10:02:30Z",
+      "message": "Publish reviewed illustration 1153",
+      "blob": "5f6f28ab1499017f9bc3f95302f8c2cbc84c9728",
+      "path": "data/illustrations.json"
+    },
+    "1156": {
+      "commit": "792145278f707521dde3b1c2f620d840e214e26d",
+      "date": "2026-11-14T11:06:12Z",
+      "message": "Publish reviewed illustration 1156",
+      "blob": "35045014d438a05e73f3aa6fff46078a2fadd786",
+      "path": "data/illustrations.json"
+    },
+    "1159": {
+      "commit": "2e644f7bd258fff695d54dee41ec1a55f539d3a8",
+      "date": "2026-11-14T12:32:42Z",
+      "message": "Publish reviewed illustration 1159",
+      "blob": "8f3dbb5da19ce836636287e45927b2b1033be7ba",
+      "path": "data/illustrations.json"
+    },
+    "3": {
+      "commit": "2d11d02bf7f3520df3c18ab37321cf2ba4f39c91",
+      "date": "2026-11-14T13:10:47Z",
+      "message": "Regenerate reviewed illustration 3 with P0 checks",
+      "blob": "74e364e7be1436f309b18410547b4ae046373e06",
+      "path": "data/illustrations.json"
+    },
+    "24": {
+      "commit": "edac4b411c13204ede3b53a22a6ca347ddc921cd",
+      "date": "2026-11-14T13:54:21Z",
+      "message": "Publish regenerated illustration 24 and bump cache",
+      "blob": "00e364cf0e337907f253ff613b7f66be740e1cc4",
+      "path": "data/illustrations.json"
+    },
+    "413": {
+      "commit": "7d4c035f0d016bec52581e814d268a61578774dc",
+      "date": "2026-11-14T17:00:05Z",
+      "message": "Regenerate reviewed illustration 413",
+      "blob": "ea2d029e1aaa3d1e7568f45cf462030f5fb57d16",
+      "path": "data/illustrations.json"
+    },
+    "571": {
+      "commit": "c7de17964cf70edf872d50a11ffbfedf879b08c5",
+      "date": "2026-11-14T19:07:58Z",
+      "message": "Regenerate reviewed illustration 571",
+      "blob": "ec270125459e26221d1e72668195e351a6acabc1",
+      "path": "data/illustrations.json"
+    },
+    "705": {
+      "commit": "e153eb761699cd5dedde3e93cbec94ec19379848",
+      "date": "2026-11-14T21:06:54Z",
+      "message": "Regenerate reviewed illustration 705",
+      "blob": "f4dc08fa39ce5d361e4b0cc05d9063307dd68d92",
+      "path": "data/illustrations.json"
+    },
+    "1000": {
+      "commit": "95fa23ae53eee0563a5bfa1d40391d6d7c96eed1",
+      "date": "2026-11-14T21:10:14Z",
+      "message": "Regenerate reviewed illustration 1000",
+      "blob": "5534c257f673f262373fe02f92d71dbd1ecb234a",
+      "path": "data/illustrations.json"
+    },
+    "1046": {
+      "commit": "c6cf2c20550adc8075cbedf880a455cf6b5406d3",
+      "date": "2026-11-14T22:01:11Z",
+      "message": "Regenerate reviewed illustration 1046",
+      "blob": "089a5854f340104e3496d7e7df0f73937bc94302",
+      "path": "data/illustrations.json"
+    },
+    "1053": {
+      "commit": "96d86eaf2d1f17809bb01f5b72b0e108e9226af3",
+      "date": "2026-11-14T22:02:54Z",
+      "message": "Regenerate reviewed illustration 1053",
+      "blob": "4d58947bc7636e2cec6cad0a5f5c1218c88c03a8",
+      "path": "data/illustrations.json"
+    },
+    "1161": {
+      "commit": "20446fc253fcb1b63874ddd599d710b5daffa287",
+      "date": "2026-11-14T23:18:25Z",
+      "message": "Register reviewed illustration 1161",
+      "blob": "abfdc11d705852c08f164fb4b534066dbd8c3fce",
+      "path": "data/illustrations.json"
+    },
+    "1162": {
+      "commit": "a513896b03e1eb4c1f7b0ada764e30ae166dd884",
+      "date": "2026-11-14T23:20:03Z",
+      "message": "Register reviewed illustration 1162",
+      "blob": "0c23a760e8e9e3091bc54a2a9bb9a6fb91ab63ad",
+      "path": "data/illustrations.json"
+    }
+  },
+  "last_current_original_mapping": {
+    "658": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "934": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "965": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "968": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "975": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "978": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "980": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "981": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "982": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1002": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1005": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1023": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1025": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1035": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1039": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1041": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1044": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1047": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1049": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1052": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1054": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1060": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1064": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1066": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1067": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1075": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1076": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1078": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1079": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1080": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1081": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1094": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1097": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1099": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1103": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1104": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1107": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1111": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1120": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1124": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1126": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1134": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1138": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1142": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1144": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1147": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1148": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1153": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1156": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1159": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "3": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "24": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "413": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "571": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "705": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1000": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1046": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1053": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1161": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    },
+    "1162": {
+      "commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+      "date": "2026-12-07T14:47:51+08:00",
+      "message": "Publish batch-66 reviewed illustrations (1 image)",
+      "blob": "7720012ef9dd567e62d7a225a19913a1a46a24ae",
+      "path": "data/illustrations.json"
+    }
+  },
+  "mapping_changes": {
+    "3": [
+      {
+        "commit": "b38be2c3815d6bbeeb88d7490b949692b8bf604c",
+        "date": "2026-11-02T14:14:27Z",
+        "message": "Back up 364 idiom illustration mappings and restorable website snapshot",
+        "blob": "7109f670cc210459c07dfc7d5e7a909ba8a9437a",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "一丘之貉",
+          "src": "img/idioms/3.webp",
+          "alt": "兩名玩家互相使眼色，一個偷偷多拿遊戲棋子，另一個替他遮掩，兩人都在作弊。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d4a2c0c192e059fff0a37cf88749030fa35a4b54212e489838f35059d3933172"
+        }
+      },
+      {
+        "commit": "2d11d02bf7f3520df3c18ab37321cf2ba4f39c91",
+        "date": "2026-11-14T13:10:47Z",
+        "message": "Regenerate reviewed illustration 3 with P0 checks",
+        "blob": "74e364e7be1436f309b18410547b4ae046373e06",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "一丘之貉",
+          "src": "img/idioms/3-195fb0250ef0.webp",
+          "alt": "兩名台灣國小生各自亂丟垃圾，值日生看出兩人行為一樣而無奈攤手。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "195fb0250ef04f78246d3695a302b0775313c84daed2def0803fddb7be713d40"
+        }
+      }
+    ],
+    "24": [
+      {
+        "commit": "b38be2c3815d6bbeeb88d7490b949692b8bf604c",
+        "date": "2026-11-02T14:14:27Z",
+        "message": "Back up 364 idiom illustration mappings and restorable website snapshot",
+        "blob": "7109f670cc210459c07dfc7d5e7a909ba8a9437a",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "勢如破竹",
+          "src": "img/idioms/24.webp",
+          "alt": "竹子一端被撐開後，裂縫順著筆直的竹紋一路延伸，整根竹子很順利地分開。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d047788a01eb48dd0afe48bde072f2e9dc467f983d1845b90132a5f351973af2"
+        }
+      },
+      {
+        "commit": "edac4b411c13204ede3b53a22a6ca347ddc921cd",
+        "date": "2026-11-14T13:54:21Z",
+        "message": "Publish regenerated illustration 24 and bump cache",
+        "blob": "00e364cf0e337907f253ff613b7f66be740e1cc4",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "勢如破竹",
+          "src": "img/idioms/24-cf8a4d790c16.webp",
+          "alt": "台灣國小生組隊一路通過校園闖關，身後旗子接連倒下，最後關主驚訝地擋不住。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "cf8a4d790c16d7c7ea43f7c4bc673b3bd1b2ace785df6c89ede504b37dfa090d"
+        }
+      }
+    ],
+    "413": [
+      {
+        "commit": "acd2b9c3e24d2862207d673749dfa24b4420653e",
+        "date": "2026-11-02T15:44:45Z",
+        "message": "Add 50 reviewed idiom illustrations and parallel generation workflow",
+        "blob": "aac9486ed615311375446d1d267b0d1061bd29c6",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "難兄難弟",
+          "src": "img/idioms/413.webp",
+          "alt": "兩位朋友淋雨受困，身旁各有壞掉的腳踏車，相依分享麵包。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "564c389c0bac0955ac2df7a7130a8b959e6f5027306c155e0b0c66f9790992bd"
+        }
+      },
+      {
+        "commit": "7d4c035f0d016bec52581e814d268a61578774dc",
+        "date": "2026-11-14T17:00:05Z",
+        "message": "Regenerate reviewed illustration 413",
+        "blob": "ea2d029e1aaa3d1e7568f45cf462030f5fb57d16",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "難兄難弟",
+          "src": "img/idioms/413-51171727f36e.webp",
+          "alt": "台灣國小科展中兩兄弟展示同樣精采的作品，評審難分高下，最後兩人獲得同樣獎牌。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "51171727f36eebc2363f60f5624500e324825e0cc8f0c184879f4114b67911cc"
+        }
+      }
+    ],
+    "571": [
+      {
+        "commit": "714bad1fefbc368e552fab1a9c0c1efe4da81713",
+        "date": "2026-11-03T00:34:33Z",
+        "message": "Add 50 reviewed idiom illustrations through 564 ready entries",
+        "blob": "852fa6a9c55e1bb85694e350885314411b8f2b27",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "一刻千金",
+          "src": "img/idioms/571.webp",
+          "alt": "醫護人員專心照護病床上手臂包紮的孩子，醫生抬手婉拒旁人遞來的金幣，前方的沙漏持續流下細沙。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "bc258be62db613c0c0a6429a41a21b845cc94e43da3631c73502a8f6acc58497"
+        }
+      },
+      {
+        "commit": "c7de17964cf70edf872d50a11ffbfedf879b08c5",
+        "date": "2026-11-14T19:07:58Z",
+        "message": "Regenerate reviewed illustration 571",
+        "blob": "ec270125459e26221d1e72668195e351a6acabc1",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "一刻千金",
+          "src": "img/idioms/571-3016e2e4b6f7.webp",
+          "alt": "台灣國小教室裡一名孩子專注把握考前時間，另一名發呆到鐘聲前才驚慌。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "3016e2e4b6f7f1daf6eab05299bbc8ecc6b459cb086a689a98ced5edb9dcfc66"
+        }
+      }
+    ],
+    "658": [
+      {
+        "commit": "f26b6ac5035a94677ba83f19aaf3eace5cd8343f",
+        "date": "2026-11-05T11:32:06Z",
+        "message": "Add reviewed idiom illustrations",
+        "blob": "fd53cbbeb2bb9e916562a2607a7ed5697cba2555",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "櫛風沐雨",
+          "src": "img/idioms/658.webp",
+          "alt": "兩名工程人員穿著雨衣，在風雨中的山區工地查看路線與測量遠方橋梁，展現長途奔走的辛勞。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "0dcf5997222e18d6d8994662ae91d1653af80c4d76f309b5d36739f0e00d2bbb"
+        }
+      }
+    ],
+    "705": [
+      {
+        "commit": "f26b6ac5035a94677ba83f19aaf3eace5cd8343f",
+        "date": "2026-11-05T11:32:06Z",
+        "message": "Add reviewed idiom illustrations",
+        "blob": "fd53cbbeb2bb9e916562a2607a7ed5697cba2555",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "喧賓奪主",
+          "src": "img/idioms/705.webp",
+          "alt": "孩子推開家門，意外發現家人朋友準備了生日驚喜，高興得張開雙手。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "f2985719665ecfb212fda48d95d08956848278520e1acea0f480bf14ec5aeb5b"
+        }
+      },
+      {
+        "commit": "e153eb761699cd5dedde3e93cbec94ec19379848",
+        "date": "2026-11-14T21:06:54Z",
+        "message": "Regenerate reviewed illustration 705",
+        "blob": "f4dc08fa39ce5d361e4b0cc05d9063307dd68d92",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "喧賓奪主",
+          "src": "img/idioms/705-1373400541ad.webp",
+          "alt": "生日派對中來作客的孩子站在中央成為焦點，壽星女孩被擠到角落。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "1373400541adba4d62861b4dcbb22ce4238ffa85f8dd303cca163378ed0ee0b3"
+        }
+      }
+    ],
+    "934": [
+      {
+        "commit": "c074e79f991b922a048481e6be65f4157ac1943f",
+        "date": "2026-11-09T05:12:57Z",
+        "message": "Publish reviewed illustrations 934-957",
+        "blob": "7b9c86256f774b0454ed83978cc8844da81d83b9",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "養精蓄銳",
+          "src": "img/idioms/934.webp",
+          "alt": "學生運動員在訓練後休息、補水和伸展，教練檢查狀態，運動器材整齊準備在旁。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "db7108455b18c2d81fb9f01d5225078a31e8e6cd28f53027bdf2b6ce4604c143"
+        }
+      }
+    ],
+    "965": [
+      {
+        "commit": "7841d2befa2df08b3c7f169f633f36c29e07f9f0",
+        "date": "2026-11-09T11:01:09Z",
+        "message": "Publish reviewed illustration 965",
+        "blob": "7a8b9066d9bff3d2849830fabe207faca1c65b64",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "化險為夷",
+          "src": "img/idioms/965.webp",
+          "alt": "山區落石後，嚮導和救援人員協助一家人安全走過有繩索護欄的臨時木橋。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "753e3199f1daf3200ba906e8249d63696de78689dac03d35c11fa20178856e88"
+        }
+      }
+    ],
+    "968": [
+      {
+        "commit": "bd1fb6f7806ff197799efa5ded513b0a3890366c",
+        "date": "2026-11-09T14:03:06Z",
+        "message": "Publish reviewed illustration 968",
+        "blob": "d47f1d73862fd727fe07174f6a0202b4f61b3de5",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "風雨飄搖",
+          "src": "img/idioms/968.webp",
+          "alt": "強風暴雨中的海邊市場，居民拉緊被風吹動的遮雨棚，救援人員堆放沙袋，樹木和棚布向側方飄搖。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f"
+        }
+      },
+      {
+        "commit": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+        "date": "2026-12-07T07:18:58+08:00",
+        "message": "Reconcile illustration reviews and publish 19 redraw tasks",
+        "blob": "a4993544df411bbad21b6e5a5d3fe87e0f04638c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "風雨飄搖",
+          "src": "img/idioms/968.webp",
+          "alt": "強風暴雨吹歪海邊帳篷，孩子蹲著綁緊固定繩，大人抓住支柱並堆疊沙包，屋裡居民忙著搬運物資，努力守住受威脅的場地。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "6ca37277215f5c11dd5530c0a9481da012e838362642aa680d98b499c793e09f"
+        }
+      }
+    ],
+    "975": [
+      {
+        "commit": "9043d272ecfa24786a615086fd32f6e193ded2f2",
+        "date": "2026-11-09T19:02:55Z",
+        "message": "Publish reviewed illustration 975",
+        "blob": "9645e62d8c9489082361cd29d45105926d8fef24",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "九霄雲外",
+          "src": "img/idioms/975.webp",
+          "alt": "山頂天文台的孩子們站在雲海之上，透過望遠鏡仰望星空和月亮。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "94a79de6e9067e2783906f7ae1be78c64213c17c3a8619201c38927b2976a75e"
+        }
+      }
+    ],
+    "978": [
+      {
+        "commit": "16f8a1bbf9cd20df50d40bbeddce9b1b7bb5ae38",
+        "date": "2026-11-09T21:59:22Z",
+        "message": "Publish reviewed illustration 978",
+        "blob": "263481994e7e5ee9f7c60be8fceaba2cf24d0875",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "因材施教",
+          "src": "img/idioms/978.webp",
+          "alt": "老師在融合教室中依學生需要分別指導積木、平板、圖卡和科學實驗等不同學習活動。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "6a52e71ba0a40e02976771ca2535350518269377621c76fcffe04997b7584c84"
+        }
+      }
+    ],
+    "980": [
+      {
+        "commit": "8c934f1b4bc267df8dc6f22fccf2357c3b89a827",
+        "date": "2026-11-10T00:01:03Z",
+        "message": "Publish reviewed illustration 980",
+        "blob": "5ca812eeb7b241a4af91ffbbcb4c2635d8118419",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "一目了然",
+          "src": "img/idioms/980.webp",
+          "alt": "老師和孩子們一眼看懂色彩分明、圖示清楚的活動看板，教室用品也整齊分類。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "43cc28c1b365e7d1127f2aae4acb189107457e24ac23240e5f4edb34bb29d911"
+        }
+      }
+    ],
+    "981": [
+      {
+        "commit": "507f89f63eff0e4e0141f689d3f1c050c9c9ca13",
+        "date": "2026-11-10T01:06:40Z",
+        "message": "Publish reviewed illustration 981",
+        "blob": "eec01260fd085d05e338a0bc83bb1862a4d6d60b",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "好事多磨",
+          "src": "img/idioms/981.webp",
+          "alt": "A sequence of wedding preparations shows people assembling a flower arch, recovering from a toppled cake setup and rain-soaked decorations, then celebrating beneath a finished floral arch at a garden wedding.",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "926eed719fd8bf14c782a6e28a1028912fbe9fedd0943eaedf06f5fa2767b91f"
+        }
+      }
+    ],
+    "982": [
+      {
+        "commit": "c17feaa620b003514399be8bcdc89b0c97ac3aa4",
+        "date": "2026-11-10T01:58:57Z",
+        "message": "Publish reviewed illustration 982",
+        "blob": "133799afa1441d12f20e1ad53926e734ede399b5",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "目光如炬",
+          "src": "img/idioms/982.webp",
+          "alt": "環境研究員專注查看立體地圖，用放大鏡找出隱藏的溪流問題並指出解決位置。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "48ff14cc563c792c74895c999265570e37a6c784ed20144a25484fb6dd053518"
+        }
+      }
+    ],
+    "1000": [
+      {
+        "commit": "60e7e2a7def24ca73da85266adc548349fdabe5e",
+        "date": "2026-11-10T15:58:25Z",
+        "message": "Publish reviewed illustration 1000",
+        "blob": "e5e21597759466d0c5677ddd6844d90ccba2fe09",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "肝腦塗地",
+          "src": "img/idioms/1000.webp",
+          "alt": "社區志工在暴雨後全心投入清理花園、搬運物資、種植新樹並幫助長者。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "f2e311d5d886af228c7dc46b58a1e426b68e4f0ea2fe66b157ea219582e209b3"
+        }
+      },
+      {
+        "commit": "95fa23ae53eee0563a5bfa1d40391d6d7c96eed1",
+        "date": "2026-11-14T21:10:14Z",
+        "message": "Regenerate reviewed illustration 1000",
+        "blob": "5534c257f673f262373fe02f92d71dbd1ecb234a",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "肝腦塗地",
+          "src": "img/idioms/1000-fe747f1ec5e5.webp",
+          "alt": "颱風夜救難隊員全身濕透仍頂住沙包牆，保護撤離中的老人與孩子。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "fe747f1ec5e5d582fe8d126cafed9e9b0b03f8abc2bfb1f9f64e229f6d6c7df0"
+        }
+      }
+    ],
+    "1002": [
+      {
+        "commit": "007e3f9b8b44a184306af9952e9e620e3c3a1028",
+        "date": "2026-11-10T18:01:38Z",
+        "message": "Publish reviewed illustration 1002",
+        "blob": "db0c6da28ed1e4519d616db3c036ad843a81ef1d",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "志同道合",
+          "src": "img/idioms/1002.webp",
+          "alt": "學生、長者和鄰居在屋頂菜園共同規劃種植與太陽能灌溉，分工合作完成同一個目標。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "b72df58b8af19a3b92124b4bfffaad67233ebfb56f7b0ca5bead8c077ee3cab1"
+        }
+      }
+    ],
+    "1005": [
+      {
+        "commit": "2212afa9013262c6c24faf9ddcd9f36645802ff2",
+        "date": "2026-11-10T20:00:13Z",
+        "message": "Publish reviewed illustration 1005",
+        "blob": "d51ac2cfe5a05e020731f902879a6f92d9b41245",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "衣錦還鄉",
+          "src": "img/idioms/1005.webp",
+          "alt": "取得成就的人帶著獎盃和花束回到家鄉火車站，家人與鄰居熱情迎接。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "b9928fcf36f13aa1c2a573a0e59a765a557ffef0464bc2867ff10319119460c3"
+        }
+      }
+    ],
+    "1023": [
+      {
+        "commit": "eec822e528e5a52e13c6926db8b1253e5b46cf6d",
+        "date": "2026-11-11T12:00:31Z",
+        "message": "Publish reviewed illustration 1023",
+        "blob": "3463a49b22edacf821aa8612e19a3536d41c2059",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "適可而止",
+          "src": "img/idioms/1023.webp",
+          "alt": "孩子完成恰到好處的水果蛋糕裝飾，媽媽抬手表示足夠，家人滿意欣賞並把剩餘材料放在旁邊。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "47d7c2edb01c4b90575f29caa34b7a599d78a14dfc11025035f8ba1e8e0c3e33"
+        }
+      }
+    ],
+    "1025": [
+      {
+        "commit": "abf0be0fb84d5c1ab1c8538e9aaeaa003d7ce4c1",
+        "date": "2026-11-11T13:07:25Z",
+        "message": "Publish reviewed illustration 1025",
+        "blob": "aaeb269a796e84ca75253169163b54cd5877a109",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "賞心悅目",
+          "src": "img/idioms/1025.webp",
+          "alt": "學生在校園屋頂花園欣賞繁花、池塘倒影與同學照料植物的美好景色",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "428814bc5516d968de51f595ebec6e1bba419424a805d0224dfe27fbe1013fa5"
+        }
+      }
+    ],
+    "1035": [
+      {
+        "commit": "7136b55fc5f199930b146959cabb7d13fcbfbfd8",
+        "date": "2026-11-11T20:04:05Z",
+        "message": "Publish reviewed illustration 1035",
+        "blob": "9f10b684e01198229231ca614bb0a246b6997756",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "豐衣足食",
+          "src": "img/idioms/1035.webp",
+          "alt": "多代家人在共享農園採收滿籃蔬菜水果，桌上有整齊衣物與豐盛健康餐食，歡樂分享富足生活。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "95806e96a2e693b2bdd31c051b8f7647d0511a00f08054d2a6851790629555b1"
+        }
+      }
+    ],
+    "1039": [
+      {
+        "commit": "3ec0dece9d8106b4974b55e02117a6521690f906",
+        "date": "2026-11-11T23:59:43Z",
+        "message": "Publish reviewed illustration 1039",
+        "blob": "36d5fe3a6dcdd440d660caa840f4b49089c0b7e9",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "風調雨順",
+          "src": "img/idioms/1039.webp",
+          "alt": "春雨後農田風和雨順，家人孩子在茂盛菜園收成，稻田與清澈灌溉水道呈現豐年安樂。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241"
+        }
+      },
+      {
+        "commit": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+        "date": "2026-12-07T07:18:58+08:00",
+        "message": "Reconcile illustration reviews and publish 19 redraw tasks",
+        "blob": "a4993544df411bbad21b6e5a5d3fe87e0f04638c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "風調雨順",
+          "src": "img/idioms/1039.webp",
+          "alt": "雨後田園掛著彩虹，水圳流過結滿稻穗的田旁，一家人在菜畦裡採收番茄、蘿蔔與青菜，籃子裝得滿滿，人人笑得開心。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d8b4a1593b7e11d6781e84996d12f344d51e2b05bbf63342862457630d0ce241"
+        }
+      }
+    ],
+    "1041": [
+      {
+        "commit": "9bd335ebcde6be614681150262efe7385b44e27f",
+        "date": "2026-11-12T01:07:28Z",
+        "message": "Publish reviewed illustration 1041",
+        "blob": "69b23c24918b4f29380b2aceb7e0d2130aee50f9",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "刻骨銘心",
+          "src": "img/idioms/1041.webp",
+          "alt": "學生回到校園花園，手持珍藏的木雕和回憶畫作，想起老師的鼓勵，表達深刻難忘的感謝。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "972dc0c5a2c70be15babd688472c49bfd829b0bc40856776af9a3d449a07553e"
+        }
+      }
+    ],
+    "1044": [
+      {
+        "commit": "266ef7853ebae20e84bdf0ee7cb2da42d6a2d006",
+        "date": "2026-11-12T04:07:08Z",
+        "message": "Publish reviewed illustration 1044",
+        "blob": "b787a0578747a257e9cee7a085b7e51df4e25c3b",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "觸目驚心",
+          "src": "img/idioms/1044.webp",
+          "alt": "暴雨後河濱公園滿是淤泥、垃圾與倒塌花壇，學生老師震驚注視，志工準備安全清理。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "7bdc989e4033bc814fd275c45fd3b25b5d5e9b028c2bc18f5bb2c27af535954c"
+        }
+      }
+    ],
+    "1046": [
+      {
+        "commit": "4c63b01dea6e77fd7de77a2a3f2aa9fdbe5887c8",
+        "date": "2026-11-12T06:04:54Z",
+        "message": "Publish reviewed illustration 1046",
+        "blob": "d4174e983957d48a2e109d2efe4a0d8f752c3c66",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "委曲求全",
+          "src": "img/idioms/1046.webp",
+          "alt": "女孩帶著些許失落放下自己偏好的華麗攤位設計，與隊友共同採用融合各方想法的簡潔折衷方案，組裝園遊會攤位以維持合作。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "08056505ff79848833ea23ee23a4ebb680535a1059fbd3c519927a6a636746fe"
+        }
+      },
+      {
+        "commit": "c6cf2c20550adc8075cbedf880a455cf6b5406d3",
+        "date": "2026-11-14T22:01:11Z",
+        "message": "Regenerate reviewed illustration 1046",
+        "blob": "089a5854f340104e3496d7e7df0f73937bc94302",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "委曲求全",
+          "src": "img/idioms/1046-08809675a675.webp",
+          "alt": "園遊會分組製作中，女孩收起喜歡的設計改用大家都接受的藍布，讓小組重新合作。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "08809675a675a687aa963f01cc148c887445df07161b612d257ca1a3a659ff67"
+        }
+      }
+    ],
+    "1047": [
+      {
+        "commit": "b3b0cdf1edba537a936b15f2e496494816f917f5",
+        "date": "2026-11-12T07:04:57Z",
+        "message": "Publish reviewed illustration 1047",
+        "blob": "1ecc164cab8d320412eea0479a647dd91ffb25b2",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "康莊大道",
+          "src": "img/idioms/1047.webp",
+          "alt": "學生沿著四通八達的寬闊林蔭大道走向明亮校園與城市，象徵開闊順利的未來。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0"
+        }
+      },
+      {
+        "commit": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+        "date": "2026-12-07T07:18:58+08:00",
+        "message": "Reconcile illustration reviews and publish 19 redraw tasks",
+        "blob": "a4993544df411bbad21b6e5a5d3fe87e0f04638c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "康莊大道",
+          "src": "img/idioms/1047.webp",
+          "alt": "孩子們背著書包走上寬敞平坦的道路，男孩指向遠方陽光照耀的校園，兩旁岔路通向圖書館與橋邊，沿途綠樹和花朵盛開。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "10d602abda9c15e58cd505f4cf9dddc74a86f8adf9a2e4f72f889aba9547b3f0"
+        }
+      }
+    ],
+    "1049": [
+      {
+        "commit": "a20d7295af80a78105bc242561ef8974da99498c",
+        "date": "2026-11-12T09:06:44Z",
+        "message": "Publish reviewed illustration 1049",
+        "blob": "7882e5007284f1cf13f11e23b8002ebcd5990839",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "風塵僕僕",
+          "src": "img/idioms/1049.webp",
+          "alt": "學生團隊長途旅行後拖著沾塵行李抵達鄉間旅舍，疲憊休息並接受主人端來的水。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "87fc577d87316e6f7f2cffb9f755aa57edcf7d1612b7540bd50451fa12cafebf"
+        }
+      }
+    ],
+    "1052": [
+      {
+        "commit": "2eae0ff30f2db287313b95d4dcae7203507eed5a",
+        "date": "2026-11-12T09:14:01Z",
+        "message": "Publish reviewed illustration 1052",
+        "blob": "c36f721b069095d03e5418227e6f001cfeea2f50",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "排山倒海",
+          "src": "img/idioms/1052.webp",
+          "alt": "工程團隊在安全觀測平台上注視暴風雨中翻湧越過防波塊的巨大海浪。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "7d8d41f300cabe81c759dad333004f110eb995d6da902b4ecfc234df37350ecd"
+        }
+      }
+    ],
+    "1053": [
+      {
+        "commit": "65795d77f379bc4197e10cfa1dacdca58ea5d470",
+        "date": "2026-11-12T10:05:39Z",
+        "message": "Publish reviewed illustration 1053",
+        "blob": "60830d2de3a2c6970e0a9400ddf35287f2059ddd",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "眾矢之的",
+          "src": "img/idioms/1053.webp",
+          "alt": "戶外射箭課的學生從安全線後共同指向插滿箭矢的中央圓靶。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "8746f1a0c984f3e7e24b0de56ccd2f4262a61c2bbbf0a1e8a9bb74bb2e8196c4"
+        }
+      },
+      {
+        "commit": "96d86eaf2d1f17809bb01f5b72b0e108e9226af3",
+        "date": "2026-11-14T22:02:54Z",
+        "message": "Regenerate reviewed illustration 1053",
+        "blob": "4d58947bc7636e2cec6cad0a5f5c1218c88c03a8",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "眾矢之的",
+          "src": "img/idioms/1053-69a720c6d1e8.webp",
+          "alt": "班會中打翻飲料的孩子站在中央，周圍同學一致指向他，老師在旁安撫。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "69a720c6d1e8bd811ffb0ceb4013e51da18211ee2703660b84aa411b76e23e02"
+        }
+      }
+    ],
+    "1054": [
+      {
+        "commit": "8ef7930c0b3eaa2f18b26a09cfb67a94b734f550",
+        "date": "2026-11-12T10:07:54Z",
+        "message": "Publish reviewed illustration 1054",
+        "blob": "449031cbf1019f1946d4c0ddf84f28c0177d80da",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "情投意合",
+          "src": "img/idioms/1054.webp",
+          "alt": "兩位朋友在社區菜園對照共同構想並開心擊掌，一起栽種香草。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "6951276ccac191e83bc371d232dc99596390dff53a1d55246ae4b88f4033d617"
+        }
+      }
+    ],
+    "1060": [
+      {
+        "commit": "184cab5208d560783e7cc2a6ac03f0ea6e55a995",
+        "date": "2026-11-12T10:16:28Z",
+        "message": "Publish reviewed illustration 1060",
+        "blob": "efbe67a0cce90a65be7f4b9b672c63ebcd6b2ecb",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "物極必反",
+          "src": "img/idioms/1060.webp",
+          "alt": "鞦韆到達高點後回擺，旁邊花園從烈日乾裂轉為雨後新芽萌發。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "170b2dd2f235e65d7dd7571c8311c4e75dc3d1882034d77bb9d642f95eb6fd90"
+        }
+      }
+    ],
+    "1064": [
+      {
+        "commit": "4008d7f8052b6251e62102974eaf8231c9d14c7a",
+        "date": "2026-11-12T12:07:03Z",
+        "message": "Publish reviewed illustration 1064",
+        "blob": "40538cb29b967ad318ca7b7f2222ba37defc9b14",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "魂不附體",
+          "src": "img/idioms/1064.webp",
+          "alt": "戲劇彩排的突然鼓聲和紙花讓一名學生驚愕僵住，老師與同學在旁安撫。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "13dcc699fecd20948ec31d117c62daf0a83297d0ecc8d9b02417c9b8bf151979"
+        }
+      }
+    ],
+    "1066": [
+      {
+        "commit": "d1cec3f44c733dbdadd9596627e266ee7820f569",
+        "date": "2026-11-12T12:59:53Z",
+        "message": "Publish reviewed illustration 1066",
+        "blob": "1c158b9c40911d265215e7ff709a8d68449f57b1",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "物換星移",
+          "src": "img/idioms/1066.webp",
+          "alt": "一家人在公園看著舊屋、成長樹木與更新後花園高樓隨時間變化。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "95567e98498dcae6680d8d5e9d09d2171b60f1b59b3b4aefeff255cf97495e3e"
+        }
+      }
+    ],
+    "1067": [
+      {
+        "commit": "cafcaa5788091d869da2e2b4a8b8d18bcf37b065",
+        "date": "2026-11-12T13:02:30Z",
+        "message": "Publish reviewed illustration 1067",
+        "blob": "2f6559a19bf663b8c1898d0e3271217817a99475",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "執迷不悟",
+          "src": "img/idioms/1067.webp",
+          "alt": "學生抱著會下垂的紙橋設計不願改變，同學和老師拿著證據耐心勸說。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "a24a2829df682d9608010f970c3a696a519a352c7ba421e821a23edbfcb976ac"
+        }
+      }
+    ],
+    "1075": [
+      {
+        "commit": "d58f2fd9c4972b3c3e7b028d1afe85047d66a4b2",
+        "date": "2026-11-12T17:09:48Z",
+        "message": "Publish reviewed illustration 1075",
+        "blob": "98778b8d72693d8da5bbc9421a2c2f9f1367ecd9",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "不假思索",
+          "src": "img/idioms/1075.webp",
+          "alt": "學生在校園活動中立即伸手接住滾來的足球，避免旁邊的箱子倒下。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "a53551830f686fdebf1019aa00d06255da628571e6d2fd94f421d4ba7e97c5c5"
+        }
+      }
+    ],
+    "1076": [
+      {
+        "commit": "1c1a104a55ba5a1a75680e17cf2c9db8d4f114c3",
+        "date": "2026-11-12T17:11:57Z",
+        "message": "Publish reviewed illustration 1076",
+        "blob": "940fa8a97b72c3f0aa9cb36a25e436282a7f390a",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "不動聲色",
+          "src": "img/idioms/1076.webp",
+          "alt": "校園科展中學生神情冷靜地替微微傾斜的模型橋放入支撐木塊。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "b4f015dbcf5da0caa646fa0826cfb762e75b0a97a24803fb2f2e59307f8471d8"
+        }
+      }
+    ],
+    "1078": [
+      {
+        "commit": "dd774e15c27cc244be4f1a3ae6c8bd2a47f135b4",
+        "date": "2026-11-12T17:59:21Z",
+        "message": "Publish reviewed illustration 1078",
+        "blob": "1fc97a446f249f1f1d3a220c6ec38c372ea1aa55",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "輕諾寡信",
+          "src": "img/idioms/1078.webp",
+          "alt": "小組製作橋梁模型時學生前一天承諾帶材料，隔天卻空手面對等待的組員和空紙箱。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "2275dfca6e712739d18cd15089bb5cebf1dae63fa259677ea8ca515f34683748"
+        }
+      }
+    ],
+    "1079": [
+      {
+        "commit": "3c158d980673909518f3a84c9efea8a445134489",
+        "date": "2026-11-12T18:01:31Z",
+        "message": "Publish reviewed illustration 1079",
+        "blob": "969ec6cf98e97e27d6ccdc43cdbef5f9da8dd71c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "冠冕堂皇",
+          "src": "img/idioms/1079.webp",
+          "alt": "校園發表會前台莊嚴華麗，側幕後可見堆放箱子與線材的普通後台。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "01247cd14138fe4557dea07f2439ff90e3cb0d5fe25a2d48b8e9b712a56e1cab"
+        }
+      }
+    ],
+    "1080": [
+      {
+        "commit": "4783fdd73626fd7f474699cf113320572c11fc3b",
+        "date": "2026-11-12T19:02:07Z",
+        "message": "Publish reviewed illustration 1080",
+        "blob": "94dff80ddb67ada490beeab7d65338911daec525",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "大同小異",
+          "src": "img/idioms/1080.webp",
+          "alt": "兩組學生比較兩座大致相同、僅支撐與裝飾略有不同的橋梁模型。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "c5d1e221e52d52fdca709b5c39560d45c9fff5c7811e2a9d535a59b076c4986d"
+        }
+      }
+    ],
+    "1081": [
+      {
+        "commit": "a9defe050bfcf8a62e3befb54240b5ae5061de7c",
+        "date": "2026-11-12T19:04:13Z",
+        "message": "Publish reviewed illustration 1081",
+        "blob": "ff1b184da157bb6412d05007be9c371f9c4b4c95",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "大言不慚",
+          "src": "img/idioms/1081.webp",
+          "alt": "學生在創新展中對著小巧未完成的紙盒裝置自信演說，老師和同學觀察樸素原型。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d2be9764d4a7765726f740e2309c5920829f50de5d9673e938cfc788c859100e"
+        }
+      }
+    ],
+    "1094": [
+      {
+        "commit": "0e5890d7170d96a1f67b0b89868bfabdafe77f25",
+        "date": "2026-11-13T00:09:28Z",
+        "message": "Publish reviewed illustration 1094",
+        "blob": "2206189f8127f76c2b13a970386e6b9ebee72684",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "天真爛漫",
+          "src": "img/idioms/1094.webp",
+          "alt": "孩子們在校園牆面自然開心地畫花朵、鳥和小動物，衣服沾上顏料也毫不在意。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "bc82a13da1c4baa1890ccd9881fc8517a78184a297dfcb2f830ec38dfc1f865e"
+        }
+      }
+    ],
+    "1097": [
+      {
+        "commit": "93b17e1df2a5c092371d9e14fccf89347bef9bb2",
+        "date": "2026-11-13T01:04:11Z",
+        "message": "Publish reviewed illustration 1097",
+        "blob": "6e3eaf8f341e6dea98a0c15f8043b99deb762727",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "心平氣和",
+          "src": "img/idioms/1097.webp",
+          "alt": "小組討論模型時學生先深呼吸保持平靜，再以開放手勢和同伴找出共同方案。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "a589d26581943032339385f4c5f41655b93faec274e19d83543a6f1175e8f006"
+        }
+      }
+    ],
+    "1099": [
+      {
+        "commit": "3f84a860233a137789fe4e04c611ed597fa55d4f",
+        "date": "2026-11-13T02:04:36Z",
+        "message": "Publish reviewed illustration 1099",
+        "blob": "fce4fa818639cd05f0cabb9b7f96c3abf51e504d",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "高瞻遠矚",
+          "src": "img/idioms/1099.webp",
+          "alt": "學生從高處眺望綠色城市並研究包含公園、太陽能和未來交通的長期規畫圖。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "b57aa0650b4d0967171819ee4b081193e80ab90ce6d3f1069cd98eb6fe67c60c"
+        }
+      }
+    ],
+    "1103": [
+      {
+        "commit": "2b2021ecc2c0d997afe1831e93b25331ea2ec287",
+        "date": "2026-11-13T04:02:40Z",
+        "message": "Publish reviewed illustration 1103",
+        "blob": "a145a14966e60bed68b6c7eade3daadd396d2032",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "心血來潮",
+          "src": "img/idioms/1103.webp",
+          "alt": "學生在模型課中突然想到風力裝置，快速畫下構想並做出小風車原型。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "27c60dcb864fbf78be74be78e7b530c93202c6f838088aa33c4c583ade89dcf6"
+        }
+      }
+    ],
+    "1104": [
+      {
+        "commit": "bb3dfadb3441d2007fa42445b9c2a27baf2a31ff",
+        "date": "2026-11-13T04:04:47Z",
+        "message": "Publish reviewed illustration 1104",
+        "blob": "d59d7dd5953aa2b58ec0965c80beef297999ab72",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "盤根錯節",
+          "src": "img/idioms/1104.webp",
+          "alt": "孩子們在花園研究交錯的樹根和藤蔓，耐心整理複雜的路徑圖。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "7644acb7debbf798badff9dd76c1bf894d4f555ce5f2a517cb1bea5479cc15ec"
+        }
+      }
+    ],
+    "1107": [
+      {
+        "commit": "b7e5d14d379763d6b8335cad4552135364aee0d9",
+        "date": "2026-11-13T06:02:00Z",
+        "message": "Publish reviewed illustration 1107",
+        "blob": "01c2618d4251a33bae0f7cb25d9beb27938f4b34",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "平心靜氣",
+          "src": "img/idioms/1107.webp",
+          "alt": "學生在實驗課後安靜整理彩色筆、平穩呼吸，和同伴冷靜收拾教室。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "f73e30037d31e90811f2bd45ef9e787ce56604d671898eec921cf055297cb208"
+        }
+      }
+    ],
+    "1111": [
+      {
+        "commit": "5c92384df944549c5bfef03edb47a76550ad5fb8",
+        "date": "2026-11-13T09:07:37Z",
+        "message": "Publish reviewed illustration 1111",
+        "blob": "23e09f13ad6d7be05b53860337c9b8507b593c4d",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "隨遇而安",
+          "src": "img/idioms/1111.webp",
+          "alt": "一家人在湖畔遇到細雨，移到天幕下自在野餐並享受自然景色。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "6b6851908498d992c8c9a844e764ddf9887a8ac04688b3f4494c4e68d8f00d41"
+        }
+      }
+    ],
+    "1120": [
+      {
+        "commit": "ea8b7faba2b273c3145e654ed12c20c76ed78490",
+        "date": "2026-11-13T15:07:39Z",
+        "message": "Publish reviewed illustration 1120",
+        "blob": "1f0d6b494fcfa08bd402da08f26a7b7a2e6fb510",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "興師問罪",
+          "src": "img/idioms/1120.webp",
+          "alt": "學生會成員拿著損壞公物的紀錄向同學詢問責任，老師主持嚴肅而尊重的討論。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "f378baf65d3fcd6ebf2e9f70da9bc5ed3b643664711b935225cd598ae9039feb"
+        }
+      }
+    ],
+    "1124": [
+      {
+        "commit": "5a704ecdb47b307376d0382c98c7a2a8db3a8dff",
+        "date": "2026-11-13T18:04:40Z",
+        "message": "Publish reviewed illustration 1124",
+        "blob": "cf3a97ee53d70c6a0061c664c170758b065da41d",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "針鋒相對",
+          "src": "img/idioms/1124.webp",
+          "alt": "兩位學生在辯論桌兩側展示相反方案，老師居中主持，雙方勢均力敵地討論。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "1568afaa6d6eefc020dfb61d7c7567ff101f820c7a7496ddf1140ade7fa7a908"
+        }
+      }
+    ],
+    "1126": [
+      {
+        "commit": "fa26f5ada93e947993cd3559b88ede4af4d98b0f",
+        "date": "2026-11-13T20:08:23Z",
+        "message": "Publish reviewed illustration 1126",
+        "blob": "d177d49888df2621d4726cc94ad3edd6854ec289",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "安貧樂道",
+          "src": "img/idioms/1126.webp",
+          "alt": "生活簡樸的長者在社區菜園教孩子種菜並分享收成，神情安詳滿足。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "02c2b9e915f0eb8574e40ad3864444637c3fc733e9c0c58074658027791be3ca"
+        }
+      }
+    ],
+    "1134": [
+      {
+        "commit": "0da55bafd95e95296b41ad202b7512ba293a6ae2",
+        "date": "2026-11-14T00:04:33Z",
+        "message": "Publish reviewed illustration 1134",
+        "blob": "a21649927431f6110e8e37e2a194dbed616e46f1",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "爾虞我詐",
+          "src": "img/idioms/1134.webp",
+          "alt": "兩名學生交換不匹配的拼圖並各自藏起關鍵拼片，老師引導他們停止猜疑、坦誠合作。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "151fc7cc5d1de35f7b1f8caf300563065bd6d2b1fe0e1855d528871b05e5cb38"
+        }
+      }
+    ],
+    "1138": [
+      {
+        "commit": "428be8e83a4cfc6d73ce8bed99b8952958708d08",
+        "date": "2026-11-14T02:01:55Z",
+        "message": "Publish reviewed illustration 1138",
+        "blob": "c84d5b8a2cbb41192fbee1642b060d492832d44b",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "意氣用事",
+          "src": "img/idioms/1138.webp",
+          "alt": "學生因機器人故障而情緒激動，隊友和老師指向鬆脫電線與檢查清單，引導他冷靜解決問題。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "bdd1c2433f3bb3ab0b976d280b8816c0fb03c8f808a6882bfd9b1d234d08c989"
+        }
+      }
+    ],
+    "1142": [
+      {
+        "commit": "29e89c06862e578f18317237c18335dab3ba6c8d",
+        "date": "2026-11-14T04:01:02Z",
+        "message": "Publish reviewed illustration 1142",
+        "blob": "d2a2fe95326a61ba5f05376607bcefb4498824ed",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "求全責備",
+          "src": "img/idioms/1142.webp",
+          "alt": "學生展示能源模型時，一名隊員對每個瑕疵都責備，老師引導大家肯定優點並提出實際改進。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0"
+        }
+      },
+      {
+        "commit": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+        "date": "2026-12-07T07:18:58+08:00",
+        "message": "Reconcile illustration reviews and publish 19 redraw tasks",
+        "blob": "a4993544df411bbad21b6e5a5d3fe87e0f04638c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "求全責備",
+          "src": "img/idioms/1142.webp",
+          "alt": "男孩皺眉挑出模型紙邊、膠痕和窗框等細小瑕疵，製作的女孩沮喪托腮，老師指著整體成果耐心說明，其他同學專心聆聽。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "d43690d5d80e1b5ef627beb74bb441e6322e9326f58608ea4046152e19ea48f0"
+        }
+      }
+    ],
+    "1144": [
+      {
+        "commit": "c382f12bf6ee31e3a48d0de9a4cc37e20adda835",
+        "date": "2026-11-14T05:05:07Z",
+        "message": "Publish reviewed illustration 1144",
+        "blob": "aa47c448e8dfcdeffa8aaf101295a54876b25142",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "滔滔不絕",
+          "src": "img/idioms/1144.webp",
+          "alt": "學生在戶外課堂連續報告，藍色流線連結到滾滾溪流，老師示意適時停頓。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "f15fd32e9e84c1e7b38bf90f12d54e907dbe2e1f1eee18555f8d42b27a17b154"
+        }
+      }
+    ],
+    "1147": [
+      {
+        "commit": "dda0cbffb8e2e614087b265a0b369e832df6ff26",
+        "date": "2026-11-14T07:02:27Z",
+        "message": "Publish reviewed illustration 1147",
+        "blob": "aa687f84e76e9669dbf630c9ce039ce0c9d8153f",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "楚楚可憐",
+          "src": "img/idioms/1147.webp",
+          "alt": "孩子在雨天動物救援角落用毛巾和毛毯包裹淋濕的小貓，照護員溫柔陪伴。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "725c607a5b850a442da53469414f2c164d1856f5f03f73e21583e2d1ac3ba9c7"
+        }
+      }
+    ],
+    "1148": [
+      {
+        "commit": "727c463bed664fa3c2adb6781608958c80d1415d",
+        "date": "2026-11-14T07:04:27Z",
+        "message": "Publish reviewed illustration 1148",
+        "blob": "9f8a6eae4b8c576a794fe63d4c1c950d058731e8",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "無濟於事",
+          "src": "img/idioms/1148.webp",
+          "alt": "學生用小紙杯倒水卻無法移動擋路樹枝，隊友指向手推車和合作方案，老師引導使用有效方法。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "dc177c888383404bad7d9dbc36ec540071c751269e72d1eb7d9f5c18505986ab"
+        }
+      }
+    ],
+    "1153": [
+      {
+        "commit": "734eff7ed6f2129a4e299e70e7753aa9fa104c63",
+        "date": "2026-11-14T10:02:30Z",
+        "message": "Publish reviewed illustration 1153",
+        "blob": "5f6f28ab1499017f9bc3f95302f8c2cbc84c9728",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "言聽計從",
+          "src": "img/idioms/1153.webp",
+          "alt": "學生隊長聆聽夥伴意見並畫出路線，大家信任地依照計畫攜帶物資同行。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "c0d8002a25830755a2a99bbc94ee0799e6b4745b992fe3f4f7f0f3eee3a7df5c"
+        }
+      }
+    ],
+    "1156": [
+      {
+        "commit": "792145278f707521dde3b1c2f620d840e214e26d",
+        "date": "2026-11-14T11:06:12Z",
+        "message": "Publish reviewed illustration 1156",
+        "blob": "35045014d438a05e73f3aa6fff46078a2fadd786",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "信手拈來",
+          "src": "img/idioms/1156.webp",
+          "alt": "學生從書架隨手取用圖像卡和書本，自如寫作並把材料融入故事。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "2ac95abb5e9c35c7604d81c546b2b9dc002aabdd65777e3ef7ce2ae1d9a272b4"
+        }
+      }
+    ],
+    "1159": [
+      {
+        "commit": "2e644f7bd258fff695d54dee41ec1a55f539d3a8",
+        "date": "2026-11-14T12:32:42Z",
+        "message": "Publish reviewed illustration 1159",
+        "blob": "8f3dbb5da19ce836636287e45927b2b1033be7ba",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "盛氣凌人",
+          "src": "img/idioms/1159.webp",
+          "alt": "小組專題中一名學生以傲慢姿態壓迫隊友，老師引導大家平等發言並恢復合作。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "b759cf9c40b4127b55594ad4ce3a8041bc2e167853239701d5d837f8c0e0a8da"
+        }
+      }
+    ],
+    "1161": [
+      {
+        "commit": "20446fc253fcb1b63874ddd599d710b5daffa287",
+        "date": "2026-11-14T23:18:25Z",
+        "message": "Register reviewed illustration 1161",
+        "blob": "abfdc11d705852c08f164fb4b534066dbd8c3fce",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "迥然不同",
+          "src": "img/idioms/1161.webp",
+          "alt": "科學課上兩組學生展示截然不同的綠色花園模型與藍色城市模型。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a"
+        }
+      },
+      {
+        "commit": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+        "date": "2026-12-07T07:18:58+08:00",
+        "message": "Reconcile illustration reviews and publish 19 redraw tasks",
+        "blob": "a4993544df411bbad21b6e5a5d3fe87e0f04638c",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "迥然不同",
+          "src": "img/idioms/1161.webp",
+          "alt": "孩子們圍著兩座模型觀察，左邊是溪水、綠樹與涼亭組成的庭園，右邊則是高樓、圓頂和高架步道，兩位同學分別伸手介紹。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "cbc997075030c5b3e0d90fe1ea5ac09dc1310848d79c7ac81c518761c678a38a"
+        }
+      }
+    ],
+    "1162": [
+      {
+        "commit": "a513896b03e1eb4c1f7b0ada764e30ae166dd884",
+        "date": "2026-11-14T23:20:03Z",
+        "message": "Register reviewed illustration 1162",
+        "blob": "0c23a760e8e9e3091bc54a2a9bb9a6fb91ab63ad",
+        "path": "data/illustrations.json",
+        "entry": {
+          "word": "如出一轍",
+          "src": "img/idioms/1162.webp",
+          "alt": "美術課上兩名孩子展示幾乎一模一樣的彩虹紙風箏，同學驚訝地比較。",
+          "width": 1536,
+          "height": 1024,
+          "source": "AI-generated original illustration",
+          "originalSha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63"
+        }
+      }
+    ]
+  },
+  "658_prompt_entries": []
+}
