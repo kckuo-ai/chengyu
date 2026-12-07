@@ -1,0 +1,72 @@
+{
+  "added": [
+    "img/idioms/1152-11b69bba8786.webp",
+    "img/idioms/sm/1152-11b69bba8786.webp",
+    "img/idioms/sm/1152-11b69bba8786.avif"
+  ],
+  "lqip_chunks": [
+    10
+  ],
+  "removed": [
+    {
+      "path": "img/idioms/1152.webp",
+      "bytes": 527396,
+      "sha256": "9bc493f758b5658afe5b2f07eb8012f65a155510b08dc2b392cdba5e7e44ffcc",
+      "git_blob": "da24b9cc40e60733e99c0fda33768aeb1ca6ab47",
+      "idiom_no": 1152,
+      "reason": "superseded_encoding_replaced_by_batch65",
+      "archived_originals": [
+        {
+          "sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
+          "archive_path": null,
+          "original_available": false,
+          "review_record_paths": [
+            "records/reviews/f8057f9e66ac2152e1a5f8f48c290f72a07fec35c07564330b375a5c347d1388.json"
+          ],
+          "source_limit": "Preexisting missing PNG;no reconstructed original. Prior installed WebP recoverable by Git blob and commit."
+        }
+      ],
+      "recover_webp_from_commit": "980733b78c28b53f8e9102c2c0e223f9e7dd03ff"
+    },
+    {
+      "path": "img/idioms/sm/1152.webp",
+      "bytes": 105420,
+      "sha256": "c68d4b51f77921bb7c8a44212fa4be2a9eadeed4828a521bc88cfe9499bd6d2b",
+      "git_blob": "1db8ca5c718889aff7019c5e6106f15f03bddd93",
+      "idiom_no": 1152,
+      "reason": "superseded_encoding_replaced_by_batch65",
+      "archived_originals": [
+        {
+          "sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
+          "archive_path": null,
+          "original_available": false,
+          "review_record_paths": [
+            "records/reviews/f8057f9e66ac2152e1a5f8f48c290f72a07fec35c07564330b375a5c347d1388.json"
+          ],
+          "source_limit": "Preexisting missing PNG;no reconstructed original. Prior installed WebP recoverable by Git blob and commit."
+        }
+      ],
+      "recover_webp_from_commit": "980733b78c28b53f8e9102c2c0e223f9e7dd03ff"
+    },
+    {
+      "path": "img/idioms/sm/1152.avif",
+      "bytes": 47555,
+      "sha256": "2f66e36882d8b265dd2bf62174d4f0f056b934f8db1d75327356890b35a826af",
+      "git_blob": "80d4bd05444082f97f77b730dbfa0ea15771d6b9",
+      "idiom_no": 1152,
+      "reason": "superseded_encoding_replaced_by_batch65",
+      "archived_originals": [
+        {
+          "sha256": "f941281dfc33ed59ee601e0d19bccbfa46a34194edc5dee609cf3b031c605703",
+          "archive_path": null,
+          "original_available": false,
+          "review_record_paths": [
+            "records/reviews/f8057f9e66ac2152e1a5f8f48c290f72a07fec35c07564330b375a5c347d1388.json"
+          ],
+          "source_limit": "Preexisting missing PNG;no reconstructed original. Prior installed WebP recoverable by Git blob and commit."
+        }
+      ],
+      "recover_webp_from_commit": "980733b78c28b53f8e9102c2c0e223f9e7dd03ff"
+    }
+  ]
+}
