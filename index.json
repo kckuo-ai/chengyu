@@ -116352,6 +116352,18 @@
       "path": "records/source/30722a38b1e52260e866aed358e747ce987536f7099adc85be66630572beddc3.json",
       "bytes": 22062,
       "provenance": "records/provenance/30.json#30722a38b1e52260e866aed358e747ce987536f7099adc85be66630572beddc3"
+    },
+    "20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad": {
+      "sha256": "20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad",
+      "path": "records/source/20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad.json",
+      "bytes": 21577,
+      "provenance": "records/provenance/20.json#20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad"
+    },
+    "819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009": {
+      "sha256": "819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009",
+      "path": "records/source/819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009.json",
+      "bytes": 237,
+      "provenance": "records/provenance/81.json#819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009"
     }
   },
   "website_entries": {
@@ -131122,5 +131134,17 @@
     "website_version": "v151",
     "original_count": 2318,
     "branches_deleted": 0
+  },
+  "latest_delivery_branch_retirement": {
+    "status": "planned",
+    "date": "2026-12-07",
+    "plan_record_path": "records/source/20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad.json",
+    "workspace_plan_record_path": "records/source/819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009.json",
+    "target_count": 44,
+    "protected_backups": 30,
+    "main_unchanged": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "original_count": 2318,
+    "website_count": 1466,
+    "website_version": "v151"
   }
 }

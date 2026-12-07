@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-07T15:34:14.036987+08:00",
+  "authorized_scope": "Delete the 44 verified unchanged illustration-delivery branches; clean corresponding duplicate temporary files and stale remote-tracking refs. Preserve main, illustration-archive, all30 backup branches, all originals and reviews.",
+  "remote_refs_before": {
+    "refs/heads/backup/batch-21-20261122-235226": "354eba23a99f2391b72548036fe2931f203eaa84",
+    "refs/heads/backup/batch-22-20261123-101644": "2bebd6da4a988ef9b49debf99f2dc334da1a3343",
+    "refs/heads/backup/batch-23-20261123-160333": "5bade4b861a42041886925ac4cd4dbef9cfb39cb",
+    "refs/heads/backup/batch-24-25-20261123-183657": "1afe65a863c239cc160142d5c4d7e23a2b56643b",
+    "refs/heads/backup/batch-26-27-20261124-003821": "bc5dc309514b22ce0701f32b1ff2db6bb9d17382",
+    "refs/heads/backup/batch-28-20261124-075149": "914797c06f8d1cfd5cf75e531574b74f07774f17",
+    "refs/heads/backup/batch-29-30-20261124-090746": "68537ff07fa283f34fe7ff78580fa1da0f508b38",
+    "refs/heads/backup/batch-32-33-20261124-202759": "b922100f6d2dc2c0fc87c12ef4465de785178c98",
+    "refs/heads/backup/batch-35-20261125-071527": "6cf48046a58b4e50a6d622b6555b3d9f284e2b9a",
+    "refs/heads/backup/batch-36-20261125-092157": "959d2504dc3e2edb5927306e0f25d701101b7f60",
+    "refs/heads/backup/batch-37-20261130-131828": "9d2a6ee2a0c2da3126ade348614ee0c310a5eb8f",
+    "refs/heads/backup/batch-38-20261202-103302": "cb0f7dced02984c0cd294cde4d3e7d90ddf19db3",
+    "refs/heads/backup/batch-40-20261204-202233": "c3fc0c1c3b38867f5d383f0e35a1359245d890f5",
+    "refs/heads/backup/batch-45-20261205-130254": "34c0301b08641ca79c9ee3e6fb32af3cb1ab5b14",
+    "refs/heads/backup/batch-55-redraw-5-20261206-133555": "96ad1a90a7ee46e1933521bf7de9c65695abb089",
+    "refs/heads/backup/batch-59-followup-642-20261206-213200": "c2f336a56f00d2ed7ca4cf618d8da6fb3c2cde41",
+    "refs/heads/backup/batch-59-redraw-6-20261206-212754": "392a1782d2df735efd1f9ccbb2d74c55f12e408e",
+    "refs/heads/backup/batch-62-redraw-1-20261206-215339": "44a7d49bba69026eaf6f4dd39d8f9245e8dde321",
+    "refs/heads/backup/batch-63-redraw-2-20261206-233814": "5bd44be74678236d36dc6f392049058fb58588d5",
+    "refs/heads/backup/batch-64-20261207-081823": "980733b78c28b53f8e9102c2c0e223f9e7dd03ff",
+    "refs/heads/backup/batch-65-20261207-142819": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+    "refs/heads/backup/batch-66-20261207-144751": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "refs/heads/backup/batches-41-42-43-20261205-081725": "787f1e17fa5c9fffefe6e42ab2e3777c03b57ee5",
+    "refs/heads/backup/batches-46-47-48-20261205-195849": "d0eb92afdf34b62b2f854254877982fabcc4cea6",
+    "refs/heads/backup/batches-49-50-51-52-20261206-081947": "6a5a20472ade767aca7a9a373375893b9ee8cdb9",
+    "refs/heads/backup/batches-53-54-20261206-125227": "77d1b8af8d25799dd1c79bcb2df6fbc79b2d9af9",
+    "refs/heads/backup/batches-56-57-58-20261206-152509": "7bf07608fbf6001597814e65c8113936496910eb",
+    "refs/heads/backup/before-unused-image-cleanup-20261125-221151": "8da77e1b68402926c0abe3a0d6d690278574f843",
+    "refs/heads/backup/completion-sweep-20261207-072101": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+    "refs/heads/backup/source-trace-20261207-151523": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "refs/heads/illustration-archive": "d1f214a925670122e8ba6118d53c60a6ee4d5f30",
+    "refs/heads/illustration-delivery/batch-22-redraw-9": "03e0b95050ca8391e880c2e4bb2e0d764f22da77",
+    "refs/heads/illustration-delivery/batch-23-redraw-30": "2bc307545d9496d38aa8ef04b302191d79e278f6",
+    "refs/heads/illustration-delivery/batch-24-group-2-redraw-31": "1ed05c9d6044c1bdd969ac6747f2224a7ba8158b",
+    "refs/heads/illustration-delivery/batch-25-redraw-8": "4643456f6381c339dc624ab6479d9080cde81e84",
+    "refs/heads/illustration-delivery/batch-26-redraw-7": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
+    "refs/heads/illustration-delivery/batch-27-group-3-redraw-26": "b305bd19b2b4554fec8864b235c5268662aa57ef",
+    "refs/heads/illustration-delivery/batch-28-group-4-redraw-41": "7c78e503d4c9a1ae169b5c7e88a1bf8469ef495a",
+    "refs/heads/illustration-delivery/batch-29-group-5-redraw-26": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0",
+    "refs/heads/illustration-delivery/batch-30-redraw-5": "65d91eba95f71d2f415ee2e307e756bfc3a90003",
+    "refs/heads/illustration-delivery/batch-31-redraw-6": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+    "refs/heads/illustration-delivery/batch-32-redraw-5": "edce38a197cfdc9825b4b3c1c5728da22436bbe2",
+    "refs/heads/illustration-delivery/batch-33-groups-6-7-redraw-38": "d5beb1d79b31e818e86d9dcfba5b7a8f39007239",
+    "refs/heads/illustration-delivery/batch-34-redraw-308": "dacb94f187087f8a5999f733b0de0b1092aa1889",
+    "refs/heads/illustration-delivery/batch-35-unresolved-25": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+    "refs/heads/illustration-delivery/batch-36-redraw-481": "9fa49760959457246173a939ef5092331db96902",
+    "refs/heads/illustration-delivery/batch-38-final-group-01-redraw-30": "ae05f239c658bac70aab302ea8ba8f927a89117d",
+    "refs/heads/illustration-delivery/batch-39-final-group-02-redraw-30": "b5e2cc40896e8f235f18be2059d30328f2a8d5c0",
+    "refs/heads/illustration-delivery/batch-40-final-group-03-redraw-30": "3b5d83c195bb9ab0da367124fcbc3d125466b641",
+    "refs/heads/illustration-delivery/batch-41-final-group-04-redraw-30": "199727b4661857a40569f760810af771548a71ec",
+    "refs/heads/illustration-delivery/batch-42-final-group-05-redraw-30": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
+    "refs/heads/illustration-delivery/batch-43-redraw-657-682-686": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
+    "refs/heads/illustration-delivery/batch-44-final-group-06-redraw-30": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+    "refs/heads/illustration-delivery/batch-45-redraw-9": "fffc9ffe454903bca8665a1467aed52ba5a864a8",
+    "refs/heads/illustration-delivery/batch-46-final-group-07-redraw-30": "18ff7a6e308b737fda60db78853c633ec5471b74",
+    "refs/heads/illustration-delivery/batch-47-final-group-08-redraw-30": "390e12e4e397c767dffc450577755acad6c245fa",
+    "refs/heads/illustration-delivery/batch-48-final-group-09-redraw-30": "5b1a2364eab983b11ec839200814b294651f98a6",
+    "refs/heads/illustration-delivery/batch-49-final-group-10-redraw-30": "da2784270cd0f521cefe18e1c45e159d61dbe57a",
+    "refs/heads/illustration-delivery/batch-50-final-group-11-redraw-30": "bd012ff01d692568290bef84bca7fed315f969ee",
+    "refs/heads/illustration-delivery/batch-51-final-group-12-redraw-30": "814bd56819a96b189055ffe849efbf18f7347275",
+    "refs/heads/illustration-delivery/batch-52-final-group-13-redraw-15": "2d2a9835af9c406bac94f4e2bd0705030291b1ea",
+    "refs/heads/illustration-delivery/batch-53-redraw-22": "ff9bd61b848e024a3f55c950a44b70d401e550e2",
+    "refs/heads/illustration-delivery/batch-54-redraw-21": "455618edc2a6018756af6c642cbb5165b3a671ce",
+    "refs/heads/illustration-delivery/batch-55-redraw-5": "542f95b70f8717403c6ce53702bd2fbc6af0b092",
+    "refs/heads/illustration-delivery/batch-56-redraw-30": "3d3fee98edc2033f0087d8d0809ac7f5aebb31df",
+    "refs/heads/illustration-delivery/batch-57-redraw-30": "c833b0c46b1925ed8c0175c291384d7207b8928a",
+    "refs/heads/illustration-delivery/batch-58-redraw-7": "72be4b3fe8e489df33dc7e129833d957cee6cb93",
+    "refs/heads/illustration-delivery/batch-59-redraw-6": "6ced7c6d0c47dc054bed795e735b054018666705",
+    "refs/heads/illustration-delivery/batch-60-redraw-2": "976fc6825c637343593133d73921cb492b75b513",
+    "refs/heads/illustration-delivery/batch-61-redraw-1": "dfd05dbd591c50545a0406bdb405eae8d51c359a",
+    "refs/heads/illustration-delivery/batch-62-redraw-1": "927cc193de8a977d12469ec3bab532d7ae81ce3e",
+    "refs/heads/illustration-delivery/batch-63-redraw-2": "99e571cffca9435fd87b006a77e1e6bef82cf57b",
+    "refs/heads/illustration-delivery/batch-64-redraw-19": "4965151fc8e05d78d1f85f8a9374a4b219c67b3a",
+    "refs/heads/illustration-delivery/batch-65-redraw-1": "42a3b82bf18be0b65c14b22731b1e17765bf119e",
+    "refs/heads/illustration-delivery/batch-66-redraw-1": "48f43b5b9e18c794e843c9b3221caae4e9af4a3a",
+    "refs/heads/main": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6"
+  },
+  "targets": [
+    {
+      "branch": "illustration-delivery/batch-22-redraw-9",
+      "ref": "refs/heads/illustration-delivery/batch-22-redraw-9",
+      "expected_head": "03e0b95050ca8391e880c2e4bb2e0d764f22da77"
+    },
+    {
+      "branch": "illustration-delivery/batch-23-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-23-redraw-30",
+      "expected_head": "2bc307545d9496d38aa8ef04b302191d79e278f6"
+    },
+    {
+      "branch": "illustration-delivery/batch-24-group-2-redraw-31",
+      "ref": "refs/heads/illustration-delivery/batch-24-group-2-redraw-31",
+      "expected_head": "1ed05c9d6044c1bdd969ac6747f2224a7ba8158b"
+    },
+    {
+      "branch": "illustration-delivery/batch-25-redraw-8",
+      "ref": "refs/heads/illustration-delivery/batch-25-redraw-8",
+      "expected_head": "4643456f6381c339dc624ab6479d9080cde81e84"
+    },
+    {
+      "branch": "illustration-delivery/batch-26-redraw-7",
+      "ref": "refs/heads/illustration-delivery/batch-26-redraw-7",
+      "expected_head": "a6ae33315ec1229d7dab3ad417c0f2355da15723"
+    },
+    {
+      "branch": "illustration-delivery/batch-27-group-3-redraw-26",
+      "ref": "refs/heads/illustration-delivery/batch-27-group-3-redraw-26",
+      "expected_head": "b305bd19b2b4554fec8864b235c5268662aa57ef"
+    },
+    {
+      "branch": "illustration-delivery/batch-28-group-4-redraw-41",
+      "ref": "refs/heads/illustration-delivery/batch-28-group-4-redraw-41",
+      "expected_head": "7c78e503d4c9a1ae169b5c7e88a1bf8469ef495a"
+    },
+    {
+      "branch": "illustration-delivery/batch-29-group-5-redraw-26",
+      "ref": "refs/heads/illustration-delivery/batch-29-group-5-redraw-26",
+      "expected_head": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0"
+    },
+    {
+      "branch": "illustration-delivery/batch-30-redraw-5",
+      "ref": "refs/heads/illustration-delivery/batch-30-redraw-5",
+      "expected_head": "65d91eba95f71d2f415ee2e307e756bfc3a90003"
+    },
+    {
+      "branch": "illustration-delivery/batch-31-redraw-6",
+      "ref": "refs/heads/illustration-delivery/batch-31-redraw-6",
+      "expected_head": "4b546172c5cd00b72e8cf71542a119ac5527c86f"
+    },
+    {
+      "branch": "illustration-delivery/batch-32-redraw-5",
+      "ref": "refs/heads/illustration-delivery/batch-32-redraw-5",
+      "expected_head": "edce38a197cfdc9825b4b3c1c5728da22436bbe2"
+    },
+    {
+      "branch": "illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "ref": "refs/heads/illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "expected_head": "d5beb1d79b31e818e86d9dcfba5b7a8f39007239"
+    },
+    {
+      "branch": "illustration-delivery/batch-34-redraw-308",
+      "ref": "refs/heads/illustration-delivery/batch-34-redraw-308",
+      "expected_head": "dacb94f187087f8a5999f733b0de0b1092aa1889"
+    },
+    {
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "ref": "refs/heads/illustration-delivery/batch-35-unresolved-25",
+      "expected_head": "eaea975bbac76f8ceaa5b523768d4c948aebd87b"
+    },
+    {
+      "branch": "illustration-delivery/batch-36-redraw-481",
+      "ref": "refs/heads/illustration-delivery/batch-36-redraw-481",
+      "expected_head": "9fa49760959457246173a939ef5092331db96902"
+    },
+    {
+      "branch": "illustration-delivery/batch-38-final-group-01-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-38-final-group-01-redraw-30",
+      "expected_head": "ae05f239c658bac70aab302ea8ba8f927a89117d"
+    },
+    {
+      "branch": "illustration-delivery/batch-39-final-group-02-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-39-final-group-02-redraw-30",
+      "expected_head": "b5e2cc40896e8f235f18be2059d30328f2a8d5c0"
+    },
+    {
+      "branch": "illustration-delivery/batch-40-final-group-03-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-40-final-group-03-redraw-30",
+      "expected_head": "3b5d83c195bb9ab0da367124fcbc3d125466b641"
+    },
+    {
+      "branch": "illustration-delivery/batch-41-final-group-04-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-41-final-group-04-redraw-30",
+      "expected_head": "199727b4661857a40569f760810af771548a71ec"
+    },
+    {
+      "branch": "illustration-delivery/batch-42-final-group-05-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-42-final-group-05-redraw-30",
+      "expected_head": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52"
+    },
+    {
+      "branch": "illustration-delivery/batch-43-redraw-657-682-686",
+      "ref": "refs/heads/illustration-delivery/batch-43-redraw-657-682-686",
+      "expected_head": "5e101baec801eec1094ff58cd8dd70ddcc92f995"
+    },
+    {
+      "branch": "illustration-delivery/batch-44-final-group-06-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-44-final-group-06-redraw-30",
+      "expected_head": "fc015e80076e649f7aef91b24d7d1851c8080f7f"
+    },
+    {
+      "branch": "illustration-delivery/batch-45-redraw-9",
+      "ref": "refs/heads/illustration-delivery/batch-45-redraw-9",
+      "expected_head": "fffc9ffe454903bca8665a1467aed52ba5a864a8"
+    },
+    {
+      "branch": "illustration-delivery/batch-46-final-group-07-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-46-final-group-07-redraw-30",
+      "expected_head": "18ff7a6e308b737fda60db78853c633ec5471b74"
+    },
+    {
+      "branch": "illustration-delivery/batch-47-final-group-08-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-47-final-group-08-redraw-30",
+      "expected_head": "390e12e4e397c767dffc450577755acad6c245fa"
+    },
+    {
+      "branch": "illustration-delivery/batch-48-final-group-09-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-48-final-group-09-redraw-30",
+      "expected_head": "5b1a2364eab983b11ec839200814b294651f98a6"
+    },
+    {
+      "branch": "illustration-delivery/batch-49-final-group-10-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-49-final-group-10-redraw-30",
+      "expected_head": "da2784270cd0f521cefe18e1c45e159d61dbe57a"
+    },
+    {
+      "branch": "illustration-delivery/batch-50-final-group-11-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-50-final-group-11-redraw-30",
+      "expected_head": "bd012ff01d692568290bef84bca7fed315f969ee"
+    },
+    {
+      "branch": "illustration-delivery/batch-51-final-group-12-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-51-final-group-12-redraw-30",
+      "expected_head": "814bd56819a96b189055ffe849efbf18f7347275"
+    },
+    {
+      "branch": "illustration-delivery/batch-52-final-group-13-redraw-15",
+      "ref": "refs/heads/illustration-delivery/batch-52-final-group-13-redraw-15",
+      "expected_head": "2d2a9835af9c406bac94f4e2bd0705030291b1ea"
+    },
+    {
+      "branch": "illustration-delivery/batch-53-redraw-22",
+      "ref": "refs/heads/illustration-delivery/batch-53-redraw-22",
+      "expected_head": "ff9bd61b848e024a3f55c950a44b70d401e550e2"
+    },
+    {
+      "branch": "illustration-delivery/batch-54-redraw-21",
+      "ref": "refs/heads/illustration-delivery/batch-54-redraw-21",
+      "expected_head": "455618edc2a6018756af6c642cbb5165b3a671ce"
+    },
+    {
+      "branch": "illustration-delivery/batch-55-redraw-5",
+      "ref": "refs/heads/illustration-delivery/batch-55-redraw-5",
+      "expected_head": "542f95b70f8717403c6ce53702bd2fbc6af0b092"
+    },
+    {
+      "branch": "illustration-delivery/batch-56-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-56-redraw-30",
+      "expected_head": "3d3fee98edc2033f0087d8d0809ac7f5aebb31df"
+    },
+    {
+      "branch": "illustration-delivery/batch-57-redraw-30",
+      "ref": "refs/heads/illustration-delivery/batch-57-redraw-30",
+      "expected_head": "c833b0c46b1925ed8c0175c291384d7207b8928a"
+    },
+    {
+      "branch": "illustration-delivery/batch-58-redraw-7",
+      "ref": "refs/heads/illustration-delivery/batch-58-redraw-7",
+      "expected_head": "72be4b3fe8e489df33dc7e129833d957cee6cb93"
+    },
+    {
+      "branch": "illustration-delivery/batch-59-redraw-6",
+      "ref": "refs/heads/illustration-delivery/batch-59-redraw-6",
+      "expected_head": "6ced7c6d0c47dc054bed795e735b054018666705"
+    },
+    {
+      "branch": "illustration-delivery/batch-60-redraw-2",
+      "ref": "refs/heads/illustration-delivery/batch-60-redraw-2",
+      "expected_head": "976fc6825c637343593133d73921cb492b75b513"
+    },
+    {
+      "branch": "illustration-delivery/batch-61-redraw-1",
+      "ref": "refs/heads/illustration-delivery/batch-61-redraw-1",
+      "expected_head": "dfd05dbd591c50545a0406bdb405eae8d51c359a"
+    },
+    {
+      "branch": "illustration-delivery/batch-62-redraw-1",
+      "ref": "refs/heads/illustration-delivery/batch-62-redraw-1",
+      "expected_head": "927cc193de8a977d12469ec3bab532d7ae81ce3e"
+    },
+    {
+      "branch": "illustration-delivery/batch-63-redraw-2",
+      "ref": "refs/heads/illustration-delivery/batch-63-redraw-2",
+      "expected_head": "99e571cffca9435fd87b006a77e1e6bef82cf57b"
+    },
+    {
+      "branch": "illustration-delivery/batch-64-redraw-19",
+      "ref": "refs/heads/illustration-delivery/batch-64-redraw-19",
+      "expected_head": "4965151fc8e05d78d1f85f8a9374a4b219c67b3a"
+    },
+    {
+      "branch": "illustration-delivery/batch-65-redraw-1",
+      "ref": "refs/heads/illustration-delivery/batch-65-redraw-1",
+      "expected_head": "42a3b82bf18be0b65c14b22731b1e17765bf119e"
+    },
+    {
+      "branch": "illustration-delivery/batch-66-redraw-1",
+      "ref": "refs/heads/illustration-delivery/batch-66-redraw-1",
+      "expected_head": "48f43b5b9e18c794e843c9b3221caae4e9af4a3a"
+    }
+  ],
+  "skipped": [],
+  "protected_refs": {
+    "refs/heads/backup/batch-21-20261122-235226": "354eba23a99f2391b72548036fe2931f203eaa84",
+    "refs/heads/backup/batch-22-20261123-101644": "2bebd6da4a988ef9b49debf99f2dc334da1a3343",
+    "refs/heads/backup/batch-23-20261123-160333": "5bade4b861a42041886925ac4cd4dbef9cfb39cb",
+    "refs/heads/backup/batch-24-25-20261123-183657": "1afe65a863c239cc160142d5c4d7e23a2b56643b",
+    "refs/heads/backup/batch-26-27-20261124-003821": "bc5dc309514b22ce0701f32b1ff2db6bb9d17382",
+    "refs/heads/backup/batch-28-20261124-075149": "914797c06f8d1cfd5cf75e531574b74f07774f17",
+    "refs/heads/backup/batch-29-30-20261124-090746": "68537ff07fa283f34fe7ff78580fa1da0f508b38",
+    "refs/heads/backup/batch-32-33-20261124-202759": "b922100f6d2dc2c0fc87c12ef4465de785178c98",
+    "refs/heads/backup/batch-35-20261125-071527": "6cf48046a58b4e50a6d622b6555b3d9f284e2b9a",
+    "refs/heads/backup/batch-36-20261125-092157": "959d2504dc3e2edb5927306e0f25d701101b7f60",
+    "refs/heads/backup/batch-37-20261130-131828": "9d2a6ee2a0c2da3126ade348614ee0c310a5eb8f",
+    "refs/heads/backup/batch-38-20261202-103302": "cb0f7dced02984c0cd294cde4d3e7d90ddf19db3",
+    "refs/heads/backup/batch-40-20261204-202233": "c3fc0c1c3b38867f5d383f0e35a1359245d890f5",
+    "refs/heads/backup/batch-45-20261205-130254": "34c0301b08641ca79c9ee3e6fb32af3cb1ab5b14",
+    "refs/heads/backup/batch-55-redraw-5-20261206-133555": "96ad1a90a7ee46e1933521bf7de9c65695abb089",
+    "refs/heads/backup/batch-59-followup-642-20261206-213200": "c2f336a56f00d2ed7ca4cf618d8da6fb3c2cde41",
+    "refs/heads/backup/batch-59-redraw-6-20261206-212754": "392a1782d2df735efd1f9ccbb2d74c55f12e408e",
+    "refs/heads/backup/batch-62-redraw-1-20261206-215339": "44a7d49bba69026eaf6f4dd39d8f9245e8dde321",
+    "refs/heads/backup/batch-63-redraw-2-20261206-233814": "5bd44be74678236d36dc6f392049058fb58588d5",
+    "refs/heads/backup/batch-64-20261207-081823": "980733b78c28b53f8e9102c2c0e223f9e7dd03ff",
+    "refs/heads/backup/batch-65-20261207-142819": "9373df50ac407f9f2d2edbef1199456c43ffc890",
+    "refs/heads/backup/batch-66-20261207-144751": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "refs/heads/backup/batches-41-42-43-20261205-081725": "787f1e17fa5c9fffefe6e42ab2e3777c03b57ee5",
+    "refs/heads/backup/batches-46-47-48-20261205-195849": "d0eb92afdf34b62b2f854254877982fabcc4cea6",
+    "refs/heads/backup/batches-49-50-51-52-20261206-081947": "6a5a20472ade767aca7a9a373375893b9ee8cdb9",
+    "refs/heads/backup/batches-53-54-20261206-125227": "77d1b8af8d25799dd1c79bcb2df6fbc79b2d9af9",
+    "refs/heads/backup/batches-56-57-58-20261206-152509": "7bf07608fbf6001597814e65c8113936496910eb",
+    "refs/heads/backup/before-unused-image-cleanup-20261125-221151": "8da77e1b68402926c0abe3a0d6d690278574f843",
+    "refs/heads/backup/completion-sweep-20261207-072101": "1f358e1e00ab2c27afd61dde6c915affff38184b",
+    "refs/heads/backup/source-trace-20261207-151523": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "refs/heads/illustration-archive": "d1f214a925670122e8ba6118d53c60a6ee4d5f30",
+    "refs/heads/main": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6"
+  },
+  "deletion_mode": "atomic push with an exact expected-head lease for each branch",
+  "metadata_report_path": "records/source/d63d0e6ab30c88ebcb3e2728d5b944f6b3aaf092bf6b51a9c30ac9433706ffba.json",
+  "original_pngs_rehashed": 797,
+  "records_rehashed": 92,
+  "all_originals_before": 2318,
+  "all_record_count_before": 9148,
+  "website_count": 1466,
+  "website_version": "v151",
+  "website_catalog_sha256": "ed5b698dbd058bd30c9d19794fe133c2dd31a1ae35917036bbcb67402e1a943b",
+  "sw_sha256": "4e944fbdf90a4ea07cc11764331dd497f5366e3db8ae4b8c1f60cd5ac1ac4458",
+  "website_main_before": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6"
+}

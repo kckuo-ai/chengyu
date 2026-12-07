@@ -1,7 +1,7 @@
 {
   "original_count": 2318,
   "original_bytes": 8036336723,
-  "record_count": 9148,
+  "record_count": 9150,
   "scanned_git_blobs": 2304,
   "website_count": 1466,
   "website_originals_found": 1406,
@@ -770,5 +770,17 @@
     "website_version": "v151",
     "original_count": 2318,
     "branches_deleted": 0
+  },
+  "delivery_branch_retirement": {
+    "status": "planned",
+    "date": "2026-12-07",
+    "plan_record_path": "records/source/20a25eea8f3021dff3a2a66d99b3a586b57f54429b38f157b63570daa866b5ad.json",
+    "workspace_plan_record_path": "records/source/819e9dfc0f1a317b47324824fe8d79d0fd54bbfd3841e718f53c4c5c6a97e009.json",
+    "target_count": 44,
+    "protected_backups": 30,
+    "main_unchanged": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "original_count": 2318,
+    "website_count": 1466,
+    "website_version": "v151"
   }
 }
