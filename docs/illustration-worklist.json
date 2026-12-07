@@ -12,7 +12,7 @@
     "original_archive": {
       "repository": "kckuo-ai/chengyu",
       "branch": "illustration-archive",
-      "commit": "d5770781df7ceef71fc9d509dd27972cf850fe55",
+      "commit": "ee9f1ae1522fd3062bce765ad11b540ba9a0483f",
       "index_path": "index.json"
     }
   },
@@ -29,13 +29,12 @@
     "review_records": 1466,
     "review_missing": 0,
     "review_legacy": 0,
-    "review_eight_checks": 1465,
-    "review_complete_failed": 1,
-    "unique_task_idioms": 61,
+    "review_eight_checks": 1466,
+    "review_complete_failed": 0,
+    "unique_task_idioms": 60,
     "action_counts": {
       "original_archive_missing": 60,
-      "prompt_record_missing": 1,
-      "review_unresolved": 1
+      "prompt_record_missing": 1
     }
   },
   "priority": [
@@ -656,17 +655,6 @@
       "src": "img/idioms/1162.webp",
       "original_sha256": "1046d5934a194927db434f2ccd10fe6bf144f2f0c75d2fc3de3c13602146dc63",
       "original_available": false
-    },
-    {
-      "no": 1349,
-      "word": "付之一笑",
-      "actions": [
-        "review_unresolved"
-      ],
-      "src": "img/idioms/1349.webp",
-      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
-      "original_available": true,
-      "original_archive_path": "originals/aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752.png"
     }
   ]
 }

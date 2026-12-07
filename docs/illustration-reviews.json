@@ -47058,60 +47058,58 @@
     },
     "1349": {
       "no": 1349,
-      "kind": "existing",
-      "path": "/workspace/chengyu/img/idioms/1349.webp",
-      "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
-      "original_available": true,
-      "webp_src": "img/idioms/1349.webp",
-      "webp_sha256": "1feb2d7944752ba61667059e294ab5c98e26246c2b183138a33fc38e8df3e853",
-      "passed": false,
+      "kind": "replacement",
+      "path": "/workspace/idiom-review/batch-66-redraw-1/extracted-1/1349.png",
+      "passed": true,
       "reviewer": "independent-visual-review-2026-12-07",
-      "review_batch": "batch-65-user-recheck-1349",
-      "alt": "同學皺眉指著男孩的陶土小貓批評，女孩緊握雙手擔心；男孩卻閉眼微笑，放鬆拿著工具，沒有被對方的態度影響。",
-      "issues": [
-        "composition: 陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。",
-        "hands_feet_pose: 左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
-      ],
-      "regenerate": true,
+      "review_batch": "batch-66-redraw-1",
+      "original_sha256": "3f0abdfcffe087476a3d8a641f03832e4e07e9aab281c7d23c3a7f3e35ba63f0",
+      "alt": "陶貓的尖耳摔斷，碎片留在桌上；男孩張掌致歉，作品主人輕鬆微笑揮手示意沒關係，旁邊女孩仍皺眉擔心。",
+      "issues": [],
+      "regenerate": false,
       "checks": {
         "meaning": {
           "passed": true,
-          "evidence": "左側皺眉指責與中央閉眼笑對照，採對批評不計較義仍可辨；但不能依靠難辨的斷耳當作清楚前因。"
+          "evidence": "教育部義為毫不在意，一笑置之。男孩低眉張掌致歉，桌上陶貓失去一耳且耳片分離，主人卻微笑揮掌，旁觀女孩皺眉；損壞與不計較的反應對比明確，非斤斤計較。無需文字即可辨認。 已實際查看comparison-confirmation.json所列既有插圖，未見其他成語使用相同破耳陶貓與不計較反應構圖。"
         },
         "composition": {
-          "passed": false,
-          "evidence": "陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。"
+          "passed": true,
+          "evidence": "缺耳陶貓占中央前景，右耳斷口及右側完整耳片在900寬全圖仍清楚；三人道歉、微笑與擔心形成單一焦點，主人手掌與作品不互遮。"
         },
         "hands_feet_pose": {
-          "passed": false,
-          "evidence": "左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
+          "passed": true,
+          "evidence": "已逐一實看1536寬上下兩條原尺寸：男孩張掌與垂手均為拇指加四長指，袖口、上臂、肘與前臂連續；中央女孩揮掌及桌面手各五指、手腕接前臂自然。右女孩雙臂朝身後延伸，手遮於背後無額外肢體。三人各兩腿、六鞋落地，腳踝方向自然。"
         },
         "objects_contact_perspective": {
           "passed": true,
-          "evidence": "陶貓與工具落在板和桌上，中央持工具手接觸木片，櫃子桌面有支撐，未見物件漂浮。"
+          "evidence": "陶貓平底坐於木桌，右耳缺口露棕色胎土，獨立三角耳片也露同色斷面，未漂浮或錯接。木棒平放，桌板、四腿與椅子結構合理，中央女孩手掌接觸桌面，人物與桌腳支撐正常。"
         },
         "text_brand_watermark": {
           "passed": true,
-          "evidence": "陶貓五官屬圖畫，衣物、器具與窗景無文字字母數字品牌水印。"
+          "evidence": "逐像素檢查人物衣物、鞋面、窗外校舍與籃架、花盆陶器、桌面與紙紋；無可讀字母數字或類字記號，無品牌、浮水印或不適內容。"
         },
         "style": {
           "passed": true,
-          "evidence": "鉛筆輪廓、柔和水彩與色鉛筆顆粒及米白紙紋可見，人物為動畫繪本造型。"
+          "evidence": "人物輪廓有細鉛筆線與色鉛筆疊筆，窗外植栽、衣服和陶貓保留柔和透明水彩色塊，米白紙粒紋遍布畫面，非鮮豔扁平或3D。"
         },
         "taiwan_context": {
           "passed": true,
-          "evidence": "台灣現代國小陶藝教室，白藍制服國小生與圍裙教師比例自然。"
+          "evidence": "三名東亞國小學童的身頭比例自然，淡藍短袖上衣、白色有領上衣、短褲與裙、運動鞋符合台灣現代校園；窗外操場籃架、校舍與陶藝教室家具一致。"
         },
         "no_red_neckerchief": {
           "passed": true,
-          "evidence": "前後景四人皆普通衣領、圍裙肩帶，無紅領巾或紅圍巾。"
+          "evidence": "三人頸口與胸前均完整可見，只有素色領口與校服滾邊，沒有紅領巾或紅圍巾。"
         }
       },
       "visual_inspection": {
         "full_image": true,
-        "native_pixels": "both1536x512 strips; all1536x1024 pixels viewed",
-        "trigger": "User identified disconnected left boy arm and insufficiently visible damaged cat ear."
-      }
+        "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+        "existing_comparisons": 3,
+        "comparison_record": "batch-66-redraw-1/comparison-confirmation.json"
+      },
+      "previous_review_archive_path": "records/reviews/0e2dd8dc1567c2da908ad4b6f784e81000f6b75050bca2d702412b6ae7fea328.json",
+      "webp_src": "img/idioms/1349-3f0abdfcffe0.webp",
+      "webp_sha256": "6605eac74804e87b86459cc7b0eb1c74c1fa07d3f29f09069164fe80750625b4"
     },
     "1351": {
       "no": 1351,
