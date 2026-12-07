@@ -1,0 +1,74 @@
+{
+  "publication": {
+    "main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "backup": "backup/batch-66-20261207-144751",
+    "count": 1466,
+    "version": "v151",
+    "source_archive": "ee9f1ae1522fd3062bce765ad11b540ba9a0483f",
+    "remote_heads_verified": true
+  },
+  "pages": {
+    "url": "https://kckuo-ai.github.io/chengyu/",
+    "main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "version": "v151",
+    "count": 1466,
+    "catalog_matches_local": true,
+    "published_original_webp_hashes_verified": 1
+  },
+  "public_mobile": {
+    "passed": true,
+    "viewport": [
+      390,
+      844
+    ],
+    "cases": [
+      {
+        "no": 1349,
+        "full": "img/idioms/1349-3f0abdfcffe0.webp",
+        "selected": "https://kckuo-ai.github.io/chengyu/img/idioms/sm/1349-3f0abdfcffe0.avif",
+        "width": 800,
+        "scrollWidth": 390
+      }
+    ]
+  },
+  "local_mobile": {
+    "passed": true,
+    "viewport": [
+      390,
+      844
+    ],
+    "cases": [
+      {
+        "no": 1349,
+        "full": "img/idioms/1349-3f0abdfcffe0.webp",
+        "selected": "http://127.0.0.1:8769/img/idioms/sm/1349-3f0abdfcffe0.avif",
+        "width": 800,
+        "scrollWidth": 390
+      }
+    ]
+  },
+  "local_checks": {
+    "published_replacements": 1,
+    "rejected_retained": [],
+    "count": 1466,
+    "version": "v151",
+    "originals_and_individual_reviews_hash_verified": 1,
+    "unchanged_other_images": 1465,
+    "removed_superseded_encodings": 3,
+    "full_mobile_lqip_valid": true,
+    "all_eight_checks_passed_for_accepted": true,
+    "unique_remaining_task_ids": 60,
+    "originals_missing": 60,
+    "unit_test": "python3 tests/illustration_audit.py:1 test passed",
+    "status": "1466/1466;pending0",
+    "diff_check": "passed",
+    "local_phone_actual_view": "390x844 screenshot inspected;cat ear break and separate fragment visible"
+  },
+  "pages_actions_run": {
+    "id": 47766653408,
+    "head": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "local_browser_tests": "PASS every ready entry displays its own image on mobile\nPASS pending entries retain readable dictionary content\nPASS picture quiz: distinct images, four choices, correct scoring and saved results\nPASS one-picture scoring, wrong-answer tracking and empty pools\nPASS unavailable artwork catalog keeps text usable and picture quiz disabled\nPASS failed download can retry; downloaded dictionary, illustrations and picture quiz work offline\nPASS no JavaScript runtime errors; screenshot /tmp/chengyu-picture-quiz.png\n"
+}

@@ -113882,6 +113882,12 @@
       "path": "records/source/f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679.json",
       "bytes": 36813,
       "provenance": "records/provenance/f4.json#f4ec086bbdc4daadcec8caae2a4e1faee2b7e0a29ffa3d558a12dd8a64b56679"
+    },
+    "014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b": {
+      "sha256": "014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b",
+      "path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json",
+      "bytes": 2567,
+      "provenance": "records/provenance/01.json#014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b"
     }
   },
   "website_entries": {
@@ -128606,12 +128612,14 @@
     "verification_record_path": "records/source/7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5.json",
     "website_main_commit": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
     "website_version": "v151",
-    "updated": "2026-12-07"
+    "updated": "2026-12-07",
+    "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
   },
   "latest_all_lists_audit": {
     "record_path": "records/source/11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a.json",
     "worklist_record_path": "records/source/9ec8389eba0e133f7d9d99da02f1e6b94aa2510ee2116d898dccddd1ab813929.json",
     "main": "963ce5ecfa18a2ac433d1ef0d8e7bbdb5ecf0464",
-    "unique_unfinished_idioms": 60
+    "unique_unfinished_idioms": 60,
+    "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
   }
 }
