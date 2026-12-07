@@ -1,0 +1,55 @@
+{
+  "no": 1152,
+  "kind": "replacement",
+  "path": "/workspace/idiom-review/batch-65-redraw-1/extracted-1/1152.png",
+  "passed": true,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-65-redraw-1",
+  "original_sha256": "11b69bba8786cb9be7b9b1b10fe6d3df64948351deb69158ae37185cdc1110eb",
+  "alt": "女孩顧著餵倉鼠，水壺卻把水倒到桌上，手臂夾著的書也滑落；同學拿植物、書本與小動物圖板站在旁邊，老師關心地看著。",
+  "issues": [],
+  "regenerate": false,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "女孩專心餵鼠時水倒桌上、夾書滑落，其他人示意可分工，顧一項而漏掉另兩項的因果清楚。 已實際比較6張既有插圖，見comparison-confirmation.json。"
+    },
+    "composition": {
+      "passed": true,
+      "evidence": "主角與關鍵動作集中，前後關係清楚，手機寬度可辨主要因果。"
+    },
+    "hands_feet_pose": {
+      "passed": true,
+      "evidence": "持壺掌、捏飼料拇指食指與屈指正常，兩臂連肩；持板女孩雙掌及教師托腮垂掌五指自然，三人雙鞋著地。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "壺嘴水流連續落桌成水窪，書向下滑有動態線，夾書靠肘受壓；鼠盤、花盆桌子有完整支撐。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "逐一看過三人球鞋均全白素面，鞋面縫線與鞋帶非品牌；書頁書脊、分工板與黑板沒有字母數字仿文字，無水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "可見細鉛筆輪廓、透明柔和水彩、色鉛筆疊色及米白紙紋，人物為溫和動畫繪本造型，非照片、扁平或3D。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小教室，制服國小女生與成年女教師比例自然，窗外校舍與木桌椅合理。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "逐一查看主景、遠景與分格人物頸部，均無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips;all1536x1024pixels actually viewed",
+    "existing_comparisons": 6,
+    "comparison_record": "batch-65-redraw-1/comparison-confirmation.json"
+  },
+  "previous_review_archive_path": "records/reviews/f8057f9e66ac2152e1a5f8f48c290f72a07fec35c07564330b375a5c347d1388.json",
+  "webp_src": "img/idioms/1152-11b69bba8786.webp",
+  "webp_sha256": "97f085a1b20ceea609968622921948bd008159744b60ad5ece27bbf98d002ea0"
+}

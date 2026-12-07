@@ -1,0 +1,57 @@
+{
+  "no": 1349,
+  "kind": "existing",
+  "path": "/workspace/chengyu/img/idioms/1349.webp",
+  "original_sha256": "aef778ffcca8bf159c1de8f238aefc5f92bf37f73d855a00ab0a6a228b731752",
+  "original_available": true,
+  "webp_src": "img/idioms/1349.webp",
+  "webp_sha256": "1feb2d7944752ba61667059e294ab5c98e26246c2b183138a33fc38e8df3e853",
+  "passed": false,
+  "reviewer": "independent-visual-review-2026-12-07",
+  "review_batch": "batch-65-user-recheck-1349",
+  "alt": "同學皺眉指著男孩的陶土小貓批評，女孩緊握雙手擔心；男孩卻閉眼微笑，放鬆拿著工具，沒有被對方的態度影響。",
+  "issues": [
+    "composition: 陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。",
+    "hands_feet_pose: 左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
+  ],
+  "regenerate": true,
+  "checks": {
+    "meaning": {
+      "passed": true,
+      "evidence": "左側皺眉指責與中央閉眼笑對照，採對批評不計較義仍可辨；但不能依靠難辨的斷耳當作清楚前因。"
+    },
+    "composition": {
+      "passed": false,
+      "evidence": "陶貓右耳僅一小凹口，無明顯掉落碎耳，手機尺寸像耳形不對稱，無法迅速看出破損事件。"
+    },
+    "hands_feet_pose": {
+      "passed": false,
+      "evidence": "左側男孩指物前臂在肘端與向下的上臂斷開，兩段皮膚間有空隙，前臂呈懸空；不是正常遮擋，前次通過判定撤回。"
+    },
+    "objects_contact_perspective": {
+      "passed": true,
+      "evidence": "陶貓與工具落在板和桌上，中央持工具手接觸木片，櫃子桌面有支撐，未見物件漂浮。"
+    },
+    "text_brand_watermark": {
+      "passed": true,
+      "evidence": "陶貓五官屬圖畫，衣物、器具與窗景無文字字母數字品牌水印。"
+    },
+    "style": {
+      "passed": true,
+      "evidence": "鉛筆輪廓、柔和水彩與色鉛筆顆粒及米白紙紋可見，人物為動畫繪本造型。"
+    },
+    "taiwan_context": {
+      "passed": true,
+      "evidence": "台灣現代國小陶藝教室，白藍制服國小生與圍裙教師比例自然。"
+    },
+    "no_red_neckerchief": {
+      "passed": true,
+      "evidence": "前後景四人皆普通衣領、圍裙肩帶，無紅領巾或紅圍巾。"
+    }
+  },
+  "visual_inspection": {
+    "full_image": true,
+    "native_pixels": "both1536x512 strips; all1536x1024 pixels viewed",
+    "trigger": "User identified disconnected left boy arm and insufficiently visible damaged cat ear."
+  }
+}
