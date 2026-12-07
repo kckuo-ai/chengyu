@@ -14337,6 +14337,16 @@
       "commit": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
       "zip_path": "batch-26-redraw-7.zip",
       "member": "batch-26/manifest.json"
+    },
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-26-redraw-7",
+      "commit": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
+      "git_path": "manifest.json",
+      "git_blob": "191e5d23fe899cdd6a6b72eeb80605bfd68966b3",
+      "record_role": "delivery_manifest",
+      "independent_review_performed": false
     }
   ],
   "b07912e24d52cff2e24c9785ddd8b5da7466edfb02111682f279c43692256419": [
@@ -14623,6 +14633,14 @@
       "kind": "candidate-status",
       "date": "2026-12-07",
       "source": "original-source-trace:8c367a04bf7a7daa44d7a4cea8b846caa828830abb54bcfb2e9b0eabebadd11a"
+    }
+  ],
+  "b0b96dd3ca1ff8a85c8e436e764127a75f869e1059487bb6ef3a8e79e343c76b": [
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "source": "extra-records-audit.json",
+      "role": "audit_evidence"
     }
   ]
 }

@@ -1,0 +1,745 @@
+{
+  "remote_branch_count": 76,
+  "delivery_branch_count": 44,
+  "backup_branch_count": 30,
+  "unique_delivery_zip_blobs": 58,
+  "delivery_zip_bytes_including_lfs_payloads": 2759717780,
+  "unknown_zip_blobs": [],
+  "loose_images": [],
+  "other_file_types": {
+    ".json": 43,
+    "": 4
+  },
+  "all_zip_png_members_have_canonical_originals": true,
+  "all_zip_record_members_have_preserved_records": true,
+  "delivery_branches": [
+    {
+      "branch": "illustration-delivery/batch-22-redraw-9",
+      "head": "03e0b95050ca8391e880c2e4bb2e0d764f22da77",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-22-redraw-9.zip",
+          "blob": "dd7c12c979bb5bf9cfbf9ff1572e93a321fdecbb"
+        },
+        {
+          "path": "claim.json",
+          "blob": "31648b8f9a0201db3da23d4106a68aaafd0a1c23"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "e6b5b84712a3852a7e4d2786edf834466a3f401f"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-23-redraw-30",
+      "head": "2bc307545d9496d38aa8ef04b302191d79e278f6",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "blob": "e011e1a4f589545ec20b2c245757c88decd3f12a"
+        },
+        {
+          "path": "batch-23-group-1-redraw-35.zip",
+          "blob": "863e8bdc47a610c90ef183aab4de00af867eeac8"
+        },
+        {
+          "path": "claim.json",
+          "blob": "7ed96befb107537487b1d1e8beb07e2ad28c056e"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "0fb0d2c54dbe62a74ce5b3dcff7e674b167ae874"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-24-group-2-redraw-31",
+      "head": "1ed05c9d6044c1bdd969ac6747f2224a7ba8158b",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "blob": "61fdf71e605c3bc78447c9578d03124b18539444"
+        },
+        {
+          "path": "batch-24-group-2-redraw-31.zip",
+          "blob": "1733f7c8fc07a632ff98e0def89c8281a318d4e4"
+        },
+        {
+          "path": "claim.json",
+          "blob": "013f83155503c73b23d019e719eb6c9b1ceb4937"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "c422804a798b70e6060a61d4b108ed59d7c94ae7"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-25-redraw-8",
+      "head": "4643456f6381c339dc624ab6479d9080cde81e84",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-25-redraw-8.zip",
+          "blob": "bb993ef58bb3a15f9f89c53ea791c302164c2084"
+        },
+        {
+          "path": "claim.json",
+          "blob": "0f7103bdc535a7ae049d5ade6d8283673d47ade1"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "c9f45a849ed7bb3e4f156bf9b358b5fb028f5003"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-26-redraw-7",
+      "head": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-26-redraw-7.zip",
+          "blob": "8b4988c58522d374b5f15fbdbdfd2c67963328a5"
+        },
+        {
+          "path": "claim.json",
+          "blob": "f3ded6e9a4c7eadf530134813596b5358944bb7b"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "191e5d23fe899cdd6a6b72eeb80605bfd68966b3"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-27-group-3-redraw-26",
+      "head": "b305bd19b2b4554fec8864b235c5268662aa57ef",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-27-group-3-redraw-26.zip",
+          "blob": "eb170edec3af29e8de185d92d333e31a5df60081"
+        },
+        {
+          "path": "claim.json",
+          "blob": "2b2a791136d2a0bf99201cf95c7b61afbc047842"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "37213f29e8b2c14c704d5959e78bea00f6ba58de"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-28-group-4-redraw-41",
+      "head": "7c78e503d4c9a1ae169b5c7e88a1bf8469ef495a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "blob": "a7adf39c3aab33c4de4ac9403e6a09682a074eb6"
+        },
+        {
+          "path": "batch-28-group-4-redraw-41.zip",
+          "blob": "d957221a80d324d55f91be3ec62b863afd55ab04"
+        },
+        {
+          "path": "claim.json",
+          "blob": "f287285ebcbbd791a6526770123bf47845a4d15e"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "17f5d08c0ead6d4acffa58811b6369dfd5e89fe3"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-29-group-5-redraw-26",
+      "head": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-29-group-5-redraw-26.zip",
+          "blob": "4b6d7c873876e6ac490c62f1d61a98435a31d9b3"
+        },
+        {
+          "path": "claim.json",
+          "blob": "2b3dfbb0b4d804f9b8e47ddd3d18a0505bb984d3"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "ee230010bf28da1c84cd3f62f1a5c1dd8dacd186"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-30-redraw-5",
+      "head": "65d91eba95f71d2f415ee2e307e756bfc3a90003",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-30-redraw-5.zip",
+          "blob": "30028b3ee533d2751146890e82693f531b49849d"
+        },
+        {
+          "path": "claim.json",
+          "blob": "1fe3676a2fa14b650071bdfcab95e02751d646fb"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "9d0b30f685429fcd644cf8cb9305d69470b6e1c2"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-31-redraw-6",
+      "head": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-31-redraw-6.zip",
+          "blob": "4ba2a35422f9d9672eb0c84ed1b6a0cd2a9400ba"
+        },
+        {
+          "path": "claim.json",
+          "blob": "d8706926f851eb250060585bb617cd02633c9ff3"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "5f6d9ad227722a2cbff04583e47b746a3345c94b"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-32-redraw-5",
+      "head": "edce38a197cfdc9825b4b3c1c5728da22436bbe2",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-32-unresolved-11.zip",
+          "blob": "558a5aa516f2d8cafe201437b673417bb0e77110"
+        },
+        {
+          "path": "claim.json",
+          "blob": "6e11d38ce816d41f74dd58c6ce00a4e3d7160ffe"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "de1aad09d789ced361eb8321a6db24e4cbbc510d"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "head": "d5beb1d79b31e818e86d9dcfba5b7a8f39007239",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "blob": "14271fc55fe7aeaf0edfca2eba51ac764285ebf9"
+        },
+        {
+          "path": "batch-33-groups-6-7-redraw-38.zip",
+          "blob": "6d23de5bb37b1b6641ec9383ef0bcaa28951a951"
+        },
+        {
+          "path": "claim.json",
+          "blob": "f64e4324c3d46b11de1578caaf93600c44042777"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "8e89f18beb5aba8e18c8579eca37d88aa9d01816"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-34-redraw-308",
+      "head": "dacb94f187087f8a5999f733b0de0b1092aa1889",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-34-redraw-308.zip",
+          "blob": "0195b9d308f606e2f14589c034b741d2c127372a"
+        },
+        {
+          "path": "claim.json",
+          "blob": "aec31e8a479c51476a56a7f6cd5c9bfed390050e"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "10cb42e7bc1545fef368c6ac9fb4bb41bda9c72d"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "head": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-35-unresolved-25.zip",
+          "blob": "28836bb7b6fff6d97814c60d9595c9fa1603f69e"
+        },
+        {
+          "path": "claim.json",
+          "blob": "88ec8390f5687306f5ba645df036808fc82ce7c3"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "9ffe4cc4b567b692fa4a0a1690a453554988b07c"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-36-redraw-481",
+      "head": "9fa49760959457246173a939ef5092331db96902",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-36-redraw-481.zip",
+          "blob": "632dfb2b50ff115234be0d3b29f4d54a60758574"
+        },
+        {
+          "path": "claim.json",
+          "blob": "12e070baf99d4eab8c3984ebe097f3b4496a8d5e"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "c1de902ae3f5800aa51b4c85b4ae209f19132484"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-38-final-group-01-redraw-30",
+      "head": "ae05f239c658bac70aab302ea8ba8f927a89117d",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-38-final-group-01-redraw-30.zip",
+          "blob": "478a37476340a63ebfbc32eb34b27cee96ea9d3b"
+        },
+        {
+          "path": "claim.json",
+          "blob": "7c30b08786a07e999cef6166d0192add6e2ddc07"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "5f3a0bf85af4d05d2fbcd8fcc01a2faf0c88a89e"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-39-final-group-02-redraw-30",
+      "head": "b5e2cc40896e8f235f18be2059d30328f2a8d5c0",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "claim.json",
+          "blob": "8abddce3e0f8cc078de96c1aa3bad8beb822f3d2"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-40-final-group-03-redraw-30",
+      "head": "3b5d83c195bb9ab0da367124fcbc3d125466b641",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-40-final-group-03-redraw-30-part-1.zip",
+          "blob": "9578ea0a65cf7e54f4f84f77ddff17d8c4eaa746"
+        },
+        {
+          "path": "batch-40-final-group-03-redraw-30-part-2.zip",
+          "blob": "e69f2f277aa61553fc2dc2d218e15d0fced090bc"
+        },
+        {
+          "path": "claim.json",
+          "blob": "f3d77ca5d505a889779ff34f43f52c3aa04dbb2c"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "f918d0d5f1ee1e1bcdb25dd29eb97a424ed774bc"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-41-final-group-04-redraw-30",
+      "head": "199727b4661857a40569f760810af771548a71ec",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-41-final-group-04-redraw-30-part-1.zip",
+          "blob": "f63940cd584eff5de129d936b3b7f16c0e069288"
+        },
+        {
+          "path": "batch-41-final-group-04-redraw-30-part-2.zip",
+          "blob": "3a82cb65110f128a1443fd221ae11235e5212233"
+        },
+        {
+          "path": "claim.json",
+          "blob": "161347f7f6969fbf9bb9b5f88ee411d244778e38"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "333007c0d600e2baf878f2431e9b359577c1606b"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-42-final-group-05-redraw-30",
+      "head": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-42-final-group-05-redraw-30-part-1.zip",
+          "blob": "510ac6eacbb435daff3f549fbc5c49859d926d96"
+        },
+        {
+          "path": "batch-42-final-group-05-redraw-30-part-2.zip",
+          "blob": "4017a1fab62fe6e42fd7b557469b03188f168bee"
+        },
+        {
+          "path": "claim.json",
+          "blob": "d154fca291cea0195e97e3831425321e18cef4fc"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "4bff86f0bfeedeb8b6f4aa993b499aae1f8e547e"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-43-redraw-657-682-686",
+      "head": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-43-redraw-657-682-686.zip",
+          "blob": "e1d82df23cb2ba5220ed90a571d29fae832e6ff5"
+        },
+        {
+          "path": "claim.json",
+          "blob": "2131d6f088d7aa5d8a25cd7a8f9928ad23fbbbf2"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "010917e19539161522764b566a4dd6cff89f26a4"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-44-final-group-06-redraw-30",
+      "head": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-44-final-group-06-redraw-30-part-1.zip",
+          "blob": "6a8e0befe5033d4008bc7f7fb8c2c9e751119e47"
+        },
+        {
+          "path": "batch-44-final-group-06-redraw-30-part-2.zip",
+          "blob": "7f8eb8e5f2204614b1057588eb272f572e7109a5"
+        },
+        {
+          "path": "claim.json",
+          "blob": "c52db77c8452df57482b19500c152441d06a9bf3"
+        },
+        {
+          "path": "manifest.json",
+          "blob": "5faf05314d6513aeedce9a27346f3c5f57fba652"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-45-redraw-9",
+      "head": "fffc9ffe454903bca8665a1467aed52ba5a864a8",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-45-redraw-9.zip",
+          "blob": "3013cca341e4da69d69708014f963b5c4a1af80f"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-46-final-group-07-redraw-30",
+      "head": "18ff7a6e308b737fda60db78853c633ec5471b74",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-46-final-group-07-redraw-30-part-1.zip",
+          "blob": "58caf9616fbe6c11d32dd4e216ab8f5861b3be3a"
+        },
+        {
+          "path": "batch-46-final-group-07-redraw-30-part-2.zip",
+          "blob": "26c55c45912af93708131473ec51ed65ac684b84"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-47-final-group-08-redraw-30",
+      "head": "390e12e4e397c767dffc450577755acad6c245fa",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-47-final-group-08-redraw-30-part-1.zip",
+          "blob": "9cd41c74f0788f2e1974e1d8093262ca350ca2e1"
+        },
+        {
+          "path": "batch-47-final-group-08-redraw-30-part-2.zip",
+          "blob": "34346a41fbeba31d6a8bd7744770c989febdb2e8"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-48-final-group-09-redraw-30",
+      "head": "5b1a2364eab983b11ec839200814b294651f98a6",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-48-final-group-09-redraw-30-part-1.zip",
+          "blob": "a90487e0eaa073011341d3c6ac41de47c2b0a265"
+        },
+        {
+          "path": "batch-48-final-group-09-redraw-30-part-2.zip",
+          "blob": "3198b83a12c5f5a18508412b3365ffdc93515a00"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-49-final-group-10-redraw-30",
+      "head": "da2784270cd0f521cefe18e1c45e159d61dbe57a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-49-final-group-10-redraw-30-part-1.zip",
+          "blob": "054bb55bb845c6ac1483d3e22bdc424aef33ef8f"
+        },
+        {
+          "path": "batch-49-final-group-10-redraw-30-part-2.zip",
+          "blob": "c4aa1504ab1a5acbb9eb2d41c9db00aa93817ff6"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-50-final-group-11-redraw-30",
+      "head": "bd012ff01d692568290bef84bca7fed315f969ee",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-50-final-group-11-redraw-30-part-1.zip",
+          "blob": "769452948d652ae3bcaa25d0e5cccb2a8fe97f6b"
+        },
+        {
+          "path": "batch-50-final-group-11-redraw-30-part-2.zip",
+          "blob": "312a49e0e6eac5e7c538165b320fa2dbde9b9719"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-51-final-group-12-redraw-30",
+      "head": "814bd56819a96b189055ffe849efbf18f7347275",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-51-final-group-12-redraw-30-part-1.zip",
+          "blob": "6c16cd4c2c8738342d4bd60f1a7b827c8fd7a4a9"
+        },
+        {
+          "path": "batch-51-final-group-12-redraw-30-part-2.zip",
+          "blob": "7f29d689fd17fb1c1eea0ddceed86278673056ae"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-52-final-group-13-redraw-15",
+      "head": "2d2a9835af9c406bac94f4e2bd0705030291b1ea",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-52-final-group-13-redraw-15.zip",
+          "blob": "ae5760091c4accc5ca21e96afc0df398b311d41d"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-53-redraw-22",
+      "head": "ff9bd61b848e024a3f55c950a44b70d401e550e2",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-53-redraw-22-part-1.zip",
+          "blob": "ef39031d9a79c49ce2d94fc9a1241eff13204aa6"
+        },
+        {
+          "path": "batch-53-redraw-22-part-2.zip",
+          "blob": "5556b1f8e65f8037fd12b2506b4035a3a9230666"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-54-redraw-21",
+      "head": "455618edc2a6018756af6c642cbb5165b3a671ce",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-54-redraw-21-part-1.zip",
+          "blob": "9118b7a7344692309d5c1621edd6f9f5d92b46c1"
+        },
+        {
+          "path": "batch-54-redraw-21-part-2.zip",
+          "blob": "87db362556076d5264850d73b6cfbf763a0300fd"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-55-redraw-5",
+      "head": "542f95b70f8717403c6ce53702bd2fbc6af0b092",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-55-redraw-5.zip",
+          "blob": "e10e7f537897e2c597e06370489da1e1d3643b9d"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-56-redraw-30",
+      "head": "3d3fee98edc2033f0087d8d0809ac7f5aebb31df",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-56-redraw-30-part-1.zip",
+          "blob": "528bb21c76886e407c78b6022480256db904e43f"
+        },
+        {
+          "path": "batch-56-redraw-30-part-2.zip",
+          "blob": "51112f241dada86fb8cd6c96e24f07ad9a8c8697"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-57-redraw-30",
+      "head": "c833b0c46b1925ed8c0175c291384d7207b8928a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-57-redraw-30-part-1.zip",
+          "blob": "7d39dbeb56d987d0d5a7199c00e914a732b10abc"
+        },
+        {
+          "path": "batch-57-redraw-30-part-2.zip",
+          "blob": "2ac5ab77f1cef3946128a085e6a3d3969f8c3bd4"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-58-redraw-7",
+      "head": "72be4b3fe8e489df33dc7e129833d957cee6cb93",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-58-redraw-7.zip",
+          "blob": "beb77c4e380bb972e3bb966151cdfdd9699fd391"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-59-redraw-6",
+      "head": "6ced7c6d0c47dc054bed795e735b054018666705",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-59-redraw-6.zip",
+          "blob": "9b2123aecc9e90900b265ea14804327749ebec7d"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-60-redraw-2",
+      "head": "976fc6825c637343593133d73921cb492b75b513",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-60-redraw-2.zip",
+          "blob": "a2ade4d4467e8ce48e1d99154a2e3aebe7307cac"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-61-redraw-1",
+      "head": "dfd05dbd591c50545a0406bdb405eae8d51c359a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-61-redraw-1.zip",
+          "blob": "255f230ab714316359178c267df87eb505364ca9"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-62-redraw-1",
+      "head": "927cc193de8a977d12469ec3bab532d7ae81ce3e",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-62-redraw-1.zip",
+          "blob": "b581fcdb29e0ff545cc07b861afc01c29a7d1316"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-63-redraw-2",
+      "head": "99e571cffca9435fd87b006a77e1e6bef82cf57b",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-63-redraw-2.zip",
+          "blob": "a832d8a003525b3760a0fba7d1e4aa3d08569e76"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-64-redraw-19",
+      "head": "4965151fc8e05d78d1f85f8a9374a4b219c67b3a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-64-redraw-19-part-1.zip",
+          "blob": "9541c83f332e011fe748f7dcacf57df7b8ad2796"
+        },
+        {
+          "path": "batch-64-redraw-19-part-2.zip",
+          "blob": "edc76c6bf734596a06e1e0cd4a908c57d9af1183"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-65-redraw-1",
+      "head": "42a3b82bf18be0b65c14b22731b1e17765bf119e",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-65-redraw-1.zip",
+          "blob": "ef957da620854a496cf7842eea8282ee63ee4f96"
+        }
+      ]
+    },
+    {
+      "branch": "illustration-delivery/batch-66-redraw-1",
+      "head": "48f43b5b9e18c794e843c9b3221caae4e9af4a3a",
+      "tree_read_ok": true,
+      "files": [
+        {
+          "path": "batch-66-redraw-1.zip",
+          "blob": "2fdbd0c9d93b72b57b8467de5ac911166e98f9bc"
+        }
+      ]
+    }
+  ]
+}

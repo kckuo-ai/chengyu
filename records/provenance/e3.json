@@ -10535,6 +10535,16 @@
       "commit": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
       "zip_path": "batch-35-unresolved-25.zip",
       "member": "batch-35/manifest.json"
+    },
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "commit": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+      "git_path": "manifest.json",
+      "git_blob": "9ffe4cc4b567b692fa4a0a1690a453554988b07c",
+      "record_role": "delivery_manifest",
+      "independent_review_performed": false
     }
   ],
   "e3e783876378070acf0303521cc05d19c0d40a411dabe44bb24061a45b551eab": [
@@ -10654,6 +10664,18 @@
       "kind": "original_source_trace",
       "date": "2026-12-07",
       "source": "source-trace.json"
+    }
+  ],
+  "e35394a4dc9fba7fbd41c4bdecb1d16ccb26b68a7c937376216bbf368058a96b": [
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "commit": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+      "git_path": "claim.json",
+      "git_blob": "88ec8390f5687306f5ba645df036808fc82ce7c3",
+      "record_role": "delivery_claim",
+      "independent_review_performed": false
     }
   ]
 }

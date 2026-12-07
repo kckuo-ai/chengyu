@@ -12499,6 +12499,16 @@
       "kind": "git_blob",
       "commit": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
       "path": "claim.json"
+    },
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-43-redraw-657-682-686",
+      "commit": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
+      "git_path": "claim.json",
+      "git_blob": "2131d6f088d7aa5d8a25cd7a8f9928ad23fbbbf2",
+      "record_role": "delivery_claim",
+      "independent_review_performed": false
     }
   ],
   "d61de84527b5445a69ecd9946ea75bdf74b1fc0aba803a640fb7a9e682cdf2e9": [
@@ -12589,6 +12599,14 @@
       "batch": "batch-64-redraw-19",
       "source": "908.review.json",
       "date": "2026-12-07"
+    }
+  ],
+  "d63d0e6ab30c88ebcb3e2728d5b944f6b3aaf092bf6b51a9c30ac9433706ffba": [
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "source": "extra-records-preservation.json",
+      "role": "verification_report"
     }
   ]
 }

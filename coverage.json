@@ -1,7 +1,7 @@
 {
   "original_count": 2318,
   "original_bytes": 8036336723,
-  "record_count": 9126,
+  "record_count": 9148,
   "scanned_git_blobs": 2304,
   "website_count": 1466,
   "website_originals_found": 1406,
@@ -750,5 +750,25 @@
     "verification_record_path": "records/source/813e52bd355fd5b5299ac048dce983343c05e5e377f9c6e9e5690dc2a89e8ec5.json",
     "publication_record_path": "records/source/289f9c93520eb5ddab91085a38a9b69279d63fea84b9d862de906758acf3aa12.json",
     "main_report_record_path": "records/source/1eb4610270c21912551c6c326aa820335df8c7d186d68ce645d1d22b00deaf86.json"
+  },
+  "delivery_metadata_audit": {
+    "date": "2026-12-07",
+    "report_path": "records/source/d63d0e6ab30c88ebcb3e2728d5b944f6b3aaf092bf6b51a9c30ac9433706ffba.json",
+    "audit_record_paths": {
+      "extra-records-audit.json": "records/source/b0b96dd3ca1ff8a85c8e436e764127a75f869e1059487bb6ef3a8e79e343c76b.json",
+      "extra-records-cross-check.json": "records/source/2c94376480d92d72a3e3352462a4f1cff990c05616eaeb59b6aac1e6aaa774dc.json",
+      "delivery-audit.json": "records/source/30722a38b1e52260e866aed358e747ce987536f7099adc85be66630572beddc3.json"
+    },
+    "delivery_branch_count": 44,
+    "extra_records_verified": 43,
+    "already_preserved": 25,
+    "new_records_preserved": 18,
+    "cross_checks": 476,
+    "issues": 0,
+    "main_unchanged": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+    "website_count": 1466,
+    "website_version": "v151",
+    "original_count": 2318,
+    "branches_deleted": 0
   }
 }

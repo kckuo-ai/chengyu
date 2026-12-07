@@ -13458,6 +13458,16 @@
       "kind": "git_blob",
       "commit": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
       "path": "claim.json"
+    },
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-42-final-group-05-redraw-30",
+      "commit": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
+      "git_path": "claim.json",
+      "git_blob": "d154fca291cea0195e97e3831425321e18cef4fc",
+      "record_role": "delivery_claim",
+      "independent_review_performed": false
     }
   ],
   "f79cb5c135e0346f26d074425a97a6057f5cc7d13588e2e40dd9f2b521b323da": [
@@ -13565,6 +13575,18 @@
       "batch": "batch-65-redraw-1",
       "source": "redraw-proposals.json",
       "date": "2026-12-07"
+    }
+  ],
+  "f7373f4e3fe35a2834c51e4e884eacf69fad68637de45f2b33c4561d83c94177": [
+    {
+      "kind": "delivery_metadata_preservation",
+      "date": "2026-12-07",
+      "branch": "illustration-delivery/batch-29-group-5-redraw-26",
+      "commit": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0",
+      "git_path": "claim.json",
+      "git_blob": "2b3dfbb0b4d804f9b8e47ddd3d18a0505bb984d3",
+      "record_role": "delivery_claim",
+      "independent_review_performed": false
     }
   ]
 }

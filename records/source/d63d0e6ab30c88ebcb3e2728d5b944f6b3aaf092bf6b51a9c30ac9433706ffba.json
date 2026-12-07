@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-07",
+  "scope": "Additional delivery claim/manifest verification and exact-byte preservation only",
+  "main_unchanged": "0e9669627f89c5a9ba69f9bccd0b878c4d2317a6",
+  "website_count": 1466,
+  "website_version": "v151",
+  "original_count_unchanged": 2318,
+  "delivery_branches": 44,
+  "claim_files": 22,
+  "manifest_files": 21,
+  "files_verified": 43,
+  "already_preserved": 25,
+  "new_unique_records_preserved": 18,
+  "all_original_git_blob_hashes_verified": true,
+  "cross_checks": 476,
+  "cross_check_issues": 0,
+  "no_independent_visual_approval_claimed": true,
+  "branches_deleted": [],
+  "all_target_branch_heads_unchanged": true,
+  "readiness": "Image ZIPs and extra source records are preserved at the checked branch heads; branch deletion was not requested or performed.",
+  "excluded_configuration_files": [
+    {
+      "branch": "illustration-delivery/batch-23-redraw-30",
+      "path": ".gitattributes",
+      "blob": "e011e1a4f589545ec20b2c245757c88decd3f12a",
+      "classification": "Git LFS configuration, not original-image or review record"
+    },
+    {
+      "branch": "illustration-delivery/batch-24-group-2-redraw-31",
+      "path": ".gitattributes",
+      "blob": "61fdf71e605c3bc78447c9578d03124b18539444",
+      "classification": "Git LFS configuration, not original-image or review record"
+    },
+    {
+      "branch": "illustration-delivery/batch-28-group-4-redraw-41",
+      "path": ".gitattributes",
+      "blob": "a7adf39c3aab33c4de4ac9403e6a09682a074eb6",
+      "classification": "Git LFS configuration, not original-image or review record"
+    },
+    {
+      "branch": "illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "path": ".gitattributes",
+      "blob": "14271fc55fe7aeaf0edfca2eba51ac764285ebf9",
+      "classification": "Git LFS configuration, not original-image or review record"
+    }
+  ],
+  "records": [
+    {
+      "branch": "illustration-delivery/batch-22-redraw-9",
+      "commit": "03e0b95050ca8391e880c2e4bb2e0d764f22da77",
+      "source_file": "claim.json",
+      "git_blob": "31648b8f9a0201db3da23d4106a68aaafd0a1c23",
+      "sha256": "986ba01992fe72bbc9d23fc6620e9510287138036cf141c580b380f2b8e912ad",
+      "archive_path": "records/source/986ba01992fe72bbc9d23fc6620e9510287138036cf141c580b380f2b8e912ad.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-22-redraw-9",
+      "commit": "03e0b95050ca8391e880c2e4bb2e0d764f22da77",
+      "source_file": "manifest.json",
+      "git_blob": "e6b5b84712a3852a7e4d2786edf834466a3f401f",
+      "sha256": "b14c92c3168a0bc44aa980bb7c2a3d138f5e216b58ae6b056901fbcc58a09ae4",
+      "archive_path": "records/source/b14c92c3168a0bc44aa980bb7c2a3d138f5e216b58ae6b056901fbcc58a09ae4.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-23-redraw-30",
+      "commit": "2bc307545d9496d38aa8ef04b302191d79e278f6",
+      "source_file": "claim.json",
+      "git_blob": "7ed96befb107537487b1d1e8beb07e2ad28c056e",
+      "sha256": "262adef9cec4e39b004cb1a222bb2cf52d17a13ea93ee5474b28656318064cbe",
+      "archive_path": "records/source/262adef9cec4e39b004cb1a222bb2cf52d17a13ea93ee5474b28656318064cbe.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-23-redraw-30",
+      "commit": "2bc307545d9496d38aa8ef04b302191d79e278f6",
+      "source_file": "manifest.json",
+      "git_blob": "0fb0d2c54dbe62a74ce5b3dcff7e674b167ae874",
+      "sha256": "4ae64fa7a596071ae81489d07dd15e3bc18ff45ed92378ced6057c1340101a4b",
+      "archive_path": "records/source/4ae64fa7a596071ae81489d07dd15e3bc18ff45ed92378ced6057c1340101a4b.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-24-group-2-redraw-31",
+      "commit": "1ed05c9d6044c1bdd969ac6747f2224a7ba8158b",
+      "source_file": "claim.json",
+      "git_blob": "013f83155503c73b23d019e719eb6c9b1ceb4937",
+      "sha256": "933fe54f3a21f035fc98ea43d72ede65b4cd64d6844812a0ed3870c4f95a000e",
+      "archive_path": "records/source/933fe54f3a21f035fc98ea43d72ede65b4cd64d6844812a0ed3870c4f95a000e.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-24-group-2-redraw-31",
+      "commit": "1ed05c9d6044c1bdd969ac6747f2224a7ba8158b",
+      "source_file": "manifest.json",
+      "git_blob": "c422804a798b70e6060a61d4b108ed59d7c94ae7",
+      "sha256": "baca83e4428592f73a6b54bfe48af521dcdc14f23d14463a68629d1007b1bccb",
+      "archive_path": "records/source/baca83e4428592f73a6b54bfe48af521dcdc14f23d14463a68629d1007b1bccb.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-25-redraw-8",
+      "commit": "4643456f6381c339dc624ab6479d9080cde81e84",
+      "source_file": "claim.json",
+      "git_blob": "0f7103bdc535a7ae049d5ade6d8283673d47ade1",
+      "sha256": "41ef8a7fdf9a77c18933590643e585b6db811fb0f411c6a2fb4c44b21d15a278",
+      "archive_path": "records/source/41ef8a7fdf9a77c18933590643e585b6db811fb0f411c6a2fb4c44b21d15a278.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-25-redraw-8",
+      "commit": "4643456f6381c339dc624ab6479d9080cde81e84",
+      "source_file": "manifest.json",
+      "git_blob": "c9f45a849ed7bb3e4f156bf9b358b5fb028f5003",
+      "sha256": "e7f0d0ef8c79081b6b0d1867c9863e3759f4394968378db0e6b6b97e17f11e8a",
+      "archive_path": "records/source/e7f0d0ef8c79081b6b0d1867c9863e3759f4394968378db0e6b6b97e17f11e8a.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-26-redraw-7",
+      "commit": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
+      "source_file": "claim.json",
+      "git_blob": "f3ded6e9a4c7eadf530134813596b5358944bb7b",
+      "sha256": "0efedf455b5370e667c62a1864c48698c492256389f7ac9fd190c861bf3dc31b",
+      "archive_path": "records/source/0efedf455b5370e667c62a1864c48698c492256389f7ac9fd190c861bf3dc31b.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-26-redraw-7",
+      "commit": "a6ae33315ec1229d7dab3ad417c0f2355da15723",
+      "source_file": "manifest.json",
+      "git_blob": "191e5d23fe899cdd6a6b72eeb80605bfd68966b3",
+      "sha256": "b0f0ac8d69bea18c714a1a6c7bb3fb0a231a4a8442e105df8981291e86275f58",
+      "archive_path": "records/source/b0f0ac8d69bea18c714a1a6c7bb3fb0a231a4a8442e105df8981291e86275f58.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-27-group-3-redraw-26",
+      "commit": "b305bd19b2b4554fec8864b235c5268662aa57ef",
+      "source_file": "claim.json",
+      "git_blob": "2b2a791136d2a0bf99201cf95c7b61afbc047842",
+      "sha256": "d106c078c7e21d30be6132c78073c3daa58270372688f1d7c2fd821a4f2b4922",
+      "archive_path": "records/source/d106c078c7e21d30be6132c78073c3daa58270372688f1d7c2fd821a4f2b4922.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-27-group-3-redraw-26",
+      "commit": "b305bd19b2b4554fec8864b235c5268662aa57ef",
+      "source_file": "manifest.json",
+      "git_blob": "37213f29e8b2c14c704d5959e78bea00f6ba58de",
+      "sha256": "4dc15aceb36ee5d7ebd3697e00579ea20142b15a4e604988dbbc0f9bec423512",
+      "archive_path": "records/source/4dc15aceb36ee5d7ebd3697e00579ea20142b15a4e604988dbbc0f9bec423512.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-28-group-4-redraw-41",
+      "commit": "7c78e503d4c9a1ae169b5c7e88a1bf8469ef495a",
+      "source_file": "claim.json",
+      "git_blob": "f287285ebcbbd791a6526770123bf47845a4d15e",
+      "sha256": "6a0b333947462a50289625079d58276581a6d0d570ae5d759fa729f55376f390",
+      "archive_path": "records/source/6a0b333947462a50289625079d58276581a6d0d570ae5d759fa729f55376f390.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-28-group-4-redraw-41",
+      "commit": "7c78e503d4c9a1ae169b5c7e88a1bf8469ef495a",
+      "source_file": "manifest.json",
+      "git_blob": "17f5d08c0ead6d4acffa58811b6369dfd5e89fe3",
+      "sha256": "e8f378be941ef19b45dd05f34b70a05f3e30f29dedfa1b92c90a98307b812ee8",
+      "archive_path": "records/source/e8f378be941ef19b45dd05f34b70a05f3e30f29dedfa1b92c90a98307b812ee8.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-29-group-5-redraw-26",
+      "commit": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0",
+      "source_file": "claim.json",
+      "git_blob": "2b3dfbb0b4d804f9b8e47ddd3d18a0505bb984d3",
+      "sha256": "f7373f4e3fe35a2834c51e4e884eacf69fad68637de45f2b33c4561d83c94177",
+      "archive_path": "records/source/f7373f4e3fe35a2834c51e4e884eacf69fad68637de45f2b33c4561d83c94177.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-29-group-5-redraw-26",
+      "commit": "8dadb081a286ec0916d0e326a89eb6c7c5cc50f0",
+      "source_file": "manifest.json",
+      "git_blob": "ee230010bf28da1c84cd3f62f1a5c1dd8dacd186",
+      "sha256": "02de456b673f41b4e0dcb077ba80eadbd6f0c7551edd04d161088a56a2f53f91",
+      "archive_path": "records/source/02de456b673f41b4e0dcb077ba80eadbd6f0c7551edd04d161088a56a2f53f91.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-30-redraw-5",
+      "commit": "65d91eba95f71d2f415ee2e307e756bfc3a90003",
+      "source_file": "claim.json",
+      "git_blob": "1fe3676a2fa14b650071bdfcab95e02751d646fb",
+      "sha256": "06bdeed4d3fa2187fbbe662535dc2c2fd0a8321eb2c6c2bb0c7f360fd266d021",
+      "archive_path": "records/source/06bdeed4d3fa2187fbbe662535dc2c2fd0a8321eb2c6c2bb0c7f360fd266d021.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-30-redraw-5",
+      "commit": "65d91eba95f71d2f415ee2e307e756bfc3a90003",
+      "source_file": "manifest.json",
+      "git_blob": "9d0b30f685429fcd644cf8cb9305d69470b6e1c2",
+      "sha256": "0194bf4c6817ee22565a7a15b0c835beb551e0c0a343292542607d66942b76dd",
+      "archive_path": "records/source/0194bf4c6817ee22565a7a15b0c835beb551e0c0a343292542607d66942b76dd.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-31-redraw-6",
+      "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+      "source_file": "claim.json",
+      "git_blob": "d8706926f851eb250060585bb617cd02633c9ff3",
+      "sha256": "450902124456886573836dd4ee4b9642ed6eccf8abd730746c8a860db6f8e38b",
+      "archive_path": "records/source/450902124456886573836dd4ee4b9642ed6eccf8abd730746c8a860db6f8e38b.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-31-redraw-6",
+      "commit": "4b546172c5cd00b72e8cf71542a119ac5527c86f",
+      "source_file": "manifest.json",
+      "git_blob": "5f6d9ad227722a2cbff04583e47b746a3345c94b",
+      "sha256": "90ca7599fb6ef1478f355d270f9e9aee0f102c4ed52c461d34b74d6316ef012f",
+      "archive_path": "records/source/90ca7599fb6ef1478f355d270f9e9aee0f102c4ed52c461d34b74d6316ef012f.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-32-redraw-5",
+      "commit": "edce38a197cfdc9825b4b3c1c5728da22436bbe2",
+      "source_file": "claim.json",
+      "git_blob": "6e11d38ce816d41f74dd58c6ce00a4e3d7160ffe",
+      "sha256": "e48c963a201e24752fa7c4e0cb9e98ea44710c4f9fe6fc9e27041f4497566f61",
+      "archive_path": "records/source/e48c963a201e24752fa7c4e0cb9e98ea44710c4f9fe6fc9e27041f4497566f61.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-32-redraw-5",
+      "commit": "edce38a197cfdc9825b4b3c1c5728da22436bbe2",
+      "source_file": "manifest.json",
+      "git_blob": "de1aad09d789ced361eb8321a6db24e4cbbc510d",
+      "sha256": "6dd361c45086e67f12a42f2f30f704b365938994f13beb75d7249cc482b92eac",
+      "archive_path": "records/source/6dd361c45086e67f12a42f2f30f704b365938994f13beb75d7249cc482b92eac.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "commit": "d5beb1d79b31e818e86d9dcfba5b7a8f39007239",
+      "source_file": "claim.json",
+      "git_blob": "f64e4324c3d46b11de1578caaf93600c44042777",
+      "sha256": "a3276e5acafe3b14a08da9a0c7b14dfa9681715dabc4d56866943a28b6b47021",
+      "archive_path": "records/source/a3276e5acafe3b14a08da9a0c7b14dfa9681715dabc4d56866943a28b6b47021.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-33-groups-6-7-redraw-38",
+      "commit": "d5beb1d79b31e818e86d9dcfba5b7a8f39007239",
+      "source_file": "manifest.json",
+      "git_blob": "8e89f18beb5aba8e18c8579eca37d88aa9d01816",
+      "sha256": "e9634846cbf001fc8d5603e901d6ef892d180c63c925c28068c49b65ca3db43e",
+      "archive_path": "records/source/e9634846cbf001fc8d5603e901d6ef892d180c63c925c28068c49b65ca3db43e.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-34-redraw-308",
+      "commit": "dacb94f187087f8a5999f733b0de0b1092aa1889",
+      "source_file": "claim.json",
+      "git_blob": "aec31e8a479c51476a56a7f6cd5c9bfed390050e",
+      "sha256": "0b6e6a46e99ef5b09c84f60011f32a4308ede96d5924546cd46fab88c454479a",
+      "archive_path": "records/source/0b6e6a46e99ef5b09c84f60011f32a4308ede96d5924546cd46fab88c454479a.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-34-redraw-308",
+      "commit": "dacb94f187087f8a5999f733b0de0b1092aa1889",
+      "source_file": "manifest.json",
+      "git_blob": "10cb42e7bc1545fef368c6ac9fb4bb41bda9c72d",
+      "sha256": "8a19f710a0c8030da40fe667a887b863f481fcbb9b78b449257018bb18767c80",
+      "archive_path": "records/source/8a19f710a0c8030da40fe667a887b863f481fcbb9b78b449257018bb18767c80.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "commit": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+      "source_file": "claim.json",
+      "git_blob": "88ec8390f5687306f5ba645df036808fc82ce7c3",
+      "sha256": "e35394a4dc9fba7fbd41c4bdecb1d16ccb26b68a7c937376216bbf368058a96b",
+      "archive_path": "records/source/e35394a4dc9fba7fbd41c4bdecb1d16ccb26b68a7c937376216bbf368058a96b.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-35-unresolved-25",
+      "commit": "eaea975bbac76f8ceaa5b523768d4c948aebd87b",
+      "source_file": "manifest.json",
+      "git_blob": "9ffe4cc4b567b692fa4a0a1690a453554988b07c",
+      "sha256": "e3599d882a62dbcc563f5c5b76f5c236bf88f0452c3dd3e937a22fc7f5df9bbf",
+      "archive_path": "records/source/e3599d882a62dbcc563f5c5b76f5c236bf88f0452c3dd3e937a22fc7f5df9bbf.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-36-redraw-481",
+      "commit": "9fa49760959457246173a939ef5092331db96902",
+      "source_file": "claim.json",
+      "git_blob": "12e070baf99d4eab8c3984ebe097f3b4496a8d5e",
+      "sha256": "4bd757bb6824a4a7507244a0dbb441c4aff7a3203cb8aedcb6906484b2caaf2d",
+      "archive_path": "records/source/4bd757bb6824a4a7507244a0dbb441c4aff7a3203cb8aedcb6906484b2caaf2d.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-36-redraw-481",
+      "commit": "9fa49760959457246173a939ef5092331db96902",
+      "source_file": "manifest.json",
+      "git_blob": "c1de902ae3f5800aa51b4c85b4ae209f19132484",
+      "sha256": "b173ff2eef75a02fbc2445ed964a02d3f1bff17d130db9e4f107cfbf8b212d8e",
+      "archive_path": "records/source/b173ff2eef75a02fbc2445ed964a02d3f1bff17d130db9e4f107cfbf8b212d8e.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-38-final-group-01-redraw-30",
+      "commit": "ae05f239c658bac70aab302ea8ba8f927a89117d",
+      "source_file": "claim.json",
+      "git_blob": "7c30b08786a07e999cef6166d0192add6e2ddc07",
+      "sha256": "d9873bcfe3401807f9d840d4156509a61a02cc601b2861df46930d4712f3efd0",
+      "archive_path": "records/source/d9873bcfe3401807f9d840d4156509a61a02cc601b2861df46930d4712f3efd0.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-38-final-group-01-redraw-30",
+      "commit": "ae05f239c658bac70aab302ea8ba8f927a89117d",
+      "source_file": "manifest.json",
+      "git_blob": "5f3a0bf85af4d05d2fbcd8fcc01a2faf0c88a89e",
+      "sha256": "d71e21d77c2e7096d9bee78fb12df146a96837b1bc0d7f6fd98c35686d89e242",
+      "archive_path": "records/source/d71e21d77c2e7096d9bee78fb12df146a96837b1bc0d7f6fd98c35686d89e242.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-39-final-group-02-redraw-30",
+      "commit": "b5e2cc40896e8f235f18be2059d30328f2a8d5c0",
+      "source_file": "claim.json",
+      "git_blob": "8abddce3e0f8cc078de96c1aa3bad8beb822f3d2",
+      "sha256": "3cd44bde74c788a7169e505a15304135979e5aee78256081109c59de2f655eda",
+      "archive_path": "records/source/3cd44bde74c788a7169e505a15304135979e5aee78256081109c59de2f655eda.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-40-final-group-03-redraw-30",
+      "commit": "3b5d83c195bb9ab0da367124fcbc3d125466b641",
+      "source_file": "claim.json",
+      "git_blob": "f3d77ca5d505a889779ff34f43f52c3aa04dbb2c",
+      "sha256": "67cbab88f2acaef712a1460479e6e0807bfee8a24206428ec8bfd1ded45b6844",
+      "archive_path": "records/source/67cbab88f2acaef712a1460479e6e0807bfee8a24206428ec8bfd1ded45b6844.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-40-final-group-03-redraw-30",
+      "commit": "3b5d83c195bb9ab0da367124fcbc3d125466b641",
+      "source_file": "manifest.json",
+      "git_blob": "f918d0d5f1ee1e1bcdb25dd29eb97a424ed774bc",
+      "sha256": "ef5ac2d7b2f68fdb370e530a77083ee67f247e9c4a04a96aefbbca2eb63a0af8",
+      "archive_path": "records/source/ef5ac2d7b2f68fdb370e530a77083ee67f247e9c4a04a96aefbbca2eb63a0af8.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-41-final-group-04-redraw-30",
+      "commit": "199727b4661857a40569f760810af771548a71ec",
+      "source_file": "claim.json",
+      "git_blob": "161347f7f6969fbf9bb9b5f88ee411d244778e38",
+      "sha256": "185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62",
+      "archive_path": "records/source/185a62abe48518d744431c6acdefc771ffbabf06f617f7a4a2f610021ff77f62.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-41-final-group-04-redraw-30",
+      "commit": "199727b4661857a40569f760810af771548a71ec",
+      "source_file": "manifest.json",
+      "git_blob": "333007c0d600e2baf878f2431e9b359577c1606b",
+      "sha256": "c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e",
+      "archive_path": "records/source/c7cb90cc628f591e81d0e44c638fdfc33d71367ed4c28b26ebaad6d238c1c17e.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-42-final-group-05-redraw-30",
+      "commit": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
+      "source_file": "claim.json",
+      "git_blob": "d154fca291cea0195e97e3831425321e18cef4fc",
+      "sha256": "f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84",
+      "archive_path": "records/source/f7467c16c89ef173b54a1ce702106d5b61eb5b8c5ee792b7102a6043b7651b84.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-42-final-group-05-redraw-30",
+      "commit": "f2bb8b6ec48c104fdb6d60a6295faf878443fd52",
+      "source_file": "manifest.json",
+      "git_blob": "4bff86f0bfeedeb8b6f4aa993b499aae1f8e547e",
+      "sha256": "cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a",
+      "archive_path": "records/source/cc84a98a21f90338f7fa852ca176c0dedcf3cdddfd792233a7f37fd38532473a.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-43-redraw-657-682-686",
+      "commit": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
+      "source_file": "claim.json",
+      "git_blob": "2131d6f088d7aa5d8a25cd7a8f9928ad23fbbbf2",
+      "sha256": "d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e",
+      "archive_path": "records/source/d668b9de4e4ce5c35a4e8733ef2e863daa65d80abd18177367c7d0d57c00966e.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-43-redraw-657-682-686",
+      "commit": "5e101baec801eec1094ff58cd8dd70ddcc92f995",
+      "source_file": "manifest.json",
+      "git_blob": "010917e19539161522764b566a4dd6cff89f26a4",
+      "sha256": "431f917e8253db465c2084df02a0b0a01c27d089eff53e6ca055d6eeca0619fe",
+      "archive_path": "records/source/431f917e8253db465c2084df02a0b0a01c27d089eff53e6ca055d6eeca0619fe.json",
+      "already_preserved": true
+    },
+    {
+      "branch": "illustration-delivery/batch-44-final-group-06-redraw-30",
+      "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+      "source_file": "claim.json",
+      "git_blob": "c52db77c8452df57482b19500c152441d06a9bf3",
+      "sha256": "6b5b20ecb3e1441bc330082a3a4053f68679701bde30b3e74cbfcae8e42db7d1",
+      "archive_path": "records/source/6b5b20ecb3e1441bc330082a3a4053f68679701bde30b3e74cbfcae8e42db7d1.json",
+      "already_preserved": false
+    },
+    {
+      "branch": "illustration-delivery/batch-44-final-group-06-redraw-30",
+      "commit": "fc015e80076e649f7aef91b24d7d1851c8080f7f",
+      "source_file": "manifest.json",
+      "git_blob": "5faf05314d6513aeedce9a27346f3c5f57fba652",
+      "sha256": "594697ffddebca91eb63040a4bba4fd931156ed907a24769a9382dc42ac4284c",
+      "archive_path": "records/source/594697ffddebca91eb63040a4bba4fd931156ed907a24769a9382dc42ac4284c.json",
+      "already_preserved": false
+    }
+  ]
+}
