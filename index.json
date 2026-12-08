@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Content-addressed original PNGs and source/review records. Preservation is not a new visual approval.",
   "source_repository": "kckuo-ai/chengyu",
-  "main_commit": "d46857bc435133670f366b58db2e873ceb5b3852",
+  "main_commit": "2adddc429fcbb8f1120a168abc1d535168ecf3f9",
   "originals": {
     "ade6dbcbd4a76236410f8093bc92ebdde705fd05d66a0e91784ce082a51d0da9": {
       "sha256": "ade6dbcbd4a76236410f8093bc92ebdde705fd05d66a0e91784ce082a51d0da9",
@@ -99285,6 +99285,24 @@
       "path": "records/source/f2fa161508ad4b0bfd5a07acebea42e60fc2f4d0bf8464059d0380c60dbda0ec.json",
       "bytes": 8624,
       "provenance": "records/provenance/f2.json#f2fa161508ad4b0bfd5a07acebea42e60fc2f4d0bf8464059d0380c60dbda0ec"
+    },
+    "6d54c40060538e2e41703ee3c32ab3e874728a8ef19eed3796b182e2390b3f5e": {
+      "sha256": "6d54c40060538e2e41703ee3c32ab3e874728a8ef19eed3796b182e2390b3f5e",
+      "path": "records/source/6d54c40060538e2e41703ee3c32ab3e874728a8ef19eed3796b182e2390b3f5e.json",
+      "bytes": 854,
+      "provenance": "records/provenance/6d.json#6d54c40060538e2e41703ee3c32ab3e874728a8ef19eed3796b182e2390b3f5e"
+    },
+    "3ecbb19fa4664285a0a606d6ee6a18cf7d2598a57d12639894f5dd9670d4cb41": {
+      "sha256": "3ecbb19fa4664285a0a606d6ee6a18cf7d2598a57d12639894f5dd9670d4cb41",
+      "path": "records/source/3ecbb19fa4664285a0a606d6ee6a18cf7d2598a57d12639894f5dd9670d4cb41.json",
+      "bytes": 11827,
+      "provenance": "records/provenance/3e.json#3ecbb19fa4664285a0a606d6ee6a18cf7d2598a57d12639894f5dd9670d4cb41"
+    },
+    "0b4c475303bc694654689afed3174d4c32027f4212c250fce4a6dcd35e6705db": {
+      "sha256": "0b4c475303bc694654689afed3174d4c32027f4212c250fce4a6dcd35e6705db",
+      "path": "records/source/0b4c475303bc694654689afed3174d4c32027f4212c250fce4a6dcd35e6705db.json",
+      "bytes": 582,
+      "provenance": "records/provenance/0b.json#0b4c475303bc694654689afed3174d4c32027f4212c250fce4a6dcd35e6705db"
     }
   },
   "website_entries": {
@@ -114007,7 +114025,7 @@
     "text_record_path": "redraw/remaining-0-after-batch-66.txt",
     "index_record_path": "records/source/caa8ce0ef9d092b0f8fded5118d0fe2711b07be5354d1c7e16d8521b8d31ac16.json",
     "verification_record_path": "records/source/7f70e37531f5b439d3d3513ab82d80e95f4b0e0ba792a7cda22ce4c7e2d784f5.json",
-    "website_main_commit": "d46857bc435133670f366b58db2e873ceb5b3852",
+    "website_main_commit": "2adddc429fcbb8f1120a168abc1d535168ecf3f9",
     "website_version": "v151",
     "updated": "2026-12-07",
     "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
@@ -114015,7 +114033,7 @@
   "latest_all_lists_audit": {
     "record_path": "records/source/11df1920bfe13dc8c66de97f778942fd03ae24af371d3728f4d617564785fd1a.json",
     "worklist_record_path": "records/source/0d07bcdcf1a75f6a468e0f275d4108f2c83e846f44410d9c38ee9a1e10f61e07.json",
-    "main": "d46857bc435133670f366b58db2e873ceb5b3852",
+    "main": "2adddc429fcbb8f1120a168abc1d535168ecf3f9",
     "unique_unfinished_idioms": 60,
     "publication_verification_record_path": "records/source/014371c3f39b4456455cd499c6056d159b7ea5462801ff69b91cb2322ad3b42b.json"
   },
@@ -133092,7 +133110,7 @@
   },
   "latest_noncurrent_original_retention": {
     "date": "2026-12-08",
-    "status": "removed",
+    "status": "completed",
     "plan_record_path": "records/source/3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70.json",
     "current_assets_verification_record_path": "records/source/118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120.json",
     "originals_before": 1722,
@@ -133105,6 +133123,10 @@
     "current_image_files_verified": 4398,
     "quality_rejection_inferred": false,
     "removal_record_path": "records/source/f2fa161508ad4b0bfd5a07acebea42e60fc2f4d0bf8464059d0380c60dbda0ec.json",
-    "removed_at": "2026-12-08T08:02:27.898369+08:00"
+    "removed_at": "2026-12-08T08:02:27.898369+08:00",
+    "publication_main": "2adddc429fcbb8f1120a168abc1d535168ecf3f9",
+    "verification_record_path": "records/source/6d54c40060538e2e41703ee3c32ab3e874728a8ef19eed3796b182e2390b3f5e.json",
+    "local_cleanup_record_path": "records/source/3ecbb19fa4664285a0a606d6ee6a18cf7d2598a57d12639894f5dd9670d4cb41.json",
+    "publication_record_path": "records/source/0b4c475303bc694654689afed3174d4c32027f4212c250fce4a6dcd35e6705db.json"
   }
 }
