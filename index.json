@@ -101154,6 +101154,18 @@
       "path": "records/source/14aa9fd0c62b0d770e7ca1069d244cd16bd17a8a762e606b049d11ce93691b03.json",
       "bytes": 270541,
       "provenance": "records/provenance/14.json#14aa9fd0c62b0d770e7ca1069d244cd16bd17a8a762e606b049d11ce93691b03"
+    },
+    "3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70": {
+      "sha256": "3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70",
+      "path": "records/source/3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70.json",
+      "bytes": 2305532,
+      "provenance": "records/provenance/3d.json#3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70"
+    },
+    "118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120": {
+      "sha256": "118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120",
+      "path": "records/source/118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120.json",
+      "bytes": 1101091,
+      "provenance": "records/provenance/11.json#118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120"
     }
   },
   "website_entries": {
@@ -133181,5 +133193,20 @@
     "do_not_reimport_retired_hashes_automatically": true,
     "historical_zip_members_may_reference_removed_originals": true,
     "git_history_rewritten": false
+  },
+  "latest_noncurrent_original_retention": {
+    "date": "2026-12-08",
+    "status": "planned",
+    "plan_record_path": "records/source/3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70.json",
+    "current_assets_verification_record_path": "records/source/118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120.json",
+    "originals_before": 1722,
+    "selected_originals": 110,
+    "originals_after": 1612,
+    "retained_current_originals": 1406,
+    "retained_previously_approved": 206,
+    "website_count": 1466,
+    "website_version": "v151",
+    "current_image_files_verified": 4398,
+    "quality_rejection_inferred": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "original_count": 1722,
   "original_bytes": 5985785800,
-  "record_count": 9159,
+  "record_count": 9161,
   "scanned_git_blobs": 2304,
   "website_count": 1466,
   "website_originals_found": 1406,
@@ -811,5 +811,20 @@
     "verification_record_path": "records/source/2b94581d9806e504728fa0f0c3307995b67d9310c65951874107e44632240ef2.json",
     "publication_record_path": "records/source/c0e93ff3dd983fdede35f921a6eda6bc32bd9f3532ec222bf837849a3d8326d5.json",
     "local_cleanup_record_path": "records/source/14aa9fd0c62b0d770e7ca1069d244cd16bd17a8a762e606b049d11ce93691b03.json"
+  },
+  "noncurrent_original_retention": {
+    "date": "2026-12-08",
+    "status": "planned",
+    "plan_record_path": "records/source/3df76bd43df2035a68c8555e6ba7194c30cdd28f058a92bbb214b7131a9c4b70.json",
+    "current_assets_verification_record_path": "records/source/118e71b91814e2a6c5d295aff6d0b33daf3b5dbfd3c31fd92e736c013cb42120.json",
+    "originals_before": 1722,
+    "selected_originals": 110,
+    "originals_after": 1612,
+    "retained_current_originals": 1406,
+    "retained_previously_approved": 206,
+    "website_count": 1466,
+    "website_version": "v151",
+    "current_image_files_verified": 4398,
+    "quality_rejection_inferred": false
   }
 }
